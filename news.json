@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T20:24:05.622Z",
+  "updated": "2026-11-29T20:41:02.141Z",
   "categories": {
     "UK": [
       {
@@ -744,7 +744,7 @@
           },
           "REUTERS": {
             "ok": true,
-            "count": 9,
+            "count": 12,
             "retainedPrevious": 0,
             "errors": [
               "https://www.reuters.com/arc/outboundfeeds/v3/all/?outputType=xml: 404 Not Found"
@@ -1523,12 +1523,12 @@
             "image": "https://i.guim.co.uk/img/media/5e1f13d875d7839bd76a427c4361b528917960ec/762_682_3033_2427/master/3033.jpg?width=140&quality=85&auto=format&fit=max&s=50db7e1373f05e359be853aebd591e5a"
           },
           {
-            "title": "Angus Taylor urged to copy Victorian Liberals playbook to defeat federal Labor",
+            "title": "Angus Taylor urged to copy Victorian Liberal playbook to defeat federal Labor",
             "link": "https://www.theguardian.com/australia-news/2026/nov/30/angus-taylor-urged-to-copy-victorian-liberals-playbook-to-defeat-federal-labor",
             "published": "Sun, 29 Nov 2026 14:00:14 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "Liberal party Angus Taylor Anthony Albanese Australian politics Australia news",
+            "categories": "Liberal party Angus Taylor Anthony Albanese Australian politics Australia news Victorian politics Jess Wilson",
             "image": "https://i.guim.co.uk/img/media/f5c0e817f6d8f3d2a889c0b8c9155c2946110536/1239_0_4075_3260/master/4075.jpg?width=140&quality=85&auto=format&fit=max&s=1106b6eb3fc8e96921198f8792305561"
           },
           {
@@ -3556,6 +3556,15 @@
             "image": ""
           },
           {
+            "title": "Stocks rally, Europe sizes up next ECB chief",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUWRTQ2N0czgwTVhPdVhvZDUzeDNDRUJ6cFd0MWx1N05aSTJHaUlOdTQ5X2xieEVueHJ3VTRrb0ppNEtzbFVBRm1fU3VvV0xpMWVlUWg3c0NvWXJxS2ZabkwwejhwenhCVmhYRUdweUwwdHhTTWd1bTh2QlR1dFpvVDFHVQ?oc=5",
+            "published": "Thu, 26 Nov 2026 01:40:18 GMT",
+            "source": "Reuters",
+            "provider": "REUTERS",
+            "categories": "",
+            "image": ""
+          },
+          {
             "title": "AI stock rout deepens but damage is limited by afternoon bounce",
             "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMmNMM0doWElDVk9BdjNGZnJHakNCUFg1blQzSlk0eW9zeVduV3ZKcEtJd0hpUkxDMVhnRE9rY1lLUzF1eENZaFh0SUNKbmRjanN3YWtZakZud2RYUnlSRkk5b1RZT2VfbFJPXzhZVEVyYnFnRHBwYVlGdFQzaEt2Z2VjaGVXWUE0Qmd5bjZYandmR2M2QXBSY2tKem80OGNlSzh3?oc=5",
             "published": "Wed, 25 Nov 2026 23:39:08 GMT",
@@ -3568,6 +3577,15 @@
             "title": "Nasdaq, S&P 500 end down, but well off lows as investors buy bargains",
             "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdUdBTGhVT2V5cDcydUZMX2NTdTkxVDBJSHdCMUgwNXBibGhQc28zdktpLXA2dGVUYzRzV3hpMld1U29KempSNUswd2dNYVdITlFxV2NycEkwbnlpZkdPSDNicVRKM3NCU2l0M0hoWU13UTZkbTAtX2JFempxaUtFbjdTZGMxT2lXM2g3dkR4cy1UYnVfZ09kOWpTNGxtUEZZOTRPaXhENlZ6OGt2ZF94d0RCVjdOSldfc0E?oc=5",
             "published": "Wed, 25 Nov 2026 10:08:00 GMT",
+            "source": "Reuters",
+            "provider": "REUTERS",
+            "categories": "",
+            "image": ""
+          },
+          {
+            "title": "World stocks tumble as Trump tariffs rattle markets, AI rally fades",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRFVsTjFROGtER0loSkZOcnF2NDRLUWFmcjBHZ01ybE51N19idjFFMXI1dnFqZ21JYS1HVVpicTJ1V1RfVU4zd3pkVEZMWHdqMUJWRENOQWJ2VjFqT1Y3WS0xYTV3bzd2RnRraFhtOVpzVE9yYThzdV9tdWxJbUpjNzFraw?oc=5",
+            "published": "Wed, 25 Nov 2026 01:53:56 GMT",
             "source": "Reuters",
             "provider": "REUTERS",
             "categories": "",
@@ -3590,6 +3608,15 @@
             "provider": "REUTERS",
             "categories": "",
             "image": ""
+          },
+          {
+            "title": "Nigeria's SEC approves Dangote refinery's IPO share distribution plan, sources say",
+            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTEIwNEtiZmRzUElhSzJQTUNtNXJDTGZRelZmcWl3MG43RmdaTGdsWU15ODNLbm9yQkZlM1RwcTJFMENCNWdWRVJodnR6aHZreGZnZzVhLVJ1U0lXanBjUXhfb0JsU3Yzb29kLXhibEk1OUxGRzl4QTNDU3RkVUlfd2xHU1NZTkhRNWlfd0tXSDd4dVp5bXNPZnBJcWVvS2FJS0lheWZHUmJZVnFnM1BiT1ZRclJmX3EzM3VONVJ3SFFOblQwellPdDJmYw?oc=5",
+            "published": "Mon, 23 Nov 2026 17:53:43 GMT",
+            "source": "Reuters",
+            "provider": "REUTERS",
+            "categories": "",
+            "image": ""
           }
         ]
       },
@@ -3602,7 +3629,7 @@
         },
         "STOCKS": {
           "ok": true,
-          "count": 9,
+          "count": 12,
           "retainedPrevious": 0,
           "errors": [
             "https://www.reuters.com/arc/outboundfeeds/v3/all/?outputType=xml: 404 Not Found"
@@ -3717,5 +3744,5 @@
       }
     }
   },
-  "stocksUpdated": "2026-11-29T20:24:14.766Z"
+  "stocksUpdated": "2026-11-29T20:41:11.510Z"
 }
