@@ -1,7 +1,16 @@
 {
-  "updated": "2026-11-29T20:41:02.141Z",
+  "updated": "2026-11-30T02:09:52.347Z",
   "categories": {
     "UK": [
+      {
+        "title": "DWP still 'working to bring services back online' after cyber attack locked out millions",
+        "link": "https://news.sky.com/story/dwp-still-working-to-bring-services-back-online-after-cyber-attack-locked-out-millions-13618122",
+        "published": "Sun, 29 Nov 2026 18:31:00 +0000",
+        "source": "Sky News",
+        "provider": "SKY",
+        "categories": "",
+        "image": "https://e3.365dm.com/26/11/1920x1080/skynews-dwp-hack_7419982.jpg?20261129184046"
+      },
       {
         "title": "Airport workers discover potential weapon hidden inside Sharpie during routine check",
         "link": "https://metro.co.uk/2026/11/29/airport-workers-discover-potential-weapon-hidden-inside-sharpie-routine-check-29827179/",
@@ -82,18 +91,45 @@
         "provider": "SKY",
         "categories": "",
         "image": "https://e3.365dm.com/26/11/1920x1080/skynews-school-students_7419305.jpg?20261129003733"
-      },
-      {
-        "title": "UK set for 'conveyor belt' of bad weather, Met Office says",
-        "link": "https://news.sky.com/story/new-weather-warning-issued-as-parts-of-uk-face-heavy-rain-and-possible-floods-13617456",
-        "published": "Sat, 28 Nov 2026 11:49:00 +0000",
-        "source": "Sky News",
-        "provider": "SKY",
-        "categories": "",
-        "image": "https://e3.365dm.com/26/11/1920x1080/skynews-spectators-rugby-rain_7419436.jpg?20261129121659"
       }
     ],
     "WORLD": [
+      {
+        "title": "‘At least give us some evidence’: family heartbroken as Macau jails one of its few major pro-democracy figures",
+        "link": "https://www.theguardian.com/world/2026/nov/30/au-kam-san-macau-politician-jailed-china",
+        "published": "Mon, 30 Nov 2026 01:47:56 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Macau China Asia Pacific World news",
+        "image": "https://i.guim.co.uk/img/media/be04e11be763e83ef94a22ef63c7c46a3c6e5e56/1795_1150_3447_2759/master/3447.jpg?width=140&quality=85&auto=format&fit=max&s=1e4ecc31eb391be3d4b68678f36a93bc"
+      },
+      {
+        "title": "Pauline Hanson names Liberal party defector Colleen Harkin as new One Nation Victoria leader",
+        "link": "https://www.theguardian.com/australia-news/2026/nov/30/pauline-hanson-names-liberal-party-defector-colleen-harkin-leader-one-nation-victoria-state-election-politics-ntwnfb",
+        "published": "Mon, 30 Nov 2026 00:34:39 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Victoria state election 2026 One Nation Victoria Victorian politics Pauline Hanson Australia news Australian politics",
+        "image": "https://i.guim.co.uk/img/media/e6133683dba49f66964db1f640945790d3652184/1023_1169_3004_2405/master/3004.jpg?width=140&quality=85&auto=format&fit=max&s=48b235f32fbba7e0ea115e1a29bb14bc"
+      },
+      {
+        "title": "Beau Lamarre-Condon’s mother visited son in jail more than 80 times and spoke with him in code, court hears",
+        "link": "https://www.theguardian.com/australia-news/2026/nov/30/beau-lamarre-condon-mother-coleen-lamarre-spoke-code-court-hears-ntwnfb",
+        "published": "Mon, 30 Nov 2026 00:27:21 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "New South Wales Sydney Australia news",
+        "image": "https://i.guim.co.uk/img/media/0f31e1c4a2f4d59f563f537b72ac2b938720525c/792_0_7851_6282/master/7851.jpg?width=140&quality=85&auto=format&fit=max&s=57493f50ab1117497dda50483e2bfe67"
+      },
+      {
+        "title": "Jess Wilson sworn in as Victoria’s 51st premier after historic election victory",
+        "link": "https://www.theguardian.com/australia-news/2026/nov/30/jess-wilson-sworn-in-premier-victoria-state-election-historic-victory-politics",
+        "published": "Mon, 30 Nov 2026 00:20:13 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Victoria state election 2026 Victorian politics Jess Wilson Victoria Liberal party Australia news",
+        "image": "https://i.guim.co.uk/img/media/285d94394335eec95720bda03fb4019c904bb1a2/587_0_4521_3616/master/4521.jpg?width=140&quality=85&auto=format&fit=max&s=862794178feb83c92caf8b78afdc34d3"
+      },
       {
         "title": "SpaceX rejects report Starlink was used by Iran against US forces",
         "link": "https://news.sky.com/story/spacex-rejects-report-starlink-was-used-by-iran-against-us-forces-13618113",
@@ -104,15 +140,6 @@
         "image": "https://e3.365dm.com/26/11/1920x1080/skynews-spacex-elon-musk_7419954.jpg?20261129182204"
       },
       {
-        "title": "Democrats to question Jensen Huang on what information he gave Alice Huang",
-        "link": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
-        "published": "Sun, 29 Nov 2026 17:48:30 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Democrats Jensen Huang Nvidia House of Representatives China Asia Pacific Technology US news US politics Donald Trump Trump administration",
-        "image": "https://i.guim.co.uk/img/media/4b07115cf38d4d9f8abda8d52c00247747f5cd97/391_0_2975_2380/master/2975.jpg?width=140&quality=85&auto=format&fit=max&s=e28de572efbc12a1713d82c9501be509"
-      },
-      {
         "title": "EasyJet pilot reports ‘odd passenger’ who planned to ‘take hostages’",
         "link": "https://metro.co.uk/2026/11/29/easyjet-pilot-reports-odd-passenger-planned-take-hostages-29827161/",
         "published": "Sun, 29 Nov 2026 16:01:14 +0000",
@@ -120,33 +147,6 @@
         "provider": "METRO",
         "categories": "News World easyJet Egypt France",
         "image": "https://metro.co.uk/wp-content/uploads/2026/11/SEI_320301210-a34c.jpg?quality=90&strip=all&w=646"
-      },
-      {
-        "title": "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island",
-        "link": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds",
-        "published": "Sun, 29 Nov 2026 15:00:12 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Birds Canada Wildlife Americas Environment",
-        "image": "https://i.guim.co.uk/img/media/f2336716abcdde4f151c4a31f3c1ea3fb4611a46/1103_587_4206_3365/master/4206.jpg?width=140&quality=85&auto=format&fit=max&s=e54fd38a925b6f0a5b42412d3434f814"
-      },
-      {
-        "title": "With Victoria entering ‘uncharted territory’, are the Greens ready to be opposition – while Labor becomes a party of activism?",
-        "link": "https://www.theguardian.com/australia-news/2026/nov/30/with-victoria-entering-uncharted-territory-are-the-greens-ready-to-be-opposition-while-labor-becomes-a-party-of-activism",
-        "published": "Sun, 29 Nov 2026 14:00:14 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Victoria state election 2026 Victoria Labor party Australia news Australian Greens Bob Brown Coalition",
-        "image": "https://i.guim.co.uk/img/media/5e1f13d875d7839bd76a427c4361b528917960ec/762_682_3033_2427/master/3033.jpg?width=140&quality=85&auto=format&fit=max&s=50db7e1373f05e359be853aebd591e5a"
-      },
-      {
-        "title": "David Walliams eyes move to Spain following teenage grooming allegations",
-        "link": "https://metro.co.uk/2026/11/29/david-walliams-eyes-move-spain-following-teenage-grooming-allegations-29826767/",
-        "published": "Sun, 29 Nov 2026 10:51:56 +0000",
-        "source": "Metro",
-        "provider": "METRO",
-        "categories": "Entertainment Showbiz David Walliams Sexual harassment Spain",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/11/SEI_320549221-2c80.jpg?quality=90&strip=all&w=646"
       },
       {
         "title": "Plane flew for 4 hours ‘before realising that part of jet had fallen off’",
@@ -176,16 +176,25 @@
         "image": "https://e3.365dm.com/26/11/1920x1080/skynews-benjamin-netanyahu_7419431.jpg?20261129121207"
       },
       {
-        "title": "Italy issues warning to Zelenskyy after Ukrainian attack on Russian ships in Libya",
-        "link": "https://news.sky.com/story/keep-russia-ukraine-war-out-of-the-mediterranean-italys-giorgia-meloni-tells-volodymyr-zelenskyy-13617434",
-        "published": "Sat, 28 Nov 2026 10:01:00 +0000",
-        "source": "Sky News",
-        "provider": "SKY",
-        "categories": "",
-        "image": "https://e3.365dm.com/26/11/1920x1080/skynews-zelenskyy-volodymyr_7418467.jpg?20261128120122"
+        "title": "Fresh appeal for answers 45 years after toddler vanished on her second birthday",
+        "link": "https://metro.co.uk/2026/11/28/fresh-appeal-answers-45-years-toddler-vanished-second-birthday-29825972/",
+        "published": "Sat, 28 Nov 2026 10:13:03 +0000",
+        "source": "Metro",
+        "provider": "METRO",
+        "categories": "News World British Army Germany",
+        "image": "https://metro.co.uk/wp-content/uploads/2026/11/comp-1795859711.png?w=646"
       }
     ],
     "POLITICS": [
+      {
+        "title": "Children as young as five to learn digital skills in national curriculum revamp in England",
+        "link": "https://www.theguardian.com/education/2026/nov/30/children-as-young-as-five-to-learn-digital-skills-in-national-curriculum-revamp-in-england",
+        "published": "Mon, 30 Nov 2026 00:01:22 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "National curriculum Schools Vocational education GCSEs Secondary schools Primary schools Department for Education Education policy Education England UK news Curriculums Politics Teaching",
+        "image": "https://i.guim.co.uk/img/media/57aaaed0c3b21961c9dfbbb59e3591c9058ecdd2/828_0_4353_3482/master/4353.jpg?width=140&quality=85&auto=format&fit=max&s=3c960aeaa0b4d130b6a3f12ea5a812cd"
+      },
       {
         "title": "No 10 says it still intends to bring in law to strip Peter Mandelson of peerage",
         "link": "https://www.theguardian.com/politics/2026/nov/29/no-10-change-law-peter-mandelson-peerage",
@@ -194,6 +203,15 @@
         "provider": "GUARDIAN",
         "categories": "Peter Mandelson House of Lords Labour Keir Starmer UK news Metropolitan police Politics Honours system Lords reform Jeffrey Epstein",
         "image": "https://i.guim.co.uk/img/media/de8fee41d0c0d6dc3756805716cd316e9bc2b4df/204_19_1626_1301/master/1626.jpg?width=140&quality=85&auto=format&fit=max&s=b63c0a2874f7d254f8edfeaaa618f416"
+      },
+      {
+        "title": "DWP still 'working to bring services back online' after cyber attack locked out millions",
+        "link": "https://news.sky.com/story/dwp-still-working-to-bring-services-back-online-after-cyber-attack-locked-out-millions-13618122",
+        "published": "Sun, 29 Nov 2026 18:31:00 +0000",
+        "source": "Sky News",
+        "provider": "SKY",
+        "categories": "",
+        "image": "https://e3.365dm.com/26/11/1920x1080/skynews-dwp-hack_7419982.jpg?20261129184046"
       },
       {
         "title": "Ella Baron on Andy Burnham and Rosebank – cartoon",
@@ -212,15 +230,6 @@
         "provider": "GUARDIAN",
         "categories": "NHS Pharmaceuticals industry Pharmacy and pharmacology Politics Health Society UK news",
         "image": "https://i.guim.co.uk/img/media/c38e9786a452b342bb695fa9b0704dff37e25009/127_0_2747_2198/master/2747.jpg?width=140&quality=85&auto=format&fit=max&s=203bc3ae61f309f40330535ef65b2449"
-      },
-      {
-        "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
-        "link": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
-        "published": "Sun, 29 Nov 2026 15:47:03 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Cybercrime Data and computer security Technology Hacking UK news Labour Lucy Powell Russia Welfare Pensions Benefits Politics Society",
-        "image": "https://i.guim.co.uk/img/media/6322e8a1c7ec4329709ed004e549a95bbf5ffe6d/789_0_6359_5087/master/6359.jpg?width=140&quality=85&auto=format&fit=max&s=27b027eceb60e907ad0e65f5d540ea32"
       },
       {
         "title": "Netflix users 'will have to pay BBC licence fee even if they don't watch its shows'",
@@ -266,15 +275,6 @@
         "provider": "METRO",
         "categories": "News Politics Andy Burnham Kemi Badenoch Social Media TikTok",
         "image": ""
-      },
-      {
-        "title": "'Misperceptions' on immigration widespread among public, study finds",
-        "link": "https://news.sky.com/story/misperceptions-on-immigration-widespread-among-public-13616005",
-        "published": "Wed, 25 Nov 2026 04:00:00 +0000",
-        "source": "Sky News",
-        "provider": "SKY",
-        "categories": "",
-        "image": "https://e3.365dm.com/26/09/1920x1080/skynews-dinghy-hardelot-france_7359291.jpg?20260923115537"
       }
     ],
     "BUSINESS": [
@@ -371,6 +371,33 @@
     ],
     "TECH": [
       {
+        "title": "The last Games Inbox ever on Metro",
+        "link": "https://metro.co.uk/2026/11/30/last-games-inbox-ever-metro-29827475/",
+        "published": "Mon, 30 Nov 2026 01:10:00 +0000",
+        "source": "Metro",
+        "provider": "METRO",
+        "categories": "Entertainment Gaming",
+        "image": "https://metro.co.uk/wp-content/uploads/2026/11/SEI_322504735-8102.jpg?quality=90&strip=all&w=646"
+      },
+      {
+        "title": "Today marks the end of video game coverage on Metro",
+        "link": "https://metro.co.uk/2026/11/30/today-marks-end-video-game-coverage-metro-29827367/",
+        "published": "Mon, 30 Nov 2026 01:00:00 +0000",
+        "source": "Metro",
+        "provider": "METRO",
+        "categories": "Entertainment Gaming Games news",
+        "image": "https://metro.co.uk/wp-content/uploads/2026/11/GC-game-over-f944.gif?w=646"
+      },
+      {
+        "title": "Daily horoscope November 30, 2026: Today’s predictions for your star sign",
+        "link": "https://metro.co.uk/2026/11/30/daily-horoscope-november-30-2026-predictions-star-sign-29825792/",
+        "published": "Mon, 30 Nov 2026 00:01:00 +0000",
+        "source": "Metro",
+        "provider": "METRO",
+        "categories": "Horoscopes Lifestyle Aquarius Aries Astrology Cancer (star sign) Capricorn Gemini Leo Libra Pisces Sagittarius Scorpio Taurus Virgo",
+        "image": "https://metro.co.uk/wp-content/uploads/2023/04/new-horoscope-2023-02-a5db.gif?w=646"
+      },
+      {
         "title": "SpaceX rejects report Starlink was used by Iran against US forces",
         "link": "https://news.sky.com/story/spacex-rejects-report-starlink-was-used-by-iran-against-us-forces-13618113",
         "published": "Sun, 29 Nov 2026 18:09:00 +0000",
@@ -432,33 +459,6 @@
         "provider": "SKY",
         "categories": "",
         "image": "https://e3.365dm.com/26/11/1920x1080/skynews-dimorphos-didymos_7416449.jpg?20261125182144"
-      },
-      {
-        "title": "US authorises SpaceX to deploy one million satellites to space",
-        "link": "https://news.sky.com/story/us-authorises-elon-musks-spacex-to-deploy-one-million-satellites-to-space-13616493",
-        "published": "Wed, 25 Nov 2026 18:03:00 +0000",
-        "source": "Sky News",
-        "provider": "SKY",
-        "categories": "",
-        "image": "https://e3.365dm.com/26/09/1920x1080/skynews-spacex-starship_7363581.jpg?20261126061554"
-      },
-      {
-        "title": "Trump’s Nvidia intervention shows disdain for voters’ corruption concerns",
-        "link": "https://www.theguardian.com/us-news/2026/nov/29/trump-nvidia-corruption-concerns-jensen-huang",
-        "published": "Sun, 29 Nov 2026 11:00:06 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Republicans Democrats US news Nvidia Jensen Huang Donald Trump",
-        "image": "https://i.guim.co.uk/img/media/2d3832750b4e0b3435ab9c1da113cb94cdd8b8cf/253_0_3293_2633/master/3293.jpg?width=140&quality=85&auto=format&fit=max&s=afab7a805ce8671e9f7c2bf8858fb64b"
-      },
-      {
-        "title": "‘The human in me feels bad’: the over-40s gamers struggling to enjoy GTA VI’s world of crime",
-        "link": "https://www.theguardian.com/games/2026/nov/29/over-40s-gamers-struggling-to-enjoy-gta-vi-world-of-crime",
-        "published": "Sun, 29 Nov 2026 08:00:03 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Grand Theft Auto VI Grand Theft Auto Games Culture",
-        "image": "https://i.guim.co.uk/img/media/bc005eca93957ea0392a8df09b5e400c8896d140/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=195657220be125156882727054cf1786"
       }
     ],
     "ENTERTAINMENT": [
@@ -555,6 +555,42 @@
     ],
     "STOCKS": [
       {
+        "title": "U.S. stock index futures rise as markets look to bigger rebound in tech",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-011240454.html?.tsrc=rss",
+        "published": "Mon, 30 Nov 2026 01:12:40 +0000",
+        "source": "Yahoo Finance",
+        "provider": "YAHOO",
+        "categories": "",
+        "image": ""
+      },
+      {
+        "title": "Tantalus Systems Holding And 2 Other Canadian AI Stocks To Watch",
+        "link": "https://finance.yahoo.com/technology/ai/articles/tantalus-systems-holding-2-other-001304190.html?.tsrc=rss",
+        "published": "Mon, 30 Nov 2026 00:13:04 +0000",
+        "source": "Yahoo Finance",
+        "provider": "YAHOO",
+        "categories": "",
+        "image": ""
+      },
+      {
+        "title": "Stock Futures Edge Higher Ahead of Jobs Report, Huang’s Capitol Hill Trip",
+        "link": "https://uk.finance.yahoo.com/m/591d3bdd-7825-3224-8a39-d0d3410b1391/stock-futures-edge-higher.html?.tsrc=rss",
+        "published": "Sun, 29 Nov 2026 23:04:00 +0000",
+        "source": "Yahoo Finance",
+        "provider": "YAHOO",
+        "categories": "",
+        "image": ""
+      },
+      {
+        "title": "Tesla’s Annual Meeting Is This Week. What Investors Should Know.",
+        "link": "https://uk.finance.yahoo.com/m/f0793fab-875a-3e00-adbf-a45dca936278/tesla%E2%80%99s-annual-meeting-is.html?.tsrc=rss",
+        "published": "Sun, 29 Nov 2026 19:15:00 +0000",
+        "source": "Yahoo Finance",
+        "provider": "YAHOO",
+        "categories": "",
+        "image": ""
+      },
+      {
         "title": "It’s not too late to start earning a second income in 2026!",
         "link": "https://www.twelfthmagpie.com/2026/11/29/its-not-to-late-to-start-earning-a-second-income-in-2026/",
         "published": "Sun, 29 Nov 2026 17:10:00 +0000",
@@ -562,33 +598,6 @@
         "provider": "MAGPIE",
         "categories": "Dividend Shares Investing Articles",
         "image": "https://www.twelfthmagpie.com/wp-content/uploads/2021/10/Christmas-in-Edinburgh.jpg"
-      },
-      {
-        "title": "RBC Forecasts 16.5% S&P 500 Upside Despite Interest Rate and Technology Sector Concerns",
-        "link": "https://uk.advfn.com/market-news/article/27027/rbc-forecasts-16-5-sp-500-upside-despite-interest-rate-and-technology-sector-concerns?.tsrc=rss",
-        "published": "Sun, 29 Nov 2026 15:52:00 +0000",
-        "source": "Yahoo Finance",
-        "provider": "YAHOO",
-        "categories": "",
-        "image": "https://uk.advfn-editors.com/wp-content/uploads/2026/06/SP500-chart-with-coins-going-up.png"
-      },
-      {
-        "title": "I’m 65, just retired and my portfolio’s in the toilet — I’m worried I’ll never recover from this. What should I do?",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/m-65-just-retired-portfolio-133000018.html?.tsrc=rss",
-        "published": "Sun, 29 Nov 2026 13:30:00 +0000",
-        "source": "Yahoo Finance",
-        "provider": "YAHOO",
-        "categories": "",
-        "image": ""
-      },
-      {
-        "title": "Why the 60/40 portfolio feels broken in the AI age: Chart of the Day",
-        "link": "https://finance.yahoo.com/markets/article/why-the-6040-portfolio-feels-broken-in-the-ai-age-chart-of-the-day-132431758.html?.tsrc=rss",
-        "published": "Sun, 29 Nov 2026 13:24:31 +0000",
-        "source": "Yahoo Finance",
-        "provider": "YAHOO",
-        "categories": "",
-        "image": ""
       },
       {
         "title": "£5,000 invested in Lloyds shares 1 month ago is now worth…",
@@ -607,15 +616,6 @@
         "provider": "MAGPIE",
         "categories": "Dividend Shares Investing Articles",
         "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/10/Stock_BOE.jpeg"
-      },
-      {
-        "title": "After an 81.6% crash, brokers forecast a spectacular recovery! So could this be one of the best FTSE 250 shares to buy now?",
-        "link": "https://www.twelfthmagpie.com/2026/11/29/after-an-81-6-crash-brokers-forecast-a-spectacular-recovery-so-could-this-be-one-of-the-best-ftse-250-shares-to-buy-now/",
-        "published": "Sun, 29 Nov 2026 09:38:00 +0000",
-        "source": "The Twelfth Magpie",
-        "provider": "MAGPIE",
-        "categories": "Investing Articles Value Shares",
-        "image": "https://www.twelfthmagpie.com/wp-content/uploads/2025/01/Growth-And-Income-1200x675.jpg"
       },
       {
         "title": "US stock selloffs trigger a new kind of dollar bounce",
@@ -777,6 +777,15 @@
             "image": "https://e3.365dm.com/26/11/1920x1080/skynews-newham-east-london_7418770.jpg?20261128160355"
           },
           {
+            "title": "DWP still 'working to bring services back online' after cyber attack locked out millions",
+            "link": "https://news.sky.com/story/dwp-still-working-to-bring-services-back-online-after-cyber-attack-locked-out-millions-13618122",
+            "published": "Sun, 29 Nov 2026 18:31:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/26/11/1920x1080/skynews-dwp-hack_7419982.jpg?20261129184046"
+          },
+          {
             "title": "Police called to Manchester United's training ground",
             "link": "https://news.sky.com/story/police-called-to-manchester-uniteds-training-ground-after-protest-13617991",
             "published": "Sun, 29 Nov 2026 15:24:00 +0000",
@@ -829,24 +838,6 @@
             "provider": "SKY",
             "categories": "",
             "image": "https://e3.365dm.com/26/07/1920x1080/skynews-kate-princess-of-wales_7290593.jpg?20260705202834"
-          },
-          {
-            "title": "Police arrest 33 people in child sexual exploitation investigation",
-            "link": "https://news.sky.com/story/33-people-arrested-in-child-sexual-exploitation-investigation-in-southampton-13617451",
-            "published": "Sat, 28 Nov 2026 11:27:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/26/11/1920x1080/skynews-police-car-police-siren_7418461.jpg?20261128114741"
-          },
-          {
-            "title": "Captain Tom charity applies to be struck off following family misconduct",
-            "link": "https://news.sky.com/story/charity-set-up-by-captain-sir-tom-moores-family-applies-to-be-struck-off-13617399",
-            "published": "Sat, 28 Nov 2026 06:30:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/23/08/1920x1080/skynews-captain-tom-tom-moore_6237057.jpg?20240130144056"
           }
         ],
         "WORLD": [
@@ -903,15 +894,6 @@
             "provider": "SKY",
             "categories": "",
             "image": "https://e3.365dm.com/26/11/1920x1080/skynews-javier-milei-argentina_7418532.jpg?20261128132530"
-          },
-          {
-            "title": "Amazon staff to strike and rally on busiest weekend of the year",
-            "link": "https://news.sky.com/story/amazon-staff-to-strike-and-rally-on-busiest-weekend-of-the-year-13617042",
-            "published": "Fri, 27 Nov 2026 03:03:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/26/11/1920x1080/skynews-amazon-germany_7417550.jpg?20261127015645"
           }
         ],
         "POLITICS": [
@@ -925,6 +907,15 @@
             "image": "https://e3.365dm.com/26/11/1920x1080/skynews-streaming-services_7419387.jpg?20261129101722"
           },
           {
+            "title": "DWP still 'working to bring services back online' after cyber attack locked out millions",
+            "link": "https://news.sky.com/story/dwp-still-working-to-bring-services-back-online-after-cyber-attack-locked-out-millions-13618122",
+            "published": "Sun, 29 Nov 2026 18:31:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/26/11/1920x1080/skynews-dwp-hack_7419982.jpg?20261129184046"
+          },
+          {
             "title": "Rayner summons housebuilding bosses for cladding remediation talks",
             "link": "https://news.sky.com/story/rayner-summons-housebuilding-bosses-for-cladding-remediation-talks-13617436",
             "published": "Sat, 28 Nov 2026 10:28:00 +0000",
@@ -932,15 +923,6 @@
             "provider": "SKY",
             "categories": "",
             "image": "https://e3.365dm.com/26/09/1920x1080/skynews-angela-rayner-labour_7363982.jpg?20261128105311"
-          },
-          {
-            "title": "'Misperceptions' on immigration widespread among public, study finds",
-            "link": "https://news.sky.com/story/misperceptions-on-immigration-widespread-among-public-13616005",
-            "published": "Wed, 25 Nov 2026 04:00:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/26/09/1920x1080/skynews-dinghy-hardelot-france_7359291.jpg?20260923115537"
           }
         ],
         "BUSINESS": [
@@ -1169,11 +1151,11 @@
       "health": {
         "UK": {
           "ok": true,
-          "count": 10
+          "count": 9
         },
         "WORLD": {
           "ok": true,
-          "count": 7
+          "count": 6
         },
         "POLITICS": {
           "ok": true,
@@ -1469,12 +1451,21 @@
             "image": "https://i.guim.co.uk/img/media/32371dbe4bb863597422e9658bc6f2ab94586f6c/301_0_2043_1635/master/2043.jpg?width=140&quality=85&auto=format&fit=max&s=ea56b0b7871d801ab073df12080686d1"
           },
           {
+            "title": "‘At least give us some evidence’: family heartbroken as Macau jails one of its few major pro-democracy figures",
+            "link": "https://www.theguardian.com/world/2026/nov/30/au-kam-san-macau-politician-jailed-china",
+            "published": "Mon, 30 Nov 2026 01:47:56 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Macau China Asia Pacific World news",
+            "image": "https://i.guim.co.uk/img/media/be04e11be763e83ef94a22ef63c7c46a3c6e5e56/1795_1150_3447_2759/master/3447.jpg?width=140&quality=85&auto=format&fit=max&s=1e4ecc31eb391be3d4b68678f36a93bc"
+          },
+          {
             "title": "Democrats to question Jensen Huang on what information he gave Alice Huang",
             "link": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
             "published": "Sun, 29 Nov 2026 17:48:30 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "Democrats Jensen Huang Nvidia House of Representatives China Asia Pacific Technology US news US politics Donald Trump Trump administration",
+            "categories": "Democrats Jensen Huang Nvidia House of Representatives China Asia Pacific Technology US news US politics Donald Trump Trump administration World news US Congress",
             "image": "https://i.guim.co.uk/img/media/4b07115cf38d4d9f8abda8d52c00247747f5cd97/391_0_2975_2380/master/2975.jpg?width=140&quality=85&auto=format&fit=max&s=e28de572efbc12a1713d82c9501be509"
           },
           {
@@ -1505,61 +1496,61 @@
             "image": "https://i.guim.co.uk/img/media/15bb64d1f1fa3f1840538248518d963a2c8d39e8/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=43d6b064ba99972f2f4003cf962441bc"
           },
           {
-            "title": "Threat from China looms large over Taiwan’s local elections",
-            "link": "https://www.theguardian.com/world/2026/nov/27/threat-from-china-looms-large-over-taiwan-local-elections",
-            "published": "Fri, 27 Nov 2026 01:00:49 GMT",
+            "title": "Pauline Hanson names Liberal party defector Colleen Harkin as new One Nation Victoria leader",
+            "link": "https://www.theguardian.com/australia-news/2026/nov/30/pauline-hanson-names-liberal-party-defector-colleen-harkin-leader-one-nation-victoria-state-election-politics-ntwnfb",
+            "published": "Mon, 30 Nov 2026 00:34:39 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "Taiwan China Asia Pacific World news",
-            "image": "https://i.guim.co.uk/img/media/46917c80b05c42e1fe661080ca09495a31ff79a7/387_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=fe609d22179f2bf0a6ec3accbe60b685"
+            "categories": "Victoria state election 2026 One Nation Victoria Victorian politics Pauline Hanson Australia news Australian politics",
+            "image": "https://i.guim.co.uk/img/media/e6133683dba49f66964db1f640945790d3652184/1023_1169_3004_2405/master/3004.jpg?width=140&quality=85&auto=format&fit=max&s=48b235f32fbba7e0ea115e1a29bb14bc"
           },
           {
-            "title": "With Victoria entering ‘uncharted territory’, are the Greens ready to be opposition – while Labor becomes a party of activism?",
-            "link": "https://www.theguardian.com/australia-news/2026/nov/30/with-victoria-entering-uncharted-territory-are-the-greens-ready-to-be-opposition-while-labor-becomes-a-party-of-activism",
-            "published": "Sun, 29 Nov 2026 14:00:14 GMT",
+            "title": "Beau Lamarre-Condon’s mother visited son in jail more than 80 times and spoke with him in code, court hears",
+            "link": "https://www.theguardian.com/australia-news/2026/nov/30/beau-lamarre-condon-mother-coleen-lamarre-spoke-code-court-hears-ntwnfb",
+            "published": "Mon, 30 Nov 2026 00:27:21 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "Victoria state election 2026 Victoria Labor party Australia news Australian Greens Bob Brown Coalition",
-            "image": "https://i.guim.co.uk/img/media/5e1f13d875d7839bd76a427c4361b528917960ec/762_682_3033_2427/master/3033.jpg?width=140&quality=85&auto=format&fit=max&s=50db7e1373f05e359be853aebd591e5a"
+            "categories": "New South Wales Sydney Australia news",
+            "image": "https://i.guim.co.uk/img/media/0f31e1c4a2f4d59f563f537b72ac2b938720525c/792_0_7851_6282/master/7851.jpg?width=140&quality=85&auto=format&fit=max&s=57493f50ab1117497dda50483e2bfe67"
           },
           {
-            "title": "Angus Taylor urged to copy Victorian Liberal playbook to defeat federal Labor",
-            "link": "https://www.theguardian.com/australia-news/2026/nov/30/angus-taylor-urged-to-copy-victorian-liberals-playbook-to-defeat-federal-labor",
-            "published": "Sun, 29 Nov 2026 14:00:14 GMT",
+            "title": "Jess Wilson sworn in as Victoria’s 51st premier after historic election victory",
+            "link": "https://www.theguardian.com/australia-news/2026/nov/30/jess-wilson-sworn-in-premier-victoria-state-election-historic-victory-politics",
+            "published": "Mon, 30 Nov 2026 00:20:13 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "Liberal party Angus Taylor Anthony Albanese Australian politics Australia news Victorian politics Jess Wilson",
-            "image": "https://i.guim.co.uk/img/media/f5c0e817f6d8f3d2a889c0b8c9155c2946110536/1239_0_4075_3260/master/4075.jpg?width=140&quality=85&auto=format&fit=max&s=1106b6eb3fc8e96921198f8792305561"
+            "categories": "Victoria state election 2026 Victorian politics Jess Wilson Victoria Liberal party Australia news",
+            "image": "https://i.guim.co.uk/img/media/285d94394335eec95720bda03fb4019c904bb1a2/587_0_4521_3616/master/4521.jpg?width=140&quality=85&auto=format&fit=max&s=862794178feb83c92caf8b78afdc34d3"
           },
           {
-            "title": "Farmers and traditional owners form unlikely alliance to prevent NT becoming datacentre ‘dumping ground’",
-            "link": "https://www.theguardian.com/australia-news/2026/nov/30/farmers-traditional-owners-alliance-nt-datacentres-ntwnfb",
-            "published": "Sun, 29 Nov 2026 14:00:13 GMT",
+            "title": "Harry Styles fan taken to hospital after fall from balcony at Melbourne concert",
+            "link": "https://www.theguardian.com/music/2026/nov/30/harry-styles-fan-hospitalised-balcony-fall-melbourne-concert-marvel-stadium",
+            "published": "Mon, 30 Nov 2026 00:17:27 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "Datacentres - Australia Northern Territory Northern Territory politics Australia news Energy Environment Indigenous Australians",
-            "image": "https://i.guim.co.uk/img/media/267fc4586e61640e75f202191e8e14ffe3f1d383/362_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=254fee2f9dd37db6ce10dfad30dc7d79"
+            "categories": "Harry Styles Melbourne Music Culture Australia news",
+            "image": "https://i.guim.co.uk/img/media/32df23a40c80789ea50cacf0730e7a73d4b1fe55/957_774_3542_2835/master/3542.jpg?width=140&quality=85&auto=format&fit=max&s=9fcd1c4608dd0e3bbb4c11658824be20"
           },
           {
-            "title": "Daniel Andrews, Jacinta Allan acknowledge ‘tough time for Labor’ – as it happened",
-            "link": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
-            "published": "Sun, 29 Nov 2026 06:39:26 GMT",
+            "title": "Victorian Labor to pay back millions to electoral commission after election disaster: ‘A financial existential crisis’",
+            "link": "https://www.theguardian.com/australia-news/2026/nov/30/victoria-state-election-2026-labor-alp-pay-back-millions-vec-victorian-electoral-commission",
+            "published": "Sun, 29 Nov 2026 23:52:27 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "Victoria state election 2026 Victorian politics Victoria Liberal party Labor party Australian Greens One Nation Australia news",
-            "image": "https://i.guim.co.uk/img/media/57e3ff960b307cbe3bc4da75a47e6db970ec8897/1162_0_6576_5261/master/6576.jpg?width=140&quality=85&auto=format&fit=max&s=7c345001a6d43728deec52c76662b859"
-          },
-          {
-            "title": "‘Spent nothing and got nothing’: One Nation candidates question Victorian election campaign strategy",
-            "link": "https://www.theguardian.com/australia-news/2026/nov/29/one-nation-candidates-question-victorian-election-campaign-strategy-pauline-hanson-barnaby-joyce-ntwnfb",
-            "published": "Sun, 29 Nov 2026 06:15:54 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Victorian politics One Nation Australia news Pauline Hanson Barnaby Joyce Labor party Liberal party",
-            "image": "https://i.guim.co.uk/img/media/f066b38187d1de7d9ac684c7e07df75021399ca1/630_0_5456_4365/master/5456.jpg?width=140&quality=85&auto=format&fit=max&s=cd4e928a2e5f579d33b4afa4177cd745"
+            "categories": "Victoria state election 2026 Labor party Australian politics Australia news",
+            "image": "https://i.guim.co.uk/img/media/be6dd1ca5b50cdc0eb936b8ee6e63c7885bce78d/237_0_6525_5223/master/6525.jpg?width=140&quality=85&auto=format&fit=max&s=f16df8a6d435d1903bc66833f76e576c"
           }
         ],
         "POLITICS": [
+          {
+            "title": "Children as young as five to learn digital skills in national curriculum revamp in England",
+            "link": "https://www.theguardian.com/education/2026/nov/30/children-as-young-as-five-to-learn-digital-skills-in-national-curriculum-revamp-in-england",
+            "published": "Mon, 30 Nov 2026 00:01:22 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "National curriculum Schools Vocational education GCSEs Secondary schools Primary schools Department for Education Education policy Education England UK news Curriculums Politics Teaching",
+            "image": "https://i.guim.co.uk/img/media/57aaaed0c3b21961c9dfbbb59e3591c9058ecdd2/828_0_4353_3482/master/4353.jpg?width=140&quality=85&auto=format&fit=max&s=3c960aeaa0b4d130b6a3f12ea5a812cd"
+          },
           {
             "title": "No 10 says it still intends to bring in law to strip Peter Mandelson of peerage",
             "link": "https://www.theguardian.com/politics/2026/nov/29/no-10-change-law-peter-mandelson-peerage",
@@ -1613,15 +1604,6 @@
             "provider": "GUARDIAN",
             "categories": "Economic growth (GDP) Deutsche Bank Brexit Business Trade policy European Union Foreign policy Politics UK news",
             "image": "https://i.guim.co.uk/img/media/0ae78da3f33c6ccfb2b214f6b786ad036a929db0/1241_0_6544_5235/master/6544.jpg?width=140&quality=85&auto=format&fit=max&s=7156a1e83fb105d1ae51147546fb30b1"
-          },
-          {
-            "title": "Labour consider charging licence fee to Netflix viewers, reports say – as it happened",
-            "link": "https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates",
-            "published": "Sun, 29 Nov 2026 12:02:57 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Politics UK news Netflix BBC Education Media",
-            "image": "https://i.guim.co.uk/img/media/3a8dc8b18745c4dea36521fcb73d02b8f957bd98/334_0_2662_2129/master/2662.jpg?width=140&quality=85&auto=format&fit=max&s=85d398cf981e02ecdacb2f0fce199d3b"
           },
           {
             "title": "The Guardian view on pharmacy closures in England: jeopardising plans for a neighbourhood health service | Editorial",
@@ -2572,15 +2554,6 @@
             "provider": "METRO",
             "categories": "News World Iran Iran war",
             "image": "https://metro.co.uk/wp-content/uploads/2026/11/SEI_321793655-e02a.jpg?quality=90&strip=all&w=646"
-          },
-          {
-            "title": "David Walliams eyes move to Spain following teenage grooming allegations",
-            "link": "https://metro.co.uk/2026/11/29/david-walliams-eyes-move-spain-following-teenage-grooming-allegations-29826767/",
-            "published": "Sun, 29 Nov 2026 10:51:56 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "Entertainment Showbiz David Walliams Sexual harassment Spain",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/11/SEI_320549221-2c80.jpg?quality=90&strip=all&w=646"
           }
         ],
         "POLITICS": [
@@ -2922,6 +2895,33 @@
         ],
         "TECH": [
           {
+            "title": "The last Games Inbox ever on Metro",
+            "link": "https://metro.co.uk/2026/11/30/last-games-inbox-ever-metro-29827475/",
+            "published": "Mon, 30 Nov 2026 01:10:00 +0000",
+            "source": "Metro",
+            "provider": "METRO",
+            "categories": "Entertainment Gaming",
+            "image": "https://metro.co.uk/wp-content/uploads/2026/11/SEI_322504735-8102.jpg?quality=90&strip=all&w=646"
+          },
+          {
+            "title": "Today marks the end of video game coverage on Metro",
+            "link": "https://metro.co.uk/2026/11/30/today-marks-end-video-game-coverage-metro-29827367/",
+            "published": "Mon, 30 Nov 2026 01:00:00 +0000",
+            "source": "Metro",
+            "provider": "METRO",
+            "categories": "Entertainment Gaming Games news",
+            "image": "https://metro.co.uk/wp-content/uploads/2026/11/GC-game-over-f944.gif?w=646"
+          },
+          {
+            "title": "Daily horoscope November 30, 2026: Today’s predictions for your star sign",
+            "link": "https://metro.co.uk/2026/11/30/daily-horoscope-november-30-2026-predictions-star-sign-29825792/",
+            "published": "Mon, 30 Nov 2026 00:01:00 +0000",
+            "source": "Metro",
+            "provider": "METRO",
+            "categories": "Horoscopes Lifestyle Aquarius Aries Astrology Cancer (star sign) Capricorn Gemini Leo Libra Pisces Sagittarius Scorpio Taurus Virgo",
+            "image": "https://metro.co.uk/wp-content/uploads/2023/04/new-horoscope-2023-02-a5db.gif?w=646"
+          },
+          {
             "title": "North Korea launches new AI chatbot with chilling warning about ‘uncultured questions’",
             "link": "https://metro.co.uk/2026/11/29/north-korea-launches-new-ai-chatbot-chilling-warning-uncultured-questions-29826853/",
             "published": "Sun, 29 Nov 2026 12:01:04 +0000",
@@ -3121,7 +3121,7 @@
         },
         "WORLD": {
           "ok": true,
-          "count": 10
+          "count": 9
         },
         "POLITICS": {
           "ok": true,
@@ -3133,7 +3133,7 @@
         },
         "TECH": {
           "ok": true,
-          "count": 1
+          "count": 4
         },
         "ENTERTAINMENT": {
           "ok": true,
@@ -3250,6 +3250,42 @@
         "STOCK_MARKET": [],
         "STOCKS": [
           {
+            "title": "U.S. stock index futures rise as markets look to bigger rebound in tech",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-011240454.html?.tsrc=rss",
+            "published": "Mon, 30 Nov 2026 01:12:40 +0000",
+            "source": "Yahoo Finance",
+            "provider": "YAHOO",
+            "categories": "",
+            "image": ""
+          },
+          {
+            "title": "Tantalus Systems Holding And 2 Other Canadian AI Stocks To Watch",
+            "link": "https://finance.yahoo.com/technology/ai/articles/tantalus-systems-holding-2-other-001304190.html?.tsrc=rss",
+            "published": "Mon, 30 Nov 2026 00:13:04 +0000",
+            "source": "Yahoo Finance",
+            "provider": "YAHOO",
+            "categories": "",
+            "image": ""
+          },
+          {
+            "title": "Stock Futures Edge Higher Ahead of Jobs Report, Huang’s Capitol Hill Trip",
+            "link": "https://uk.finance.yahoo.com/m/591d3bdd-7825-3224-8a39-d0d3410b1391/stock-futures-edge-higher.html?.tsrc=rss",
+            "published": "Sun, 29 Nov 2026 23:04:00 +0000",
+            "source": "Yahoo Finance",
+            "provider": "YAHOO",
+            "categories": "",
+            "image": ""
+          },
+          {
+            "title": "Tesla’s Annual Meeting Is This Week. What Investors Should Know.",
+            "link": "https://uk.finance.yahoo.com/m/f0793fab-875a-3e00-adbf-a45dca936278/tesla%E2%80%99s-annual-meeting-is.html?.tsrc=rss",
+            "published": "Sun, 29 Nov 2026 19:15:00 +0000",
+            "source": "Yahoo Finance",
+            "provider": "YAHOO",
+            "categories": "",
+            "image": ""
+          },
+          {
             "title": "RBC Forecasts 16.5% S&P 500 Upside Despite Interest Rate and Technology Sector Concerns",
             "link": "https://uk.advfn.com/market-news/article/27027/rbc-forecasts-16-5-sp-500-upside-despite-interest-rate-and-technology-sector-concerns?.tsrc=rss",
             "published": "Sun, 29 Nov 2026 15:52:00 +0000",
@@ -3316,42 +3352,6 @@
             "title": "Jensen Is Back: 5 AI Stocks Poised to Soar After Nvidia’s Shocking Reversal",
             "link": "https://finance.yahoo.com/technology/ai/articles/jensen-back-5-ai-stocks-173347195.html?.tsrc=rss",
             "published": "Sat, 28 Nov 2026 17:33:47 +0000",
-            "source": "Yahoo Finance",
-            "provider": "YAHOO",
-            "categories": "",
-            "image": ""
-          },
-          {
-            "title": "Jensen Is Back: These 10 AI Stocks Are Riding Nvidia’s Rebound",
-            "link": "https://finance.yahoo.com/technology/ai/articles/jensen-back-10-ai-stocks-172943500.html?.tsrc=rss",
-            "published": "Sat, 28 Nov 2026 17:29:43 +0000",
-            "source": "Yahoo Finance",
-            "provider": "YAHOO",
-            "categories": "",
-            "image": ""
-          },
-          {
-            "title": "Stock Market Week Ahead: Follow Throughs And Footholds",
-            "link": "https://uk.finance.yahoo.com/m/667a8105-be54-3882-aabe-50b629d07131/stock-market-week-ahead%3A.html?.tsrc=rss",
-            "published": "Sat, 28 Nov 2026 16:59:52 +0000",
-            "source": "Yahoo Finance",
-            "provider": "YAHOO",
-            "categories": "",
-            "image": ""
-          },
-          {
-            "title": "£5k buys 1,610 shares in this FTSE 100 passive income share yielding 6.6%",
-            "link": "https://www.twelfthmagpie.com/2026/11/28/5k-buys-1610-shares-in-this-passive-income-share-yielding-6-6/?.tsrc=rss",
-            "published": "Sat, 28 Nov 2026 13:05:00 +0000",
-            "source": "Yahoo Finance",
-            "provider": "YAHOO",
-            "categories": "",
-            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2024/07/Co-workers-in-a-coffee-shop-1200x800.jpg"
-          },
-          {
-            "title": "Stocks are chasing a rare buy signal as markets brace for a potential Fed hike: Chart of the Day",
-            "link": "https://finance.yahoo.com/markets/article/stocks-are-chasing-a-rare-buy-signal-as-markets-brace-for-a-potential-fed-hike-chart-of-the-day-120524657.html?.tsrc=rss",
-            "published": "Sat, 28 Nov 2026 12:05:24 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
@@ -3744,5 +3744,5 @@
       }
     }
   },
-  "stocksUpdated": "2026-11-29T20:41:11.510Z"
+  "stocksUpdated": "2026-11-30T02:09:59.892Z"
 }
