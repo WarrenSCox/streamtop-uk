@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T08:38:55.419Z",
+  "updated": "2026-11-30T12:11:56.271Z",
   "charts": {
     "AUDIOBOOKS": [
       {
@@ -9,28 +9,34 @@
         "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/a8/5c/e4a85c40-36a7-ac29-d01b-b4e7d92e76b1/9781398548121.jpg/600x600bb.jpg"
       },
       {
-        "title": "Exoplanet",
-        "author": "Benjamin Percy",
-        "narrator": "Anthony Mackie , Ariana DeBose , John Leguizamo , Ray Porter , Cherry Jones , Aida Osman , Charlie Plummer , Sufe Bradshaw , Full cast",
-        "image": "https://m.media-amazon.com/images/I/51QMmltt5IL._SL500_.jpg"
-      },
-      {
         "title": "All She Wants for Christmas",
         "author": "Lisa Jewell",
         "narrator": "Ruth Wilson , Matthew Rhys , Phoebe Dynevor , Harriet Walter",
         "image": "https://m.media-amazon.com/images/I/51sHa2PFlvL._SL500_.jpg"
       },
       {
+        "title": "Exoplanet",
+        "author": "Benjamin Percy",
+        "narrator": "Anthony Mackie , Ariana DeBose , John Leguizamo , Ray Porter , Cherry Jones , Aida Osman , Charlie Plummer , Sufe Bradshaw , Full cast",
+        "image": "https://covers.openlibrary.org/b/id/15286017-L.jpg"
+      },
+      {
         "title": "Sunrise on the Reaping (The Hunger Games)",
         "author": "Suzanne Collins",
         "narrator": "Jefferson White",
-        "image": "https://m.media-amazon.com/images/I/51aRJv+TnTL._SL500_.jpg"
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f0/5c/b6/f05cb68a-da4c-f986-ebf3-14af7fbaf690/9781546171492.png/600x600bb.jpg"
       },
       {
         "title": "Dungeon Crawler Carl",
         "author": "Matt Dinniman",
         "narrator": "Jeff Hays",
-        "image": "https://m.media-amazon.com/images/I/51HIZdnqASL._SL500_.jpg"
+        "image": "https://covers.openlibrary.org/b/id/15143022-L.jpg"
+      },
+      {
+        "title": "Come Hell or High Water: A Scottish Murder Mystery",
+        "author": "JD Kirk",
+        "narrator": "Angus King",
+        "image": ""
       },
       {
         "title": "The Hunger Games",
@@ -48,19 +54,13 @@
         "title": "Carl's Doomsday Scenario",
         "author": "Matt Dinniman",
         "narrator": "Jeff Hays",
-        "image": "https://m.media-amazon.com/images/I/51e1PKKdv8L._SL500_.jpg"
+        "image": "https://covers.openlibrary.org/b/id/11702962-L.jpg"
       },
       {
         "title": "Wrath of Terra",
         "author": "John French",
         "narrator": "Jonathan Keeble",
         "image": "https://m.media-amazon.com/images/I/51N1sYZ2sBL._SL500_.jpg"
-      },
-      {
-        "title": "The Gate of the Feral Gods",
-        "author": "Matt Dinniman",
-        "narrator": "Jeff Hays",
-        "image": "https://m.media-amazon.com/images/I/51rmyTTWPsL._SL500_.jpg"
       }
     ],
     "BOOKS": [
@@ -123,15 +123,15 @@
   "health": {
     "BOOKS": {
       "status": "healthy",
-      "checkedAt": "2026-11-30T08:38:55.420Z",
-      "lastSuccessfulRefresh": "2026-11-30T08:38:55.420Z",
+      "checkedAt": "2026-11-30T12:11:56.271Z",
+      "lastSuccessfulRefresh": "2026-11-30T12:11:56.271Z",
       "reason": ""
     },
     "AUDIOBOOKS": {
-      "status": "stale",
-      "checkedAt": "2026-11-30T08:39:14.766Z",
-      "lastSuccessfulRefresh": "2026-11-29T02:58:48.366Z",
-      "reason": "expected exactly 10 ranked titles, got 0"
+      "status": "healthy",
+      "checkedAt": "2026-11-30T12:12:14.276Z",
+      "lastSuccessfulRefresh": "2026-11-30T12:12:14.276Z",
+      "reason": ""
     }
   }
 }
