@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T03:02:02.706Z",
+  "updated": "2026-12-01T20:50:17.464Z",
   "charts": {
     "AUDIOBOOKS": [
       {
@@ -15,34 +15,22 @@
         "image": "https://m.media-amazon.com/images/I/51sHa2PFlvL._SL500_.jpg"
       },
       {
+        "title": "Exoplanet",
+        "author": "Benjamin Percy",
+        "narrator": "Anthony Mackie , Ariana DeBose , John Leguizamo , Ray Porter , Cherry Jones , Aida Osman , Charlie Plummer , Sufe Bradshaw , Full cast",
+        "image": "https://covers.openlibrary.org/b/id/15286017-L.jpg"
+      },
+      {
         "title": "Sunrise on the Reaping (The Hunger Games)",
         "author": "Suzanne Collins",
         "narrator": "Jefferson White",
         "image": "https://m.media-amazon.com/images/I/51aRJv+TnTL._SL500_.jpg"
       },
       {
-        "title": "Exoplanet",
-        "author": "Benjamin Percy",
-        "narrator": "Anthony Mackie , Ariana DeBose , John Leguizamo , Ray Porter , Cherry Jones , Aida Osman , Charlie Plummer , Sufe Bradshaw , Full cast",
-        "image": "https://m.media-amazon.com/images/I/51QMmltt5IL._SL500_.jpg"
-      },
-      {
         "title": "Dungeon Crawler Carl",
         "author": "Matt Dinniman",
         "narrator": "Jeff Hays",
-        "image": "https://covers.openlibrary.org/b/id/15143022-L.jpg"
-      },
-      {
-        "title": "Mad Mabel",
-        "author": "Sally Hepworth",
-        "narrator": "Hannah Fredrickson , Jenny Seedsman",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c2/a7/3e/c2a73e92-c28e-2b33-b798-74a210ba3d4b/9781035096206.jpg/600x600bb.jpg"
-      },
-      {
-        "title": "London Falling",
-        "author": "Patrick Radden Keefe",
-        "narrator": "Patrick Radden Keefe",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/6e/c4/646ec4ef-116c-afe5-bee4-a7bd2539ac48/9781035056309.jpg/600x600bb.jpg"
+        "image": "https://m.media-amazon.com/images/I/51HIZdnqASL._SL500_.jpg"
       },
       {
         "title": "The Hunger Games",
@@ -57,9 +45,21 @@
         "image": "https://covers.openlibrary.org/b/id/15273593-L.jpg"
       },
       {
-        "title": "Come Hell or High Water: A Scottish Murder Mystery",
-        "author": "JD Kirk",
-        "narrator": "Angus King",
+        "title": "Carl's Doomsday Scenario",
+        "author": "Matt Dinniman",
+        "narrator": "Jeff Hays",
+        "image": "https://m.media-amazon.com/images/I/51e1PKKdv8L._SL500_.jpg"
+      },
+      {
+        "title": "The Dungeon Anarchist's Cookbook",
+        "author": "Matt Dinniman",
+        "narrator": "Jeff Hays , The Critical Drinker",
+        "image": "https://covers.openlibrary.org/b/id/15277856-L.jpg"
+      },
+      {
+        "title": "Wrath of Terra",
+        "author": "John French",
+        "narrator": "Jonathan Keeble",
         "image": ""
       }
     ],
@@ -123,15 +123,15 @@
   "health": {
     "BOOKS": {
       "status": "healthy",
-      "checkedAt": "2026-12-01T03:02:02.706Z",
-      "lastSuccessfulRefresh": "2026-12-01T03:02:02.706Z",
+      "checkedAt": "2026-12-01T20:50:17.464Z",
+      "lastSuccessfulRefresh": "2026-12-01T20:50:17.464Z",
       "reason": ""
     },
     "AUDIOBOOKS": {
-      "status": "stale",
-      "checkedAt": "2026-12-01T03:02:17.056Z",
-      "lastSuccessfulRefresh": "2026-12-01T02:30:53.114Z",
-      "reason": "503 https://www.audible.co.uk/charts/best"
+      "status": "healthy",
+      "checkedAt": "2026-12-01T20:50:32.315Z",
+      "lastSuccessfulRefresh": "2026-12-01T20:50:32.315Z",
+      "reason": ""
     }
   }
 }
