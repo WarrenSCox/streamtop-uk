@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T02:56:13.773Z",
+  "updated": "2026-12-02T16:43:36.462Z",
   "charts": {
     "AUDIOBOOKS": [
       {
@@ -24,13 +24,13 @@
         "title": "Sunrise on the Reaping (The Hunger Games)",
         "author": "Suzanne Collins",
         "narrator": "Jefferson White",
-        "image": "https://m.media-amazon.com/images/I/51aRJv+TnTL._SL500_.jpg"
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f0/5c/b6/f05cb68a-da4c-f986-ebf3-14af7fbaf690/9781546171492.png/600x600bb.jpg"
       },
       {
         "title": "Dungeon Crawler Carl",
         "author": "Matt Dinniman",
         "narrator": "Jeff Hays",
-        "image": "https://m.media-amazon.com/images/I/51HIZdnqASL._SL500_.jpg"
+        "image": "https://covers.openlibrary.org/b/id/15143022-L.jpg"
       },
       {
         "title": "The Hunger Games",
@@ -48,26 +48,26 @@
         "title": "Carl's Doomsday Scenario",
         "author": "Matt Dinniman",
         "narrator": "Jeff Hays",
-        "image": "https://m.media-amazon.com/images/I/51e1PKKdv8L._SL500_.jpg"
+        "image": "https://covers.openlibrary.org/b/id/11702962-L.jpg"
+      },
+      {
+        "title": "The Honeymoon Cruise",
+        "author": "Jenny Blackhurst",
+        "narrator": "Maxine Peake",
+        "image": ""
       },
       {
         "title": "The Dungeon Anarchist's Cookbook",
         "author": "Matt Dinniman",
         "narrator": "Jeff Hays , The Critical Drinker",
         "image": "https://covers.openlibrary.org/b/id/15277856-L.jpg"
-      },
-      {
-        "title": "Wrath of Terra",
-        "author": "John French",
-        "narrator": "Jonathan Keeble",
-        "image": ""
       }
     ],
     "BOOKS": [
       {
-        "title": "Michael",
-        "author": "Bob Mortimer",
-        "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978139/9781398548091.jpg"
+        "title": "Guinness World Records 2027",
+        "author": "",
+        "image": "http://www.bibdsl.co.uk/bds-images/l/978180/9781806500222.jpg"
       },
       {
         "title": "Gruffalo Granny",
@@ -75,9 +75,24 @@
         "image": "https://storage.googleapis.com/lr-assets/main/covers/1780656267-9781035065516-324x400.jpg"
       },
       {
-        "title": "Guinness World Records 2027",
+        "title": "Michael",
+        "author": "Bob Mortimer",
+        "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978139/9781398548091.jpg"
+      },
+      {
+        "title": "Murdoku",
+        "author": "M. Garand",
+        "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978140/9781405985451.jpg"
+      },
+      {
+        "title": "The Killer Isn't™ Alice",
+        "author": "Iris Starling",
+        "image": "https://storage.googleapis.com/lr-assets/bds-images/m/978024/9780241770511.jpg"
+      },
+      {
+        "title": "Is This a Plum?",
         "author": "",
-        "image": "http://www.bibdsl.co.uk/bds-images/l/978180/9781806500222.jpg"
+        "image": "http://www.bibdsl.co.uk/bds-images/l/978024/9780241770535.jpg"
       },
       {
         "title": "Fight or Flight",
@@ -85,34 +100,19 @@
         "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978024/9780241745212.jpg"
       },
       {
-        "title": "A Sprinkle in Time",
-        "author": "",
-        "image": "http://www.bibdsl.co.uk/bds-images/l/978070/9780702349300.jpg"
-      },
-      {
-        "title": "The Wretched Divine",
-        "author": "Adalyn Grace",
-        "image": "http://www.bibdsl.co.uk/bds-images/l/978139/9781399630023.jpg"
-      },
-      {
-        "title": "Brimstone",
-        "author": "Callie Hart",
-        "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978139/9781399745475.jpg"
+        "title": "Sunrise on the Reaping",
+        "author": "Suzanne Collins",
+        "image": "http://www.bibdsl.co.uk/bds-images/l/978070/9780702349065.jpg"
       },
       {
         "title": "Lottie Brooks's Twelve Disasters of Christmas",
         "author": "",
-        "image": "http://www.bibdsl.co.uk/bds-images/m/978180/9781807845827.jpg"
+        "image": "https://storage.googleapis.com/lr-assets/bds-images/m/978024/9780241799536.jpg"
       },
       {
-        "title": "The Killer Isn't™ Alice",
-        "author": "Iris Starling",
-        "image": "https://storage.googleapis.com/lr-assets/bds-images/m/978180/9781800812949.jpg"
-      },
-      {
-        "title": "The End of Everything",
-        "author": "M. John Harrison",
-        "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978180/9781800812949.jpg"
+        "title": "Is It Too Late to Make a Run for It?",
+        "author": "Judi Dench and 1 more",
+        "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978024/9780241799536.jpg"
       }
     ]
   },
@@ -123,15 +123,15 @@
   "health": {
     "BOOKS": {
       "status": "healthy",
-      "checkedAt": "2026-12-02T02:56:13.773Z",
-      "lastSuccessfulRefresh": "2026-12-02T02:56:13.773Z",
+      "checkedAt": "2026-12-02T16:43:36.462Z",
+      "lastSuccessfulRefresh": "2026-12-02T16:43:36.462Z",
       "reason": ""
     },
     "AUDIOBOOKS": {
-      "status": "stale",
-      "checkedAt": "2026-12-02T02:56:26.190Z",
-      "lastSuccessfulRefresh": "2026-12-01T20:50:32.315Z",
-      "reason": "503 https://www.audible.co.uk/charts/best"
+      "status": "healthy",
+      "checkedAt": "2026-12-02T16:43:50.151Z",
+      "lastSuccessfulRefresh": "2026-12-02T16:43:50.151Z",
+      "reason": ""
     }
   }
 }
