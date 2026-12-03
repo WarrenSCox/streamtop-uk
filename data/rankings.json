@@ -1,6 +1,6 @@
 {
   "version": 21,
-  "generatedAt": "2026-12-02T02:55:21.396Z",
+  "generatedAt": "2026-12-03T07:43:01.008Z",
   "country": "GB",
   "strategy": "Official source first; labelled fallback when no compatible official chart is available.",
   "services": {
@@ -336,10 +336,10 @@
         {
           "rank": 1,
           "sourceRank": 3,
-          "title": "Zulu",
-          "year": 1964,
-          "poster": "/poster/191682523/s166/zulu.webp",
-          "url": "https://www.justwatch.com/uk/movie/zulu",
+          "title": "The Man with the Bag",
+          "year": 2026,
+          "poster": "/poster/356486805/s166/the-man-with-the-bag.webp",
+          "url": "https://www.justwatch.com/uk/movie/the-man-with-the-bag",
           "trend": "STABLE",
           "trendDifference": 0,
           "daysInTop10": 2,
@@ -347,42 +347,66 @@
         },
         {
           "rank": 2,
-          "sourceRank": 11,
+          "sourceRank": 5,
+          "title": "Zulu",
+          "year": 1964,
+          "poster": "/poster/191682523/s166/zulu.webp",
+          "url": "https://www.justwatch.com/uk/movie/zulu",
+          "trend": "STABLE",
+          "trendDifference": 0,
+          "daysInTop10": 3,
+          "topRank": 5
+        },
+        {
+          "rank": 3,
+          "sourceRank": 9,
           "title": "Hannah and Her Sisters",
           "year": 1986,
           "poster": "/poster/197739779/s166/hannah-and-her-sisters.webp",
           "url": "https://www.justwatch.com/uk/movie/hannah-and-her-sisters",
-          "trend": "STABLE",
-          "trendDifference": 0,
+          "trend": "DOWN",
+          "trendDifference": -1,
           "daysInTop10": null,
-          "topRank": 11
-        },
-        {
-          "rank": 3,
-          "sourceRank": 12,
-          "title": "Love Actually",
-          "year": 2003,
-          "poster": "/poster/90379677/s166/love-actually.webp",
-          "url": "https://www.justwatch.com/uk/movie/love-actually",
-          "trend": "STABLE",
-          "trendDifference": 0,
-          "daysInTop10": 203,
-          "topRank": 1
+          "topRank": 9
         },
         {
           "rank": 4,
-          "sourceRank": 14,
-          "title": "The Hunger Games",
-          "year": 2012,
-          "poster": "/poster/335161995/s166/the-hunger-games.webp",
-          "url": "https://www.justwatch.com/uk/movie/the-hunger-games",
+          "sourceRank": 11,
+          "title": "The Holiday",
+          "year": 2006,
+          "poster": "/poster/323374335/s166/the-holiday.webp",
+          "url": "https://www.justwatch.com/uk/movie/the-holiday",
           "trend": "STABLE",
           "trendDifference": 0,
-          "daysInTop10": 31,
+          "daysInTop10": 24,
           "topRank": 2
         },
         {
           "rank": 5,
+          "sourceRank": 13,
+          "title": "The Hunger Games",
+          "year": 2012,
+          "poster": "/poster/335161995/s166/the-hunger-games.webp",
+          "url": "https://www.justwatch.com/uk/movie/the-hunger-games",
+          "trend": "UP",
+          "trendDifference": 1,
+          "daysInTop10": 31,
+          "topRank": 2
+        },
+        {
+          "rank": 6,
+          "sourceRank": 14,
+          "title": "Last Meal",
+          "year": 2026,
+          "poster": "/poster/357296455/s166/last-dinner.webp",
+          "url": "https://www.justwatch.com/uk/movie/last-dinner",
+          "trend": "UP",
+          "trendDifference": 3,
+          "daysInTop10": null,
+          "topRank": 14
+        },
+        {
+          "rank": 7,
           "sourceRank": 15,
           "title": "Betray",
           "year": 2023,
@@ -394,64 +418,40 @@
           "topRank": 15
         },
         {
-          "rank": 6,
+          "rank": 8,
           "sourceRank": 17,
-          "title": "A Bridge Too Far",
-          "year": 1977,
-          "poster": "/poster/31098670/s166/a-bridge-too-far.webp",
-          "url": "https://www.justwatch.com/uk/movie/a-bridge-too-far",
-          "trend": "STABLE",
-          "trendDifference": 0,
+          "title": "Love Actually",
+          "year": 2003,
+          "poster": "/poster/90379677/s166/love-actually.webp",
+          "url": "https://www.justwatch.com/uk/movie/love-actually",
+          "trend": "DOWN",
+          "trendDifference": -1,
+          "daysInTop10": 203,
+          "topRank": 1
+        },
+        {
+          "rank": 9,
+          "sourceRank": 21,
+          "title": "Miss Congeniality",
+          "year": 2000,
+          "poster": "/poster/178180811/s166/miss-congeniality.webp",
+          "url": "https://www.justwatch.com/uk/movie/miss-congeniality",
+          "trend": "UP",
+          "trendDifference": 1,
           "daysInTop10": 1,
           "topRank": 10
         },
         {
-          "rank": 7,
-          "sourceRank": 20,
-          "title": "Last Meal",
-          "year": 2026,
-          "poster": "/poster/357296455/s166/last-dinner.webp",
-          "url": "https://www.justwatch.com/uk/movie/last-dinner",
+          "rank": 10,
+          "sourceRank": 22,
+          "title": "The Quiet American",
+          "year": 2002,
+          "poster": "/poster/341250786/s166/the-quiet-american.webp",
+          "url": "https://www.justwatch.com/uk/movie/the-quiet-american",
           "trend": "DOWN",
           "trendDifference": -1,
           "daysInTop10": null,
           "topRank": 19
-        },
-        {
-          "rank": 8,
-          "sourceRank": 21,
-          "title": "Little Fockers",
-          "year": 2010,
-          "poster": "/poster/11087098/s166/little-fockers.webp",
-          "url": "https://www.justwatch.com/uk/movie/little-fockers",
-          "trend": "STABLE",
-          "trendDifference": 0,
-          "daysInTop10": null,
-          "topRank": 21
-        },
-        {
-          "rank": 9,
-          "sourceRank": 24,
-          "title": "The Holiday",
-          "year": 2006,
-          "poster": "/poster/323374335/s166/the-holiday.webp",
-          "url": "https://www.justwatch.com/uk/movie/the-holiday",
-          "trend": "DOWN",
-          "trendDifference": -1,
-          "daysInTop10": 24,
-          "topRank": 2
-        },
-        {
-          "rank": 10,
-          "sourceRank": 25,
-          "title": "The Apartment",
-          "year": 1960,
-          "poster": "/poster/39400453/s166/the-apartment.webp",
-          "url": "https://www.justwatch.com/uk/movie/the-apartment",
-          "trend": "DOWN",
-          "trendDifference": -1,
-          "daysInTop10": 2,
-          "topRank": 4
         }
       ],
       "tv": [
@@ -464,115 +464,115 @@
           "url": "https://www.justwatch.com/uk/tv-series/fingersmith",
           "trend": "STABLE",
           "trendDifference": 0,
-          "daysInTop10": 15,
+          "daysInTop10": 16,
           "topRank": 1
         },
         {
           "rank": 2,
-          "sourceRank": 2,
+          "sourceRank": 6,
           "title": "Blade Runner 2099",
           "year": 2026,
           "poster": "/poster/347616853/s166/blade-runner-2099.webp",
           "url": "https://www.justwatch.com/uk/tv-series/blade-runner-2099",
           "trend": "STABLE",
           "trendDifference": 0,
-          "daysInTop10": 9,
+          "daysInTop10": 10,
           "topRank": 1
         },
         {
           "rank": 3,
-          "sourceRank": 15,
-          "title": "The Lord of the Rings: The Rings of Power",
-          "year": 2022,
-          "poster": "/poster/260075695/s166/the-lord-of-the-rings.webp",
-          "url": "https://www.justwatch.com/uk/tv-series/the-lord-of-the-rings",
-          "trend": "STABLE",
-          "trendDifference": 0,
-          "daysInTop10": 95,
-          "topRank": 1
-        },
-        {
-          "rank": 4,
-          "sourceRank": 17,
-          "title": "The Boy Who Stole Billions",
-          "year": 2026,
-          "poster": "/poster/356245652/s166/the-boy-who-stole-billions.webp",
-          "url": "https://www.justwatch.com/uk/tv-series/the-boy-who-stole-billions",
-          "trend": "STABLE",
-          "trendDifference": 0,
-          "daysInTop10": null,
-          "topRank": 17
-        },
-        {
-          "rank": 5,
-          "sourceRank": 19,
+          "sourceRank": 7,
           "title": "The Good Daughter",
           "year": 2026,
           "poster": "/poster/357134154/s166/the-good-daughter.webp",
           "url": "https://www.justwatch.com/uk/tv-series/the-good-daughter",
           "trend": "STABLE",
           "trendDifference": 0,
-          "daysInTop10": 3,
+          "daysInTop10": 5,
           "topRank": 7
         },
         {
+          "rank": 4,
+          "sourceRank": 17,
+          "title": "The Lord of the Rings: The Rings of Power",
+          "year": 2022,
+          "poster": "/poster/260075695/s166/the-lord-of-the-rings.webp",
+          "url": "https://www.justwatch.com/uk/tv-series/the-lord-of-the-rings",
+          "trend": "UP",
+          "trendDifference": 3,
+          "daysInTop10": 95,
+          "topRank": 1
+        },
+        {
+          "rank": 5,
+          "sourceRank": 25,
+          "title": "The Boy Who Stole Billions",
+          "year": 2026,
+          "poster": "/poster/356245652/s166/the-boy-who-stole-billions.webp",
+          "url": "https://www.justwatch.com/uk/tv-series/the-boy-who-stole-billions",
+          "trend": "UP",
+          "trendDifference": 1,
+          "daysInTop10": null,
+          "topRank": 21
+        },
+        {
           "rank": 6,
-          "sourceRank": 21,
+          "sourceRank": 30,
+          "title": "The Rookie",
+          "year": 2018,
+          "poster": "/poster/109005818/s166/the-rookie.webp",
+          "url": "https://www.justwatch.com/uk/tv-series/the-rookie",
+          "trend": "DOWN",
+          "trendDifference": -6,
+          "daysInTop10": 120,
+          "topRank": 3
+        },
+        {
+          "rank": 7,
+          "sourceRank": 31,
+          "title": "Chasing a Killer: Gary Allen",
+          "year": 2026,
+          "poster": "/poster/341968436/s166/chasing-a-killer-gary-allen.webp",
+          "url": "https://www.justwatch.com/uk/tv-series/chasing-a-killer-gary-allen",
+          "trend": "UP",
+          "trendDifference": 1,
+          "daysInTop10": null,
+          "topRank": 31
+        },
+        {
+          "rank": 8,
+          "sourceRank": 43,
           "title": "Fargo",
           "year": 2014,
           "poster": "/poster/10122223/s166/fargo.webp",
           "url": "https://www.justwatch.com/uk/tv-series/fargo",
-          "trend": "UP",
-          "trendDifference": 1,
+          "trend": "DOWN",
+          "trendDifference": -4,
           "daysInTop10": 302,
           "topRank": 1
         },
         {
-          "rank": 7,
-          "sourceRank": 28,
-          "title": "Wentworth",
-          "year": 2013,
-          "poster": "/poster/330926330/s166/wentworth.webp",
-          "url": "https://www.justwatch.com/uk/tv-series/wentworth",
-          "trend": "UP",
-          "trendDifference": 1,
-          "daysInTop10": 19,
-          "topRank": 4
-        },
-        {
-          "rank": 8,
-          "sourceRank": 34,
-          "title": "The Devil's Hour",
-          "year": 2022,
-          "poster": "/poster/301089752/s166/the-devils-hour.webp",
-          "url": "https://www.justwatch.com/uk/tv-series/the-devils-hour",
-          "trend": "UP",
-          "trendDifference": 1,
-          "daysInTop10": 16,
-          "topRank": 1
-        },
-        {
           "rank": 9,
-          "sourceRank": 43,
-          "title": "Carrie",
-          "year": 2026,
-          "poster": "/poster/350899399/s166/carrie.webp",
-          "url": "https://www.justwatch.com/uk/tv-series/carrie",
-          "trend": "DOWN",
-          "trendDifference": -2,
-          "daysInTop10": 25,
-          "topRank": 1
-        },
-        {
-          "rank": 10,
-          "sourceRank": 46,
+          "sourceRank": 51,
           "title": "Twin Peaks",
           "year": 1990,
           "poster": "/poster/322832479/s166/twin-peaks.webp",
           "url": "https://www.justwatch.com/uk/tv-series/twin-peaks",
           "trend": "UP",
-          "trendDifference": 1,
+          "trendDifference": 19,
           "daysInTop10": 64,
+          "topRank": 1
+        },
+        {
+          "rank": 10,
+          "sourceRank": 70,
+          "title": "Supernatural",
+          "year": 2005,
+          "poster": "/poster/243989878/s166/supernatural.webp",
+          "url": "https://www.justwatch.com/uk/tv-series/supernatural",
+          "trend": "DOWN",
+          "trendDifference": -18,
+          "daysInTop10": 268,
           "topRank": 1
         }
       ],
@@ -601,19 +601,31 @@
       "movies": [
         {
           "rank": 1,
-          "sourceRank": 1,
+          "sourceRank": 2,
           "title": "The Muppet Christmas Carol",
           "year": 1992,
           "poster": "/poster/240241908/s166/the-muppet-christmas-carol.webp",
           "url": "https://www.justwatch.com/uk/movie/the-muppet-christmas-carol",
           "trend": "STABLE",
           "trendDifference": 0,
-          "daysInTop10": 44,
+          "daysInTop10": 45,
           "topRank": 1
         },
         {
           "rank": 2,
-          "sourceRank": 10,
+          "sourceRank": 16,
+          "title": "Die Hard",
+          "year": 1988,
+          "poster": "/poster/311306044/s166/die-hard.webp",
+          "url": "https://www.justwatch.com/uk/movie/die-hard",
+          "trend": "UP",
+          "trendDifference": 3,
+          "daysInTop10": 183,
+          "topRank": 1
+        },
+        {
+          "rank": 3,
+          "sourceRank": 24,
           "title": "Home Alone",
           "year": 1990,
           "poster": "/poster/263107555/s166/home-alone.webp",
@@ -624,80 +636,44 @@
           "topRank": 1
         },
         {
-          "rank": 3,
-          "sourceRank": 19,
-          "title": "Die Hard",
-          "year": 1988,
-          "poster": "/poster/311306044/s166/die-hard.webp",
-          "url": "https://www.justwatch.com/uk/movie/die-hard",
-          "trend": "UP",
-          "trendDifference": 1,
-          "daysInTop10": 183,
-          "topRank": 1
-        },
-        {
           "rank": 4,
-          "sourceRank": 21,
-          "title": "Little Fockers",
-          "year": 2010,
-          "poster": "/poster/11087098/s166/little-fockers.webp",
-          "url": "https://www.justwatch.com/uk/movie/little-fockers",
-          "trend": "STABLE",
-          "trendDifference": 0,
+          "sourceRank": 52,
+          "title": "Last Orders",
+          "year": 2001,
+          "poster": "/poster/286731386/s166/last-orders.webp",
+          "url": "https://www.justwatch.com/uk/movie/last-orders",
+          "trend": "UP",
+          "trendDifference": 20,
           "daysInTop10": null,
-          "topRank": 21
+          "topRank": 13
         },
         {
           "rank": 5,
-          "sourceRank": 41,
+          "sourceRank": 53,
           "title": "My Generation",
           "year": 2017,
           "poster": "/poster/75187388/s166/my-generation.webp",
           "url": "https://www.justwatch.com/uk/movie/my-generation",
-          "trend": "UP",
-          "trendDifference": 17,
+          "trend": "DOWN",
+          "trendDifference": -17,
           "daysInTop10": null,
           "topRank": 31
         },
         {
           "rank": 6,
-          "sourceRank": 49,
+          "sourceRank": 62,
           "title": "Nativity!",
           "year": 2009,
           "poster": "/poster/241678740/s166/nativity.webp",
           "url": "https://www.justwatch.com/uk/movie/nativity",
-          "trend": "UP",
-          "trendDifference": 6,
+          "trend": "DOWN",
+          "trendDifference": -3,
           "daysInTop10": 10,
           "topRank": 4
         },
         {
           "rank": 7,
-          "sourceRank": 59,
-          "title": "Jingle All the Way",
-          "year": 1996,
-          "poster": "/poster/206714478/s166/jingle-all-the-way.webp",
-          "url": "https://www.justwatch.com/uk/movie/jingle-all-the-way",
-          "trend": "UP",
-          "trendDifference": 1,
-          "daysInTop10": null,
-          "topRank": 13
-        },
-        {
-          "rank": 8,
-          "sourceRank": 65,
-          "title": "How the Grinch Stole Christmas",
-          "year": 2000,
-          "poster": "/poster/215523604/s166/how-the-grinch-stole-christmas.webp",
-          "url": "https://www.justwatch.com/uk/movie/how-the-grinch-stole-christmas",
-          "trend": "DOWN",
-          "trendDifference": -1,
-          "daysInTop10": 71,
-          "topRank": 3
-        },
-        {
-          "rank": 9,
-          "sourceRank": 71,
+          "sourceRank": 70,
           "title": "The Grinch",
           "year": 2018,
           "poster": "/poster/82774854/s166/dr-seuss-how-the-grinch-stole-christmas.webp",
@@ -708,138 +684,162 @@
           "topRank": 1
         },
         {
-          "rank": 10,
-          "sourceRank": 80,
-          "title": "Home Alone 2: Lost in New York",
-          "year": 1992,
-          "poster": "/poster/162701171/s166/home-alone-2-lost-in-new-york.webp",
-          "url": "https://www.justwatch.com/uk/movie/home-alone-2-lost-in-new-york",
+          "rank": 8,
+          "sourceRank": 76,
+          "title": "How the Grinch Stole Christmas",
+          "year": 2000,
+          "poster": "/poster/215523604/s166/how-the-grinch-stole-christmas.webp",
+          "url": "https://www.justwatch.com/uk/movie/how-the-grinch-stole-christmas",
           "trend": "UP",
-          "trendDifference": 4,
-          "daysInTop10": 6,
-          "topRank": 8
+          "trendDifference": 3,
+          "daysInTop10": 71,
+          "topRank": 3
+        },
+        {
+          "rank": 9,
+          "sourceRank": 79,
+          "title": "Meet the Parents",
+          "year": 2000,
+          "poster": "/poster/176910854/s166/meet-the-parents.webp",
+          "url": "https://www.justwatch.com/uk/movie/meet-the-parents",
+          "trend": "UP",
+          "trendDifference": 3,
+          "daysInTop10": null,
+          "topRank": 18
+        },
+        {
+          "rank": 10,
+          "sourceRank": 99,
+          "title": "Little Fockers",
+          "year": 2010,
+          "poster": "/poster/11087098/s166/little-fockers.webp",
+          "url": "https://www.justwatch.com/uk/movie/little-fockers",
+          "trend": "DOWN",
+          "trendDifference": -6,
+          "daysInTop10": null,
+          "topRank": 21
         }
       ],
       "tv": [
         {
           "rank": 1,
-          "sourceRank": 10,
-          "title": "The Dropout",
-          "year": 2022,
-          "poster": "/poster/263026705/s166/the-dropout.webp",
-          "url": "https://www.justwatch.com/uk/tv-series/the-dropout",
-          "trend": "STABLE",
-          "trendDifference": 0,
-          "daysInTop10": 46,
-          "topRank": 1
-        },
-        {
-          "rank": 2,
-          "sourceRank": 12,
+          "sourceRank": 2,
           "title": "Rivals",
           "year": 2024,
           "poster": "/poster/345823594/s166/rivals.webp",
           "url": "https://www.justwatch.com/uk/tv-series/rivals",
-          "trend": "STABLE",
-          "trendDifference": 0,
-          "daysInTop10": 78,
+          "trend": "UP",
+          "trendDifference": 1,
+          "daysInTop10": 80,
+          "topRank": 1
+        },
+        {
+          "rank": 2,
+          "sourceRank": 8,
+          "title": "The Dropout",
+          "year": 2022,
+          "poster": "/poster/263026705/s166/the-dropout.webp",
+          "url": "https://www.justwatch.com/uk/tv-series/the-dropout",
+          "trend": "UP",
+          "trendDifference": 2,
+          "daysInTop10": 48,
           "topRank": 1
         },
         {
           "rank": 3,
-          "sourceRank": 24,
-          "title": "Phony",
-          "year": 2026,
-          "poster": "/poster/355252671/s166/phony.webp",
-          "url": "https://www.justwatch.com/uk/tv-series/phony",
-          "trend": "STABLE",
-          "trendDifference": 0,
-          "daysInTop10": 2,
+          "sourceRank": 28,
+          "title": "Law & Order: Special Victims Unit",
+          "year": 1999,
+          "poster": "/poster/355120582/s166/law-and-order-special-victims-unit.webp",
+          "url": "https://www.justwatch.com/uk/tv-series/law-and-order-special-victims-unit",
+          "trend": "UP",
+          "trendDifference": 1,
+          "daysInTop10": 4,
           "topRank": 7
         },
         {
           "rank": 4,
-          "sourceRank": 25,
+          "sourceRank": 29,
           "title": "The Lowdown",
           "year": 2025,
           "poster": "/poster/336576552/s166/the-sensitive-kind.webp",
           "url": "https://www.justwatch.com/uk/tv-series/the-sensitive-kind",
-          "trend": "STABLE",
-          "trendDifference": 0,
+          "trend": "DOWN",
+          "trendDifference": -1,
           "daysInTop10": 9,
           "topRank": 3
         },
         {
           "rank": 5,
-          "sourceRank": 41,
-          "title": "VisionQuest",
-          "year": 2026,
-          "poster": "/poster/348281318/s166/visionquest.webp",
-          "url": "https://www.justwatch.com/uk/tv-series/visionquest",
-          "trend": "UP",
-          "trendDifference": 1,
-          "daysInTop10": 27,
-          "topRank": 2
-        },
-        {
-          "rank": 6,
-          "sourceRank": 53,
-          "title": "Charmed",
-          "year": 1998,
-          "poster": "/poster/158247345/s166/charmed.webp",
-          "url": "https://www.justwatch.com/uk/tv-series/charmed",
-          "trend": "DOWN",
-          "trendDifference": -2,
-          "daysInTop10": null,
-          "topRank": 13
-        },
-        {
-          "rank": 7,
-          "sourceRank": 55,
+          "sourceRank": 30,
           "title": "The Rookie",
           "year": 2018,
           "poster": "/poster/109005818/s166/the-rookie.webp",
           "url": "https://www.justwatch.com/uk/tv-series/the-rookie",
           "trend": "DOWN",
-          "trendDifference": -5,
+          "trendDifference": -6,
           "daysInTop10": 120,
           "topRank": 3
         },
         {
-          "rank": 8,
-          "sourceRank": 57,
-          "title": "Percy Jackson and the Olympians",
-          "year": 2023,
-          "poster": "/poster/309999240/s166/percy-jackson-and-the-olympians.webp",
-          "url": "https://www.justwatch.com/uk/tv-series/percy-jackson-and-the-olympians",
-          "trend": "DOWN",
-          "trendDifference": -2,
-          "daysInTop10": 14,
-          "topRank": 1
-        },
-        {
-          "rank": 9,
-          "sourceRank": 58,
+          "rank": 6,
+          "sourceRank": 34,
           "title": "Tracker",
           "year": 2024,
           "poster": "/poster/311327470/s166/tracker-2024.webp",
           "url": "https://www.justwatch.com/uk/tv-series/tracker-2024",
           "trend": "DOWN",
-          "trendDifference": -2,
+          "trendDifference": -1,
           "daysInTop10": 4,
           "topRank": 5
         },
         {
-          "rank": 10,
-          "sourceRank": 61,
-          "title": "Ghosts",
+          "rank": 7,
+          "sourceRank": 40,
+          "title": "Only Murders in the Building",
           "year": 2021,
-          "poster": "/poster/322124929/s166/ghosts-2021.webp",
-          "url": "https://www.justwatch.com/uk/tv-series/ghosts-2021",
+          "poster": "/poster/358081280/s166/only-murders-in-the-building.webp",
+          "url": "https://www.justwatch.com/uk/tv-series/only-murders-in-the-building",
+          "trend": "STABLE",
+          "trendDifference": 0,
+          "daysInTop10": 132,
+          "topRank": 1
+        },
+        {
+          "rank": 8,
+          "sourceRank": 41,
+          "title": "VisionQuest",
+          "year": 2026,
+          "poster": "/poster/348281318/s166/visionquest.webp",
+          "url": "https://www.justwatch.com/uk/tv-series/visionquest",
+          "trend": "STABLE",
+          "trendDifference": 0,
+          "daysInTop10": 27,
+          "topRank": 2
+        },
+        {
+          "rank": 9,
+          "sourceRank": 54,
+          "title": "Phony",
+          "year": 2026,
+          "poster": "/poster/355252671/s166/phony.webp",
+          "url": "https://www.justwatch.com/uk/tv-series/phony",
+          "trend": "UP",
+          "trendDifference": 5,
+          "daysInTop10": 2,
+          "topRank": 7
+        },
+        {
+          "rank": 10,
+          "sourceRank": 56,
+          "title": "Scrubs",
+          "year": 2026,
+          "poster": "/poster/338300263/s166/scrubs-2026.webp",
+          "url": "https://www.justwatch.com/uk/tv-series/scrubs-2026",
           "trend": "DOWN",
-          "trendDifference": -4,
-          "daysInTop10": 1,
-          "topRank": 4
+          "trendDifference": -5,
+          "daysInTop10": 11,
+          "topRank": 1
         }
       ],
       "sources": {
@@ -872,11 +872,11 @@
       "combined": [
         {
           "rank": 1,
-          "title": "Family Guy | The Peter Clause",
-          "year": 2026,
-          "type": "MOVIE",
-          "poster": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a20bde-e0b0-7387-91df-fb161debfe73/compose?format=webp&width=386&label=top_ranked_1_080",
-          "detailsUrl": "https://www.disneyplus.com/en-gb/browse/entity-cc7e3089-c427-4862-867c-385abfa2e99a"
+          "title": "Rivals",
+          "year": 2024,
+          "type": "SHOW",
+          "poster": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1c7e8-be46-78bf-825c-8e1b23ce7912/compose?format=webp&width=386&label=top_ranked_1_080",
+          "detailsUrl": "https://www.disneyplus.com/en-gb/browse/entity-97399b9f-964e-444c-91f3-7db9f11efe5d"
         },
         {
           "rank": 2,
@@ -888,43 +888,43 @@
         },
         {
           "rank": 3,
-          "title": "Home Alone 2: Lost in New York",
+          "title": "The Muppet Christmas Carol",
           "year": 1992,
           "type": "MOVIE",
-          "poster": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a2329b-0d4c-7026-8e56-31f6636c30fd/compose?format=webp&width=386&label=top_ranked_3_080",
-          "detailsUrl": "https://www.disneyplus.com/en-gb/browse/entity-86cd0f62-cec4-4426-9e35-9f8263a550a6"
+          "poster": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a23299-f107-70bf-af36-69fb5078b3c0/compose?format=webp&width=386&label=top_ranked_3_080",
+          "detailsUrl": "https://www.disneyplus.com/en-gb/browse/entity-d005716a-a1c6-4126-b5a0-df5fcd37f186"
         },
         {
           "rank": 4,
-          "title": "Mickey's Home Alone",
-          "year": 2026,
+          "title": "Home Alone 2: Lost in New York",
+          "year": 1992,
           "type": "MOVIE",
-          "poster": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1a47d-e13c-7dd0-91c7-3cebd5d8e8d2/compose?format=webp&width=386&label=top_ranked_4_080",
-          "detailsUrl": "https://www.disneyplus.com/en-gb/browse/entity-f43cd3b1-6dff-42e3-b02b-ee9b720bf29c"
+          "poster": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a2329b-0d4c-7026-8e56-31f6636c30fd/compose?format=webp&width=386&label=top_ranked_4_080",
+          "detailsUrl": "https://www.disneyplus.com/en-gb/browse/entity-86cd0f62-cec4-4426-9e35-9f8263a550a6"
         },
         {
           "rank": 5,
-          "title": "Dasher",
+          "title": "Family Guy | The Peter Clause",
           "year": 2026,
           "type": "MOVIE",
-          "poster": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1ef1e-cb1d-76e1-8504-757ea62cec47/compose?format=webp&width=386&label=top_ranked_5_080",
-          "detailsUrl": "https://www.disneyplus.com/en-gb/browse/entity-5e49cb26-6a34-46d4-9ce3-e7ce586e74e1"
+          "poster": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a20bde-e0b0-7387-91df-fb161debfe73/compose?format=webp&width=386&label=top_ranked_5_080",
+          "detailsUrl": "https://www.disneyplus.com/en-gb/browse/entity-cc7e3089-c427-4862-867c-385abfa2e99a"
         },
         {
           "rank": 6,
-          "title": "Rivals",
-          "year": 2024,
-          "type": "SHOW",
-          "poster": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1c7e8-be46-78bf-825c-8e1b23ce7912/compose?format=webp&width=386&label=top_ranked_6_080",
-          "detailsUrl": "https://www.disneyplus.com/en-gb/browse/entity-97399b9f-964e-444c-91f3-7db9f11efe5d"
+          "title": "Dasher",
+          "year": 2026,
+          "type": "MOVIE",
+          "poster": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1ef1e-cb1d-76e1-8504-757ea62cec47/compose?format=webp&width=386&label=top_ranked_6_080",
+          "detailsUrl": "https://www.disneyplus.com/en-gb/browse/entity-5e49cb26-6a34-46d4-9ce3-e7ce586e74e1"
         },
         {
           "rank": 7,
-          "title": "Kidnapped: The Angel Lynn Story",
-          "year": 2023,
+          "title": "Mickey's Home Alone",
+          "year": 2026,
           "type": "MOVIE",
-          "poster": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1f4df-f403-758d-8b19-b998b9e3afd9/compose?format=webp&width=386&label=top_ranked_7_080",
-          "detailsUrl": "https://www.disneyplus.com/en-gb/browse/entity-0632e796-a084-4966-bc6e-6c7d1e441e91"
+          "poster": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1a47d-e13c-7dd0-91c7-3cebd5d8e8d2/compose?format=webp&width=386&label=top_ranked_7_080",
+          "detailsUrl": "https://www.disneyplus.com/en-gb/browse/entity-f43cd3b1-6dff-42e3-b02b-ee9b720bf29c"
         },
         {
           "rank": 8,
@@ -944,11 +944,11 @@
         },
         {
           "rank": 10,
-          "title": "Nativity!",
+          "title": "Disney's A Christmas Carol",
           "year": 2009,
           "type": "MOVIE",
-          "poster": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a17918-90af-762c-8849-a6a5df4d6110/compose?format=webp&width=386&label=top_ranked_10_080",
-          "detailsUrl": "https://www.disneyplus.com/en-gb/browse/entity-0c35d63c-c220-45cc-b785-d3516fec9a02"
+          "poster": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a14f7c-09ce-7de6-a3a4-26db52b8099d/compose?format=webp&width=386&label=top_ranked_10_080",
+          "detailsUrl": "https://www.disneyplus.com/en-gb/browse/entity-8f498e51-90de-4f5d-8cb9-5b4dd4de81dc"
         }
       ]
     },
@@ -1017,6 +1017,18 @@
         },
         {
           "rank": 6,
+          "title": "Inception",
+          "year": 2010,
+          "poster": "/poster/302449148/s166/inception.webp",
+          "url": "https://tv.apple.com/gb/movie/inception/umc.cmc.6loas01ow0w4lkatxxloz7a6e",
+          "trend": null,
+          "trendDifference": 0,
+          "daysInTop10": null,
+          "topRank": null,
+          "detailsUrl": "https://www.justwatch.com/uk/movie/inception"
+        },
+        {
+          "rank": 7,
           "title": "Snoopy Presents: 12 Days of Snoopy",
           "year": 2026,
           "poster": "/poster/356525340/s166/snoopy-presents-12-days-of-snoopy.webp",
@@ -1028,7 +1040,7 @@
           "detailsUrl": "https://www.justwatch.com/uk/movie/snoopy-presents-12-days-of-snoopy"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "title": "Matchbox The Movie",
           "year": 2026,
           "poster": "/poster/354573347/s166/matchbox.webp",
@@ -1038,18 +1050,6 @@
           "daysInTop10": null,
           "topRank": null,
           "detailsUrl": "https://www.justwatch.com/uk/movie/matchbox"
-        },
-        {
-          "rank": 8,
-          "title": "Inception",
-          "year": 2010,
-          "poster": "/poster/302449148/s166/inception.webp",
-          "url": "https://tv.apple.com/gb/movie/inception/umc.cmc.6loas01ow0w4lkatxxloz7a6e",
-          "trend": null,
-          "trendDifference": 0,
-          "daysInTop10": null,
-          "topRank": null,
-          "detailsUrl": "https://www.justwatch.com/uk/movie/inception"
         },
         {
           "rank": 9,
@@ -1065,29 +1065,29 @@
         },
         {
           "rank": 10,
-          "title": "Being Heumann",
-          "year": 2026,
-          "poster": "/poster/355415060/s166/being-heumann.webp",
-          "url": "https://tv.apple.com/gb/movie/being-heumann/umc.cmc.5gf63v7zj97yiozkpj26lpy55",
+          "title": "A Charlie Brown Christmas",
+          "year": 1965,
+          "poster": "/poster/176776575/s166/a-charlie-brown-christmas.webp",
+          "url": "https://tv.apple.com/gb/movie/a-charlie-brown-christmas/umc.cmc.mbxalimrwrtq72wj4h601pyf",
           "trend": null,
           "trendDifference": 0,
           "daysInTop10": null,
           "topRank": null,
-          "detailsUrl": "https://www.justwatch.com/uk/movie/being-heumann"
+          "detailsUrl": "https://www.justwatch.com/uk/movie/a-charlie-brown-christmas"
         }
       ],
       "tv": [
         {
           "rank": 1,
-          "title": "Nocturne",
-          "year": 2026,
-          "poster": "/poster/354518072/s166/nocturne.webp",
-          "url": "https://tv.apple.com/gb/show/nocturne/umc.cmc.4cfsq1juke72zutv5xp0pw3rj",
+          "title": "Stick",
+          "year": 2025,
+          "poster": "/poster/332253389/s166/stick.webp",
+          "url": "https://tv.apple.com/gb/show/stick/umc.cmc.52w04zy67tiv11p8xvbc57wmc",
           "trend": null,
           "trendDifference": 0,
           "daysInTop10": null,
           "topRank": null,
-          "detailsUrl": "https://www.justwatch.com/uk/tv-series/nocturne"
+          "detailsUrl": "https://www.justwatch.com/uk/tv-series/stick"
         },
         {
           "rank": 2,
@@ -1103,6 +1103,30 @@
         },
         {
           "rank": 3,
+          "title": "Nocturne",
+          "year": 2026,
+          "poster": "/poster/354518072/s166/nocturne.webp",
+          "url": "https://tv.apple.com/gb/show/nocturne/umc.cmc.4cfsq1juke72zutv5xp0pw3rj",
+          "trend": null,
+          "trendDifference": 0,
+          "daysInTop10": null,
+          "topRank": null,
+          "detailsUrl": "https://www.justwatch.com/uk/tv-series/nocturne"
+        },
+        {
+          "rank": 4,
+          "title": "Bad Monkey",
+          "year": 2024,
+          "poster": "/poster/338524770/s166/bad-monkey.webp",
+          "url": "https://tv.apple.com/gb/show/bad-monkey/umc.cmc.2qoep59s6qukjonprttysfs8x",
+          "trend": null,
+          "trendDifference": 0,
+          "daysInTop10": null,
+          "topRank": null,
+          "detailsUrl": "https://www.justwatch.com/uk/tv-series/bad-monkey"
+        },
+        {
+          "rank": 5,
           "title": "Ted Lasso",
           "year": 2020,
           "poster": "/poster/304099436/s166/ted-lasso.webp",
@@ -1114,7 +1138,7 @@
           "detailsUrl": "https://www.justwatch.com/uk/tv-series/ted-lasso"
         },
         {
-          "rank": 4,
+          "rank": 6,
           "title": "12 12 12",
           "year": 2026,
           "poster": "/poster/349873010/s166/12-12-12.webp",
@@ -1126,19 +1150,7 @@
           "detailsUrl": "https://www.justwatch.com/uk/tv-series/12-12-12"
         },
         {
-          "rank": 5,
-          "title": "Stick",
-          "year": 2025,
-          "poster": "/poster/332253389/s166/stick.webp",
-          "url": "https://tv.apple.com/gb/show/stick/umc.cmc.52w04zy67tiv11p8xvbc57wmc",
-          "trend": null,
-          "trendDifference": 0,
-          "daysInTop10": null,
-          "topRank": null,
-          "detailsUrl": "https://www.justwatch.com/uk/tv-series/stick"
-        },
-        {
-          "rank": 6,
+          "rank": 7,
           "title": "Silo",
           "year": 2023,
           "poster": "/poster/346669772/s166/silo.webp",
@@ -1150,7 +1162,7 @@
           "detailsUrl": "https://www.justwatch.com/uk/tv-series/silo"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "title": "Brothers",
           "year": 2026,
           "poster": "/poster/350958165/s166/brothers-1.webp",
@@ -1162,7 +1174,7 @@
           "detailsUrl": "https://www.justwatch.com/uk/tv-series/brothers-1"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "title": "Dark Matter",
           "year": 2024,
           "poster": "/poster/354727700/s166/dark-matter-2024.webp",
@@ -1174,7 +1186,7 @@
           "detailsUrl": "https://www.justwatch.com/uk/tv-series/dark-matter-2024"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "title": "Shrinking",
           "year": 2023,
           "poster": "/poster/341389773/s166/shrinking.webp",
@@ -1184,18 +1196,6 @@
           "daysInTop10": null,
           "topRank": null,
           "detailsUrl": "https://www.justwatch.com/uk/tv-series/shrinking"
-        },
-        {
-          "rank": 10,
-          "title": "Widow’s Bay",
-          "year": 2026,
-          "poster": "/poster/345823300/s166/widows-bay.webp",
-          "url": "https://tv.apple.com/gb/show/widows-bay/umc.cmc.1zzly0vah46bnvnwf0qkrjhh2",
-          "trend": null,
-          "trendDifference": 0,
-          "daysInTop10": null,
-          "topRank": null,
-          "detailsUrl": "https://www.justwatch.com/uk/tv-series/widows-bay"
         }
       ],
       "sources": {
@@ -1221,19 +1221,19 @@
       "movies": [
         {
           "rank": 1,
-          "sourceRank": 4,
+          "sourceRank": 6,
           "title": "Dune",
           "year": 2021,
           "poster": "/poster/249473713/s166/dune-2020.webp",
           "url": "https://www.justwatch.com/uk/movie/dune-2020",
           "trend": "STABLE",
           "trendDifference": 0,
-          "daysInTop10": 370,
+          "daysInTop10": 369,
           "topRank": 1
         },
         {
           "rank": 2,
-          "sourceRank": 6,
+          "sourceRank": 10,
           "title": "Elf",
           "year": 2003,
           "poster": "/poster/301531135/s166/elf.webp",
@@ -1245,221 +1245,221 @@
         },
         {
           "rank": 3,
-          "sourceRank": 14,
+          "sourceRank": 13,
           "title": "The Hunger Games",
           "year": 2012,
           "poster": "/poster/335161995/s166/the-hunger-games.webp",
           "url": "https://www.justwatch.com/uk/movie/the-hunger-games",
-          "trend": "STABLE",
-          "trendDifference": 0,
+          "trend": "UP",
+          "trendDifference": 1,
           "daysInTop10": 31,
           "topRank": 2
         },
         {
           "rank": 4,
-          "sourceRank": 22,
-          "title": "The Polar Express",
-          "year": 2004,
-          "poster": "/poster/190111218/s166/the-polar-express.webp",
-          "url": "https://www.justwatch.com/uk/movie/the-polar-express",
-          "trend": "STABLE",
-          "trendDifference": 0,
-          "daysInTop10": 58,
-          "topRank": 4
-        },
-        {
-          "rank": 5,
-          "sourceRank": 26,
+          "sourceRank": 20,
           "title": "Backrooms",
           "year": 2026,
           "poster": "/poster/347350367/s166/backrooms.webp",
           "url": "https://www.justwatch.com/uk/movie/backrooms",
-          "trend": "DOWN",
-          "trendDifference": -1,
+          "trend": "STABLE",
+          "trendDifference": 0,
           "daysInTop10": 157,
           "topRank": 1
         },
         {
+          "rank": 5,
+          "sourceRank": 21,
+          "title": "Miss Congeniality",
+          "year": 2000,
+          "poster": "/poster/178180811/s166/miss-congeniality.webp",
+          "url": "https://www.justwatch.com/uk/movie/miss-congeniality",
+          "trend": "UP",
+          "trendDifference": 1,
+          "daysInTop10": 1,
+          "topRank": 10
+        },
+        {
           "rank": 6,
-          "sourceRank": 28,
-          "title": "The Lord of the Rings: The Fellowship of the Ring",
-          "year": 2001,
-          "poster": "/poster/8731868/s166/the-lord-of-the-rings-the-fellowship-of-the-ring.webp",
-          "url": "https://www.justwatch.com/uk/movie/the-lord-of-the-rings-the-fellowship-of-the-ring",
-          "trend": "DOWN",
-          "trendDifference": -1,
-          "daysInTop10": 41,
-          "topRank": 3
+          "sourceRank": 27,
+          "title": "The Polar Express",
+          "year": 2004,
+          "poster": "/poster/190111218/s166/the-polar-express.webp",
+          "url": "https://www.justwatch.com/uk/movie/the-polar-express",
+          "trend": "UP",
+          "trendDifference": 1,
+          "daysInTop10": 58,
+          "topRank": 4
         },
         {
           "rank": 7,
-          "sourceRank": 32,
-          "title": "Constantine",
-          "year": 2005,
-          "poster": "/poster/181320098/s166/constantine.webp",
-          "url": "https://www.justwatch.com/uk/movie/constantine",
-          "trend": "DOWN",
-          "trendDifference": -2,
-          "daysInTop10": 5,
+          "sourceRank": 29,
+          "title": "Gremlins",
+          "year": 1984,
+          "poster": "/poster/307656020/s166/gremlins.webp",
+          "url": "https://www.justwatch.com/uk/movie/gremlins",
+          "trend": "STABLE",
+          "trendDifference": 0,
+          "daysInTop10": 11,
           "topRank": 5
         },
         {
           "rank": 8,
           "sourceRank": 33,
-          "title": "Batman Begins",
-          "year": 2005,
-          "poster": "/poster/304684979/s166/batman-begins.webp",
-          "url": "https://www.justwatch.com/uk/movie/batman-begins",
+          "title": "The Dark Knight",
+          "year": 2008,
+          "poster": "/poster/49345763/s166/the-dark-knight.webp",
+          "url": "https://www.justwatch.com/uk/movie/the-dark-knight",
           "trend": "UP",
-          "trendDifference": 1,
-          "daysInTop10": 4,
-          "topRank": 4
+          "trendDifference": 6,
+          "daysInTop10": 17,
+          "topRank": 2
         },
         {
           "rank": 9,
-          "sourceRank": 37,
-          "title": "Tenet",
-          "year": 2020,
-          "poster": "/poster/192048805/s166/tenet.webp",
-          "url": "https://www.justwatch.com/uk/movie/tenet",
-          "trend": "UP",
-          "trendDifference": 7,
-          "daysInTop10": 91,
-          "topRank": 1
-        },
-        {
-          "rank": 10,
-          "sourceRank": 42,
+          "sourceRank": 34,
           "title": "The Prestige",
           "year": 2006,
           "poster": "/poster/55085098/s166/the-prestige.webp",
           "url": "https://www.justwatch.com/uk/movie/the-prestige",
-          "trend": "UP",
-          "trendDifference": 1,
+          "trend": "STABLE",
+          "trendDifference": 0,
           "daysInTop10": 23,
           "topRank": 2
+        },
+        {
+          "rank": 10,
+          "sourceRank": 38,
+          "title": "The Matrix",
+          "year": 1999,
+          "poster": "/poster/126401284/s166/the-matrix.webp",
+          "url": "https://www.justwatch.com/uk/movie/the-matrix",
+          "trend": "UP",
+          "trendDifference": 2,
+          "daysInTop10": 38,
+          "topRank": 1
         }
       ],
       "tv": [
         {
           "rank": 1,
-          "sourceRank": 11,
+          "sourceRank": 16,
           "title": "The Rehearsal",
           "year": 2022,
           "poster": "/poster/331181889/s166/the-rehearsal.webp",
           "url": "https://www.justwatch.com/uk/tv-series/the-rehearsal",
-          "trend": "STABLE",
-          "trendDifference": 0,
+          "trend": "DOWN",
+          "trendDifference": -1,
           "daysInTop10": 62,
           "topRank": 2
         },
         {
           "rank": 2,
-          "sourceRank": 27,
-          "title": "Fringe",
-          "year": 2008,
-          "poster": "/poster/134630249/s166/fringe.webp",
-          "url": "https://www.justwatch.com/uk/tv-series/fringe",
-          "trend": "STABLE",
-          "trendDifference": 0,
-          "daysInTop10": 1,
-          "topRank": 7
-        },
-        {
-          "rank": 3,
-          "sourceRank": 29,
-          "title": "The Pitt",
-          "year": 2025,
-          "poster": "/poster/326276773/s166/the-pitt.webp",
-          "url": "https://www.justwatch.com/uk/tv-series/the-pitt",
-          "trend": "UP",
-          "trendDifference": 1,
-          "daysInTop10": 289,
-          "topRank": 1
-        },
-        {
-          "rank": 4,
           "sourceRank": 33,
           "title": "Friends",
           "year": 1994,
           "poster": "/poster/300603462/s166/friends-1994.webp",
           "url": "https://www.justwatch.com/uk/tv-series/friends-1994",
-          "trend": "DOWN",
-          "trendDifference": -7,
+          "trend": "UP",
+          "trendDifference": 1,
           "daysInTop10": 87,
           "topRank": 1
         },
         {
+          "rank": 3,
+          "sourceRank": 58,
+          "title": "The Sopranos",
+          "year": 1999,
+          "poster": "/poster/306688389/s166/the-sopranos.webp",
+          "url": "https://www.justwatch.com/uk/tv-series/the-sopranos",
+          "trend": "UP",
+          "trendDifference": 2,
+          "daysInTop10": 108,
+          "topRank": 1
+        },
+        {
+          "rank": 4,
+          "sourceRank": 67,
+          "title": "The Pitt",
+          "year": 2025,
+          "poster": "/poster/326276773/s166/the-pitt.webp",
+          "url": "https://www.justwatch.com/uk/tv-series/the-pitt",
+          "trend": "UP",
+          "trendDifference": 5,
+          "daysInTop10": 289,
+          "topRank": 1
+        },
+        {
           "rank": 5,
-          "sourceRank": 49,
+          "sourceRank": 68,
+          "title": "Years and Years",
+          "year": 2019,
+          "poster": "/poster/183643647/s166/years-and-years.webp",
+          "url": "https://www.justwatch.com/uk/tv-series/years-and-years",
+          "trend": "DOWN",
+          "trendDifference": -14,
+          "daysInTop10": 2,
+          "topRank": 3
+        },
+        {
+          "rank": 6,
+          "sourceRank": 69,
+          "title": "Game of Thrones",
+          "year": 2011,
+          "poster": "/poster/297859466/s166/game-of-thrones.webp",
+          "url": "https://www.justwatch.com/uk/tv-series/game-of-thrones",
+          "trend": "UP",
+          "trendDifference": 4,
+          "daysInTop10": 1384,
+          "topRank": 1
+        },
+        {
+          "rank": 7,
+          "sourceRank": 70,
+          "title": "Supernatural",
+          "year": 2005,
+          "poster": "/poster/243989878/s166/supernatural.webp",
+          "url": "https://www.justwatch.com/uk/tv-series/supernatural",
+          "trend": "DOWN",
+          "trendDifference": -18,
+          "daysInTop10": 268,
+          "topRank": 1
+        },
+        {
+          "rank": 8,
+          "sourceRank": 83,
+          "title": "True Detective",
+          "year": 2014,
+          "poster": "/poster/243933920/s166/true-detective.webp",
+          "url": "https://www.justwatch.com/uk/tv-series/true-detective",
+          "trend": "DOWN",
+          "trendDifference": -17,
+          "daysInTop10": 131,
+          "topRank": 1
+        },
+        {
+          "rank": 9,
+          "sourceRank": 91,
           "title": "Youth",
           "year": 2026,
           "poster": "/poster/355694347/s166/youth-2026.webp",
           "url": "https://www.justwatch.com/uk/tv-series/youth-2026",
           "trend": "DOWN",
-          "trendDifference": -3,
+          "trendDifference": -9,
           "daysInTop10": 14,
           "topRank": 1
         },
         {
-          "rank": 6,
-          "sourceRank": 56,
-          "title": "Silicon Valley",
-          "year": 2014,
-          "poster": "/poster/177766488/s166/silicon-valley.webp",
-          "url": "https://www.justwatch.com/uk/tv-series/silicon-valley",
-          "trend": "DOWN",
-          "trendDifference": -2,
-          "daysInTop10": 62,
-          "topRank": 3
-        },
-        {
-          "rank": 7,
-          "sourceRank": 62,
-          "title": "The Big Bang Theory",
-          "year": 2007,
-          "poster": "/poster/86201639/s166/the-big-bang-theory.webp",
-          "url": "https://www.justwatch.com/uk/tv-series/the-big-bang-theory",
-          "trend": "STABLE",
-          "trendDifference": 0,
-          "daysInTop10": 1092,
-          "topRank": 1
-        },
-        {
-          "rank": 8,
-          "sourceRank": 67,
-          "title": "Six Feet Under",
-          "year": 2001,
-          "poster": "/poster/322770006/s166/six-feet-under.webp",
-          "url": "https://www.justwatch.com/uk/tv-series/six-feet-under",
-          "trend": "UP",
-          "trendDifference": 2,
-          "daysInTop10": null,
-          "topRank": 25
-        },
-        {
-          "rank": 9,
-          "sourceRank": 69,
+          "rank": 10,
+          "sourceRank": 101,
           "title": "Band of Brothers",
           "year": 2001,
           "poster": "/poster/176597099/s166/band-of-brothers.webp",
           "url": "https://www.justwatch.com/uk/tv-series/band-of-brothers",
           "trend": "UP",
-          "trendDifference": 1,
+          "trendDifference": 68,
           "daysInTop10": 38,
           "topRank": 2
-        },
-        {
-          "rank": 10,
-          "sourceRank": 78,
-          "title": "Lanterns",
-          "year": 2026,
-          "poster": "/poster/347103107/s166/lanterns.webp",
-          "url": "https://www.justwatch.com/uk/tv-series/lanterns",
-          "trend": "STABLE",
-          "trendDifference": 0,
-          "daysInTop10": 52,
-          "topRank": 1
         }
       ],
       "sources": {
@@ -1487,42 +1487,54 @@
       "movies": [
         {
           "rank": 1,
-          "sourceRank": 706,
+          "sourceRank": 770,
           "title": "The Librarians",
           "year": 2025,
           "poster": "/poster/341630517/s166/the-librarians.webp",
           "url": "https://www.justwatch.com/uk/movie/the-librarians",
           "trend": "DOWN",
-          "trendDifference": -165,
+          "trendDifference": -56,
           "daysInTop10": null,
           "topRank": 14
         },
         {
           "rank": 2,
-          "sourceRank": 2885,
+          "sourceRank": 2886,
           "title": "The Firm",
           "year": 1989,
           "poster": "/poster/306331930/s166/the-firm-1989.webp",
           "url": "https://www.justwatch.com/uk/movie/the-firm-1989",
-          "trend": "DOWN",
-          "trendDifference": -85,
+          "trend": "UP",
+          "trendDifference": 15,
           "daysInTop10": null,
           "topRank": 11
         },
         {
           "rank": 3,
-          "sourceRank": 6744,
+          "sourceRank": 6660,
+          "title": "The Last Spy",
+          "year": 2025,
+          "poster": "/poster/338642311/s166/the-last-spy.webp",
+          "url": "https://www.justwatch.com/uk/movie/the-last-spy",
+          "trend": "UP",
+          "trendDifference": 17,
+          "daysInTop10": null,
+          "topRank": 73
+        },
+        {
+          "rank": 4,
+          "sourceRank": 6787,
           "title": "André Is an Idiot",
           "year": 2026,
           "poster": "/poster/343098259/s166/andre-is-an-idiot.webp",
           "url": "https://www.justwatch.com/uk/movie/andre-is-an-idiot",
-          "trend": "DOWN",
-          "trendDifference": -144,
+          "trend": "UP",
+          "trendDifference": 27,
           "daysInTop10": null,
           "topRank": 22
         },
         {
-          "rank": 4,
+          "rank": 5,
           "sourceRank": 9988,
           "title": "Like, Follow, Trafficked: Insta's Fake Guru",
           "year": 2024,
@@ -1534,43 +1546,43 @@
           "topRank": 103
         },
         {
-          "rank": 5,
-          "sourceRank": 10316,
+          "rank": 6,
+          "sourceRank": 10347,
           "title": "Louis Theroux: The Settlers",
           "year": 2025,
           "poster": "/poster/330378808/s166/louis-theroux-the-settlers.webp",
           "url": "https://www.justwatch.com/uk/movie/louis-theroux-the-settlers",
           "trend": "UP",
-          "trendDifference": 14,
+          "trendDifference": 8,
           "daysInTop10": 3,
           "topRank": 6
         },
         {
-          "rank": 6,
-          "sourceRank": 13563,
+          "rank": 7,
+          "sourceRank": 13593,
           "title": "Eternal Spring (長春)",
           "year": 2022,
           "poster": "/poster/300736478/s166/eternal-spring.webp",
           "url": "https://www.justwatch.com/uk/movie/eternal-spring",
-          "trend": "DOWN",
-          "trendDifference": -575,
+          "trend": "UP",
+          "trendDifference": 7,
           "daysInTop10": null,
           "topRank": 38
         },
         {
-          "rank": 7,
-          "sourceRank": 14459,
+          "rank": 8,
+          "sourceRank": 14506,
           "title": "Louis Theroux: The Ultra Zionists",
           "year": 2011,
           "poster": "/poster/313245736/s166/louis-theroux-the-ultra-zionists.webp",
           "url": "https://www.justwatch.com/uk/movie/louis-theroux-the-ultra-zionists",
-          "trend": "DOWN",
-          "trendDifference": -8,
+          "trend": "UP",
+          "trendDifference": 12,
           "daysInTop10": null,
           "topRank": 13
         },
         {
-          "rank": 8,
+          "rank": 9,
           "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
           "year": 2023,
           "poster": "/poster/307659151/s166/the-hunger-games-the-ballad-of-songbirds-and-snakes.webp",
@@ -1581,22 +1593,11 @@
           "topRank": null
         },
         {
-          "rank": 9,
+          "rank": 10,
           "title": "The Hunger Games",
           "year": 2012,
           "poster": "/poster/335161995/s166/the-hunger-games.webp",
           "url": "https://www.justwatch.com/uk/movie/the-hunger-games",
-          "trend": null,
-          "trendDifference": 0,
-          "daysInTop10": null,
-          "topRank": null
-        },
-        {
-          "rank": 10,
-          "title": "The Substance",
-          "year": 2024,
-          "poster": "/poster/334137827/s166/the-substance.webp",
-          "url": "https://www.justwatch.com/uk/movie/the-substance",
           "trend": null,
           "trendDifference": 0,
           "daysInTop10": null,
@@ -1606,7 +1607,7 @@
       "tv": [
         {
           "rank": 1,
-          "sourceRank": 32,
+          "sourceRank": 46,
           "title": "The Trip",
           "year": 2010,
           "poster": "/poster/311284129/s166/the-trip.webp",
@@ -1618,111 +1619,111 @@
         },
         {
           "rank": 2,
-          "sourceRank": 91,
+          "sourceRank": 66,
           "title": "Strike",
           "year": 2017,
           "poster": "/poster/342846578/s166/c-b-strike.webp",
           "url": "https://www.justwatch.com/uk/tv-series/c-b-strike",
-          "trend": "DOWN",
-          "trendDifference": -2,
+          "trend": "UP",
+          "trendDifference": 3,
           "daysInTop10": 14,
           "topRank": 3
         },
         {
           "rank": 3,
-          "sourceRank": 138,
-          "title": "Merlin",
-          "year": 2008,
-          "poster": "/poster/193049282/s166/merlin.webp",
-          "url": "https://www.justwatch.com/uk/tv-series/merlin",
+          "sourceRank": 79,
+          "title": "QI",
+          "year": 2003,
+          "poster": "/poster/341710736/s166/qi.webp",
+          "url": "https://www.justwatch.com/uk/tv-series/qi",
           "trend": "DOWN",
-          "trendDifference": -2,
-          "daysInTop10": 1,
-          "topRank": 4
+          "trendDifference": -11,
+          "daysInTop10": null,
+          "topRank": 37
         },
         {
           "rank": 4,
-          "sourceRank": 162,
-          "title": "Industry",
-          "year": 2020,
-          "poster": "/poster/228420776/s166/industry.webp",
-          "url": "https://www.justwatch.com/uk/tv-series/industry",
-          "trend": "STABLE",
-          "trendDifference": 0,
-          "daysInTop10": 43,
-          "topRank": 1
+          "sourceRank": 338,
+          "title": "Naruto",
+          "year": 2002,
+          "poster": "/poster/138627711/s166/naruto.webp",
+          "url": "https://www.justwatch.com/uk/tv-series/naruto",
+          "trend": "UP",
+          "trendDifference": 23,
+          "daysInTop10": null,
+          "topRank": 19
         },
         {
           "rank": 5,
-          "sourceRank": 252,
-          "title": "Inside No. 9",
-          "year": 2014,
-          "poster": "/poster/272701868/s166/inside-no-9.webp",
-          "url": "https://www.justwatch.com/uk/tv-series/inside-no-9",
+          "sourceRank": 353,
+          "title": "Bluey",
+          "year": 2018,
+          "poster": "/poster/185497966/s166/bluey.webp",
+          "url": "https://www.justwatch.com/uk/tv-series/bluey",
           "trend": "UP",
-          "trendDifference": 3,
-          "daysInTop10": 22,
-          "topRank": 3
+          "trendDifference": 27,
+          "daysInTop10": null,
+          "topRank": 16
         },
         {
           "rank": 6,
-          "sourceRank": 291,
-          "title": "The League of Gentlemen",
-          "year": 1999,
-          "poster": "/poster/306146190/s166/the-league-of-gentlemen.webp",
-          "url": "https://www.justwatch.com/uk/tv-series/the-league-of-gentlemen",
-          "trend": "UP",
-          "trendDifference": 325,
-          "daysInTop10": 2,
-          "topRank": 7
-        },
-        {
-          "rank": 7,
-          "sourceRank": 365,
+          "sourceRank": 403,
           "title": "His Dark Materials",
           "year": 2019,
           "poster": "/poster/212065735/s166/his-dark-materials.webp",
           "url": "https://www.justwatch.com/uk/tv-series/his-dark-materials",
           "trend": "UP",
-          "trendDifference": 10,
+          "trendDifference": 8,
           "daysInTop10": 49,
           "topRank": 2
         },
         {
-          "rank": 8,
-          "sourceRank": 430,
-          "title": "Naruto",
-          "year": 2002,
-          "poster": "/poster/138627711/s166/naruto.webp",
-          "url": "https://www.justwatch.com/uk/tv-series/naruto",
-          "trend": "DOWN",
-          "trendDifference": -2,
-          "daysInTop10": null,
-          "topRank": 19
-        },
-        {
-          "rank": 9,
-          "sourceRank": 450,
+          "rank": 7,
+          "sourceRank": 432,
           "title": "Peaky Blinders",
           "year": 2013,
           "poster": "/poster/265096894/s166/peaky-blinders.webp",
           "url": "https://www.justwatch.com/uk/tv-series/peaky-blinders",
-          "trend": "UP",
-          "trendDifference": 8,
+          "trend": "DOWN",
+          "trendDifference": -25,
           "daysInTop10": 53,
           "topRank": 1
         },
         {
-          "rank": 10,
-          "sourceRank": 510,
-          "title": "QI",
-          "year": 2003,
-          "poster": "/poster/341710736/s166/qi.webp",
-          "url": "https://www.justwatch.com/uk/tv-series/qi",
-          "trend": "UP",
-          "trendDifference": 17,
+          "rank": 8,
+          "sourceRank": 504,
+          "title": "Call the Midwife",
+          "year": 2012,
+          "poster": "/poster/113614110/s166/call-the-midwife.webp",
+          "url": "https://www.justwatch.com/uk/tv-series/call-the-midwife",
+          "trend": "DOWN",
+          "trendDifference": -66,
           "daysInTop10": null,
-          "topRank": 37
+          "topRank": 18
+        },
+        {
+          "rank": 9,
+          "sourceRank": 529,
+          "title": "Merlin",
+          "year": 2008,
+          "poster": "/poster/193049282/s166/merlin.webp",
+          "url": "https://www.justwatch.com/uk/tv-series/merlin",
+          "trend": "DOWN",
+          "trendDifference": -204,
+          "daysInTop10": 1,
+          "topRank": 4
+        },
+        {
+          "rank": 10,
+          "sourceRank": 537,
+          "title": "The League of Gentlemen",
+          "year": 1999,
+          "poster": "/poster/306146190/s166/the-league-of-gentlemen.webp",
+          "url": "https://www.justwatch.com/uk/tv-series/the-league-of-gentlemen",
+          "trend": "UP",
+          "trendDifference": 28,
+          "daysInTop10": 2,
+          "topRank": 7
         }
       ],
       "sources": {
@@ -1750,13 +1751,13 @@
       "movies": [
         {
           "rank": 1,
-          "sourceRank": 10568,
+          "sourceRank": 10573,
           "title": "Plebs: Soldiers of Rome",
           "year": 2022,
           "poster": "/poster/308859530/s166/plebs-soldiers-of-rome.webp",
           "url": "https://www.justwatch.com/uk/movie/plebs-soldiers-of-rome",
           "trend": "UP",
-          "trendDifference": 10,
+          "trendDifference": 14,
           "daysInTop10": null,
           "topRank": 68
         },
@@ -1866,103 +1867,103 @@
       "tv": [
         {
           "rank": 1,
-          "sourceRank": 88,
+          "sourceRank": 242,
           "title": "Battlestar Galactica",
           "year": 2004,
           "poster": "/poster/71839228/s166/battlestar-galactica.webp",
           "url": "https://www.justwatch.com/uk/tv-series/battlestar-galactica",
           "trend": "DOWN",
-          "trendDifference": -2,
+          "trendDifference": -35,
           "daysInTop10": 6,
           "topRank": 1
         },
         {
           "rank": 2,
-          "sourceRank": 590,
+          "sourceRank": 418,
           "title": "Scrubs",
           "year": 2001,
           "poster": "/poster/179234265/s166/scrubs.webp",
           "url": "https://www.justwatch.com/uk/tv-series/scrubs",
           "trend": "UP",
-          "trendDifference": 22,
+          "trendDifference": 81,
           "daysInTop10": 20,
           "topRank": 1
         },
         {
           "rank": 3,
-          "sourceRank": 903,
+          "sourceRank": 776,
           "title": "The Staircase",
           "year": 2022,
           "poster": "/poster/277385611/s166/the-staircase-0.webp",
           "url": "https://www.justwatch.com/uk/tv-series/the-staircase-0",
-          "trend": "DOWN",
-          "trendDifference": -107,
+          "trend": "UP",
+          "trendDifference": 196,
           "daysInTop10": 34,
           "topRank": 1
         },
         {
           "rank": 4,
-          "sourceRank": 1070,
+          "sourceRank": 1129,
           "title": "The Hack",
           "year": 2025,
           "poster": "/poster/337841585/s166/the-hack.webp",
           "url": "https://www.justwatch.com/uk/tv-series/the-hack",
-          "trend": "DOWN",
-          "trendDifference": -19,
+          "trend": "UP",
+          "trendDifference": 8,
           "daysInTop10": 3,
           "topRank": 5
         },
         {
           "rank": 5,
-          "sourceRank": 1658,
+          "sourceRank": 1704,
           "title": "The Sex Lives of College Girls",
           "year": 2021,
           "poster": "/poster/301680153/s166/the-sex-lives-of-college-girls.webp",
           "url": "https://www.justwatch.com/uk/tv-series/the-sex-lives-of-college-girls",
           "trend": "DOWN",
-          "trendDifference": -12,
+          "trendDifference": -4,
           "daysInTop10": 5,
           "topRank": 4
         },
         {
           "rank": 6,
-          "sourceRank": 1678,
+          "sourceRank": 1769,
           "title": "Coldwater",
           "year": 2025,
           "poster": "/poster/335913496/s166/cold-water.webp",
           "url": "https://www.justwatch.com/uk/tv-series/cold-water",
           "trend": "DOWN",
-          "trendDifference": -31,
+          "trendDifference": -22,
           "daysInTop10": 2,
           "topRank": 7
         },
         {
           "rank": 7,
-          "sourceRank": 4649,
+          "sourceRank": 4651,
           "title": "Coronation Street",
           "year": 2010,
           "poster": "/poster/348169839/s166/coronation-street.webp",
           "url": "https://www.justwatch.com/uk/tv-series/coronation-street",
-          "trend": "DOWN",
-          "trendDifference": -34,
+          "trend": "STABLE",
+          "trendDifference": 0,
           "daysInTop10": null,
           "topRank": 75
         },
         {
           "rank": 8,
-          "sourceRank": 7839,
+          "sourceRank": 7841,
           "title": "Serial Killer with Piers Morgan",
           "year": 2017,
           "poster": "/poster/142914488/s166/serial-killer-with-piers-morgan.webp",
           "url": "https://www.justwatch.com/uk/tv-series/serial-killer-with-piers-morgan",
-          "trend": "UP",
-          "trendDifference": 5,
+          "trend": "STABLE",
+          "trendDifference": 0,
           "daysInTop10": null,
           "topRank": 174
         },
         {
           "rank": 9,
-          "sourceRank": 7905,
+          "sourceRank": 7920,
           "title": "This Morning",
           "year": 1988,
           "poster": "/poster/333797439/s166/this-morning.webp",
@@ -2032,17 +2033,6 @@
         },
         {
           "rank": 3,
-          "title": "Arthur Christmas",
-          "year": 2011,
-          "poster": "/poster/59618594/s166/arthur-christmas.webp",
-          "url": "https://www.justwatch.com/uk/movie/arthur-christmas",
-          "trend": null,
-          "trendDifference": 0,
-          "daysInTop10": null,
-          "topRank": null
-        },
-        {
-          "rank": 4,
           "title": "Die Hard",
           "year": 1988,
           "poster": "/poster/311306044/s166/die-hard.webp",
@@ -2053,11 +2043,22 @@
           "topRank": null
         },
         {
+          "rank": 4,
+          "title": "Arthur Christmas",
+          "year": 2011,
+          "poster": "/poster/59618594/s166/arthur-christmas.webp",
+          "url": "https://www.justwatch.com/uk/movie/arthur-christmas",
+          "trend": null,
+          "trendDifference": 0,
+          "daysInTop10": null,
+          "topRank": null
+        },
+        {
           "rank": 5,
-          "title": "Talk to Me",
-          "year": 2023,
-          "poster": "/poster/354132493/s166/talk-to-me-2023.webp",
-          "url": "https://www.justwatch.com/uk/movie/talk-to-me-2023",
+          "title": "How the Grinch Stole Christmas",
+          "year": 2000,
+          "poster": "/poster/215523604/s166/how-the-grinch-stole-christmas.webp",
+          "url": "https://www.justwatch.com/uk/movie/how-the-grinch-stole-christmas",
           "trend": null,
           "trendDifference": 0,
           "daysInTop10": null,
@@ -2065,17 +2066,6 @@
         },
         {
           "rank": 6,
-          "title": "Christmas with the Kranks",
-          "year": 2004,
-          "poster": "/poster/93535333/s166/christmas-with-the-kranks.webp",
-          "url": "https://www.justwatch.com/uk/movie/christmas-with-the-kranks",
-          "trend": null,
-          "trendDifference": 0,
-          "daysInTop10": null,
-          "topRank": null
-        },
-        {
-          "rank": 7,
           "title": "Home Alone 2: Lost in New York",
           "year": 1992,
           "poster": "/poster/162701171/s166/home-alone-2-lost-in-new-york.webp",
@@ -2086,11 +2076,22 @@
           "topRank": null
         },
         {
-          "rank": 8,
+          "rank": 7,
           "title": "Sexy Beast",
           "year": 2001,
           "poster": "/poster/311372390/s166/sexy-beast.webp",
           "url": "https://www.justwatch.com/uk/movie/sexy-beast",
+          "trend": null,
+          "trendDifference": 0,
+          "daysInTop10": null,
+          "topRank": null
+        },
+        {
+          "rank": 8,
+          "title": "The Snowman",
+          "year": 1982,
+          "poster": "/poster/53598435/s166/the-snowman-1982.webp",
+          "url": "https://www.justwatch.com/uk/movie/the-snowman-1982",
           "trend": null,
           "trendDifference": 0,
           "daysInTop10": null,
@@ -2109,10 +2110,10 @@
         },
         {
           "rank": 10,
-          "title": "The Snowman",
-          "year": 1982,
-          "poster": "/poster/53598435/s166/the-snowman-1982.webp",
-          "url": "https://www.justwatch.com/uk/movie/the-snowman-1982",
+          "title": "Men in Black",
+          "year": 1997,
+          "poster": "/poster/133698345/s166/men-in-black.webp",
+          "url": "https://www.justwatch.com/uk/movie/men-in-black",
           "trend": null,
           "trendDifference": 0,
           "daysInTop10": null,
@@ -2122,7 +2123,7 @@
       "tv": [
         {
           "rank": 1,
-          "sourceRank": 75,
+          "sourceRank": 221,
           "title": "Peep Show",
           "year": 2003,
           "poster": "/poster/302450992/s166/peep-show.webp",
@@ -2134,13 +2135,13 @@
         },
         {
           "rank": 2,
-          "sourceRank": 811,
+          "sourceRank": 940,
           "title": "I Am...",
           "year": 2019,
           "poster": "/poster/278998861/s166/i-am-2019.webp",
           "url": "https://www.justwatch.com/uk/tv-series/i-am-2019",
           "trend": "DOWN",
-          "trendDifference": -116,
+          "trendDifference": -11,
           "daysInTop10": 1,
           "topRank": 9
         },
@@ -2170,49 +2171,49 @@
         },
         {
           "rank": 5,
-          "sourceRank": 1927,
+          "sourceRank": 1972,
           "title": "Jack Irish",
           "year": 2016,
           "poster": "/poster/355736279/s166/jack-irish.webp",
           "url": "https://www.justwatch.com/uk/tv-series/jack-irish",
           "trend": "DOWN",
-          "trendDifference": -17,
+          "trendDifference": -4,
           "daysInTop10": 1,
           "topRank": 10
         },
         {
           "rank": 6,
-          "sourceRank": 1979,
+          "sourceRank": 2023,
           "title": "The Light in the Hall",
           "year": 2022,
           "poster": "/poster/307480365/s166/the-light-in-the-hall.webp",
           "url": "https://www.justwatch.com/uk/tv-series/the-light-in-the-hall",
           "trend": "DOWN",
-          "trendDifference": -16,
+          "trendDifference": -9,
           "daysInTop10": null,
           "topRank": 45
         },
         {
           "rank": 7,
-          "sourceRank": 2557,
+          "sourceRank": 2583,
           "title": "White Lies",
           "year": 2024,
           "poster": "/poster/313788872/s166/white-lies.webp",
           "url": "https://www.justwatch.com/uk/tv-series/white-lies",
           "trend": "DOWN",
-          "trendDifference": -10,
+          "trendDifference": -27,
           "daysInTop10": null,
           "topRank": 52
         },
         {
           "rank": 8,
-          "sourceRank": 8097,
+          "sourceRank": 8092,
           "title": "Monster",
           "year": 2017,
           "poster": "/poster/142018236/s166/monster.webp",
           "url": "https://www.justwatch.com/uk/tv-series/monster",
           "trend": "UP",
-          "trendDifference": 4,
+          "trendDifference": 2,
           "daysInTop10": null,
           "topRank": 99
         },
@@ -2274,16 +2275,26 @@
         },
         {
           "rank": 2,
-          "title": "You Can See Everything",
+          "title": "Focker-In-Law",
           "weekendGross": null,
           "cumulativeGross": null,
           "url": "https://www.cinemauk.org.uk/the-industry/facts-and-figures/latest-uk-cinema-statistics/weekend-top-10-box-office/",
-          "poster": "/poster/357560466/s166/you-can-see-everything.webp",
+          "poster": "/poster/344481481/s166/focker-in-law.webp",
           "year": 2026,
-          "detailsUrl": "https://www.justwatch.com/uk/movie/you-can-see-everything"
+          "detailsUrl": "https://www.justwatch.com/uk/movie/focker-in-law"
         },
         {
           "rank": 3,
+          "title": "Disney's Hexed",
+          "weekendGross": null,
+          "cumulativeGross": null,
+          "url": "https://www.cinemauk.org.uk/the-industry/facts-and-figures/latest-uk-cinema-statistics/weekend-top-10-box-office/",
+          "poster": "/poster/346470042/s166/hexed-2026.webp",
+          "year": 2026,
+          "detailsUrl": "https://www.justwatch.com/uk/movie/hexed-2026"
+        },
+        {
+          "rank": 4,
           "title": "Ebenezer",
           "weekendGross": null,
           "cumulativeGross": null,
@@ -2293,7 +2304,37 @@
           "detailsUrl": "https://www.justwatch.com/uk/movie/ebenezer-a-christmas-carol"
         },
         {
-          "rank": 4,
+          "rank": 5,
+          "title": "You Can See Everything",
+          "weekendGross": null,
+          "cumulativeGross": null,
+          "url": "https://www.cinemauk.org.uk/the-industry/facts-and-figures/latest-uk-cinema-statistics/weekend-top-10-box-office/",
+          "poster": "/poster/357560466/s166/you-can-see-everything.webp",
+          "year": 2026,
+          "detailsUrl": "https://www.justwatch.com/uk/movie/you-can-see-everything"
+        },
+        {
+          "rank": 6,
+          "title": "Andrew Lloyd Webber’s Starlight Express - Live On Stage",
+          "weekendGross": null,
+          "cumulativeGross": null,
+          "url": "https://www.cinemauk.org.uk/the-industry/facts-and-figures/latest-uk-cinema-statistics/weekend-top-10-box-office/",
+          "poster": "/poster/358257092/s166/starlight-express.webp",
+          "year": 2026,
+          "detailsUrl": "https://www.justwatch.com/uk/movie/starlight-express"
+        },
+        {
+          "rank": 7,
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "weekendGross": null,
+          "cumulativeGross": null,
+          "url": "https://www.cinemauk.org.uk/the-industry/facts-and-figures/latest-uk-cinema-statistics/weekend-top-10-box-office/",
+          "poster": "/poster/337928314/s166/the-adventures-of-cliff-booth.webp",
+          "year": 2026,
+          "detailsUrl": "https://www.justwatch.com/uk/movie/the-adventures-of-cliff-booth"
+        },
+        {
+          "rank": 8,
           "title": "I Play Rocky",
           "weekendGross": null,
           "cumulativeGross": null,
@@ -2303,7 +2344,17 @@
           "detailsUrl": "https://www.justwatch.com/uk/movie/i-play-rocky"
         },
         {
-          "rank": 5,
+          "rank": 9,
+          "title": "Minotaur",
+          "weekendGross": null,
+          "cumulativeGross": null,
+          "url": "https://www.cinemauk.org.uk/the-industry/facts-and-figures/latest-uk-cinema-statistics/weekend-top-10-box-office/",
+          "poster": "/poster/344232848/s166/minotaur-2026.webp",
+          "year": 2026,
+          "detailsUrl": "https://www.justwatch.com/uk/movie/minotaur-2026"
+        },
+        {
+          "rank": 10,
           "title": "Ramayana: Rise Of A Legend",
           "weekendGross": null,
           "cumulativeGross": null,
@@ -2311,56 +2362,6 @@
           "poster": "/poster/357176145/s166/ramayana.webp",
           "year": 2026,
           "detailsUrl": "https://www.justwatch.com/uk/movie/ramayana"
-        },
-        {
-          "rank": 6,
-          "title": "Wild Horse Nine",
-          "weekendGross": null,
-          "cumulativeGross": null,
-          "url": "https://www.cinemauk.org.uk/the-industry/facts-and-figures/latest-uk-cinema-statistics/weekend-top-10-box-office/",
-          "poster": "/poster/344194905/s166/wild-horse-nine.webp",
-          "year": 2026,
-          "detailsUrl": "https://www.justwatch.com/uk/movie/wild-horse-nine"
-        },
-        {
-          "rank": 7,
-          "title": "Wicker",
-          "weekendGross": null,
-          "cumulativeGross": null,
-          "url": "https://www.cinemauk.org.uk/the-industry/facts-and-figures/latest-uk-cinema-statistics/weekend-top-10-box-office/",
-          "poster": "/poster/355641664/s166/wicker.webp",
-          "year": 2026,
-          "detailsUrl": "https://www.justwatch.com/uk/movie/wicker"
-        },
-        {
-          "rank": 8,
-          "title": "OM - Chapter 1: Udhiram: The Blood Wood",
-          "weekendGross": null,
-          "cumulativeGross": null,
-          "url": "https://www.cinemauk.org.uk/the-industry/facts-and-figures/latest-uk-cinema-statistics/weekend-top-10-box-office/",
-          "poster": "/poster/346537756/s166/om-chapter-1.webp",
-          "year": 2026,
-          "detailsUrl": "https://www.justwatch.com/uk/movie/om-chapter-1"
-        },
-        {
-          "rank": 9,
-          "title": "Your Mother Your Mother Your Mother",
-          "weekendGross": null,
-          "cumulativeGross": null,
-          "url": "https://www.cinemauk.org.uk/the-industry/facts-and-figures/latest-uk-cinema-statistics/weekend-top-10-box-office/",
-          "poster": "/poster/347855854/s166/your-mother-your-mother-your-mother.webp",
-          "year": 2026,
-          "detailsUrl": "https://www.justwatch.com/uk/movie/your-mother-your-mother-your-mother"
-        },
-        {
-          "rank": 10,
-          "title": "GIANT - The Play",
-          "weekendGross": null,
-          "cumulativeGross": null,
-          "url": "https://www.cinemauk.org.uk/the-industry/facts-and-figures/latest-uk-cinema-statistics/weekend-top-10-box-office/",
-          "poster": "/poster/346639111/s166/giant-2026-2.webp",
-          "year": 2026,
-          "detailsUrl": "https://www.justwatch.com/uk/movie/giant-2026-2"
         }
       ],
       "tv": [],
@@ -2371,13 +2372,10 @@
           "displayName": "UK Cinema Association",
           "url": "https://www.cinemauk.org.uk/the-industry/facts-and-figures/latest-uk-cinema-statistics/weekend-top-10-box-office/",
           "cadence": "weekly",
-          "note": "Fresh data did not update successfully, so the last successful results are being shown.",
-          "stale": true,
-          "staleAsOf": "2026-12-01T02:29:02.346Z"
+          "note": "Official UK weekend box-office Top 10 published by the UK Cinema Association using Comscore data."
         }
       },
-      "error": null,
-      "stale": true
+      "error": null
     },
     "uscinema": {
       "provider": "US Cinema",
@@ -2392,75 +2390,75 @@
         },
         {
           "rank": 2,
-          "title": "I Play Rocky",
-          "url": "https://www.imdb.com/title/tt11995650/?ref_=chtbo_t_2",
-          "poster": "/poster/354527580/s166/i-play-rocky.webp",
+          "title": "Focker In-Law",
+          "url": "https://www.imdb.com/title/tt34966140/?ref_=chtbo_t_2",
+          "poster": "/poster/344481481/s166/focker-in-law.webp",
           "year": 2026,
-          "detailsUrl": "https://www.justwatch.com/uk/movie/i-play-rocky"
+          "detailsUrl": "https://www.justwatch.com/uk/movie/focker-in-law"
         },
         {
           "rank": 3,
+          "title": "Hexed",
+          "url": "https://www.imdb.com/title/tt38077943/?ref_=chtbo_t_3",
+          "poster": "/poster/346470042/s166/hexed-2026.webp",
+          "year": 2026,
+          "detailsUrl": "https://www.justwatch.com/uk/movie/hexed-2026"
+        },
+        {
+          "rank": 4,
           "title": "Ebenezer",
-          "url": "https://www.imdb.com/title/tt38773219/?ref_=chtbo_t_3",
+          "url": "https://www.imdb.com/title/tt38773219/?ref_=chtbo_t_4",
           "poster": "/poster/347517048/s166/ebenezer-a-christmas-carol.webp",
           "year": 2026,
           "detailsUrl": "https://www.justwatch.com/uk/movie/ebenezer-a-christmas-carol"
         },
         {
-          "rank": 4,
+          "rank": 5,
+          "title": "I Play Rocky",
+          "url": "https://www.imdb.com/title/tt11995650/?ref_=chtbo_t_5",
+          "poster": "/poster/354527580/s166/i-play-rocky.webp",
+          "year": 2026,
+          "detailsUrl": "https://www.justwatch.com/uk/movie/i-play-rocky"
+        },
+        {
+          "rank": 6,
           "title": "The Cat in the Hat",
-          "url": "https://www.imdb.com/title/tt2321555/?ref_=chtbo_t_4",
+          "url": "https://www.imdb.com/title/tt2321555/?ref_=chtbo_t_6",
           "poster": "/poster/99778194/s166/dr-seuss-the-cat-in-the-hat.webp",
           "year": 2003,
           "detailsUrl": "https://www.justwatch.com/uk/movie/dr-seuss-the-cat-in-the-hat"
         },
         {
-          "rank": 5,
-          "title": "Godzilla Minus Zero",
-          "url": "https://www.imdb.com/title/tt34384661/?ref_=chtbo_t_5",
-          "poster": "/poster/347360982/s166/godzilla-minus-zero.webp",
-          "year": 2026,
-          "detailsUrl": "https://www.justwatch.com/uk/movie/godzilla-minus-zero"
-        },
-        {
-          "rank": 6,
-          "title": "You Can See Everything",
-          "url": "https://www.imdb.com/title/tt45368240/?ref_=chtbo_t_6",
-          "poster": "/poster/357560466/s166/you-can-see-everything.webp",
-          "year": 2026,
-          "detailsUrl": "https://www.justwatch.com/uk/movie/you-can-see-everything"
-        },
-        {
           "rank": 7,
-          "title": "Wild Horse Nine",
-          "url": "https://www.imdb.com/title/tt15799564/?ref_=chtbo_t_7",
-          "poster": "/poster/344194905/s166/wild-horse-nine.webp",
-          "year": 2026,
-          "detailsUrl": "https://www.justwatch.com/uk/movie/wild-horse-nine"
+          "title": "Hershey",
+          "url": "https://www.imdb.com/title/tt17055444/?ref_=chtbo_t_7",
+          "poster": "/poster/205986243/s166/prison-1987.webp",
+          "year": 1987,
+          "detailsUrl": "https://www.justwatch.com/uk/movie/prison-1987"
         },
         {
           "rank": 8,
-          "title": "Ghost Soldier",
-          "url": "https://www.imdb.com/title/tt38686316/?ref_=chtbo_t_8",
-          "poster": "/poster/354750365/s166/ghost-soldier.webp",
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "url": "https://www.imdb.com/title/tt36408401/?ref_=chtbo_t_8",
+          "poster": "/poster/337928314/s166/the-adventures-of-cliff-booth.webp",
           "year": 2026,
-          "detailsUrl": "https://www.justwatch.com/uk/movie/ghost-soldier"
+          "detailsUrl": "https://www.justwatch.com/uk/movie/the-adventures-of-cliff-booth"
         },
         {
           "rank": 9,
-          "title": "Ramayana",
-          "url": "https://www.imdb.com/title/tt27988879/?ref_=chtbo_t_9",
-          "poster": "/poster/357176145/s166/ramayana.webp",
+          "title": "Paper Tiger",
+          "url": "https://www.imdb.com/title/tt34385689/?ref_=chtbo_t_9",
+          "poster": "/poster/350868216/s166/paper-tiger-2026.webp",
           "year": 2026,
-          "detailsUrl": "https://www.justwatch.com/uk/movie/ramayana"
+          "detailsUrl": "https://www.justwatch.com/uk/movie/paper-tiger-2026"
         },
         {
           "rank": 10,
-          "title": "Wildwood",
-          "url": "https://www.imdb.com/title/tt2056785/?ref_=chtbo_t_10",
-          "poster": "/poster/354684670/s166/wildwood.webp",
+          "title": "Wild Horse Nine",
+          "url": "https://www.imdb.com/title/tt15799564/?ref_=chtbo_t_10",
+          "poster": "/poster/344194905/s166/wild-horse-nine.webp",
           "year": 2026,
-          "detailsUrl": "https://www.justwatch.com/uk/movie/wildwood"
+          "detailsUrl": "https://www.justwatch.com/uk/movie/wild-horse-nine"
         }
       ],
       "tv": [],
@@ -2471,13 +2469,10 @@
           "displayName": "IMDb",
           "url": "https://www.imdb.com/chart/boxoffice/?ref_=ext_shr_lnk",
           "cadence": "weekly",
-          "note": "Fresh data did not update successfully, so the last successful results are being shown.",
-          "stale": true,
-          "staleAsOf": "2026-12-01T02:29:02.346Z"
+          "note": "US weekend box-office Top 10 from IMDb, reported by Box Office Mojo."
         }
       },
-      "error": null,
-      "stale": true
+      "error": null
     },
     "ukmusic": {
       "provider": "UK Music",
@@ -2719,26 +2714,6 @@
         },
         {
           "rank": 2,
-          "title": "Boston",
-          "artist": "Stella Lefty",
-          "poster": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7c/de/5e/7cde5e7a-612d-9714-d34c-1eb234c85ebb/810129961546.jpg/400x400bb.jpg",
-          "detailsUrl": "https://ca.billboard.com/charts/hot-100",
-          "chartCountry": "US",
-          "posterSource": "release-artwork:apple",
-          "musicUrl": "https://music.apple.com/us/album/boston/1884403092?i=1884403093&uo=4"
-        },
-        {
-          "rank": 3,
-          "title": "Dracula",
-          "artist": "Tame Impala & JENNIE",
-          "poster": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/36/be/b4/36beb41f-c644-55cb-9fbb-bf0622a66653/196873644783.jpg/400x400bb.jpg",
-          "detailsUrl": "https://ca.billboard.com/charts/hot-100",
-          "chartCountry": "US",
-          "posterSource": "release-artwork:apple",
-          "musicUrl": "https://music.apple.com/us/album/dracula/1842444456?i=1842444457&uo=4"
-        },
-        {
-          "rank": 4,
           "title": "All I Want For Christmas Is You",
           "artist": "Mariah Carey",
           "poster": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/400x400bb.jpg",
@@ -2748,7 +2723,7 @@
           "musicUrl": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you/585972750?i=585972803&uo=4"
         },
         {
-          "rank": 5,
+          "rank": 3,
           "title": "Last Christmas",
           "artist": "Wham!",
           "poster": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/47/55/0c/47550cd6-7ef5-bf86-c194-c7695d63c759/dj.xuditatj.jpg/400x400bb.jpg",
@@ -2758,37 +2733,7 @@
           "musicUrl": "https://music.apple.com/us/album/last-christmas/282658449?i=282658482&uo=4"
         },
         {
-          "rank": 6,
-          "title": "Housewife",
-          "artist": "Tate McRae",
-          "poster": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/64/e4/6964e483-c02c-e389-14f4-c426e8c65f2c/196874840146.jpg/400x400bb.jpg",
-          "detailsUrl": "https://ca.billboard.com/charts/hot-100",
-          "chartCountry": "US",
-          "posterSource": "release-artwork:apple",
-          "musicUrl": "https://music.apple.com/us/album/housewife/6822497770?i=6822497774&uo=4"
-        },
-        {
-          "rank": 7,
-          "title": "Stupid Song",
-          "artist": "Olivia Rodrigo",
-          "poster": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/400x400bb.jpg",
-          "detailsUrl": "https://ca.billboard.com/charts/hot-100",
-          "chartCountry": "US",
-          "posterSource": "release-artwork:apple",
-          "musicUrl": "https://music.apple.com/us/album/stupid-song/1889992111?i=1889992115&uo=4"
-        },
-        {
-          "rank": 8,
-          "title": "BbY WOW",
-          "artist": "Karol G With Judeline & rusowsky",
-          "poster": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/400x400bb.jpg",
-          "detailsUrl": "https://ca.billboard.com/charts/hot-100",
-          "chartCountry": "US",
-          "posterSource": "release-artwork:apple",
-          "musicUrl": "https://music.apple.com/us/album/bby-wow/6796864741?i=6796864754&uo=4"
-        },
-        {
-          "rank": 9,
+          "rank": 4,
           "title": "Jingle Bell Rock",
           "artist": "Bobby Helms",
           "poster": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/1a/c2/ef1ac2d5-7f9e-fa8b-3f9c-5cac6a56a1ca/24UMGIM45455.rgb.jpg/400x400bb.jpg",
@@ -2798,26 +2743,76 @@
           "musicUrl": "https://music.apple.com/us/album/jingle-bell-rock/1768182683?i=1768182689&uo=4"
         },
         {
-          "rank": 10,
-          "title": "Nicole Kidman",
-          "artist": "ADELA",
-          "poster": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/53/c6/9a/53c69a6a-d1c4-0983-a20c-a67dceae554f/26UMGIM82372.rgb.jpg/400x400bb.jpg",
+          "rank": 5,
+          "title": "Rockin' Around The Christmas Tree",
+          "artist": "Brenda Lee",
+          "poster": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a3/81/94/a38194ee-2df6-8b03-f9ce-4e4889616d4a/18UMGIM75360.rgb.jpg/400x400bb.jpg",
           "detailsUrl": "https://ca.billboard.com/charts/hot-100",
           "chartCountry": "US",
           "posterSource": "release-artwork:apple",
-          "musicUrl": "https://music.apple.com/us/album/nicole-kidman/6807192580?i=6807192825&uo=4"
+          "musicUrl": "https://music.apple.com/us/album/rockin-around-the-christmas-tree/1442732091?i=1442732095&uo=4"
+        },
+        {
+          "rank": 6,
+          "title": "Boston",
+          "artist": "Stella Lefty",
+          "poster": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7c/de/5e/7cde5e7a-612d-9714-d34c-1eb234c85ebb/810129961546.jpg/400x400bb.jpg",
+          "detailsUrl": "https://ca.billboard.com/charts/hot-100",
+          "chartCountry": "US",
+          "posterSource": "release-artwork:apple",
+          "musicUrl": "https://music.apple.com/us/album/boston/1884403092?i=1884403093&uo=4"
+        },
+        {
+          "rank": 7,
+          "title": "It's The Most Wonderful Time Of The Year",
+          "artist": "Andy Williams",
+          "poster": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/400x400bb.jpg",
+          "detailsUrl": "https://ca.billboard.com/charts/hot-100",
+          "chartCountry": "US",
+          "posterSource": "release-artwork:apple",
+          "musicUrl": "https://music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594&uo=4"
+        },
+        {
+          "rank": 8,
+          "title": "Dracula",
+          "artist": "Tame Impala & JENNIE",
+          "poster": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/36/be/b4/36beb41f-c644-55cb-9fbb-bf0622a66653/196873644783.jpg/400x400bb.jpg",
+          "detailsUrl": "https://ca.billboard.com/charts/hot-100",
+          "chartCountry": "US",
+          "posterSource": "release-artwork:apple",
+          "musicUrl": "https://music.apple.com/us/album/dracula/1842444456?i=1842444457&uo=4"
+        },
+        {
+          "rank": 9,
+          "title": "Santa Tell Me",
+          "artist": "Ariana Grande",
+          "poster": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/400x400bb.jpg",
+          "detailsUrl": "https://ca.billboard.com/charts/hot-100",
+          "chartCountry": "US",
+          "posterSource": "release-artwork:apple",
+          "musicUrl": "https://music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982&uo=4"
+        },
+        {
+          "rank": 10,
+          "title": "Stupid Song",
+          "artist": "Olivia Rodrigo",
+          "poster": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/400x400bb.jpg",
+          "detailsUrl": "https://ca.billboard.com/charts/hot-100",
+          "chartCountry": "US",
+          "posterSource": "release-artwork:apple",
+          "musicUrl": "https://music.apple.com/us/album/stupid-song/1889992111?i=1889992115&uo=4"
         }
       ],
       "albums": [
         {
           "rank": 1,
-          "title": "GOLDEN HOUR : Part.6 (EP)",
-          "artist": "ATEEZ",
-          "poster": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1d/4c/8e/1d4c8e84-ac53-90ed-1dbe-615fdef5b8f1/196874852668.jpg/400x400bb.jpg",
+          "title": "Grand Theft Auto VI: The Album",
+          "artist": "Soundtrack",
+          "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/USN16mmSoundtrack.jpg/330px-USN16mmSoundtrack.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
           "detailsUrl": "https://ca.billboard.com/charts/billboard-200",
           "chartCountry": "US",
-          "posterSource": "release-artwork:apple",
-          "musicUrl": "https://music.apple.com/us/album/golden-hour-part-6-ep/6819932396?uo=4"
+          "posterSource": "artist-photo:wikipedia-summary",
+          "artistPageUrl": "https://en.wikipedia.org/wiki/Soundtrack"
         },
         {
           "rank": 2,
@@ -2831,6 +2826,26 @@
         },
         {
           "rank": 3,
+          "title": "PERFECT STORM (EP)",
+          "artist": "TOMORROW X TOGETHER",
+          "poster": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/8b/7c/a78b7c36-7152-5541-6f0f-5f3182eb7bc1/823375408819_Cover.jpg/400x400bb.jpg",
+          "detailsUrl": "https://ca.billboard.com/charts/billboard-200",
+          "chartCountry": "US",
+          "posterSource": "release-artwork:apple",
+          "musicUrl": "https://music.apple.com/us/album/perfect-storm-ep/6815062084?uo=4"
+        },
+        {
+          "rank": 4,
+          "title": "Dandelion",
+          "artist": "Ella Langley",
+          "poster": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/26/35/03/26350323-d656-4817-49e6-4d658af8363a/196874332917.jpg/400x400bb.jpg",
+          "detailsUrl": "https://ca.billboard.com/charts/billboard-200",
+          "chartCountry": "US",
+          "posterSource": "release-artwork:apple",
+          "musicUrl": "https://music.apple.com/us/album/dandelion/1895159736?uo=4"
+        },
+        {
+          "rank": 5,
           "title": "I'm The Problem",
           "artist": "Morgan Wallen",
           "poster": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fa/60/fe/fa60fe4a-4329-a0bb-eb7c-3b6094a4d831/25UMGIM46049.rgb.jpg/400x400bb.jpg",
@@ -2840,17 +2855,7 @@
           "musicUrl": "https://music.apple.com/us/album/im-the-problem/1802103906?uo=4"
         },
         {
-          "rank": 4,
-          "title": "Carnaval de Luz",
-          "artist": "U2",
-          "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/U2_on_Joshua_Tree_Tour_2017_Brussels_8-1-17.jpg/330px-U2_on_Joshua_Tree_Tour_2017_Brussels_8-1-17.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "detailsUrl": "https://ca.billboard.com/charts/billboard-200",
-          "chartCountry": "US",
-          "posterSource": "artist-photo:wikipedia-summary",
-          "artistPageUrl": "https://en.wikipedia.org/wiki/U2"
-        },
-        {
-          "rank": 5,
+          "rank": 6,
           "title": "The Great Divide",
           "artist": "Noah Kahan",
           "poster": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e0/53/5b/e0535bb5-a269-8cc4-e12f-589e26809569/26UMGIM02802.rgb.jpg/400x400bb.jpg",
@@ -2858,16 +2863,6 @@
           "chartCountry": "US",
           "posterSource": "release-artwork:apple",
           "musicUrl": "https://music.apple.com/us/album/the-great-divide/1872241079?uo=4"
-        },
-        {
-          "rank": 6,
-          "title": "Dandelion",
-          "artist": "Ella Langley",
-          "poster": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/26/35/03/26350323-d656-4817-49e6-4d658af8363a/196874332917.jpg/400x400bb.jpg",
-          "detailsUrl": "https://ca.billboard.com/charts/billboard-200",
-          "chartCountry": "US",
-          "posterSource": "release-artwork:apple",
-          "musicUrl": "https://music.apple.com/us/album/dandelion/1895159736?uo=4"
         },
         {
           "rank": 7,
@@ -2881,16 +2876,26 @@
         },
         {
           "rank": 8,
-          "title": "SOS",
-          "artist": "SZA",
-          "poster": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/62/93/13/6293132e-20ff-67ab-3d1f-96bb6797a6ba/196589564955.jpg/400x400bb.jpg",
+          "title": "Ultimate Christmas",
+          "artist": "Bing Crosby",
+          "poster": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b6/c1/68/b6c1687d-5d9b-e34f-b713-71d97f2194b6/24UMGIM76766.rgb.jpg/400x400bb.jpg",
           "detailsUrl": "https://ca.billboard.com/charts/billboard-200",
           "chartCountry": "US",
           "posterSource": "release-artwork:apple",
-          "musicUrl": "https://music.apple.com/us/album/sos/1658650093?uo=4"
+          "musicUrl": "https://music.apple.com/us/album/ultimate-christmas/1830016134?uo=4"
         },
         {
           "rank": 9,
+          "title": "Christmas",
+          "artist": "Michael Buble",
+          "poster": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/400x400bb.jpg",
+          "detailsUrl": "https://ca.billboard.com/charts/billboard-200",
+          "chartCountry": "US",
+          "posterSource": "release-artwork:apple",
+          "musicUrl": "https://music.apple.com/us/album/christmas/669854820?uo=4"
+        },
+        {
+          "rank": 10,
           "title": "The Art Of Loving",
           "artist": "Olivia Dean",
           "poster": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/400x400bb.jpg",
@@ -2898,16 +2903,6 @@
           "chartCountry": "US",
           "posterSource": "release-artwork:apple",
           "musicUrl": "https://music.apple.com/us/album/the-art-of-loving/1817609404?uo=4"
-        },
-        {
-          "rank": 10,
-          "title": "FRESH",
-          "artist": "Lil Baby",
-          "poster": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b1/48/2e/b1482e9e-c823-1954-2580-e671be92442c/26UM1IM31431.rgb.jpg/400x400bb.jpg",
-          "detailsUrl": "https://ca.billboard.com/charts/billboard-200",
-          "chartCountry": "US",
-          "posterSource": "release-artwork:apple",
-          "musicUrl": "https://music.apple.com/us/album/fresh/6836040643?uo=4"
         }
       ],
       "sources": {
@@ -2917,9 +2912,7 @@
           "displayName": "Billboard",
           "url": "https://ca.billboard.com/charts/hot-100",
           "cadence": "weekly",
-          "note": "Fresh data did not update successfully, so the last successful results are being shown.",
-          "stale": true,
-          "staleAsOf": "2026-12-01T02:29:02.346Z"
+          "note": "Billboard Hot 100 — the weekly US singles chart."
         },
         "albums": {
           "kind": "official",
@@ -2927,13 +2920,10 @@
           "displayName": "Billboard",
           "url": "https://ca.billboard.com/charts/billboard-200",
           "cadence": "weekly",
-          "note": "Fresh data did not update successfully, so the last successful results are being shown.",
-          "stale": true,
-          "staleAsOf": "2026-12-01T02:29:02.346Z"
+          "note": "Billboard 200 — the weekly US albums chart."
         }
       },
-      "error": null,
-      "stale": true
+      "error": null
     }
   }
 }
