@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T18:44:37.984Z",
+  "updated": "2026-12-04T08:01:36.672Z",
   "charts": {
     "AUDIOBOOKS": [
       {
@@ -67,7 +67,7 @@
       {
         "title": "Guinness World Records 2027",
         "author": "",
-        "image": "http://www.bibdsl.co.uk/bds-images/m/978180/9781806500222.jpg"
+        "image": "http://www.bibdsl.co.uk/bds-images/l/978180/9781806500222.jpg"
       },
       {
         "title": "Gruffalo Granny",
@@ -102,7 +102,7 @@
       {
         "title": "Sunrise on the Reaping",
         "author": "Suzanne Collins",
-        "image": "http://www.bibdsl.co.uk/bds-images/l/978070/9780702349065.jpg"
+        "image": "http://www.bibdsl.co.uk/bds-images/l/978070/9780702350283.jpg"
       },
       {
         "title": "Lottie Brooks's Twelve Disasters of Christmas",
@@ -123,15 +123,15 @@
   "health": {
     "BOOKS": {
       "status": "healthy",
-      "checkedAt": "2026-12-03T18:44:37.984Z",
-      "lastSuccessfulRefresh": "2026-12-03T18:44:37.984Z",
+      "checkedAt": "2026-12-04T08:01:36.673Z",
+      "lastSuccessfulRefresh": "2026-12-04T08:01:36.673Z",
       "reason": ""
     },
     "AUDIOBOOKS": {
-      "status": "healthy",
-      "checkedAt": "2026-12-03T18:45:16.804Z",
+      "status": "stale",
+      "checkedAt": "2026-12-04T08:01:53.062Z",
       "lastSuccessfulRefresh": "2026-12-03T18:45:16.804Z",
-      "reason": ""
+      "reason": "503 https://www.audible.co.uk/charts/best"
     }
   }
 }
