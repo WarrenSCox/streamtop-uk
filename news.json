@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-05T18:54:38.241Z",
+  "updated": "2026-12-05T20:40:50.217Z",
   "categories": {
     "UK": [
+      {
+        "title": "England's Lionesses reach Women's World Cup - but Scotland and Wales miss out",
+        "link": "https://news.sky.com/story/englands-lionesses-reach-womens-world-cup-but-scotland-and-wales-miss-out-13620526",
+        "published": "Sat, 05 Dec 2026 18:09:00 +0000",
+        "source": "Sky News",
+        "provider": "SKY",
+        "categories": "",
+        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-england-women-football_7425483.jpg?20261205181325"
+      },
       {
         "title": "International manhunt for boy, 4, kidnapped from mum’s car by masked men",
         "link": "https://metro.co.uk/2026/12/05/international-manhunt-boy-4-kidnapped-car-mum-attacked-29837137/",
@@ -82,18 +91,27 @@
         "provider": "SKY",
         "categories": "",
         "image": "https://e3.365dm.com/26/12/1920x1080/skynews-migrants-dover_7424437.jpg?20261204180026"
-      },
-      {
-        "title": "Three men arrested in UK as part of major international people smuggling investigation",
-        "link": "https://news.sky.com/story/three-iraqi-nationals-arrested-in-uk-as-part-of-major-international-people-smuggling-investigation-13619980",
-        "published": "Fri, 04 Dec 2026 15:00:00 +0000",
-        "source": "Sky News",
-        "provider": "SKY",
-        "categories": "",
-        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-nca-immigration_7424306.jpg?20261204151625"
       }
     ],
     "WORLD": [
+      {
+        "title": "Indigenous treaty could add $2.3bn to the Victorian economy if it’s not scrapped, report says",
+        "link": "https://www.theguardian.com/australia-news/2026/dec/06/victorias-first-nations-treaty-would-add-more-than-2bn-to-economy-over-10-years-report-says-ntwnfb",
+        "published": "Sat, 05 Dec 2026 19:00:35 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Indigenous Australians Victoria Australia news Jess Wilson Health Victorian politics",
+        "image": "https://i.guim.co.uk/img/media/c33589547b8a47df184a5eb2f593454e1118e744/818_119_4092_3274/master/4092.jpg?width=140&quality=85&auto=format&fit=max&s=d46ee94167a36b6ad47069e35645ea2f"
+      },
+      {
+        "title": "Bob’s insurance costs have risen by 533% since 2010. He’s not the only Australian worried about their premiums",
+        "link": "https://www.theguardian.com/australia-news/2026/dec/06/australia-home-insurance-premiums-rising-extreme-weather-climate-inflation",
+        "published": "Sat, 05 Dec 2026 19:00:33 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Consumer affairs Insurance (Australia) Australia news",
+        "image": "https://i.guim.co.uk/img/media/8766fec1b804411e3bca80f89ffe4cae55789a5c/589_0_2953_2363/master/2953.jpg?width=140&quality=85&auto=format&fit=max&s=7e67fe927e6aa8ea7b727102b6014321"
+      },
       {
         "title": "International manhunt for boy, 4, kidnapped from mum’s car by masked men",
         "link": "https://metro.co.uk/2026/12/05/international-manhunt-boy-4-kidnapped-car-mum-attacked-29837137/",
@@ -165,24 +183,6 @@
         "provider": "SKY",
         "categories": "",
         "image": "https://e3.365dm.com/26/12/1920x1080/skynews-china-tunnel_7424763.jpg?20261205093447"
-      },
-      {
-        "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
-        "link": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
-        "published": "Sat, 05 Dec 2026 06:33:58 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Cuba US news Americas Canada",
-        "image": "https://i.guim.co.uk/img/media/ffc7008d27ff90b12c66076f041a6ae1dc7cb443/64_0_1920_1536/master/1920.jpg?width=140&quality=85&auto=format&fit=max&s=a10eb51b470be4e974e79d990807f730"
-      },
-      {
-        "title": "Five killed during mystery ’emergency’ at Putin’s nuclear weapons facility",
-        "link": "https://metro.co.uk/2026/12/04/mystery-emergency-serious-consequences-putins-secretive-nuke-research-centre-29835417/",
-        "published": "Fri, 04 Dec 2026 09:02:35 +0000",
-        "source": "Metro",
-        "provider": "METRO",
-        "categories": "News World Nuclear Power Russia Vladimir Putin",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_323003343-476f.jpg?quality=90&strip=all&w=646"
       }
     ],
     "POLITICS": [
@@ -371,6 +371,15 @@
     ],
     "TECH": [
       {
+        "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+        "link": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+        "published": "Sat, 05 Dec 2026 19:15:21 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "US news Anthropic OpenAI AI (artificial intelligence) Technology",
+        "image": "https://i.guim.co.uk/img/media/835735b9461d2b7effcd304dc24b0fb9eb65d8ea/301_0_2501_2001/master/2501.jpg?width=140&quality=85&auto=format&fit=max&s=86ddf7ebef75ef97f599beb2b73f8c7a"
+      },
+      {
         "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
         "link": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
         "published": "Sat, 05 Dec 2026 15:20:27 GMT",
@@ -396,15 +405,6 @@
         "provider": "GUARDIAN",
         "categories": "AI (artificial intelligence) Cyberwar Russia MI6 UK security and counter-terrorism Espionage Europe UK news Hacking Technology World news Defence policy Politics",
         "image": "https://i.guim.co.uk/img/media/dddb780d086f8ced458540dae4da4ea28cda19bb/2113_142_5278_4224/master/5278.jpg?width=140&quality=85&auto=format&fit=max&s=1a2c6e93095e374ba75c1b48873bc5f2"
-      },
-      {
-        "title": "Trust me, I’m a doctor … or am I? The AI medical influencers hawking you supplements you don’t need",
-        "link": "https://www.theguardian.com/technology/2026/dec/05/ai-artificial-intelligence-doctors-medical-influencers-hawking-supplements-dont-need",
-        "published": "Sat, 05 Dec 2026 12:00:27 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "AI (artificial intelligence) Technology Social media",
-        "image": "https://i.guim.co.uk/img/media/766a38635d87607e2422280cd629ca23150f1752/4_327_1871_1496/master/1871.jpg?width=140&quality=85&auto=format&fit=max&s=e3932c56880e07697f1e5ad2af222db3"
       },
       {
         "title": "MI6 chief warns Britain to ‘buckle up’ for more AI attacks from Russia",
@@ -452,13 +452,13 @@
         "image": "https://e3.365dm.com/26/12/1920x1080/skynews-climate-temperatures_7423031.jpg?20261203034020"
       },
       {
-        "title": "‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US",
-        "link": "https://www.theguardian.com/us-news/2026/dec/05/jensen-huang-trump-men-consequences",
-        "published": "Sat, 05 Dec 2026 10:00:24 GMT",
+        "title": "Trust me, I’m a doctor … or am I? The AI medical influencers hawking you supplements you don’t need",
+        "link": "https://www.theguardian.com/technology/2026/dec/05/ai-artificial-intelligence-doctors-medical-influencers-hawking-supplements-dont-need",
+        "published": "Sat, 05 Dec 2026 12:00:27 GMT",
         "source": "The Guardian",
         "provider": "GUARDIAN",
-        "categories": "Donald Trump Jensen Huang Nvidia US news US politics Technology",
-        "image": "https://i.guim.co.uk/img/media/81d759cd19583116cf4bf09391ef7a21e5d3a12c/1_0_2999_2400/master/2999.jpg?width=140&quality=85&auto=format&fit=max&s=519c0c0abfb8e5738b3eeb979bed02f5"
+        "categories": "AI (artificial intelligence) Technology Social media",
+        "image": "https://i.guim.co.uk/img/media/766a38635d87607e2422280cd629ca23150f1752/4_327_1871_1496/master/1871.jpg?width=140&quality=85&auto=format&fit=max&s=e3932c56880e07697f1e5ad2af222db3"
       }
     ],
     "ENTERTAINMENT": [
@@ -557,7 +557,7 @@
       {
         "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
         "link": "https://uk.finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
-        "published": "Sat, 05 Dec 2026 18:46:24 +0000",
+        "published": "Sat, 05 Dec 2026 19:20:16 +0000",
         "source": "Yahoo Finance",
         "provider": "YAHOO",
         "categories": "",
@@ -618,15 +618,6 @@
         "image": "https://www.twelfthmagpie.com/wp-content/uploads/2021/11/Buffett.jpg"
       },
       {
-        "title": "Stocks slip on Nvidia filing delay",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5",
-        "published": "Fri, 04 Dec 2026 21:44:38 GMT",
-        "source": "Reuters",
-        "provider": "REUTERS",
-        "categories": "",
-        "image": ""
-      },
-      {
         "title": "BOJ sees rising inflation risks, but no wage-price spiral, sources say",
         "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSURBUVRub3BfRVFldUo2RUdIN0FwZmdIMXpMemVGZDB5M2szQV9FM1Yyc0hqMy0xX1p3a1g1bk1IaWdScmxDbWsteXBDVGFOZWFFVk9tam9PU2Y1WjVJdk1XUW5peFZBOGRQX09UaHplWmNGMW95MEY3RDZ4WXVWVzNCUTZSY2JGb2p0TWViSkJJeEMxblN1enFUY0J4RHNqVmpoLTdqbjVyTUd1QkE?oc=5",
         "published": "Fri, 04 Dec 2026 06:46:11 GMT",
@@ -638,7 +629,16 @@
       {
         "title": "Wall Street gears up for 23/5 trading: What investors need to know",
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLXp2cUpab09pWmJLajdlSWNBTjJOUGRjeWc1WERBQkRwMXU5clpDR0JmZmJvdXYtQUJIZUF0cDN1NkRjWlh2d2hSMGR1ckxNb0xPeVJTbTVYcVBxUVJ2d0FpSi1Wb2ZKM3BFUkY3blVCWUQ3UmRZajUxTTI3clctUzBBRHFlVnZJa3FxcGt4NWJQMjJieUpZaUxXZzI3WVlvdWIzbA?oc=5",
-        "published": "Fri, 04 Dec 2026 06:04:04 GMT",
+        "published": "Fri, 04 Dec 2026 06:03:00 GMT",
+        "source": "Reuters",
+        "provider": "REUTERS",
+        "categories": "",
+        "image": ""
+      },
+      {
+        "title": "Chinese cybersecurity stocks surge amid growing fears about data security",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeDB5WlJ2TmNqUF9oeWVxM2tTSzRxbHlGZ3J1Z25vazlhYUVaS0lpM1ZkM0p3cU1Pc3RJNmJZMlJiWFRQMndjb0J2ZlhoRm9YZy04TDdMNGREcXY2RHBzU0lmTW9uSTJaWTJ6NExpdmJxLWRUdlVjLXR4SWppUFpnOWloTUlOaUl6S0ZMNTdNM1ZBRGZGYVQtdVVQVUJEUFkwUEJVV1lUUFhFN0NkNy1VSFBLazVJZ0pXaW84dlhqbVFDSExH?oc=5",
+        "published": "Fri, 04 Dec 2026 01:57:32 GMT",
         "source": "Reuters",
         "provider": "REUTERS",
         "categories": "",
@@ -744,7 +744,7 @@
           },
           "REUTERS": {
             "ok": true,
-            "count": 12,
+            "count": 11,
             "retainedPrevious": 0,
             "errors": [
               "https://www.reuters.com/arc/outboundfeeds/v3/all/?outputType=xml: 404 Not Found"
@@ -775,6 +775,15 @@
             "provider": "SKY",
             "categories": "",
             "image": "https://e3.365dm.com/26/12/1920x1080/skynews-blaise-metreweli-mi6_7425184.jpg?20261205160329"
+          },
+          {
+            "title": "England's Lionesses reach Women's World Cup - but Scotland and Wales miss out",
+            "link": "https://news.sky.com/story/englands-lionesses-reach-womens-world-cup-but-scotland-and-wales-miss-out-13620526",
+            "published": "Sat, 05 Dec 2026 18:09:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-england-women-football_7425483.jpg?20261205181325"
           },
           {
             "title": "Reform mayor quits party",
@@ -838,15 +847,6 @@
             "provider": "SKY",
             "categories": "",
             "image": "https://e3.365dm.com/26/12/1920x1080/skynews-david-jason-sex-abuse_7423551.jpg?20261203165751"
-          },
-          {
-            "title": "Three men arrested in UK as part of major international people smuggling investigation",
-            "link": "https://news.sky.com/story/three-iraqi-nationals-arrested-in-uk-as-part-of-major-international-people-smuggling-investigation-13619980",
-            "published": "Fri, 04 Dec 2026 15:00:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-nca-immigration_7424306.jpg?20261204151625"
           }
         ],
         "WORLD": [
@@ -1586,6 +1586,24 @@
             "image": "https://i.guim.co.uk/img/media/7f3e75cd85a3afe0543d7eba1a4dad13a607c590/303_0_4962_3970/master/4962.jpg?width=140&quality=85&auto=format&fit=max&s=58a2333195db080e51bf556dd52a5481"
           },
           {
+            "title": "Indigenous treaty could add $2.3bn to the Victorian economy if it’s not scrapped, report says",
+            "link": "https://www.theguardian.com/australia-news/2026/dec/06/victorias-first-nations-treaty-would-add-more-than-2bn-to-economy-over-10-years-report-says-ntwnfb",
+            "published": "Sat, 05 Dec 2026 19:00:35 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Indigenous Australians Victoria Australia news Jess Wilson Health Victorian politics",
+            "image": "https://i.guim.co.uk/img/media/c33589547b8a47df184a5eb2f593454e1118e744/818_119_4092_3274/master/4092.jpg?width=140&quality=85&auto=format&fit=max&s=d46ee94167a36b6ad47069e35645ea2f"
+          },
+          {
+            "title": "Bob’s insurance costs have risen by 533% since 2010. He’s not the only Australian worried about their premiums",
+            "link": "https://www.theguardian.com/australia-news/2026/dec/06/australia-home-insurance-premiums-rising-extreme-weather-climate-inflation",
+            "published": "Sat, 05 Dec 2026 19:00:33 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Consumer affairs Insurance (Australia) Australia news",
+            "image": "https://i.guim.co.uk/img/media/8766fec1b804411e3bca80f89ffe4cae55789a5c/589_0_2953_2363/master/2953.jpg?width=140&quality=85&auto=format&fit=max&s=7e67fe927e6aa8ea7b727102b6014321"
+          },
+          {
             "title": "At least two Australians among miners taken hostage in Pakistan",
             "link": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
             "published": "Sat, 05 Dec 2026 04:46:18 GMT",
@@ -1611,24 +1629,6 @@
             "provider": "GUARDIAN",
             "categories": "Amazon Business Health Australia news Technology",
             "image": "https://i.guim.co.uk/img/media/ee94b853cf11df5dfdc80a482f8fd5d90916161c/674_0_5200_4160/master/5200.jpg?width=140&quality=85&auto=format&fit=max&s=cbb55f8c459c1c62f0a2244f890d3b81"
-          },
-          {
-            "title": "Big Build royal commission: ex-Daniel Andrews staffer describes ‘sleazy’ lunch with CFMEU",
-            "link": "https://www.theguardian.com/australia-news/2026/dec/04/big-build-cfmeu-dan-andrews-adviser-matthew-toner-sleazy-lunch-royal-commission-ntwnfb",
-            "published": "Fri, 04 Dec 2026 07:59:53 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Victoria Daniel Andrews Victorian politics Australian trade unions Construction industry Australia news",
-            "image": "https://i.guim.co.uk/img/media/c87f0fba296881dab8cedfd1747b9d7f934c5248/141_0_3786_3030/master/3786.jpg?width=140&quality=85&auto=format&fit=max&s=37865ac2347b78318bda9ec1ea1dbd35"
-          },
-          {
-            "title": "Police hunt for gunman after man shot dead at Sydney pub",
-            "link": "https://www.theguardian.com/australia-news/2026/dec/04/sydney-pub-shooting-canley-heights-man-shot-dead-ntwnfb",
-            "published": "Fri, 04 Dec 2026 07:08:07 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Sydney Australia news New South Wales",
-            "image": "https://i.guim.co.uk/img/media/b8762dae5231e2d59dc808bf0e1fb66f3fc8ec77/531_0_7857_6286/master/7857.jpg?width=140&quality=85&auto=format&fit=max&s=5efe417eb8dbf339b1ff91f5a0794b0d"
           }
         ],
         "POLITICS": [
@@ -2060,6 +2060,15 @@
             "image": "https://i.guim.co.uk/img/media/526c6b45bf7f68f5930e4bb0f153ca40f4291cd3/560_0_4822_3857/master/4822.jpg?width=140&quality=85&auto=format&fit=max&s=d6a0fe2a0e939af5507ecfedbcf072cc"
           },
           {
+            "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+            "link": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+            "published": "Sat, 05 Dec 2026 19:15:21 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "US news Anthropic OpenAI AI (artificial intelligence) Technology",
+            "image": "https://i.guim.co.uk/img/media/835735b9461d2b7effcd304dc24b0fb9eb65d8ea/301_0_2501_2001/master/2501.jpg?width=140&quality=85&auto=format&fit=max&s=86ddf7ebef75ef97f599beb2b73f8c7a"
+          },
+          {
             "title": "Last-minute scramble to inject more AI policies into Burnham’s 10-year plan",
             "link": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace",
             "published": "Fri, 04 Dec 2026 17:12:59 GMT",
@@ -2085,15 +2094,6 @@
             "provider": "GUARDIAN",
             "categories": "Global economy OECD Business Economics Energy US-Israel war on Iran World news AI (artificial intelligence) Technology sector",
             "image": "https://i.guim.co.uk/img/media/8ba5835b3449eac6318f0ec45c764e3d549602f2/540_0_4492_3592/master/4492.jpg?width=140&quality=85&auto=format&fit=max&s=23115109aefe50ad77a5cb90d6bb2239"
-          },
-          {
-            "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
-            "link": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
-            "published": "Thu, 03 Dec 2026 16:23:58 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Encryption AI (artificial intelligence) Technology US news OpenAI Anthropic Microsoft NSA Data and computer security Internet safety Computing Hacking Internet World news",
-            "image": "https://i.guim.co.uk/img/media/cd84e84cb193ca5850e35d152911808d374db96b/2862_238_3175_2538/master/3175.jpg?width=140&quality=85&auto=format&fit=max&s=582bbb1304fe5a3d907514023dc0f8e6"
           },
           {
             "title": "‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US",
@@ -3387,7 +3387,7 @@
           {
             "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
             "link": "https://uk.finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
-            "published": "Sat, 05 Dec 2026 18:46:24 +0000",
+            "published": "Sat, 05 Dec 2026 19:20:16 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
@@ -3637,15 +3637,6 @@
         ],
         "STOCKS": [
           {
-            "title": "Stocks slip on Nvidia filing delay",
-            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5",
-            "published": "Fri, 04 Dec 2026 21:44:38 GMT",
-            "source": "Reuters",
-            "provider": "REUTERS",
-            "categories": "",
-            "image": ""
-          },
-          {
             "title": "BOJ sees rising inflation risks, but no wage-price spiral, sources say",
             "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSURBUVRub3BfRVFldUo2RUdIN0FwZmdIMXpMemVGZDB5M2szQV9FM1Yyc0hqMy0xX1p3a1g1bk1IaWdScmxDbWsteXBDVGFOZWFFVk9tam9PU2Y1WjVJdk1XUW5peFZBOGRQX09UaHplWmNGMW95MEY3RDZ4WXVWVzNCUTZSY2JGb2p0TWViSkJJeEMxblN1enFUY0J4RHNqVmpoLTdqbjVyTUd1QkE?oc=5",
             "published": "Fri, 04 Dec 2026 06:46:11 GMT",
@@ -3657,7 +3648,7 @@
           {
             "title": "Wall Street gears up for 23/5 trading: What investors need to know",
             "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLXp2cUpab09pWmJLajdlSWNBTjJOUGRjeWc1WERBQkRwMXU5clpDR0JmZmJvdXYtQUJIZUF0cDN1NkRjWlh2d2hSMGR1ckxNb0xPeVJTbTVYcVBxUVJ2d0FpSi1Wb2ZKM3BFUkY3blVCWUQ3UmRZajUxTTI3clctUzBBRHFlVnZJa3FxcGt4NWJQMjJieUpZaUxXZzI3WVlvdWIzbA?oc=5",
-            "published": "Fri, 04 Dec 2026 06:04:04 GMT",
+            "published": "Fri, 04 Dec 2026 06:03:00 GMT",
             "source": "Reuters",
             "provider": "REUTERS",
             "categories": "",
@@ -3755,7 +3746,7 @@
         },
         "STOCKS": {
           "ok": true,
-          "count": 12,
+          "count": 11,
           "retainedPrevious": 0,
           "errors": [
             "https://www.reuters.com/arc/outboundfeeds/v3/all/?outputType=xml: 404 Not Found"
@@ -3870,5 +3861,5 @@
       }
     }
   },
-  "stocksUpdated": "2026-12-05T18:54:45.859Z"
+  "stocksUpdated": "2026-12-05T20:40:59.703Z"
 }
