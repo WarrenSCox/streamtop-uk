@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-04T20:59:09.048Z",
+  "updated": "2026-12-05T01:43:05.783Z",
   "categories": {
     "UK": [
+      {
+        "title": "Reform mayor quits party",
+        "link": "https://news.sky.com/story/reform-mayor-quits-party-to-sit-as-independent-blaming-obstacles-in-national-politics-13620144",
+        "published": "Fri, 04 Dec 2026 22:33:00 +0000",
+        "source": "Sky News",
+        "provider": "SKY",
+        "categories": "",
+        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-luke-campbell-reform-uk_7424669.jpg?20261204224301"
+      },
       {
         "title": "Mum awarded £12,000,000 Lottery jackpot – six months after her ticket was binned",
         "link": "https://metro.co.uk/2026/12/04/mum-awarded-12million-lottery-jackpot-six-months-ticket-binned-29836722/",
@@ -82,18 +91,18 @@
         "provider": "SKY",
         "categories": "",
         "image": "https://e3.365dm.com/24/07/1920x1080/skynews-police-crime-police-officer_6628464.jpg?20261204113954"
-      },
-      {
-        "title": "FTSE 100 achieves 11,000 milestone as Nvidia bleeding resumes",
-        "link": "https://news.sky.com/story/ftse-100-achieves-11000-milestone-as-nvidia-bleeding-resumes-13619904",
-        "published": "Fri, 04 Dec 2026 11:12:00 +0000",
-        "source": "Sky News",
-        "provider": "SKY",
-        "categories": "",
-        "image": "https://e3.365dm.com/26/11/1920x1080/skynews-taiwan-nvidia-taipei_7404808.jpg?20261112101611"
       }
     ],
     "WORLD": [
+      {
+        "title": "Donald Trump posthumously pardons singer Billie Holiday",
+        "link": "https://news.sky.com/story/donald-trump-posthumously-pardons-singer-billie-holiday-for-1947-drugs-conviction-13620107",
+        "published": "Fri, 04 Dec 2026 20:56:00 +0000",
+        "source": "Sky News",
+        "provider": "SKY",
+        "categories": "",
+        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-billie-holiday-singer_7424641.jpg?20261204222654"
+      },
       {
         "title": "Thousands flock to Cuban beach in search of shipwreck’s washed-up goods",
         "link": "https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima",
@@ -129,15 +138,6 @@
         "provider": "GUARDIAN",
         "categories": "Venezuela María Corina Machado Nicolás Maduro Americas World news",
         "image": "https://i.guim.co.uk/img/media/0b338470eff279d20abe4d5ce47c2a38769747c1/559_0_5160_4128/master/5160.jpg?width=140&quality=85&auto=format&fit=max&s=0c08937ba595818c6f7e43dcd9656a78"
-      },
-      {
-        "title": "‘We see you, we feel you’: Barbados honours enslaved men, women and children",
-        "link": "https://www.theguardian.com/news/2026/dec/04/barbados-ancestral-memorial-enslaved-newton-colonial-plantation",
-        "published": "Fri, 04 Dec 2026 14:00:55 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Barbados Slavery Colonialism Americas Caribbean World news",
-        "image": "https://i.guim.co.uk/img/media/d27da763e5e7de8ea3cfccb99464cadda0ac1a89/1110_0_10240_8192/master/10240.jpg?width=140&quality=85&auto=format&fit=max&s=24e743c53a1422a84b30eb0afed0ac2c"
       },
       {
         "title": "Man charged with more than 100 child sexual abuse offences",
@@ -187,6 +187,33 @@
     ],
     "POLITICS": [
       {
+        "title": "Reform mayor Luke Campbell quits party citing ‘relentless press intrusion’",
+        "link": "https://www.theguardian.com/uk-news/2026/dec/05/reform-mayor-luke-campbell-quits-party-citing-relentless-press-intrusion",
+        "published": "Sat, 05 Dec 2026 00:11:21 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Hull UK news Reform UK Politics Local politics",
+        "image": "https://i.guim.co.uk/img/media/e3439b6dde6858e4f00f522708c30b35d747dcd9/787_87_2586_2069/master/2586.jpg?width=140&quality=85&auto=format&fit=max&s=698eca98ddb5a893964dfc999a09e5f0"
+      },
+      {
+        "title": "Chancellor unlocks £1.2bn miners’ pension pot after decades of campaigning",
+        "link": "https://www.theguardian.com/money/2026/dec/04/chancellor-unlocks-12bn-miners-pension-pot-after-decades-of-campaigning",
+        "published": "Fri, 04 Dec 2026 23:38:44 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Occupational pensions UK news John Healey Money Politics",
+        "image": "https://i.guim.co.uk/img/media/4d4fc4ae77b339aaa60de17732dc6cdfb2abb078/220_0_6881_5504/master/6881.jpg?width=140&quality=85&auto=format&fit=max&s=b03aa6f8cbe13b8f8d8b226f4b9c5ecf"
+      },
+      {
+        "title": "Reform mayor quits party",
+        "link": "https://news.sky.com/story/reform-mayor-quits-party-to-sit-as-independent-blaming-obstacles-in-national-politics-13620144",
+        "published": "Fri, 04 Dec 2026 22:33:00 +0000",
+        "source": "Sky News",
+        "provider": "SKY",
+        "categories": "",
+        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-luke-campbell-reform-uk_7424669.jpg?20261204224301"
+      },
+      {
         "title": "Burnham delays water industry bill after demanding route to public ownership",
         "link": "https://www.theguardian.com/business/2026/dec/04/burnham-delays-water-industry-bill-after-demanding-route-to-public-ownership",
         "published": "Fri, 04 Dec 2026 19:37:56 GMT",
@@ -205,24 +232,6 @@
         "image": "https://i.guim.co.uk/img/media/ac883d0ff4cbd56eb40081f2eb26d43251a47ef7/312_0_3205_2564/master/3205.jpg?width=140&quality=85&auto=format&fit=max&s=3b87430b740c24cc99435a41d46e872c"
       },
       {
-        "title": "MPs say Burnham’s BBC licence fee plan could turn into winter fuel-style crisis",
-        "link": "https://www.theguardian.com/media/2026/dec/04/burnham-bbc-licence-fee-plan-faces-mounting-opposition-from-mps",
-        "published": "Fri, 04 Dec 2026 18:16:11 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "BBC licence fee BBC Andy Burnham Media Politics UK news",
-        "image": "https://i.guim.co.uk/img/media/efe105bd9151e03b534e7e0ba910f561170075f5/218_0_3051_2440/master/3051.jpg?width=140&quality=85&auto=format&fit=max&s=7406fbb59a98be32157d10beea33b529"
-      },
-      {
-        "title": "‘He has a very good bullshit detector’: how Kanishka Narayan got the PM to take AI seriously",
-        "link": "https://www.theguardian.com/technology/2026/dec/04/how-kanishka-narayan-got-andy-burnham-to-take-ai-seriously",
-        "published": "Fri, 04 Dec 2026 18:12:21 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "AI (artificial intelligence) Labour Andy Burnham UK news Computing Technology Politics Industrial policy",
-        "image": "https://i.guim.co.uk/img/media/541b66888482d2ba7776b1e614fbfb69c39fe645/593_89_3552_2841/master/3552.jpg?width=140&quality=85&auto=format&fit=max&s=c11c9babdd91aa1441e2e423d51c818e"
-      },
-      {
         "title": "US raises 'concerns' over BBC licence fee plans for streaming users",
         "link": "https://news.sky.com/story/us-concerned-by-proposals-to-extend-bbc-licence-fee-to-streaming-users-13619827",
         "published": "Fri, 04 Dec 2026 07:30:00 +0000",
@@ -239,15 +248,6 @@
         "provider": "SKY",
         "categories": "",
         "image": "https://e3.365dm.com/26/12/1920x1080/skynews-nicola-sturgeon-humza-yousaf_7423261.jpg?20261203110615"
-      },
-      {
-        "title": "Ex-NHS Grampian boss defends decision to keep avoidable deaths report secret",
-        "link": "https://news.sky.com/story/ex-nhs-grampian-boss-defends-decision-to-keep-avoidable-deaths-report-secret-13619063",
-        "published": "Wed, 02 Dec 2026 08:48:00 +0000",
-        "source": "Sky News",
-        "provider": "SKY",
-        "categories": "",
-        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-nhs-grampian-professor-caroline-hiscox_7422356.jpg?20261202125824"
       },
       {
         "title": "What do the ‘biggest changes to stalking laws in a decade’ mean?",
@@ -279,8 +279,26 @@
     ],
     "BUSINESS": [
       {
+        "title": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
+        "link": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report",
+        "published": "Fri, 04 Dec 2026 22:58:14 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Nvidia US news Technology",
+        "image": "https://i.guim.co.uk/img/media/ced1126bd99ccc743ee24406fa476721767fa645/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=ed3bde64aaf64c4bb3ad61d8cc1a0b7e"
+      },
+      {
+        "title": "World chess president hit with US fraud suit during $2.5m title match his company sponsors",
+        "link": "https://www.theguardian.com/sport/2026/dec/04/timur-turlov-world-chess-president-sec-fraud-lawsuit-freedom-holding",
+        "published": "Fri, 04 Dec 2026 18:34:33 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Securities and Exchange Commission World Chess Championship 2026 Chess Sport Business Regulators",
+        "image": "https://i.guim.co.uk/img/media/3ec4e1d25ad55e233ba6ea4cb4539c62c8059c59/434_0_3867_3094/master/3867.jpg?width=140&quality=85&auto=format&fit=max&s=6c8cee3fa23b7f5cea89a66fb071c109"
+      },
+      {
         "title": "Nvidia's share price plunges",
-        "link": "https://news.sky.com/story/nvidia-share-price-plunges-8-amid-speculation-tech-giant-will-delay-financial-report-13620046",
+        "link": "https://news.sky.com/story/nvidia-share-price-plunges-8-as-tech-giant-will-delay-financial-report-13620046",
         "published": "Fri, 04 Dec 2026 17:48:00 +0000",
         "source": "Sky News",
         "provider": "SKY",
@@ -306,15 +324,6 @@
         "image": "https://i.guim.co.uk/img/media/b0ef3d6df94771b225d78edf742dee0f9dbf5fdd/1_0_2999_2400/master/2999.jpg?width=140&quality=85&auto=format&fit=max&s=1c934ee1f85f57af9bc48c16bb7a90ca"
       },
       {
-        "title": "Is Trump’s hold on the Federal Communications Commission cracking?",
-        "link": "https://www.theguardian.com/us-news/2026/dec/04/trump-federal-communications-commission",
-        "published": "Fri, 04 Dec 2026 12:00:51 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Trump administration Regulators US Senate Donald Trump Democrats Media US Congress US politics US news",
-        "image": "https://i.guim.co.uk/img/media/432b5f64e603c15a5c3f7b63cb69c27c11133033/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=e7b473fed5f62ee5bdfcf067d710c1e2"
-      },
-      {
         "title": "FTSE 100 achieves 11,000 milestone as Nvidia bleeding resumes",
         "link": "https://news.sky.com/story/ftse-100-achieves-11000-milestone-as-nvidia-bleeding-resumes-13619904",
         "published": "Fri, 04 Dec 2026 11:12:00 +0000",
@@ -331,15 +340,6 @@
         "provider": "SKY",
         "categories": "",
         "image": "https://e3.365dm.com/26/11/1920x1080/skynews-money-hsbc_7415090.jpg?20261124094154"
-      },
-      {
-        "title": "Poundland staff to be handed retention pot amid scrutiny of former owner",
-        "link": "https://news.sky.com/story/poundland-staff-to-be-handed-retention-pot-amid-scrutiny-of-former-owner-13619871",
-        "published": "Fri, 04 Dec 2026 09:55:00 +0000",
-        "source": "Sky News",
-        "provider": "SKY",
-        "categories": "",
-        "image": "https://e3.365dm.com/26/10/1920x1080/skynews-poundland-croydon_7390973.jpg?20261029135718"
       },
       {
         "title": "Tinie Tempah backs £1,000,000 initiative to support Britain’s high streets",
@@ -371,6 +371,33 @@
     ],
     "TECH": [
       {
+        "title": "Daily horoscope December 5, 2026: Today’s predictions for your star sign",
+        "link": "https://metro.co.uk/2026/12/05/daily-horoscope-december-5-2026-predictions-star-sign-29836567/",
+        "published": "Sat, 05 Dec 2026 00:01:00 +0000",
+        "source": "Metro",
+        "provider": "METRO",
+        "categories": "Horoscopes Lifestyle Aquarius Aries Astrology Cancer (star sign) Capricorn Gemini Leo Libra Pisces Sagittarius Scorpio Taurus Virgo",
+        "image": "https://metro.co.uk/wp-content/uploads/2023/04/new-horoscope-2023-02-a5db.gif?w=646"
+      },
+      {
+        "title": "If Huang thought Senate grilling was bad, more pain is on way for him and Nvidia",
+        "link": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
+        "published": "Fri, 04 Dec 2026 22:13:48 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "AI (artificial intelligence) Nvidia Jensen Huang Donald Trump US Congress US news Technology",
+        "image": "https://i.guim.co.uk/img/media/c50b1b4b0ecc6d088c1c7722e562781006b665aa/350_0_3540_2832/master/3540.jpg?width=140&quality=85&auto=format&fit=max&s=958183472531651579fb61d640698d87"
+      },
+      {
+        "title": "‘He has a very good bullshit detector’: how Kanishka Narayan got the PM to take AI seriously",
+        "link": "https://www.theguardian.com/technology/2026/dec/04/how-kanishka-narayan-got-andy-burnham-to-take-ai-seriously",
+        "published": "Fri, 04 Dec 2026 18:12:21 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "AI (artificial intelligence) Labour Andy Burnham UK news Computing Technology Politics Industrial policy",
+        "image": "https://i.guim.co.uk/img/media/541b66888482d2ba7776b1e614fbfb69c39fe645/593_89_3552_2841/master/3552.jpg?width=140&quality=85&auto=format&fit=max&s=c11c9babdd91aa1441e2e423d51c818e"
+      },
+      {
         "title": "Last-minute scramble to inject more AI policies into Burnham’s 10-year plan",
         "link": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace",
         "published": "Fri, 04 Dec 2026 17:12:59 GMT",
@@ -380,33 +407,6 @@
         "image": "https://i.guim.co.uk/img/media/0479c38bf4febcfb1e54381c0f744217fd1635e6/377_0_3776_3020/master/3776.jpg?width=140&quality=85&auto=format&fit=max&s=7f778f65270b6d667e6d0a4ede924ef9"
       },
       {
-        "title": "The holidays are here. Our 150 favorite holiday gifts",
-        "link": "https://www.theguardian.com/thefilter-us/2026/nov/14/best-holiday-gifts-ideas-guide",
-        "published": "Fri, 04 Dec 2026 16:04:08 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Gift ideas from the Filter US Life and style Christmas Shopping trips Travel Sleep Homes Health & wellbeing Pets Cats Fashion Beauty Skincare Gadgets Technology Men's shoes Women's shoes Fitness Men's coats and jackets Women's coats and jackets Makeup Men's fashion Stationery Kitchen essentials Shopping Hair care Running",
-        "image": "https://i.guim.co.uk/img/media/20d2330e5f473bbce3a0a217a7f06fea87fb32a7/1_0_2499_2000/master/2499.jpg?width=140&quality=85&auto=format&fit=max&s=8c1c1bf27636df70e303038abf60b80c"
-      },
-      {
-        "title": "From global regulation to ‘kill switch’: five ways the world could rein in AI",
-        "link": "https://www.theguardian.com/technology/2026/dec/04/ai-protests-global-regulation-kill-switch",
-        "published": "Fri, 04 Dec 2026 14:47:55 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "AI (artificial intelligence) Computing Datacentres - UK Datacentres Technology",
-        "image": "https://i.guim.co.uk/img/media/526c6b45bf7f68f5930e4bb0f153ca40f4291cd3/560_0_4822_3857/master/4822.jpg?width=140&quality=85&auto=format&fit=max&s=d6a0fe2a0e939af5507ecfedbcf072cc"
-      },
-      {
-        "title": "‘They’re all trying to outsmart each other’: how AI is distorting the jobs market for seekers and recruiters alike",
-        "link": "https://www.theguardian.com/technology/2026/dec/05/how-ai-is-distorting-job-market-jobseekers-recruitment-applications-unemployment-australia",
-        "published": "Fri, 04 Dec 2026 14:00:56 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Technology AI (artificial intelligence) Business Australia news",
-        "image": "https://i.guim.co.uk/img/media/5c7de513e1be451948472c903b15c05a692c855a/1250_0_5622_4500/master/5622.jpg?width=140&quality=85&auto=format&fit=max&s=6f787b598836f5421b79b60d873d150e"
-      },
-      {
         "title": "Lily Phillips’ ‘goonbooth’ stunt has outraged Londoners — but not all is as it seems",
         "link": "https://metro.co.uk/2026/12/04/lily-phillips-latest-stunt-outraged-londoners-not-seems-29835406/",
         "published": "Fri, 04 Dec 2026 13:06:24 +0000",
@@ -414,15 +414,6 @@
         "provider": "METRO",
         "categories": "Lifestyle Sex Instagram Lily Phillips London Sex work",
         "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_323013809-4f89.jpg?quality=90&strip=all&w=646"
-      },
-      {
-        "title": "Here is why a ‘pervert glasses’ store has opened in London today",
-        "link": "https://metro.co.uk/2026/12/04/a-pervert-glasses-store-opened-london-today-29835462/",
-        "published": "Fri, 04 Dec 2026 11:56:50 +0000",
-        "source": "Metro",
-        "provider": "METRO",
-        "categories": "News Tech Mark Zuckerberg Meta",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_323020679-e1796383678866.jpg?quality=90&strip=all&w=646"
       },
       {
         "title": "HSBC scrambles tech staff amid fears of industry cybersecurity crisis",
@@ -452,16 +443,34 @@
         "image": "https://e3.365dm.com/26/11/1920x1080/skynews-ai-chatbots-claude_7416846.jpg?20261126083357"
       },
       {
-        "title": "What’s next for Nvidia and its beleaguered CEO Jensen Huang?",
-        "link": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
-        "published": "Fri, 04 Dec 2026 13:15:27 GMT",
+        "title": "We tested thousands of holiday gifts. These 150 made the cut",
+        "link": "https://www.theguardian.com/thefilter-us/2026/nov/14/best-holiday-gifts-ideas-guide",
+        "published": "Fri, 04 Dec 2026 16:04:08 GMT",
         "source": "The Guardian",
         "provider": "GUARDIAN",
-        "categories": "AI (artificial intelligence) Nvidia Jensen Huang Donald Trump US Congress US news Technology",
-        "image": "https://i.guim.co.uk/img/media/c50b1b4b0ecc6d088c1c7722e562781006b665aa/350_0_3540_2832/master/3540.jpg?width=140&quality=85&auto=format&fit=max&s=958183472531651579fb61d640698d87"
+        "categories": "Gift ideas from the Filter US Life and style Christmas Shopping trips Travel Sleep Homes Health & wellbeing Pets Cats Fashion Beauty Skincare Gadgets Technology Men's shoes Women's shoes Fitness Men's coats and jackets Women's coats and jackets Makeup Men's fashion Stationery Kitchen essentials Shopping Hair care Running",
+        "image": "https://i.guim.co.uk/img/media/20d2330e5f473bbce3a0a217a7f06fea87fb32a7/1_0_2499_2000/master/2499.jpg?width=140&quality=85&auto=format&fit=max&s=8c1c1bf27636df70e303038abf60b80c"
+      },
+      {
+        "title": "From global regulation to ‘kill switch’: five ways the world could rein in AI",
+        "link": "https://www.theguardian.com/technology/2026/dec/04/ai-protests-global-regulation-kill-switch",
+        "published": "Fri, 04 Dec 2026 14:47:55 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "AI (artificial intelligence) Computing Datacentres - UK Datacentres Technology",
+        "image": "https://i.guim.co.uk/img/media/526c6b45bf7f68f5930e4bb0f153ca40f4291cd3/560_0_4822_3857/master/4822.jpg?width=140&quality=85&auto=format&fit=max&s=d6a0fe2a0e939af5507ecfedbcf072cc"
       }
     ],
     "ENTERTAINMENT": [
+      {
+        "title": "Donald Trump posthumously pardons singer Billie Holiday",
+        "link": "https://news.sky.com/story/donald-trump-posthumously-pardons-singer-billie-holiday-for-1947-drugs-conviction-13620107",
+        "published": "Fri, 04 Dec 2026 20:56:00 +0000",
+        "source": "Sky News",
+        "provider": "SKY",
+        "categories": "",
+        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-billie-holiday-singer_7424641.jpg?20261204222654"
+      },
       {
         "title": "Lisa Maxwell’s daughter’s cause of death revealed after passing away suddenly",
         "link": "https://metro.co.uk/2026/12/04/loose-women-star-lisa-maxwells-daughters-cause-death-revealed-29836766/",
@@ -490,7 +499,7 @@
         "image": "https://i.guim.co.uk/img/media/5292d04239bdcb2b52e895f8dc5547a24b39b57b/0_337_2907_2325/master/2907.jpg?width=140&quality=85&auto=format&fit=max&s=8f30c651c2e8d30fc2ca2528e62f1a32"
       },
       {
-        "title": "Jimmy Kimmel on Jensen Huang’s Senate hearing: ‘such a bumbling performance’",
+        "title": "Jimmy Kimmel on Jensen Huang’s Senate hearing: ‘Such a bumbling performance’",
         "link": "https://www.theguardian.com/culture/2026/dec/04/late-night-roundup-jimmy-kimmel-jensen-huang-senate-hearing",
         "published": "Fri, 04 Dec 2026 14:14:52 GMT",
         "source": "The Guardian",
@@ -515,15 +524,6 @@
         "provider": "GUARDIAN",
         "categories": "Emma Corrin Culture Stage Celebrity Life and style UK news",
         "image": "https://i.guim.co.uk/img/media/10dcc2987684af398e32bada7c1cccaaf8e12af5/329_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=f030a3c4e04b1b74264ef3e0bb2f80ca"
-      },
-      {
-        "title": "Terrifying moment Chris Hemsworth is rushed by man during Avengers: Doomsday event",
-        "link": "https://metro.co.uk/2026/12/04/terrifying-moment-chris-hemsworth-rushed-man-avengers-doomsday-event-29835993/",
-        "published": "Fri, 04 Dec 2026 13:27:28 +0000",
-        "source": "Metro",
-        "provider": "METRO",
-        "categories": "Entertainment Showbiz Chris Hemsworth Marvel",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_323031133-def7.jpg?quality=90&strip=all&w=646"
       },
       {
         "title": "US raises 'concerns' over BBC licence fee plans for streaming users",
@@ -555,36 +555,36 @@
     ],
     "STOCKS": [
       {
-        "title": "10 Stocks that Insiders Are Buying Right Now",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/10-stocks-insiders-buying-now-193616996.html?.tsrc=rss",
-        "published": "Fri, 04 Dec 2026 19:36:16 +0000",
+        "title": "Buffett: The Investor who Poured Billions into Big Banks, Furniture Stores and Everything in Between",
+        "link": "https://finance.yahoo.com/video/buffett-investor-poured-billions-big-000922626.html?.tsrc=rss",
+        "published": "Sat, 05 Dec 2026 00:09:22 +0000",
         "source": "Yahoo Finance",
         "provider": "YAHOO",
         "categories": "",
         "image": ""
       },
       {
-        "title": "5 Stocks that Insiders Are Buying Right Now",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-insiders-buying-now-192027504.html?.tsrc=rss",
-        "published": "Fri, 04 Dec 2026 19:20:27 +0000",
+        "title": "Cheniere Energy, Roivant Sciences set to join S&P 500 in quarterly rebalance",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/cheniere-energy-roivant-sciences-set-231937563.html?.tsrc=rss",
+        "published": "Fri, 04 Dec 2026 23:19:37 +0000",
         "source": "Yahoo Finance",
         "provider": "YAHOO",
         "categories": "",
         "image": ""
       },
       {
-        "title": "Wealthfront Stock Jumps After Earnings Beat Estimates, Customer Growth Continues",
-        "link": "https://uk.finance.yahoo.com/m/67967ebb-03c9-3b78-b0e0-294e3fa5389d/wealthfront-stock-jumps-after.html?.tsrc=rss",
-        "published": "Fri, 04 Dec 2026 19:05:00 +0000",
+        "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q Filing; Fed Rate Hike, 23-Hour Trading Ahead",
+        "link": "https://uk.finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
+        "published": "Fri, 04 Dec 2026 23:10:25 +0000",
         "source": "Yahoo Finance",
         "provider": "YAHOO",
         "categories": "",
         "image": ""
       },
       {
-        "title": "Applied Materials Stocks Fall 6.32% Despite Record $34.45 Billion Fiscal Year",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-stocks-fall-6-185910199.html?.tsrc=rss",
-        "published": "Fri, 04 Dec 2026 18:59:10 +0000",
+        "title": "Cheniere Energy and Roivant Sciences to Join the S&P 500. These Stocks Are Leaving.",
+        "link": "https://uk.finance.yahoo.com/m/16379c55-d02a-3fb9-9295-add8a5e9be6b/cheniere-energy-and-roivant.html?.tsrc=rss",
+        "published": "Fri, 04 Dec 2026 23:04:00 +0000",
         "source": "Yahoo Finance",
         "provider": "YAHOO",
         "categories": "",
@@ -618,9 +618,9 @@
         "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/06/AdobeStock_163906572-1200x688.jpeg"
       },
       {
-        "title": "Stocks slip on Nvidia filing delay",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5",
-        "published": "Fri, 04 Dec 2026 15:46:07 GMT",
+        "title": "COMMENTARY: Morning Bid: Stocks stumble near the finish line",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaVNVZ3BOZ2JxX21pTmZrUTEzTmMwbU85VmVjSGRING9RWi1ET1pXR21qZDFvODdGUWl5X3ZLNFBUNjlScGN2eUpUb2F1ZkpDN3p2VDBIbzFlSFQyZVAwV1NGR0pHeFgzOWxBN2JhTC03Z3djZ080MHM2VXREZlA0cjN2Z1BSd0xDVkJaUFc3ZFhabmZueTBz?oc=5",
+        "published": "Fri, 04 Dec 2026 11:44:28 GMT",
         "source": "Reuters",
         "provider": "REUTERS",
         "categories": "",
@@ -736,7 +736,7 @@
           },
           "YAHOO": {
             "ok": true,
-            "count": 11,
+            "count": 9,
             "retainedPrevious": 0,
             "errors": [
               "https://finance.yahoo.com/news/rssindex: 404 Not Found"
@@ -744,7 +744,7 @@
           },
           "REUTERS": {
             "ok": true,
-            "count": 12,
+            "count": 11,
             "retainedPrevious": 0,
             "errors": [
               "https://www.reuters.com/arc/outboundfeeds/v3/all/?outputType=xml: 404 Not Found"
@@ -759,7 +759,7 @@
       "categories": {
         "UK": [
           {
-            "title": "Man pleads not guilty to murdering Ann Widdecombe and preparing terrorist acts against Nigel Farage",
+            "title": "Man pleads not guilty to murdering Ann Widdecombe",
             "link": "https://news.sky.com/story/man-pleads-not-guilty-to-murdering-ann-widdecombe-and-preparing-terrorist-acts-against-nigel-farage-13619888",
             "published": "Fri, 04 Dec 2026 10:34:00 +0000",
             "source": "Sky News",
@@ -768,13 +768,13 @@
             "image": "https://e3.365dm.com/26/07/1920x1080/skynews-ann-widdecombe-suspect_7303721.jpg?20261002194315"
           },
           {
-            "title": "David Jason denies being 'a sexual predator' as he attacks online rumours",
-            "link": "https://news.sky.com/story/david-jason-brands-online-sexual-abuse-rumours-nasty-and-false-13619689",
-            "published": "Thu, 03 Dec 2026 16:41:00 +0000",
+            "title": "Reform mayor quits party",
+            "link": "https://news.sky.com/story/reform-mayor-quits-party-to-sit-as-independent-blaming-obstacles-in-national-politics-13620144",
+            "published": "Fri, 04 Dec 2026 22:33:00 +0000",
             "source": "Sky News",
             "provider": "SKY",
             "categories": "",
-            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-david-jason-sex-abuse_7423551.jpg?20261203165751"
+            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-luke-campbell-reform-uk_7424669.jpg?20261204224301"
           },
           {
             "title": "Child migrant dies after incident on small boat in English Channel",
@@ -795,6 +795,24 @@
             "image": "https://e3.365dm.com/26/11/1920x1080/skynews-robert-stewart-jonathan-kirk_7395670.jpg?20261103114639"
           },
           {
+            "title": "Man charged with more than 100 child sexual abuse offences",
+            "link": "https://news.sky.com/story/man-charged-with-more-than-100-child-sexual-abuse-offences-13619799",
+            "published": "Fri, 04 Dec 2026 11:21:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/24/07/1920x1080/skynews-police-crime-police-officer_6628464.jpg?20261204113954"
+          },
+          {
+            "title": "David Jason denies being 'a sexual predator' as he attacks online rumours",
+            "link": "https://news.sky.com/story/david-jason-brands-online-sexual-abuse-rumours-nasty-and-false-13619689",
+            "published": "Thu, 03 Dec 2026 16:41:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-david-jason-sex-abuse_7423551.jpg?20261203165751"
+          },
+          {
             "title": "Three men arrested in UK as part of major international people smuggling investigation",
             "link": "https://news.sky.com/story/three-iraqi-nationals-arrested-in-uk-as-part-of-major-international-people-smuggling-investigation-13619980",
             "published": "Fri, 04 Dec 2026 15:00:00 +0000",
@@ -813,15 +831,6 @@
             "image": "https://e3.365dm.com/26/06/1920x1080/skynews-bbc-broadcasting-house_7286698.jpg?20260630155602"
           },
           {
-            "title": "Man charged with more than 100 child sexual abuse offences",
-            "link": "https://news.sky.com/story/man-charged-with-more-than-100-child-sexual-abuse-offences-13619799",
-            "published": "Fri, 04 Dec 2026 11:21:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/24/07/1920x1080/skynews-police-crime-police-officer_6628464.jpg?20261204113954"
-          },
-          {
             "title": "HSBC scrambles tech staff amid fears of industry cybersecurity crisis",
             "link": "https://news.sky.com/story/hsbc-scrambles-tech-staff-amid-fears-of-industry-cybersecurity-crisis-13619877",
             "published": "Fri, 04 Dec 2026 09:59:00 +0000",
@@ -838,18 +847,27 @@
             "provider": "SKY",
             "categories": "",
             "image": "https://e3.365dm.com/26/12/1920x1080/skynews-urvashiben-sakariya_7424015.jpg?20261204103708"
-          },
-          {
-            "title": "FTSE 100 achieves 11,000 milestone as Nvidia bleeding resumes",
-            "link": "https://news.sky.com/story/ftse-100-achieves-11000-milestone-as-nvidia-bleeding-resumes-13619904",
-            "published": "Fri, 04 Dec 2026 11:12:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/26/11/1920x1080/skynews-taiwan-nvidia-taipei_7404808.jpg?20261112101611"
           }
         ],
         "WORLD": [
+          {
+            "title": "US fighter jet goes down over Strait of Hormuz",
+            "link": "https://news.sky.com/story/us-fighter-jet-goes-down-over-strait-of-hormuz-13618876",
+            "published": "Fri, 04 Dec 2026 00:01:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-usa-jet_7424684.jpg?20261204234341"
+          },
+          {
+            "title": "Donald Trump posthumously pardons singer Billie Holiday",
+            "link": "https://news.sky.com/story/donald-trump-posthumously-pardons-singer-billie-holiday-for-1947-drugs-conviction-13620107",
+            "published": "Fri, 04 Dec 2026 20:56:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-billie-holiday-singer_7424641.jpg?20261204222654"
+          },
           {
             "title": "Five die at Russian nuclear arms centre",
             "link": "https://news.sky.com/story/five-die-in-fire-at-russias-main-nuclear-research-centre-13618708",
@@ -915,6 +933,15 @@
           }
         ],
         "POLITICS": [
+          {
+            "title": "Reform mayor quits party",
+            "link": "https://news.sky.com/story/reform-mayor-quits-party-to-sit-as-independent-blaming-obstacles-in-national-politics-13620144",
+            "published": "Fri, 04 Dec 2026 22:33:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-luke-campbell-reform-uk_7424669.jpg?20261204224301"
+          },
           {
             "title": "US raises 'concerns' over BBC licence fee plans for streaming users",
             "link": "https://news.sky.com/story/us-concerned-by-proposals-to-extend-bbc-licence-fee-to-streaming-users-13619827",
@@ -982,7 +1009,7 @@
         "BUSINESS": [
           {
             "title": "Nvidia's share price plunges",
-            "link": "https://news.sky.com/story/nvidia-share-price-plunges-8-amid-speculation-tech-giant-will-delay-financial-report-13620046",
+            "link": "https://news.sky.com/story/nvidia-share-price-plunges-8-as-tech-giant-will-delay-financial-report-13620046",
             "published": "Fri, 04 Dec 2026 17:48:00 +0000",
             "source": "Sky News",
             "provider": "SKY",
@@ -1138,6 +1165,15 @@
         ],
         "ENTERTAINMENT": [
           {
+            "title": "Donald Trump posthumously pardons singer Billie Holiday",
+            "link": "https://news.sky.com/story/donald-trump-posthumously-pardons-singer-billie-holiday-for-1947-drugs-conviction-13620107",
+            "published": "Fri, 04 Dec 2026 20:56:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-billie-holiday-singer_7424641.jpg?20261204222654"
+          },
+          {
             "title": "David Jason denies being 'a sexual predator' as he attacks online rumours",
             "link": "https://news.sky.com/story/david-jason-brands-online-sexual-abuse-rumours-nasty-and-false-13619689",
             "published": "Thu, 03 Dec 2026 16:41:00 +0000",
@@ -1200,11 +1236,11 @@
         },
         "WORLD": {
           "ok": true,
-          "count": 7
+          "count": 9
         },
         "POLITICS": {
           "ok": true,
-          "count": 7
+          "count": 8
         },
         "BUSINESS": {
           "ok": true,
@@ -1216,7 +1252,7 @@
         },
         "ENTERTAINMENT": {
           "ok": true,
-          "count": 6
+          "count": 7
         }
       }
     },
@@ -1588,6 +1624,24 @@
         ],
         "POLITICS": [
           {
+            "title": "Reform mayor Luke Campbell quits party citing ‘relentless press intrusion’",
+            "link": "https://www.theguardian.com/uk-news/2026/dec/05/reform-mayor-luke-campbell-quits-party-citing-relentless-press-intrusion",
+            "published": "Sat, 05 Dec 2026 00:11:21 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Hull UK news Reform UK Politics Local politics",
+            "image": "https://i.guim.co.uk/img/media/e3439b6dde6858e4f00f522708c30b35d747dcd9/787_87_2586_2069/master/2586.jpg?width=140&quality=85&auto=format&fit=max&s=698eca98ddb5a893964dfc999a09e5f0"
+          },
+          {
+            "title": "Chancellor unlocks £1.2bn miners’ pension pot after decades of campaigning",
+            "link": "https://www.theguardian.com/money/2026/dec/04/chancellor-unlocks-12bn-miners-pension-pot-after-decades-of-campaigning",
+            "published": "Fri, 04 Dec 2026 23:38:44 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Occupational pensions UK news John Healey Money Politics",
+            "image": "https://i.guim.co.uk/img/media/4d4fc4ae77b339aaa60de17732dc6cdfb2abb078/220_0_6881_5504/master/6881.jpg?width=140&quality=85&auto=format&fit=max&s=b03aa6f8cbe13b8f8d8b226f4b9c5ecf"
+          },
+          {
             "title": "Burnham delays water industry bill after demanding route to public ownership",
             "link": "https://www.theguardian.com/business/2026/dec/04/burnham-delays-water-industry-bill-after-demanding-route-to-public-ownership",
             "published": "Fri, 04 Dec 2026 19:37:56 GMT",
@@ -1631,24 +1685,6 @@
             "provider": "GUARDIAN",
             "categories": "Labour UK news John Healey Yvette Cooper Louise Haigh Politics Kemi Badenoch Nigel Farage Brexit European Union",
             "image": "https://i.guim.co.uk/img/media/de14026f90dee2bd0ba338276be95da7a338ff66/99_1151_2061_1649/master/2061.jpg?width=140&quality=85&auto=format&fit=max&s=6726fef052dee25d3b74b15cd8e03aa3"
-          },
-          {
-            "title": "‘We need to be far more innovative’: Louise Haigh outlines plans to reshape British state",
-            "link": "https://www.theguardian.com/politics/2026/dec/04/louise-haigh-outlines-plans-to-reshape-british-state-interview",
-            "published": "Fri, 04 Dec 2026 17:09:38 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Louise Haigh Labour Blackpool Young people Unemployment Public services policy UK news Politics Lancashire Society",
-            "image": "https://i.guim.co.uk/img/media/27ad32411754e0200448a4280b1a7882cae8a103/0_0_2917_2334/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=3003ac7850576cace8d3223f3ae5d088"
-          },
-          {
-            "title": "BBC chief says future in ‘genuine jeopardy’ as US wades into funding row",
-            "link": "https://www.theguardian.com/media/2026/dec/04/bbc-jeopardy-without-secure-funding-director-general-licence-fee",
-            "published": "Fri, 04 Dec 2026 10:56:47 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "BBC Matt Brittin BBC licence fee Media Public service broadcasting UK news Politics",
-            "image": "https://i.guim.co.uk/img/media/48df2fe29208c0c5035017777e1fa224757de109/1037_4_3662_2930/master/3662.jpg?width=140&quality=85&auto=format&fit=max&s=4dff6909ddb02a4a880d782c3280090d"
           },
           {
             "title": "Can Burnham pull off his pledge to end rough sleeping in England by Christmas? Whisper it, but I think he might | Polly Toynbee",
@@ -1779,13 +1815,22 @@
             "image": "https://i.guim.co.uk/img/media/b0ef3d6df94771b225d78edf742dee0f9dbf5fdd/1_0_2999_2400/master/2999.jpg?width=140&quality=85&auto=format&fit=max&s=1c934ee1f85f57af9bc48c16bb7a90ca"
           },
           {
-            "title": "Trump seems more than willing to hand control to the Huang gang",
-            "link": "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power",
-            "published": "Fri, 04 Dec 2026 07:00:37 GMT",
+            "title": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
+            "link": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report",
+            "published": "Fri, 04 Dec 2026 22:58:14 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "Nvidia AI (artificial intelligence) US politics Jensen Huang Donald Trump Business US news",
-            "image": "https://i.guim.co.uk/img/media/2d3832750b4e0b3435ab9c1da113cb94cdd8b8cf/253_0_3293_2633/master/3293.jpg?width=140&quality=85&auto=format&fit=max&s=afab7a805ce8671e9f7c2bf8858fb64b"
+            "categories": "Nvidia US news Technology",
+            "image": "https://i.guim.co.uk/img/media/ced1126bd99ccc743ee24406fa476721767fa645/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=ed3bde64aaf64c4bb3ad61d8cc1a0b7e"
+          },
+          {
+            "title": "World chess president hit with US fraud suit during $2.5m title match his company sponsors",
+            "link": "https://www.theguardian.com/sport/2026/dec/04/timur-turlov-world-chess-president-sec-fraud-lawsuit-freedom-holding",
+            "published": "Fri, 04 Dec 2026 18:34:33 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Securities and Exchange Commission World Chess Championship 2026 Chess Sport Business Regulators",
+            "image": "https://i.guim.co.uk/img/media/3ec4e1d25ad55e233ba6ea4cb4539c62c8059c59/434_0_3867_3094/master/3867.jpg?width=140&quality=85&auto=format&fit=max&s=6c8cee3fa23b7f5cea89a66fb071c109"
           },
           {
             "title": "Is Trump’s hold on the Federal Communications Commission cracking?",
@@ -1840,15 +1885,6 @@
             "provider": "GUARDIAN",
             "categories": "Business Insider Job losses Media Business Media downturn Media business AI (artificial intelligence)",
             "image": "https://i.guim.co.uk/img/media/e4ed5a904818dc632ffad076819084c3ec7ed226/565_558_3780_3025/master/3780.jpg?width=140&quality=85&auto=format&fit=max&s=8004538ecdc4e5ee26c2e1c751b34049"
-          },
-          {
-            "title": "Top Republican accuses Jensen Huang of ‘wilful blindness’ after Nvidia CEO appears before House members",
-            "link": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
-            "published": "Wed, 02 Dec 2026 04:13:24 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Jensen Huang Nvidia US news Technology US politics China Donald Trump Trump administration World news US Congress",
-            "image": "https://i.guim.co.uk/img/media/3cd51190997b33acf35f5ff4fef0e2dc2660fbb2/552_0_4723_3778/master/4723.jpg?width=140&quality=85&auto=format&fit=max&s=3b153dded54d289de30b7a79ecbcedde"
           },
           {
             "title": "Why unhappy US consumers are spending $17.5m every minute",
@@ -2051,7 +2087,16 @@
             "image": "https://i.guim.co.uk/img/media/2a6682c949a3c80adbbd33f86bab404e2efb6901/875_0_6250_5000/master/6250.jpg?width=140&quality=85&auto=format&fit=max&s=f1f5e7361a979413b86b7a4519339bc3"
           },
           {
-            "title": "The holidays are here. Our 150 favorite holiday gifts",
+            "title": "‘He has a very good bullshit detector’: how Kanishka Narayan got the PM to take AI seriously",
+            "link": "https://www.theguardian.com/technology/2026/dec/04/how-kanishka-narayan-got-andy-burnham-to-take-ai-seriously",
+            "published": "Fri, 04 Dec 2026 18:12:21 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "AI (artificial intelligence) Labour Andy Burnham UK news Computing Technology Politics Industrial policy",
+            "image": "https://i.guim.co.uk/img/media/541b66888482d2ba7776b1e614fbfb69c39fe645/593_89_3552_2841/master/3552.jpg?width=140&quality=85&auto=format&fit=max&s=c11c9babdd91aa1441e2e423d51c818e"
+          },
+          {
+            "title": "We tested thousands of holiday gifts. These 150 made the cut",
             "link": "https://www.theguardian.com/thefilter-us/2026/nov/14/best-holiday-gifts-ideas-guide",
             "published": "Fri, 04 Dec 2026 16:04:08 GMT",
             "source": "The Guardian",
@@ -2078,18 +2123,9 @@
             "image": "https://i.guim.co.uk/img/media/6ab64339a72a3ab2ee748f985aca060d5e648b2b/210_0_2067_1654/master/2067.jpg?width=140&quality=85&auto=format&fit=max&s=1e983b178343d4407d39c029eff24f82"
           },
           {
-            "title": "Jimmy Kimmel on Trump links to Jensen Huang: ‘Melania herself runs on Nvidia chips’",
-            "link": "https://www.theguardian.com/culture/2026/dec/02/jimmy-kimmel-recap-trump-jensen-huang",
-            "published": "Wed, 02 Dec 2026 15:52:42 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Late-night TV roundup Jimmy Kimmel Culture Television Television & radio TV comedy Comedy Nvidia Jensen Huang Technology Donald Trump Melania Trump",
-            "image": "https://i.guim.co.uk/img/media/93849188fc829a38a2fda6a4347205a9c2af8d68/437_0_2007_1606/master/2007.jpg?width=140&quality=85&auto=format&fit=max&s=7c2a19c277d01056c7418d747c2b787e"
-          },
-          {
-            "title": "What’s next for Nvidia and its beleaguered CEO Jensen Huang?",
+            "title": "If Huang thought Senate grilling was bad, more pain is on way for him and Nvidia",
             "link": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
-            "published": "Fri, 04 Dec 2026 13:15:27 GMT",
+            "published": "Fri, 04 Dec 2026 22:13:48 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
             "categories": "AI (artificial intelligence) Nvidia Jensen Huang Donald Trump US Congress US news Technology",
@@ -2143,7 +2179,7 @@
             "image": "https://i.guim.co.uk/img/media/5292d04239bdcb2b52e895f8dc5547a24b39b57b/0_337_2907_2325/master/2907.jpg?width=140&quality=85&auto=format&fit=max&s=8f30c651c2e8d30fc2ca2528e62f1a32"
           },
           {
-            "title": "Jimmy Kimmel on Jensen Huang’s Senate hearing: ‘such a bumbling performance’",
+            "title": "Jimmy Kimmel on Jensen Huang’s Senate hearing: ‘Such a bumbling performance’",
             "link": "https://www.theguardian.com/culture/2026/dec/04/late-night-roundup-jimmy-kimmel-jensen-huang-senate-hearing",
             "published": "Fri, 04 Dec 2026 14:14:52 GMT",
             "source": "The Guardian",
@@ -2967,6 +3003,15 @@
         ],
         "TECH": [
           {
+            "title": "Daily horoscope December 5, 2026: Today’s predictions for your star sign",
+            "link": "https://metro.co.uk/2026/12/05/daily-horoscope-december-5-2026-predictions-star-sign-29836567/",
+            "published": "Sat, 05 Dec 2026 00:01:00 +0000",
+            "source": "Metro",
+            "provider": "METRO",
+            "categories": "Horoscopes Lifestyle Aquarius Aries Astrology Cancer (star sign) Capricorn Gemini Leo Libra Pisces Sagittarius Scorpio Taurus Virgo",
+            "image": "https://metro.co.uk/wp-content/uploads/2023/04/new-horoscope-2023-02-a5db.gif?w=646"
+          },
+          {
             "title": "Lily Phillips’ ‘goonbooth’ stunt has outraged Londoners — but not all is as it seems",
             "link": "https://metro.co.uk/2026/12/04/lily-phillips-latest-stunt-outraged-londoners-not-seems-29835406/",
             "published": "Fri, 04 Dec 2026 13:06:24 +0000",
@@ -2974,15 +3019,6 @@
             "provider": "METRO",
             "categories": "Lifestyle Sex Instagram Lily Phillips London Sex work",
             "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_323013809-4f89.jpg?quality=90&strip=all&w=646"
-          },
-          {
-            "title": "Here is why a ‘pervert glasses’ store has opened in London today",
-            "link": "https://metro.co.uk/2026/12/04/a-pervert-glasses-store-opened-london-today-29835462/",
-            "published": "Fri, 04 Dec 2026 11:56:50 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "News Tech Mark Zuckerberg Meta",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_323020679-e1796383678866.jpg?quality=90&strip=all&w=646"
           }
         ],
         "ENTERTAINMENT": [
@@ -3304,99 +3340,81 @@
         "STOCK_MARKET": [],
         "STOCKS": [
           {
-            "title": "10 Stocks that Insiders Are Buying Right Now",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/10-stocks-insiders-buying-now-193616996.html?.tsrc=rss",
-            "published": "Fri, 04 Dec 2026 19:36:16 +0000",
+            "title": "Buffett: The Investor who Poured Billions into Big Banks, Furniture Stores and Everything in Between",
+            "link": "https://finance.yahoo.com/video/buffett-investor-poured-billions-big-000922626.html?.tsrc=rss",
+            "published": "Sat, 05 Dec 2026 00:09:22 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
             "image": ""
           },
           {
-            "title": "5 Stocks that Insiders Are Buying Right Now",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-insiders-buying-now-192027504.html?.tsrc=rss",
-            "published": "Fri, 04 Dec 2026 19:20:27 +0000",
+            "title": "Cheniere Energy, Roivant Sciences set to join S&P 500 in quarterly rebalance",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/cheniere-energy-roivant-sciences-set-231937563.html?.tsrc=rss",
+            "published": "Fri, 04 Dec 2026 23:19:37 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
             "image": ""
           },
           {
-            "title": "Wealthfront Stock Jumps After Earnings Beat Estimates, Customer Growth Continues",
-            "link": "https://uk.finance.yahoo.com/m/67967ebb-03c9-3b78-b0e0-294e3fa5389d/wealthfront-stock-jumps-after.html?.tsrc=rss",
-            "published": "Fri, 04 Dec 2026 19:05:00 +0000",
+            "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q Filing; Fed Rate Hike, 23-Hour Trading Ahead",
+            "link": "https://uk.finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
+            "published": "Fri, 04 Dec 2026 23:10:25 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
             "image": ""
           },
           {
-            "title": "Applied Materials Stocks Fall 6.32% Despite Record $34.45 Billion Fiscal Year",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-stocks-fall-6-185910199.html?.tsrc=rss",
-            "published": "Fri, 04 Dec 2026 18:59:10 +0000",
+            "title": "Cheniere Energy and Roivant Sciences to Join the S&P 500. These Stocks Are Leaving.",
+            "link": "https://uk.finance.yahoo.com/m/16379c55-d02a-3fb9-9295-add8a5e9be6b/cheniere-energy-and-roivant.html?.tsrc=rss",
+            "published": "Fri, 04 Dec 2026 23:04:00 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
             "image": ""
           },
           {
-            "title": "Veteran Economist Sends Stark Warning to Stock Market Investors",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/veteran-economist-sends-stark-warning-185149668.html?.tsrc=rss",
-            "published": "Fri, 04 Dec 2026 18:51:49 +0000",
+            "title": "Berkshire’s Stock After Buffett",
+            "link": "https://uk.finance.yahoo.com/m/11262bf6-00a0-32af-9f8b-f8dbec54560f/berkshire%E2%80%99s-stock-after.html?.tsrc=rss",
+            "published": "Fri, 04 Dec 2026 22:50:00 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
             "image": ""
           },
           {
-            "title": "Are BAE Systems shares heading for £26?",
-            "link": "https://www.twelfthmagpie.com/2026/12/04/are-bae-systems-shares-heading-for-26/?.tsrc=rss",
-            "published": "Fri, 04 Dec 2026 18:07:49 +0000",
-            "source": "Yahoo Finance",
-            "provider": "YAHOO",
-            "categories": "",
-            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2022/09/Buy-and-hold.jpg"
-          },
-          {
-            "title": "FTSE 100 reaches 11,000 milestone for first time",
-            "link": "https://uk.finance.yahoo.com/news/ftse-100-reaches-11-000-112535048.html?.tsrc=rss",
-            "published": "Fri, 04 Dec 2026 17:55:14 +0000",
+            "title": "BC-Select Stock Indices",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223013614.html?.tsrc=rss",
+            "published": "Fri, 04 Dec 2026 22:30:13 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
             "image": ""
           },
           {
-            "title": "Best stocks to own during an AI rotation: defensive screen results",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/best-stocks-own-during-ai-172303487.html?.tsrc=rss",
-            "published": "Fri, 04 Dec 2026 17:23:03 +0000",
+            "title": "BlackRock (BLK) Stock Moves -1.18%: What You Should Know",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/blackrock-blk-stock-moves-1-221501011.html?.tsrc=rss",
+            "published": "Fri, 04 Dec 2026 22:15:01 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
             "image": ""
           },
           {
-            "title": "I asked ChatGPT for the best FTSE 100 stocks for a second income",
-            "link": "https://www.twelfthmagpie.com/2026/12/04/i-asked-chatgpt-for-the-best-ftse-100-stocks-for-a-second-income/?.tsrc=rss",
-            "published": "Fri, 04 Dec 2026 17:07:40 +0000",
-            "source": "Yahoo Finance",
-            "provider": "YAHOO",
-            "categories": "",
-            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/06/AdobeStock_163906572-1200x688.jpeg"
-          },
-          {
-            "title": "Nvidia's red-hot stock just hit a paperwork snag: Its quarterly filing is reportedly delayed, and the Nasdaq is sinking",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/nvidias-red-hot-stock-just-170500926.html?.tsrc=rss",
-            "published": "Fri, 04 Dec 2026 17:05:00 +0000",
+            "title": "Morgan Stanley (MS) Falls More Steeply Than Broader Market: What Investors Need to Know",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-ms-falls-more-215002179.html?.tsrc=rss",
+            "published": "Fri, 04 Dec 2026 21:50:02 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
             "image": ""
           },
           {
-            "title": "UK's FTSE 100 Ends Week Higher; Relx Gains",
-            "link": "https://uk.finance.yahoo.com/news/uk-apos-ftse-100-ends-164718729.html?.tsrc=rss",
-            "published": "Fri, 04 Dec 2026 16:47:18 +0000",
+            "title": "Goldman Sachs (GS) Declines More Than Market: Some Information for Investors",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-gs-declines-more-214503879.html?.tsrc=rss",
+            "published": "Fri, 04 Dec 2026 21:45:03 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
@@ -3416,7 +3434,7 @@
         },
         "STOCKS": {
           "ok": true,
-          "count": 11,
+          "count": 9,
           "retainedPrevious": 0,
           "errors": [
             "https://finance.yahoo.com/news/rssindex: 404 Not Found"
@@ -3556,9 +3574,9 @@
         ],
         "STOCKS": [
           {
-            "title": "Stocks slip on Nvidia filing delay",
-            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5",
-            "published": "Fri, 04 Dec 2026 15:46:07 GMT",
+            "title": "COMMENTARY: Morning Bid: Stocks stumble near the finish line",
+            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaVNVZ3BOZ2JxX21pTmZrUTEzTmMwbU85VmVjSGRING9RWi1ET1pXR21qZDFvODdGUWl5X3ZLNFBUNjlScGN2eUpUb2F1ZkpDN3p2VDBIbzFlSFQyZVAwV1NGR0pHeFgzOWxBN2JhTC03Z3djZ080MHM2VXREZlA0cjN2Z1BSd0xDVkJaUFc3ZFhabmZueTBz?oc=5",
+            "published": "Fri, 04 Dec 2026 11:44:28 GMT",
             "source": "Reuters",
             "provider": "REUTERS",
             "categories": "",
@@ -3646,15 +3664,6 @@
             "image": ""
           },
           {
-            "title": "FACTBOX India stocks roar back as foreign cash, earnings revive Nifty",
-            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeUViSGJEVURvMm0xcEZNMWExOXlvYnV1a3hyNFJiSG1mUFp4Q1NhOEx3NTlGc2VPdm54TDBPNW5qdEVTTnIzLURRZHpLTFhNcGxxUXNzNG0yek96VU5Yc3U2NGJvNW5qWlpJRmgyTmZhUGZyRUFyRnZ0SUMzODJuLWpodDloTzYwNjQ2Q3I4YV8yb1dURndBTW5QMGNDVnJONExGTE9Od2k?oc=5",
-            "published": "Mon, 30 Nov 2026 11:43:00 GMT",
-            "source": "Reuters",
-            "provider": "REUTERS",
-            "categories": "",
-            "image": ""
-          },
-          {
             "title": "Giant AI stock listings undercut key source of support for US stocks",
             "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVWJFYnV3dDJQSUd2X0RwWnlSUnBhN21KWlZLWlMzbDNxQTlEN01YOWgtOUdnSUJYTE9Xc1pFX2dvUEVBS01PeW5sb2VPQjBFRzhubS1ZMXhfQjRmbmFmNGZjNFlqczItbFpObjRvaDJqSjJLdlpwNDlIX2pub2dUQkQ0dk5NZXljV0U3c0xSNGNEc1lmZTNoaXVsS3ZCaXpmZmJSYkJKNHcydHZVZ2VJc3RfZ3FvcTFE?oc=5",
             "published": "Mon, 30 Nov 2026 06:04:13 GMT",
@@ -3674,7 +3683,7 @@
         },
         "STOCKS": {
           "ok": true,
-          "count": 12,
+          "count": 11,
           "retainedPrevious": 0,
           "errors": [
             "https://www.reuters.com/arc/outboundfeeds/v3/all/?outputType=xml: 404 Not Found"
@@ -3789,5 +3798,5 @@
       }
     }
   },
-  "stocksUpdated": "2026-12-04T20:59:18.060Z"
+  "stocksUpdated": "2026-12-05T01:43:10.409Z"
 }
