@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-06T07:46:14.642Z",
+  "updated": "2026-12-06T08:44:05.660Z",
   "categories": {
     "UK": [
+      {
+        "title": "Another major central London hub could be pedestrianised after mayor backs plans",
+        "link": "https://metro.co.uk/2026/12/06/another-major-central-london-hub-pedestrianised-mayor-backs-plans-29833374/",
+        "published": "Sun, 06 Dec 2026 08:00:00 +0000",
+        "source": "Metro",
+        "provider": "METRO",
+        "categories": "News UK London Sadiq Khan Westminster",
+        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_227733693-a7e0.jpg?quality=90&strip=all&w=646"
+      },
+      {
+        "title": "British man freed after 18 years in Dubai prison",
+        "link": "https://news.sky.com/story/british-man-freed-after-18-years-in-dubai-prison-13620643",
+        "published": "Sun, 06 Dec 2026 03:38:00 +0000",
+        "source": "Sky News",
+        "provider": "SKY",
+        "categories": "",
+        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ryan-cornelius-heathrow_7425766.jpg?20261206034942"
+      },
       {
         "title": "Avram Glazer's response to protesting Man Utd fans could hardly be more tone deaf",
         "link": "https://news.sky.com/story/avram-glazers-response-to-man-united-fans-could-hardly-be-more-tone-deaf-13620640",
@@ -10,15 +28,6 @@
         "provider": "SKY",
         "categories": "",
         "image": "https://e3.365dm.com/26/12/1920x1080/skynews-james-matthews_7425785.png?20261206071248"
-      },
-      {
-        "title": "BBC boss warns of 'moment of genuine jeopardy' - as backlash grows over potential 'Netflix tax'",
-        "link": "https://news.sky.com/story/bbc-boss-says-funding-question-is-moment-of-genuine-jeopardy-as-backlash-grows-over-potential-licence-fee-expansion-13620639",
-        "published": "Sun, 06 Dec 2026 00:53:00 +0000",
-        "source": "Sky News",
-        "provider": "SKY",
-        "categories": "",
-        "image": "https://e3.365dm.com/26/11/1920x1080/skynews-bbc-mattbrittin_7420576.jpg?20261130141850"
       },
       {
         "title": "MI6 chief warns of weaponised Russian lies boosted by AI during key election year",
@@ -82,18 +91,27 @@
         "provider": "METRO",
         "categories": "News UK Gerry McCann Kate McCann Madeleine McCann Missing",
         "image": "https://metro.co.uk/wp-content/uploads/2026/12/kate-madeleine-mccann-comp.png?w=646"
-      },
-      {
-        "title": "Iran quickly backtracks after claiming it shot down US F-16 over Hormuz",
-        "link": "https://metro.co.uk/2026/12/05/iran-quickly-backtracks-claiming-shot-us-f-16-hormuz-29836899/",
-        "published": "Sat, 05 Dec 2026 12:58:22 +0000",
-        "source": "Metro",
-        "provider": "METRO",
-        "categories": "News World Donald Trump Iran Iran war",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_323113096-756a.jpg?quality=90&strip=all&w=646"
       }
     ],
     "WORLD": [
+      {
+        "title": "‘You do not stand alone’: Albanese addresses crowd gathered at Sydney’s Bondi beach to honour terror attack victims",
+        "link": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
+        "published": "Sun, 06 Dec 2026 08:38:06 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Sydney Australia news Bondi beach Bondi beach terror attack New South Wales",
+        "image": "https://i.guim.co.uk/img/media/348ac046ccbe014f00c14e6ad6b1183522d9478a/13_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=32895be9c3e091571027ec145faa798f"
+      },
+      {
+        "title": "Thousands gather at Bondi Beach on one-year anniversary of terror attack",
+        "link": "https://news.sky.com/story/thousands-to-gather-at-bondi-beach-on-one-year-anniversary-of-terror-attack-13620666",
+        "published": "Sun, 06 Dec 2026 07:46:00 +0000",
+        "source": "Sky News",
+        "provider": "SKY",
+        "categories": "",
+        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-albanese-bondi_7425827.jpg?20261206082314"
+      },
       {
         "title": "Surfer in his 20s killed in suspected shark attack on NSW south coast",
         "link": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
@@ -102,15 +120,6 @@
         "provider": "GUARDIAN",
         "categories": "New South Wales Australia news Sharks Environment",
         "image": "https://i.guim.co.uk/img/media/f6afe74c42550c1a35c279f17f124b43c47c6d5b/0_23_1030_823/master/1030.jpg?width=140&quality=85&auto=format&fit=max&s=9ebd1f1d3d8d9f30219f95770b23a389"
-      },
-      {
-        "title": "Man arrested as crowds begin to gather at Sydney’s Bondi beach to honour victims of terror attack",
-        "link": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
-        "published": "Sun, 06 Dec 2026 06:40:36 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Sydney Australia news Bondi beach Bondi beach terror attack New South Wales",
-        "image": "https://i.guim.co.uk/img/media/6f91fd98586c93826de8f061623d73780ca4c421/0_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=8f9666f233072c3e5085488969679459"
       },
       {
         "title": "Heatwaves intensify in Queensland and WA as bushfire risk spikes in Australia’s south-east",
@@ -167,15 +176,6 @@
         "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_323113096-756a.jpg?quality=90&strip=all&w=646"
       },
       {
-        "title": "Eight hostages among 16 killed after gold mine attack",
-        "link": "https://news.sky.com/story/five-killed-and-foreign-nationals-held-hostage-in-pakistan-mine-attack-13620214",
-        "published": "Sat, 05 Dec 2026 11:32:00 +0000",
-        "source": "Sky News",
-        "provider": "SKY",
-        "categories": "",
-        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-pakistan-attack_7425624.jpg?20261205204651"
-      },
-      {
         "title": "MI6 chief warns Britain to ‘buckle up’ for more AI attacks from Russia",
         "link": "https://metro.co.uk/2026/12/05/mi6-chief-warns-britain-buckle-up-ai-attacks-russia-29836900/",
         "published": "Sat, 05 Dec 2026 11:17:52 +0000",
@@ -203,15 +203,6 @@
         "provider": "GUARDIAN",
         "categories": "Foreign policy Ed Miliband Foreign, Commonwealth and Development Office Israel West Bank Palestine Middle East and north Africa World news Politics UK news",
         "image": "https://i.guim.co.uk/img/media/ed06d0b6f45e3b2f6ea34bd9817ce31b61f01e16/898_0_4518_3614/master/4518.jpg?width=140&quality=85&auto=format&fit=max&s=fe08464515c523ba11815f6388fe7b28"
-      },
-      {
-        "title": "BBC boss warns of 'moment of genuine jeopardy' - as backlash grows over potential 'Netflix tax'",
-        "link": "https://news.sky.com/story/bbc-boss-says-funding-question-is-moment-of-genuine-jeopardy-as-backlash-grows-over-potential-licence-fee-expansion-13620639",
-        "published": "Sun, 06 Dec 2026 00:53:00 +0000",
-        "source": "Sky News",
-        "provider": "SKY",
-        "categories": "",
-        "image": "https://e3.365dm.com/26/11/1920x1080/skynews-bbc-mattbrittin_7420576.jpg?20261130141850"
       },
       {
         "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
@@ -250,6 +241,15 @@
         "image": "https://e3.365dm.com/26/06/1920x1080/skynews-bbc-broadcasting-house_7286698.jpg?20260630155602"
       },
       {
+        "title": "Nicola Sturgeon not told of NHS Grampian deaths, Humza Yousaf says",
+        "link": "https://news.sky.com/story/nicola-sturgeon-not-told-of-nhs-grampian-deaths-humza-yousaf-says-13619513",
+        "published": "Thu, 03 Dec 2026 10:27:00 +0000",
+        "source": "Sky News",
+        "provider": "SKY",
+        "categories": "",
+        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-nicola-sturgeon-humza-yousaf_7423261.jpg?20261203110615"
+      },
+      {
         "title": "What do the ‘biggest changes to stalking laws in a decade’ mean?",
         "link": "https://metro.co.uk/2026/11/26/biggest-changes-stalking-laws-a-decade-mean-29821082/",
         "published": "Thu, 26 Nov 2026 15:32:34 +0000",
@@ -278,6 +278,15 @@
       }
     ],
     "BUSINESS": [
+      {
+        "title": "There’s been a subtle change to popular comfort food in the UK",
+        "link": "https://metro.co.uk/2026/12/06/a-subtle-change-popular-comfort-food-uk-29822767/",
+        "published": "Sun, 06 Dec 2026 08:00:00 +0000",
+        "source": "Metro",
+        "provider": "METRO",
+        "categories": "Food Lifestyle Foodie Marks & Spencer Supermarkets Trends",
+        "image": "https://metro.co.uk/wp-content/uploads/2026/11/SEI_322114277-406d.jpg?quality=90&strip=all&w=646"
+      },
       {
         "title": "Woman in wheelchair dies after being hit by taxi",
         "link": "https://metro.co.uk/2026/12/05/woman-wheelchair-dies-hit-taxi-29836887/",
@@ -358,18 +367,18 @@
         "provider": "METRO",
         "categories": "News UK Business Court George Michael High Court Russia",
         "image": "https://metro.co.uk/wp-content/uploads/2026/11/PRI_79174084-feb4.jpg?quality=90&strip=all&w=646"
-      },
-      {
-        "title": "Job adverts to be legally required to include salary information",
-        "link": "https://metro.co.uk/2026/11/05/job-adverts-legally-required-include-salary-information-29770124/",
-        "published": "Thu, 05 Nov 2026 22:30:00 +0000",
-        "source": "Metro",
-        "provider": "METRO",
-        "categories": "News Politics Andy Burnham British Government Business Work",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/11/SEI_305078487-3c32.jpg?quality=90&strip=all&w=646"
       }
     ],
     "TECH": [
+      {
+        "title": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
+        "link": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
+        "published": "Sun, 06 Dec 2026 08:00:50 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Consumer affairs E-commerce AI (artificial intelligence) Small business Money Retail industry UK news Europe World news Business Technology sector Technology Christmas",
+        "image": "https://i.guim.co.uk/img/media/c717b22b295c8cd9ac9f414fe76eeead52245385/36_26_4024_3221/master/4024.jpg?width=140&quality=85&auto=format&fit=max&s=82b4970649181131424aacc56cc1c61b"
+      },
       {
         "title": "Your star sign’s weekly tarot horoscope reading for December 7 to December 13",
         "link": "https://metro.co.uk/2026/12/06/weekly-tarot-horoscope-reading-december-7-december-13-2026-29833308/",
@@ -450,15 +459,6 @@
         "provider": "SKY",
         "categories": "",
         "image": "https://e3.365dm.com/26/12/1920x1080/skynews-climate-temperatures_7423031.jpg?20261203034020"
-      },
-      {
-        "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
-        "link": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
-        "published": "Sat, 05 Dec 2026 13:49:14 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "AI (artificial intelligence) Cyberwar Russia MI6 UK security and counter-terrorism Espionage Europe UK news Hacking Technology World news Defence policy Politics",
-        "image": "https://i.guim.co.uk/img/media/dddb780d086f8ced458540dae4da4ea28cda19bb/2113_142_5278_4224/master/5278.jpg?width=140&quality=85&auto=format&fit=max&s=1a2c6e93095e374ba75c1b48873bc5f2"
       }
     ],
     "ENTERTAINMENT": [
@@ -555,6 +555,15 @@
     ],
     "STOCKS": [
       {
+        "title": "Could Lloyds shares gain 27% following the government’s latest AI warning?",
+        "link": "https://www.twelfthmagpie.com/",
+        "published": "Sun, 06 Dec 2026 08:29:00 +0000",
+        "source": "The Twelfth Magpie",
+        "provider": "MAGPIE",
+        "categories": "Growth Shares Investing Articles",
+        "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/05/Thumbnail-12M-1200x675.png"
+      },
+      {
         "title": "Meet the 53p penny stock that’s turned £5,000 into £7,800 in 2026 (and is tipped to keep rising in 2027)",
         "link": "https://www.twelfthmagpie.com/2026/12/06/meet-the-53p-penny-stock-thats-turned-5000-into-7800-in-2026-and-is-tipped-to-keep-rising-in-2027/",
         "published": "Sun, 06 Dec 2026 07:37:00 +0000",
@@ -607,15 +616,6 @@
         "provider": "MAGPIE",
         "categories": "Dividend Shares Investing Articles",
         "image": "https://www.twelfthmagpie.com/wp-content/uploads/2024/08/Manchester-tram-1200x803.jpg"
-      },
-      {
-        "title": "Here’s why Warren Buffett’s investing legacy will live for decades",
-        "link": "https://www.twelfthmagpie.com/2026/12/05/heres-why-warren-buffetts-investing-legacy-will-live-for-decades/",
-        "published": "Sat, 05 Dec 2026 12:15:00 +0000",
-        "source": "The Twelfth Magpie",
-        "provider": "MAGPIE",
-        "categories": "Investing Articles US Stock",
-        "image": "https://www.twelfthmagpie.com/wp-content/uploads/2021/11/Buffett.jpg"
       },
       {
         "title": "Wall Street gears up for 23/5 trading: What investors need to know",
@@ -744,7 +744,7 @@
           },
           "REUTERS": {
             "ok": true,
-            "count": 11,
+            "count": 10,
             "retainedPrevious": 0,
             "errors": [
               "https://www.reuters.com/arc/outboundfeeds/v3/all/?outputType=xml: 404 Not Found"
@@ -768,13 +768,13 @@
             "image": "https://e3.365dm.com/26/12/1920x1080/skynews-james-matthews_7425785.png?20261206071248"
           },
           {
-            "title": "BBC boss warns of 'moment of genuine jeopardy' - as backlash grows over potential 'Netflix tax'",
-            "link": "https://news.sky.com/story/bbc-boss-says-funding-question-is-moment-of-genuine-jeopardy-as-backlash-grows-over-potential-licence-fee-expansion-13620639",
-            "published": "Sun, 06 Dec 2026 00:53:00 +0000",
+            "title": "British man freed after 18 years in Dubai prison",
+            "link": "https://news.sky.com/story/british-man-freed-after-18-years-in-dubai-prison-13620643",
+            "published": "Sun, 06 Dec 2026 03:38:00 +0000",
             "source": "Sky News",
             "provider": "SKY",
             "categories": "",
-            "image": "https://e3.365dm.com/26/11/1920x1080/skynews-bbc-mattbrittin_7420576.jpg?20261130141850"
+            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ryan-cornelius-heathrow_7425766.jpg?20261206034942"
           },
           {
             "title": "Three migrants, including 11-year-old girl, die in Channel crossings in two days",
@@ -860,6 +860,15 @@
             "image": "https://e3.365dm.com/25/11/1920x1080/skynews-kremlin-russia-putin_7084879.jpg?20251118110248"
           },
           {
+            "title": "Thousands gather at Bondi Beach on one-year anniversary of terror attack",
+            "link": "https://news.sky.com/story/thousands-to-gather-at-bondi-beach-on-one-year-anniversary-of-terror-attack-13620666",
+            "published": "Sun, 06 Dec 2026 07:46:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-albanese-bondi_7425827.jpg?20261206082314"
+          },
+          {
             "title": "Eight hostages among 16 killed after gold mine attack",
             "link": "https://news.sky.com/story/five-killed-and-foreign-nationals-held-hostage-in-pakistan-mine-attack-13620214",
             "published": "Sat, 05 Dec 2026 11:32:00 +0000",
@@ -930,27 +939,9 @@
             "provider": "SKY",
             "categories": "",
             "image": "https://e3.365dm.com/26/12/1920x1080/skynews-mike-waltz-donald-trump_7424749.jpg?20261205081902"
-          },
-          {
-            "title": "Donald Trump posthumously pardons singer Billie Holiday",
-            "link": "https://news.sky.com/story/donald-trump-posthumously-pardons-singer-billie-holiday-for-1947-drugs-conviction-13620107",
-            "published": "Fri, 04 Dec 2026 20:56:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-billie-holiday-singer_7424641.jpg?20261204222654"
           }
         ],
         "POLITICS": [
-          {
-            "title": "BBC boss warns of 'moment of genuine jeopardy' - as backlash grows over potential 'Netflix tax'",
-            "link": "https://news.sky.com/story/bbc-boss-says-funding-question-is-moment-of-genuine-jeopardy-as-backlash-grows-over-potential-licence-fee-expansion-13620639",
-            "published": "Sun, 06 Dec 2026 00:53:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/26/11/1920x1080/skynews-bbc-mattbrittin_7420576.jpg?20261130141850"
-          },
           {
             "title": "Reform mayor quits party",
             "link": "https://news.sky.com/story/reform-mayor-quits-party-to-sit-as-independent-blaming-obstacles-in-national-politics-13620144",
@@ -1258,7 +1249,7 @@
         },
         "POLITICS": {
           "ok": true,
-          "count": 9
+          "count": 8
         },
         "BUSINESS": {
           "ok": true,
@@ -1595,6 +1586,15 @@
             "image": "https://i.guim.co.uk/img/media/7f3e75cd85a3afe0543d7eba1a4dad13a607c590/303_0_4962_3970/master/4962.jpg?width=140&quality=85&auto=format&fit=max&s=58a2333195db080e51bf556dd52a5481"
           },
           {
+            "title": "‘You do not stand alone’: Albanese addresses crowd gathered at Sydney’s Bondi beach to honour terror attack victims",
+            "link": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
+            "published": "Sun, 06 Dec 2026 08:38:06 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Sydney Australia news Bondi beach Bondi beach terror attack New South Wales",
+            "image": "https://i.guim.co.uk/img/media/348ac046ccbe014f00c14e6ad6b1183522d9478a/13_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=32895be9c3e091571027ec145faa798f"
+          },
+          {
             "title": "Surfer in his 20s killed in suspected shark attack on NSW south coast",
             "link": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
             "published": "Sun, 06 Dec 2026 07:27:39 GMT",
@@ -1602,15 +1602,6 @@
             "provider": "GUARDIAN",
             "categories": "New South Wales Australia news Sharks Environment",
             "image": "https://i.guim.co.uk/img/media/f6afe74c42550c1a35c279f17f124b43c47c6d5b/0_23_1030_823/master/1030.jpg?width=140&quality=85&auto=format&fit=max&s=9ebd1f1d3d8d9f30219f95770b23a389"
-          },
-          {
-            "title": "Man arrested as crowds begin to gather at Sydney’s Bondi beach to honour victims of terror attack",
-            "link": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
-            "published": "Sun, 06 Dec 2026 06:40:36 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Sydney Australia news Bondi beach Bondi beach terror attack New South Wales",
-            "image": "https://i.guim.co.uk/img/media/6f91fd98586c93826de8f061623d73780ca4c421/0_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=8f9666f233072c3e5085488969679459"
           },
           {
             "title": "Heatwaves intensify in Queensland and WA as bushfire risk spikes in Australia’s south-east",
@@ -2069,6 +2060,15 @@
             "image": "https://i.guim.co.uk/img/media/526c6b45bf7f68f5930e4bb0f153ca40f4291cd3/560_0_4822_3857/master/4822.jpg?width=140&quality=85&auto=format&fit=max&s=d6a0fe2a0e939af5507ecfedbcf072cc"
           },
           {
+            "title": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
+            "link": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
+            "published": "Sun, 06 Dec 2026 08:00:50 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Consumer affairs E-commerce AI (artificial intelligence) Small business Money Retail industry UK news Europe World news Business Technology sector Technology Christmas",
+            "image": "https://i.guim.co.uk/img/media/c717b22b295c8cd9ac9f414fe76eeead52245385/36_26_4024_3221/master/4024.jpg?width=140&quality=85&auto=format&fit=max&s=82b4970649181131424aacc56cc1c61b"
+          },
+          {
             "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
             "link": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
             "published": "Sat, 05 Dec 2026 19:15:21 GMT",
@@ -2094,15 +2094,6 @@
             "provider": "GUARDIAN",
             "categories": "US news AI (artificial intelligence) Computing Technology Hacking Trump administration US politics",
             "image": "https://i.guim.co.uk/img/media/38f6133c53114641c4f3fa139e9c506521994e15/1_0_2999_2400/master/2999.jpg?width=140&quality=85&auto=format&fit=max&s=b178b167bc0b6d7b67d5da6d968a54ea"
-          },
-          {
-            "title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
-            "link": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
-            "published": "Fri, 04 Dec 2026 10:00:42 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Global economy OECD Business Economics Energy US-Israel war on Iran World news AI (artificial intelligence) Technology sector",
-            "image": "https://i.guim.co.uk/img/media/8ba5835b3449eac6318f0ec45c764e3d549602f2/540_0_4492_3592/master/4492.jpg?width=140&quality=85&auto=format&fit=max&s=23115109aefe50ad77a5cb90d6bb2239"
           },
           {
             "title": "‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US",
@@ -2401,6 +2392,15 @@
       "categories": {
         "UK": [
           {
+            "title": "Another major central London hub could be pedestrianised after mayor backs plans",
+            "link": "https://metro.co.uk/2026/12/06/another-major-central-london-hub-pedestrianised-mayor-backs-plans-29833374/",
+            "published": "Sun, 06 Dec 2026 08:00:00 +0000",
+            "source": "Metro",
+            "provider": "METRO",
+            "categories": "News UK London Sadiq Khan Westminster",
+            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_227733693-a7e0.jpg?quality=90&strip=all&w=646"
+          },
+          {
             "title": "International manhunt for boy, 4, kidnapped from mum’s car by masked men",
             "link": "https://metro.co.uk/2026/12/05/international-manhunt-boy-4-kidnapped-car-mum-attacked-29837137/",
             "published": "Sat, 05 Dec 2026 17:03:20 +0000",
@@ -2570,15 +2570,6 @@
             "provider": "METRO",
             "categories": "News Weird Relationships",
             "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_322948291-b9bc.jpg?quality=90&strip=all&w=646"
-          },
-          {
-            "title": "Long rush hour delays on M25 after vehicle fire closes motorway",
-            "link": "https://metro.co.uk/2026/12/03/long-rush-hour-delays-m25-vehicle-fire-closes-motorway-29834943/",
-            "published": "Thu, 03 Dec 2026 16:46:28 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "News UK Kent M25 motorway National Highways",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_318421167-5958.jpg?quality=90&strip=all&w=646"
           }
         ],
         "WORLD": [
@@ -3046,6 +3037,15 @@
             "image": "https://metro.co.uk/wp-content/uploads/2026/07/coverimages55876646-8769.jpg?quality=90&strip=all&w=646"
           },
           {
+            "title": "There’s been a subtle change to popular comfort food in the UK",
+            "link": "https://metro.co.uk/2026/12/06/a-subtle-change-popular-comfort-food-uk-29822767/",
+            "published": "Sun, 06 Dec 2026 08:00:00 +0000",
+            "source": "Metro",
+            "provider": "METRO",
+            "categories": "Food Lifestyle Foodie Marks & Spencer Supermarkets Trends",
+            "image": "https://metro.co.uk/wp-content/uploads/2026/11/SEI_322114277-406d.jpg?quality=90&strip=all&w=646"
+          },
+          {
             "title": "Woman in wheelchair dies after being hit by taxi",
             "link": "https://metro.co.uk/2026/12/05/woman-wheelchair-dies-hit-taxi-29836887/",
             "published": "Sat, 05 Dec 2026 10:31:22 +0000",
@@ -3282,7 +3282,7 @@
         },
         "BUSINESS": {
           "ok": true,
-          "count": 19
+          "count": 20
         },
         "TECH": {
           "ok": true,
@@ -3691,15 +3691,6 @@
             "image": ""
           },
           {
-            "title": "Tesla, SpaceX yet to agree on mega merger",
-            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVTJfZzZlcHJGa1NPUFNGZWxmTHRrRzhKaUU4bkFJbVpmeGVoTjh3ZmRFSWVzb0VCbXN5VTh6bF9HY3dTWmI4MEx2WlpxV05Vdng2UUlTeTZJbmhVbG5leWRTaXQ1SzNLMTZrd0hzMmZBVUJFY1NCSmppWTJhN0dZMlIxaU95dVEyb0ZlNUJqMjZ2TUFkY1pydHVNRnZDbmVwZ2h4RWFzbzJHNlFV?oc=5",
-            "published": "Thu, 03 Dec 2026 16:00:00 GMT",
-            "source": "Reuters",
-            "provider": "REUTERS",
-            "categories": "",
-            "image": ""
-          },
-          {
             "title": "Gulf markets mixed as Iran conflict, maritime risks weigh on investors",
             "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV1NGQzRlNGd5aXJYUklUbnd6V1dlLU9DN2pISjRWejVERS10Q0Jqd0c1MThaQ1JGdGN1ZjlHUkNiMkc3bEh0bGZ5VVI2WFdxRE1JNXBfREFxQVFieHpVcnJjWHViNmE5SnRSOUhLV1ZrTFNsOHJfckN2QUZjNjg0U1Z3MTlhNDFURHZEV3dkNlBBcFA1dVdNMUluZ0N3X3dyRUY1RjlpVXJ6cF83WWozblNvcHhCM3Zw?oc=5",
             "published": "Wed, 02 Dec 2026 12:50:10 GMT",
@@ -3773,7 +3764,7 @@
         },
         "STOCKS": {
           "ok": true,
-          "count": 11,
+          "count": 10,
           "retainedPrevious": 0,
           "errors": [
             "https://www.reuters.com/arc/outboundfeeds/v3/all/?outputType=xml: 404 Not Found"
@@ -3784,6 +3775,15 @@
     "MAGPIE": {
       "categories": {
         "STOCKS": [
+          {
+            "title": "Could Lloyds shares gain 27% following the government’s latest AI warning?",
+            "link": "https://www.twelfthmagpie.com/",
+            "published": "Sun, 06 Dec 2026 08:29:00 +0000",
+            "source": "The Twelfth Magpie",
+            "provider": "MAGPIE",
+            "categories": "Growth Shares Investing Articles",
+            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/05/Thumbnail-12M-1200x675.png"
+          },
           {
             "title": "Meet the 53p penny stock that’s turned £5,000 into £7,800 in 2026 (and is tipped to keep rising in 2027)",
             "link": "https://www.twelfthmagpie.com/2026/12/06/meet-the-53p-penny-stock-thats-turned-5000-into-7800-in-2026-and-is-tipped-to-keep-rising-in-2027/",
@@ -3864,15 +3864,6 @@
             "provider": "MAGPIE",
             "categories": "Growth Shares Investing Articles",
             "image": "https://www.twelfthmagpie.com/wp-content/uploads/2024/12/2025-And-Beyond-1200x675.jpg"
-          },
-          {
-            "title": "How I aim to turn £100 a week into a £297,830 portfolio with a Stocks and Shares ISA",
-            "link": "https://www.twelfthmagpie.com/2026/12/05/how-i-aim-to-turn-100-a-week-into-a-297830-portfolio-with-a-stocks-and-shares-isa/",
-            "published": "Sat, 05 Dec 2026 07:15:00 +0000",
-            "source": "The Twelfth Magpie",
-            "provider": "MAGPIE",
-            "categories": "Dividend Shares Investing Articles",
-            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/10/Stock_CashWallet.jpeg"
           }
         ]
       },
@@ -3888,5 +3879,5 @@
       }
     }
   },
-  "stocksUpdated": "2026-12-06T07:46:22.179Z"
+  "stocksUpdated": "2026-12-06T08:44:13.766Z"
 }
