@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T20:42:39.493Z",
+  "updated": "2026-12-07T00:05:52.204Z",
   "charts": {
     "AUDIOBOOKS": [
       {
@@ -67,7 +67,7 @@
       {
         "title": "Guinness World Records 2027",
         "author": "",
-        "image": "http://www.bibdsl.co.uk/bds-images/l/978180/9781806500222.jpg"
+        "image": "http://www.bibdsl.co.uk/bds-images/m/978180/9781806500222.jpg"
       },
       {
         "title": "Gruffalo Granny",
@@ -123,15 +123,15 @@
   "health": {
     "BOOKS": {
       "status": "healthy",
-      "checkedAt": "2026-12-06T20:42:39.493Z",
-      "lastSuccessfulRefresh": "2026-12-06T20:42:39.493Z",
+      "checkedAt": "2026-12-07T00:05:52.204Z",
+      "lastSuccessfulRefresh": "2026-12-07T00:05:52.204Z",
       "reason": ""
     },
     "AUDIOBOOKS": {
       "status": "stale",
-      "checkedAt": "2026-12-06T20:42:53.477Z",
+      "checkedAt": "2026-12-07T00:06:30.112Z",
       "lastSuccessfulRefresh": "2026-12-03T18:45:16.804Z",
-      "reason": "503 https://www.audible.co.uk/charts/best"
+      "reason": "expected exactly 10 ranked titles, got 0"
     }
   }
 }
