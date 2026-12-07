@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T08:30:35.823Z",
+  "updated": "2026-12-07T21:43:33.005Z",
   "charts": {
     "AUDIOBOOKS": [
       {
@@ -67,7 +67,7 @@
       {
         "title": "Guinness World Records 2027",
         "author": "",
-        "image": "http://www.bibdsl.co.uk/bds-images/m/978180/9781806500222.jpg"
+        "image": "http://www.bibdsl.co.uk/bds-images/l/978180/9781806500222.jpg"
       },
       {
         "title": "Gruffalo Granny",
@@ -77,7 +77,7 @@
       {
         "title": "Michael",
         "author": "Bob Mortimer",
-        "image": "https://storage.googleapis.com/lr-assets/bds-images/m/978140/9781405985451.jpg"
+        "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978139/9781398548091.jpg"
       },
       {
         "title": "Murdoku",
@@ -123,13 +123,13 @@
   "health": {
     "BOOKS": {
       "status": "healthy",
-      "checkedAt": "2026-12-07T08:30:35.823Z",
-      "lastSuccessfulRefresh": "2026-12-07T08:30:35.823Z",
+      "checkedAt": "2026-12-07T21:43:33.005Z",
+      "lastSuccessfulRefresh": "2026-12-07T21:43:33.005Z",
       "reason": ""
     },
     "AUDIOBOOKS": {
       "status": "stale",
-      "checkedAt": "2026-12-07T08:31:50.715Z",
+      "checkedAt": "2026-12-07T21:43:47.906Z",
       "lastSuccessfulRefresh": "2026-12-03T18:45:16.804Z",
       "reason": "503 https://www.audible.co.uk/charts/best"
     }
