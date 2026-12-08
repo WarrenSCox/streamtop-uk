@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T07:33:48.989Z",
+  "updated": "2026-12-08T18:43:58.827Z",
   "charts": {
     "AUDIOBOOKS": [
       {
@@ -15,22 +15,22 @@
         "image": "https://m.media-amazon.com/images/I/51sHa2PFlvL._SL500_.jpg"
       },
       {
+        "title": "Dungeon Crawler Carl",
+        "author": "Matt Dinniman",
+        "narrator": "Jeff Hays",
+        "image": "https://m.media-amazon.com/images/I/51HIZdnqASL._SL500_.jpg"
+      },
+      {
         "title": "Exoplanet",
         "author": "Benjamin Percy",
         "narrator": "Anthony Mackie , Ariana DeBose , John Leguizamo , Ray Porter , Cherry Jones , Aida Osman , Charlie Plummer , Sufe Bradshaw , Full cast",
-        "image": "https://covers.openlibrary.org/b/id/15286017-L.jpg"
+        "image": "https://m.media-amazon.com/images/I/51QMmltt5IL._SL500_.jpg"
       },
       {
         "title": "Sunrise on the Reaping (The Hunger Games)",
         "author": "Suzanne Collins",
         "narrator": "Jefferson White",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f0/5c/b6/f05cb68a-da4c-f986-ebf3-14af7fbaf690/9781546171492.png/600x600bb.jpg"
-      },
-      {
-        "title": "Dungeon Crawler Carl",
-        "author": "Matt Dinniman",
-        "narrator": "Jeff Hays",
-        "image": "https://covers.openlibrary.org/b/id/15143022-L.jpg"
+        "image": "https://m.media-amazon.com/images/I/51aRJv+TnTL._SL500_.jpg"
       },
       {
         "title": "The Hunger Games",
@@ -45,10 +45,10 @@
         "image": ""
       },
       {
-        "title": "A Court of Splintered Harmony",
-        "author": "Sarah J. Maas",
-        "narrator": "Elizabeth Evans",
-        "image": "https://covers.openlibrary.org/b/id/15273593-L.jpg"
+        "title": "The Primal Hunter 16: A LitRPG Adventure",
+        "author": "Zogarth",
+        "narrator": "Travis Baldree",
+        "image": ""
       },
       {
         "title": "Carl's Doomsday Scenario",
@@ -57,10 +57,10 @@
         "image": "https://covers.openlibrary.org/b/id/11702962-L.jpg"
       },
       {
-        "title": "The Dungeon Anarchist's Cookbook",
-        "author": "Matt Dinniman",
-        "narrator": "Jeff Hays , The Critical Drinker",
-        "image": "https://covers.openlibrary.org/b/id/15277856-L.jpg"
+        "title": "A Court of Splintered Harmony",
+        "author": "Sarah J. Maas",
+        "narrator": "Elizabeth Evans",
+        "image": "https://covers.openlibrary.org/b/id/15273593-L.jpg"
       }
     ],
     "BOOKS": [
@@ -123,15 +123,15 @@
   "health": {
     "BOOKS": {
       "status": "healthy",
-      "checkedAt": "2026-12-08T07:33:48.989Z",
-      "lastSuccessfulRefresh": "2026-12-08T07:33:48.989Z",
+      "checkedAt": "2026-12-08T18:43:58.827Z",
+      "lastSuccessfulRefresh": "2026-12-08T18:43:58.827Z",
       "reason": ""
     },
     "AUDIOBOOKS": {
-      "status": "stale",
-      "checkedAt": "2026-12-08T07:34:00.797Z",
-      "lastSuccessfulRefresh": "2026-12-03T18:45:16.804Z",
-      "reason": "503 https://www.audible.co.uk/charts/best"
+      "status": "healthy",
+      "checkedAt": "2026-12-08T18:44:13.431Z",
+      "lastSuccessfulRefresh": "2026-12-08T18:44:13.431Z",
+      "reason": ""
     }
   }
 }
