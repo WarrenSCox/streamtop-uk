@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T21:43:33.005Z",
+  "updated": "2026-12-08T02:15:52.322Z",
   "charts": {
     "AUDIOBOOKS": [
       {
@@ -92,7 +92,7 @@
       {
         "title": "Is This a Plum?",
         "author": "",
-        "image": "http://www.bibdsl.co.uk/bds-images/l/978024/9780241770535.jpg"
+        "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978024/9780241770511.jpg"
       },
       {
         "title": "Fight or Flight",
@@ -123,13 +123,13 @@
   "health": {
     "BOOKS": {
       "status": "healthy",
-      "checkedAt": "2026-12-07T21:43:33.005Z",
-      "lastSuccessfulRefresh": "2026-12-07T21:43:33.005Z",
+      "checkedAt": "2026-12-08T02:15:52.323Z",
+      "lastSuccessfulRefresh": "2026-12-08T02:15:52.323Z",
       "reason": ""
     },
     "AUDIOBOOKS": {
       "status": "stale",
-      "checkedAt": "2026-12-07T21:43:47.906Z",
+      "checkedAt": "2026-12-08T02:16:05.460Z",
       "lastSuccessfulRefresh": "2026-12-03T18:45:16.804Z",
       "reason": "503 https://www.audible.co.uk/charts/best"
     }
