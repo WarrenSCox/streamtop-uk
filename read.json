@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T11:39:14.722Z",
+  "updated": "2026-12-09T18:49:22.575Z",
   "charts": {
     "AUDIOBOOKS": [
       {
@@ -27,6 +27,12 @@
         "image": "https://covers.openlibrary.org/b/id/15143022-L.jpg"
       },
       {
+        "title": "Exoplanet",
+        "author": "Benjamin Percy",
+        "narrator": "Anthony Mackie , Ariana DeBose , John Leguizamo , Ray Porter , Cherry Jones , Aida Osman , Charlie Plummer , Sufe Bradshaw , Full cast",
+        "image": "https://covers.openlibrary.org/b/id/15288868-L.jpg"
+      },
+      {
         "title": "Mania: An Alexander Gregory Thriller (The Alexander Gregory Thrillers Book 4)",
         "author": "LJ Ross",
         "narrator": "Richard Armitage",
@@ -39,22 +45,16 @@
         "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f0/5c/b6/f05cb68a-da4c-f986-ebf3-14af7fbaf690/9781546171492.png/600x600bb.jpg"
       },
       {
-        "title": "Exoplanet",
-        "author": "Benjamin Percy",
-        "narrator": "Anthony Mackie , Ariana DeBose , John Leguizamo , Ray Porter , Cherry Jones , Aida Osman , Charlie Plummer , Sufe Bradshaw , Full cast",
-        "image": "https://covers.openlibrary.org/b/id/15288868-L.jpg"
-      },
-      {
         "title": "The Primal Hunter 16: A LitRPG Adventure",
         "author": "Zogarth",
         "narrator": "Travis Baldree",
         "image": ""
       },
       {
-        "title": "The Hunger Games",
-        "author": "Suzanne Collins",
-        "narrator": "Tatiana Maslany",
-        "image": "https://covers.openlibrary.org/b/id/12646537-L.jpg"
+        "title": "The Honeymoon Cruise",
+        "author": "Jenny Blackhurst",
+        "narrator": "Maxine Peake",
+        "image": "https://m.media-amazon.com/images/I/51tUtvlgOsL._SL500_.jpg"
       },
       {
         "title": "Carl's Doomsday Scenario",
@@ -65,19 +65,14 @@
     ],
     "BOOKS": [
       {
-        "title": "Guinness World Records 2027",
-        "author": "",
-        "image": "http://www.bibdsl.co.uk/bds-images/l/978180/9781806500222.jpg"
-      },
-      {
         "title": "Gruffalo Granny",
-        "author": "",
+        "author": "Julia Donaldson. New",
         "image": "https://storage.googleapis.com/lr-assets/main/covers/1780656267-9781035065516-324x400.jpg"
       },
       {
-        "title": "Michael",
-        "author": "Bob Mortimer",
-        "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978139/9781398548091.jpg"
+        "title": "Guinness World Records 2027",
+        "author": "",
+        "image": "http://www.bibdsl.co.uk/bds-images/l/978180/9781806500222.jpg"
       },
       {
         "title": "Murdoku",
@@ -85,9 +80,9 @@
         "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978140/9781405985451.jpg"
       },
       {
-        "title": "The Killer Isn't™ Alice",
-        "author": "Iris Starling",
-        "image": "https://storage.googleapis.com/lr-assets/bds-images/m/978024/9780241770511.jpg"
+        "title": "Michael",
+        "author": "Bob Mortimer",
+        "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978139/9781398548091.jpg"
       },
       {
         "title": "Is This a Plum?",
@@ -95,24 +90,29 @@
         "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978024/9780241770511.jpg"
       },
       {
+        "title": "The Killer Isn't™ Alice",
+        "author": "Iris Starling",
+        "image": "http://www.bibdsl.co.uk/bds-images/m/978152/9781529954340.jpg"
+      },
+      {
+        "title": "Bored of Lunch. Prep & Go",
+        "author": "Nathan Anthony",
+        "image": "https://storage.googleapis.com/lr-assets/bds-images/m/978024/9780241745212.jpg"
+      },
+      {
         "title": "Fight or Flight",
         "author": "",
         "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978024/9780241745212.jpg"
       },
       {
-        "title": "Sunrise on the Reaping",
-        "author": "Suzanne Collins",
-        "image": "http://www.bibdsl.co.uk/bds-images/l/978070/9780702350283.jpg"
-      },
-      {
-        "title": "Lottie Brooks's Twelve Disasters of Christmas",
-        "author": "",
-        "image": "https://storage.googleapis.com/lr-assets/bds-images/m/978024/9780241799536.jpg"
-      },
-      {
         "title": "Is It Too Late to Make a Run for It?",
         "author": "Judi Dench and 1 more",
         "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978024/9780241799536.jpg"
+      },
+      {
+        "title": "Sunrise on the Reaping",
+        "author": "Suzanne Collins",
+        "image": "http://www.bibdsl.co.uk/bds-images/l/978070/9780702350283.jpg"
       }
     ]
   },
@@ -122,16 +122,16 @@
   },
   "health": {
     "BOOKS": {
-      "status": "stale",
-      "checkedAt": "2026-12-09T11:39:14.722Z",
-      "lastSuccessfulRefresh": "2026-12-09T04:41:13.530Z",
-      "reason": "expected exactly 10 ranked titles, got 0"
+      "status": "healthy",
+      "checkedAt": "2026-12-09T18:49:22.575Z",
+      "lastSuccessfulRefresh": "2026-12-09T18:49:22.575Z",
+      "reason": ""
     },
     "AUDIOBOOKS": {
-      "status": "stale",
-      "checkedAt": "2026-12-09T11:39:14.992Z",
-      "lastSuccessfulRefresh": "2026-12-09T04:41:29.683Z",
-      "reason": "expected exactly 10 ranked titles, got 0"
+      "status": "healthy",
+      "checkedAt": "2026-12-09T18:49:58.001Z",
+      "lastSuccessfulRefresh": "2026-12-09T18:49:58.001Z",
+      "reason": ""
     }
   }
 }
