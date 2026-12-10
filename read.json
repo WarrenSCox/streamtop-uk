@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T03:17:58.325Z",
+  "updated": "2026-12-10T08:11:40.353Z",
   "charts": {
     "AUDIOBOOKS": [
       {
@@ -9,15 +9,21 @@
         "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/a8/5c/e4a85c40-36a7-ac29-d01b-b4e7d92e76b1/9781398548121.jpg/600x600bb.jpg"
       },
       {
+        "title": "Last Ride",
+        "author": "Craig Alanson",
+        "narrator": "R.C. Bray",
+        "image": ""
+      },
+      {
         "title": "All She Wants for Christmas",
         "author": "Lisa Jewell",
         "narrator": "Ruth Wilson , Matthew Rhys , Phoebe Dynevor , Harriet Walter",
         "image": "https://m.media-amazon.com/images/I/51sHa2PFlvL._SL500_.jpg"
       },
       {
-        "title": "Last Ride",
-        "author": "Craig Alanson",
-        "narrator": "R.C. Bray",
+        "title": "The Primal Hunter 16: A LitRPG Adventure",
+        "author": "Zogarth",
+        "narrator": "Travis Baldree",
         "image": ""
       },
       {
@@ -30,37 +36,31 @@
         "title": "Exoplanet",
         "author": "Benjamin Percy",
         "narrator": "Anthony Mackie , Ariana DeBose , John Leguizamo , Ray Porter , Cherry Jones , Aida Osman , Charlie Plummer , Sufe Bradshaw , Full cast",
-        "image": "https://covers.openlibrary.org/b/id/15288868-L.jpg"
-      },
-      {
-        "title": "Mania: An Alexander Gregory Thriller (The Alexander Gregory Thrillers Book 4)",
-        "author": "LJ Ross",
-        "narrator": "Richard Armitage",
-        "image": ""
+        "image": "https://m.media-amazon.com/images/I/51QMmltt5IL._SL500_.jpg"
       },
       {
         "title": "Sunrise on the Reaping (The Hunger Games)",
         "author": "Suzanne Collins",
         "narrator": "Jefferson White",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f0/5c/b6/f05cb68a-da4c-f986-ebf3-14af7fbaf690/9781546171492.png/600x600bb.jpg"
-      },
-      {
-        "title": "The Primal Hunter 16: A LitRPG Adventure",
-        "author": "Zogarth",
-        "narrator": "Travis Baldree",
-        "image": ""
-      },
-      {
-        "title": "The Honeymoon Cruise",
-        "author": "Jenny Blackhurst",
-        "narrator": "Maxine Peake",
-        "image": "https://m.media-amazon.com/images/I/51tUtvlgOsL._SL500_.jpg"
+        "image": "https://m.media-amazon.com/images/I/51aRJv+TnTL._SL500_.jpg"
       },
       {
         "title": "Carl's Doomsday Scenario",
         "author": "Matt Dinniman",
         "narrator": "Jeff Hays",
-        "image": "https://covers.openlibrary.org/b/id/11702962-L.jpg"
+        "image": "https://m.media-amazon.com/images/I/51e1PKKdv8L._SL500_.jpg"
+      },
+      {
+        "title": "The Dungeon Anarchist's Cookbook",
+        "author": "Matt Dinniman",
+        "narrator": "Jeff Hays , The Critical Drinker",
+        "image": "https://m.media-amazon.com/images/I/518nfG1FaYL._SL500_.jpg"
+      },
+      {
+        "title": "The Art of Allowing",
+        "author": "Esther Hicks",
+        "narrator": "Esther Hicks",
+        "image": "https://m.media-amazon.com/images/I/51Hy+N4HQCL._SL500_.jpg"
       }
     ],
     "BOOKS": [
@@ -123,15 +123,15 @@
   "health": {
     "BOOKS": {
       "status": "healthy",
-      "checkedAt": "2026-12-10T03:17:58.326Z",
-      "lastSuccessfulRefresh": "2026-12-10T03:17:58.326Z",
+      "checkedAt": "2026-12-10T08:11:40.353Z",
+      "lastSuccessfulRefresh": "2026-12-10T08:11:40.353Z",
       "reason": ""
     },
     "AUDIOBOOKS": {
-      "status": "stale",
-      "checkedAt": "2026-12-10T03:18:13.523Z",
-      "lastSuccessfulRefresh": "2026-12-09T18:49:58.001Z",
-      "reason": "503 https://www.audible.co.uk/charts/best"
+      "status": "healthy",
+      "checkedAt": "2026-12-10T08:11:51.490Z",
+      "lastSuccessfulRefresh": "2026-12-10T08:11:51.490Z",
+      "reason": ""
     }
   }
 }
