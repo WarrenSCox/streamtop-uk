@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T08:11:40.353Z",
+  "updated": "2026-12-10T23:02:53.400Z",
   "charts": {
     "AUDIOBOOKS": [
       {
@@ -9,9 +9,9 @@
         "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/a8/5c/e4a85c40-36a7-ac29-d01b-b4e7d92e76b1/9781398548121.jpg/600x600bb.jpg"
       },
       {
-        "title": "Last Ride",
-        "author": "Craig Alanson",
-        "narrator": "R.C. Bray",
+        "title": "The Primal Hunter 16: A LitRPG Adventure",
+        "author": "Zogarth",
+        "narrator": "Travis Baldree",
         "image": ""
       },
       {
@@ -21,9 +21,9 @@
         "image": "https://m.media-amazon.com/images/I/51sHa2PFlvL._SL500_.jpg"
       },
       {
-        "title": "The Primal Hunter 16: A LitRPG Adventure",
-        "author": "Zogarth",
-        "narrator": "Travis Baldree",
+        "title": "Last Ride",
+        "author": "Craig Alanson",
+        "narrator": "R.C. Bray",
         "image": ""
       },
       {
@@ -36,7 +36,7 @@
         "title": "Exoplanet",
         "author": "Benjamin Percy",
         "narrator": "Anthony Mackie , Ariana DeBose , John Leguizamo , Ray Porter , Cherry Jones , Aida Osman , Charlie Plummer , Sufe Bradshaw , Full cast",
-        "image": "https://m.media-amazon.com/images/I/51QMmltt5IL._SL500_.jpg"
+        "image": "https://covers.openlibrary.org/b/id/15288868-L.jpg"
       },
       {
         "title": "Sunrise on the Reaping (The Hunger Games)",
@@ -48,19 +48,19 @@
         "title": "Carl's Doomsday Scenario",
         "author": "Matt Dinniman",
         "narrator": "Jeff Hays",
-        "image": "https://m.media-amazon.com/images/I/51e1PKKdv8L._SL500_.jpg"
-      },
-      {
-        "title": "The Dungeon Anarchist's Cookbook",
-        "author": "Matt Dinniman",
-        "narrator": "Jeff Hays , The Critical Drinker",
-        "image": "https://m.media-amazon.com/images/I/518nfG1FaYL._SL500_.jpg"
+        "image": "https://covers.openlibrary.org/b/id/11702962-L.jpg"
       },
       {
         "title": "The Art of Allowing",
         "author": "Esther Hicks",
         "narrator": "Esther Hicks",
         "image": "https://m.media-amazon.com/images/I/51Hy+N4HQCL._SL500_.jpg"
+      },
+      {
+        "title": "The Dungeon Anarchist's Cookbook",
+        "author": "Matt Dinniman",
+        "narrator": "Jeff Hays , The Critical Drinker",
+        "image": "https://covers.openlibrary.org/b/id/15277856-L.jpg"
       }
     ],
     "BOOKS": [
@@ -123,14 +123,14 @@
   "health": {
     "BOOKS": {
       "status": "healthy",
-      "checkedAt": "2026-12-10T08:11:40.353Z",
-      "lastSuccessfulRefresh": "2026-12-10T08:11:40.353Z",
+      "checkedAt": "2026-12-10T23:02:53.400Z",
+      "lastSuccessfulRefresh": "2026-12-10T23:02:53.400Z",
       "reason": ""
     },
     "AUDIOBOOKS": {
       "status": "healthy",
-      "checkedAt": "2026-12-10T08:11:51.490Z",
-      "lastSuccessfulRefresh": "2026-12-10T08:11:51.490Z",
+      "checkedAt": "2026-12-10T23:03:08.939Z",
+      "lastSuccessfulRefresh": "2026-12-10T23:03:08.939Z",
       "reason": ""
     }
   }
