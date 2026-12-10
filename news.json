@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-09T18:49:12.827Z",
+  "updated": "2026-12-10T03:17:52.026Z",
   "categories": {
     "UK": [
+      {
+        "title": "Can you solve GCHQ's Christmas challenge set by codebreakers?",
+        "link": "https://news.sky.com/story/gchqs-christmas-challenge-solve-the-puzzles-set-by-its-secret-codebreakers-13622070",
+        "published": "Thu, 10 Dec 2026 03:02:00 +0000",
+        "source": "Sky News",
+        "provider": "SKY",
+        "categories": "",
+        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-gchq-christmas_7429151.jpg?20261209195209"
+      },
       {
         "title": "Boy, four, found dead in Guildford pond named for the first time",
         "link": "https://metro.co.uk/2026/12/09/boy-four-found-dead-guildford-pond-named-first-time-29843513/",
@@ -10,6 +19,15 @@
         "provider": "METRO",
         "categories": "News UK Crime News Death Surrey",
         "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_323412723-6fe6.jpg?quality=90&strip=all&w=646"
+      },
+      {
+        "title": "Paedophile ex-DUP leader Jeffrey Donaldson attacked in prison, lawyer says",
+        "link": "https://news.sky.com/story/paedophile-ex-dup-leader-jeffrey-donaldson-attacked-in-prison-lawyer-says-13622013",
+        "published": "Wed, 09 Dec 2026 17:30:00 +0000",
+        "source": "Sky News",
+        "provider": "SKY",
+        "categories": "",
+        "image": "https://e3.365dm.com/26/10/1920x1080/skynews-jeffrey-donaldson-dup_7377456.jpg?20261015113626"
       },
       {
         "title": "'Client data obtained' in cyber attack on investment firm",
@@ -39,15 +57,6 @@
         "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_323625300-5397.jpg?quality=90&strip=all&w=646"
       },
       {
-        "title": "Mother of Henry Nowak's killer refused bail as deportation 'imminent'",
-        "link": "https://news.sky.com/story/mother-of-henry-nowaks-killer-refused-bail-as-she-fights-deportation-13621919",
-        "published": "Wed, 09 Dec 2026 14:00:00 +0000",
-        "source": "Sky News",
-        "provider": "SKY",
-        "categories": "",
-        "image": "https://e3.365dm.com/26/07/1920x1080/skynews-kiran-kaur-henry-nowak_7306010.jpg?20260724184814"
-      },
-      {
         "title": "The story behind Diana’s ‘revenge dress’ that sold for more than £4,000,000",
         "link": "https://metro.co.uk/2026/12/09/story-behind-dianas-revenge-dress-infamous-29842026/",
         "published": "Wed, 09 Dec 2026 13:05:12 +0000",
@@ -64,15 +73,6 @@
         "provider": "METRO",
         "categories": "News UK Court Crime News Lincolnshire",
         "image": "https://metro.co.uk/wp-content/uploads/2026/12/coverimages56225305-2785.jpg?quality=90&strip=all&w=646"
-      },
-      {
-        "title": "Princess Diana's 'revenge' dress auctioned for world record price",
-        "link": "https://news.sky.com/story/princess-dianas-revenge-dress-sells-for-58m-13621874",
-        "published": "Wed, 09 Dec 2026 11:47:00 +0000",
-        "source": "Sky News",
-        "provider": "SKY",
-        "categories": "",
-        "image": "https://e3.365dm.com/26/09/1920x1080/skynews-diana-dress-revenge_7346770.jpg?20260910073600"
       },
       {
         "title": "Two charged after death of child migrant in English Channel",
@@ -95,22 +95,40 @@
     ],
     "WORLD": [
       {
-        "title": "‘Disturbing’ debt collection tactics see Australians pursued at work and threatened with homelessness, report says",
-        "link": "https://www.theguardian.com/australia-news/2026/dec/10/debt-collection-practices-australia-asic-report-lenders",
-        "published": "Wed, 09 Dec 2026 18:00:05 GMT",
+        "title": "Australia cyber-attack live news: Woolworths, AusPost hack; 4WD Supacentre data breach; ; NAB online banking services return after outage – latest updates",
+        "link": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
+        "published": "Thu, 10 Dec 2026 03:14:06 GMT",
         "source": "The Guardian",
         "provider": "GUARDIAN",
-        "categories": "Debt collection Money Business Australia news Banking",
-        "image": "https://i.guim.co.uk/img/media/1118ead6e61094c52944ed71c29987502d3d894f/2258_1136_5460_4368/master/5460.jpg?width=140&quality=85&auto=format&fit=max&s=3a1c52b0ebb9f6eded2faf0435bf3358"
+        "categories": "Woolworths Business Australia news Technology Hacking",
+        "image": "https://i.guim.co.uk/img/media/1a8784442535682957178411b57700b6377c9827/1365_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=77bd243de9bbc87372a36858d9d4a4cd"
       },
       {
-        "title": "Oldest known case of elephant butchery 2.6m years ago discovered in Ethiopia",
-        "link": "https://www.theguardian.com/science/2026/dec/09/oldest-known-case-elephant-butchery-26m-years-ago-ethiopia-afar",
-        "published": "Wed, 09 Dec 2026 16:00:02 GMT",
+        "title": "At least 11 Australian companies caught up in ‘new era’ of cyber-attacks as Woolworths outage continues",
+        "link": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
+        "published": "Thu, 10 Dec 2026 02:57:11 GMT",
         "source": "The Guardian",
         "provider": "GUARDIAN",
-        "categories": "Archaeology Anthropology Ethiopia Africa World news Science Palaeontology",
-        "image": "https://i.guim.co.uk/img/media/9a37a9eadc8409a983ee2db2ee62bcd7b895c546/3167_730_3706_2964/master/3706.jpg?width=140&quality=85&auto=format&fit=max&s=2eaf78a472bc9f340f3c35f35e2ee9e0"
+        "categories": "Tony Burke Australia news Cybercrime Woolworths Supermarkets Hacking",
+        "image": "https://i.guim.co.uk/img/media/fecded438f4815d0a54d101fc13cb544f7e7818c/513_32_1734_1388/master/1734.jpg?width=140&quality=85&auto=format&fit=max&s=c0e5605ad94ab7b7ed9ff16c18361c6a"
+      },
+      {
+        "title": "NSW firefighter dies after ‘driving car full of accelerants’ into Gold Coast unit block in domestic violence attack",
+        "link": "https://www.theguardian.com/society/2026/dec/10/firefighter-dead-car-domestic-violence-fire-gold-coast-tugun-ntwnfb",
+        "published": "Thu, 10 Dec 2026 02:28:40 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Gold Coast Crime - Australia Domestic violence Queensland Australia news Society New South Wales Firefighters",
+        "image": "https://i.guim.co.uk/img/media/b8b988017597e55d62df278f88c1ff3bd08af512/0_0_2362_1890/master/2362.jpg?width=140&quality=85&auto=format&fit=max&s=741c501c3f9818c474b9433c1af1decf"
+      },
+      {
+        "title": "Media mogul Antony Catalano admits to falsely imprisoning wife",
+        "link": "https://www.theguardian.com/media/2026/dec/10/media-mogul-antony-catalano-pleads-guilty-falsely-imprisoning-wife-ntwnfb",
+        "published": "Thu, 10 Dec 2026 02:20:20 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Australian media Media Business Australia news",
+        "image": "https://i.guim.co.uk/img/media/4648d3d5cea4b98ceb3d469360e312c07b30cb3d/380_0_3217_2575/master/3217.jpg?width=140&quality=85&auto=format&fit=max&s=470fcd20edd360011f697a8e645a9e26"
       },
       {
         "title": "MPs call on UK government to sanction Israeli non-profit accused of promoting illegal settlement activities",
@@ -119,16 +137,7 @@
         "source": "Sky News",
         "provider": "SKY",
         "categories": "",
-        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-shivat-zion_7428947.png?20261209162406"
-      },
-      {
-        "title": "My Brilliant Career and Tenzing lead 2027 Aacta award nominations",
-        "link": "https://www.theguardian.com/tv-and-radio/2026/dec/10/aacta-award-nominations-my-brilliant-career-tenzing-2027",
-        "published": "Wed, 09 Dec 2026 14:01:40 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Australian television Aacta awards Television Culture Australian film Drama Horror films Film Television & radio Australia news",
-        "image": "https://i.guim.co.uk/img/media/7c98790a315852b490961b307e4dc98137037362/453_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=91f80a8e22ed7dfd07517b952e553e80"
+        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-shivat-zion-israel_7429201.jpg?20261209211757"
       },
       {
         "title": "Israel's Eisenkot seals coalition deal in major step towards ousting Netanyahu, his party says",
@@ -147,15 +156,6 @@
         "provider": "SKY",
         "categories": "",
         "image": "https://e3.365dm.com/26/12/1920x1080/skynews-australia-bank_7428641.jpg?20261209111834"
-      },
-      {
-        "title": "Experts alarmed over Harvard manager’s ‘propaganda’ role for Rwanda-backed rebel movement",
-        "link": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
-        "published": "Wed, 09 Dec 2026 11:00:38 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Harvard University Democratic Republic of the Congo Rwanda US universities Higher education Education Academics US news Africa World news",
-        "image": "https://i.guim.co.uk/img/media/8d573bc79161d0e805faf329e30f9af74216b7b5/0_0_3000_2400/master/3000.png?width=140&quality=85&auto=format&fit=max&s=fe45a5a65612449fa036fc124963cf95"
       },
       {
         "title": "Schools forced to close after tiger ‘that killed two’ escapes from zoo",
@@ -187,40 +187,40 @@
     ],
     "POLITICS": [
       {
-        "title": "Why the BBC and licence fee are under pressure, in six charts",
-        "link": "https://www.theguardian.com/media/2026/dec/09/why-the-bbc-and-licence-fee-are-under-pressure-in-six-charts",
-        "published": "Wed, 09 Dec 2026 18:30:34 GMT",
+        "title": "Labour investigating after ‘cyber incident’ hits party systems",
+        "link": "https://www.theguardian.com/uk-news/2026/dec/10/labour-party-cyber-security-attack-internal-systems",
+        "published": "Thu, 10 Dec 2026 01:10:36 GMT",
         "source": "The Guardian",
         "provider": "GUARDIAN",
-        "categories": "BBC licence fee BBC Media UK news Politics Public service broadcasting",
-        "image": "https://i.guim.co.uk/img/media/7ffcd8caa96731320b69f4b0574ff05ec9ad7e14/458_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=c2ed29397a210974123b7df26fd84d0a"
+        "categories": "UK news Politics Hacking Technology",
+        "image": "https://i.guim.co.uk/img/media/267d1653eb3db1b6889df9caeff4d4dbd268dc77/1705_0_8599_6880/master/8599.jpg?width=140&quality=85&auto=format&fit=max&s=7c0f55a85e8fd3abd94b0c7fa6936d70"
       },
       {
-        "title": "Farage says he would speak to Germany’s AfD – and Burnham should too",
-        "link": "https://www.theguardian.com/politics/2026/dec/09/nigel-farage-germany-far-right-afd-andy-burnham",
-        "published": "Wed, 09 Dec 2026 18:07:39 GMT",
+        "title": "Andy Burnham expected to publish dossier of Man City links on Thursday",
+        "link": "https://www.theguardian.com/politics/2026/dec/09/andy-burnham-expected-to-publish-dossier-into-man-city-links-on-thursday",
+        "published": "Wed, 09 Dec 2026 23:41:22 GMT",
         "source": "The Guardian",
         "provider": "GUARDIAN",
-        "categories": "Reform UK Alternative für Deutschland (AfD) Germany The far right World news Europe European Union Politics Labour UK news",
-        "image": "https://i.guim.co.uk/img/media/67c8e67982d47767f0c52fdefbeab9781003d11f/850_0_5964_4771/master/5964.jpg?width=140&quality=85&auto=format&fit=max&s=70620f790d1dde8e24cb27e0d3673b04"
+        "categories": "Andy Burnham UK news Greater Manchester Manchester City Football Politics",
+        "image": "https://i.guim.co.uk/img/media/c278668a9e0a3804d04677a7b01dec0fd838ca4b/394_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=16fa6418733f5efeae70156efb22ddad"
       },
       {
-        "title": "John Healey promises to put ‘cheap energy first’ in 10-year plan",
-        "link": "https://www.theguardian.com/money/2026/dec/09/john-healey-promises-to-put-cheap-energy-first-in-10-year-plan",
-        "published": "Wed, 09 Dec 2026 18:00:04 GMT",
+        "title": "Health secretary pledges £70m to help end maternity care inequalities within 10 years",
+        "link": "https://www.theguardian.com/society/2026/dec/09/inequalities-maternity-neonatal-nhs-england-uk",
+        "published": "Wed, 09 Dec 2026 22:30:10 GMT",
         "source": "The Guardian",
         "provider": "GUARDIAN",
-        "categories": "Energy bills John Healey Trade policy Consumer affairs Household bills Money Politics Energy Environment UK news Labour India",
-        "image": "https://i.guim.co.uk/img/media/1d1e9388302f8f67293b50456a19ce422d7c9445/613_77_4341_3474/master/4341.jpg?width=140&quality=85&auto=format&fit=max&s=35781fde7f2d57a7baa75dfa578d56d5"
+        "categories": "Women's health Maternity & paternity rights Health NHS Midwifery Pregnancy Women Yvette Cooper Politics Society UK news Parents and parenting Healthcare industry Inequality",
+        "image": "https://i.guim.co.uk/img/media/7a005aa775f1dc9671450fec82c2ea1612353099/503_0_4234_3387/master/4234.jpg?width=140&quality=85&auto=format&fit=max&s=3097cef5629feb040065e26fd4de5f8e"
       },
       {
-        "title": "BBC will ‘cease to exist’ in current form without licence fee reform – Lisa Nandy",
-        "link": "https://www.theguardian.com/media/2026/dec/09/bbc-future-funding-licence-andy-burnham",
-        "published": "Wed, 09 Dec 2026 17:51:10 GMT",
+        "title": "Abuse of women and girls through tech is increasing, UK attorney general says",
+        "link": "https://www.theguardian.com/technology/2026/dec/09/women-girls-targeted-ai-tech-devices-attorney-general-ellie-reeves",
+        "published": "Wed, 09 Dec 2026 19:30:06 GMT",
         "source": "The Guardian",
         "provider": "GUARDIAN",
-        "categories": "BBC Media Andy Burnham Kemi Badenoch Russia Politics BBC licence fee UK news Conservatives Labour House of Commons Netflix Public service broadcasting",
-        "image": "https://i.guim.co.uk/img/media/f129c67dab4a148ce750d3c4d035ece6f9c8dfd0/906_0_6591_5273/master/6591.jpg?width=140&quality=85&auto=format&fit=max&s=97a0f19d6be473807e751d562554e820"
+        "categories": "Violence against women and girls Technology UK news Ellie Reeves Politics Crown Prosecution Service AI (artificial intelligence) Sexual harassment Law Deepfake Society",
+        "image": "https://i.guim.co.uk/img/media/dadc0404a012f1337ee5302923a7bcae58f0cfcf/1120_0_5600_4480/master/5600.jpg?width=140&quality=85&auto=format&fit=max&s=403ed4d5fc536ffce4337af865601f47"
       },
       {
         "title": "MPs call on UK government to sanction Israeli non-profit accused of promoting illegal settlement activities",
@@ -229,16 +229,7 @@
         "source": "Sky News",
         "provider": "SKY",
         "categories": "",
-        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-shivat-zion_7428947.png?20261209162406"
-      },
-      {
-        "title": "The story behind Diana’s ‘revenge dress’ that sold for more than £4,000,000",
-        "link": "https://metro.co.uk/2026/12/09/story-behind-dianas-revenge-dress-infamous-29842026/",
-        "published": "Wed, 09 Dec 2026 13:05:12 +0000",
-        "source": "Metro",
-        "provider": "METRO",
-        "categories": "News UK Diana, Princess Of Wales King Charles III Royal Family",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_323614249-6104.jpg?quality=90&strip=all&w=646"
+        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-shivat-zion-israel_7429201.jpg?20261209211757"
       },
       {
         "title": "Britain urged to invest in second nuclear deterrent as threats rise",
@@ -275,9 +266,27 @@
         "provider": "METRO",
         "categories": "News Politics British Government Home Office Immigration Labour Party Shabana Mahmood",
         "image": "https://metro.co.uk/wp-content/uploads/2026/10/SEI_275170626-7e31.jpg?quality=90&strip=all&w=646"
+      },
+      {
+        "title": "PM ‘won’t apologise’ for meeting influencers after ‘p***ywagon’ video backlash",
+        "link": "https://metro.co.uk/2026/11/25/pm-wont-apologise-meeting-influencers-p-ywagon-video-backlash-29819218/",
+        "published": "Wed, 25 Nov 2026 14:24:20 +0000",
+        "source": "Metro",
+        "provider": "METRO",
+        "categories": "News Politics Andy Burnham Kemi Badenoch Social Media TikTok",
+        "image": ""
       }
     ],
     "BUSINESS": [
+      {
+        "title": "The vitamins and supplements worth adding to your routine this winter, according to iHerb",
+        "link": "https://metro.co.uk/2026/12/09/iherb-supplements-shoppers-stocking-winter-really-hits-29838850/",
+        "published": "Wed, 09 Dec 2026 19:00:00 +0000",
+        "source": "Metro",
+        "provider": "METRO",
+        "categories": "Lifestyle Shopping Health Advice Metro newspaper Wellness",
+        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_323423045-6983.jpg?quality=90&strip=all&w=646"
+      },
       {
         "title": "'Client data obtained' in cyber attack on investment firm",
         "link": "https://news.sky.com/story/hargreaves-lansdown-hacking-sees-some-client-data-obtained-13621973",
@@ -286,6 +295,15 @@
         "provider": "SKY",
         "categories": "",
         "image": "https://e3.365dm.com/19/08/1920x1080/skynews-hargreaves-lansdown_4739294.jpg?20190808090357"
+      },
+      {
+        "title": "Trump hits out at US Federal Reserve after interest rate rise",
+        "link": "https://news.sky.com/story/federal-reserve-hikes-interest-rates-in-defiance-of-trump-13621933",
+        "published": "Wed, 09 Dec 2026 14:33:00 +0000",
+        "source": "Sky News",
+        "provider": "SKY",
+        "categories": "",
+        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-dollar-george-washington_7429159.jpg?20261209200921"
       },
       {
         "title": "We regret to inform you Christmas is cancelled and it’s now Easter",
@@ -324,24 +342,6 @@
         "image": "https://e3.365dm.com/26/10/1920x1080/skynews-poundland-croydon_7390974.jpg?20261029135737"
       },
       {
-        "title": "Donald Trump's net worth falls to its lowest level this year",
-        "link": "https://news.sky.com/story/trumps-net-worth-falls-to-lowest-level-this-year-after-dropping-more-than-100m-in-a-single-day-13621761",
-        "published": "Wed, 09 Dec 2026 03:03:00 +0000",
-        "source": "Sky News",
-        "provider": "SKY",
-        "categories": "",
-        "image": "https://e3.365dm.com/25/05/1920x1080/skynews-trump-meme-coin-crypto_6924709.jpg?20250523033958"
-      },
-      {
-        "title": "Entrepreneur Osmond gets starter for TEN with Pilates swoop",
-        "link": "https://news.sky.com/story/entrepreneur-osmond-gets-starter-for-ten-with-pilates-swoop-13621628",
-        "published": "Tue, 08 Dec 2026 18:17:00 +0000",
-        "source": "Sky News",
-        "provider": "SKY",
-        "categories": "",
-        "image": "https://e3.365dm.com/18/07/1920x1080/skynews-hugh-osmond-pizza-express_4354942.jpg?20200717121625"
-      },
-      {
         "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
         "link": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
         "published": "Tue, 08 Dec 2026 14:52:05 GMT",
@@ -371,6 +371,51 @@
     ],
     "TECH": [
       {
+        "title": "AI attacks targeted at least 17 US states’ unemployment systems",
+        "link": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
+        "published": "Thu, 10 Dec 2026 02:11:31 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "US news AI (artificial intelligence) Unemployment",
+        "image": "https://i.guim.co.uk/img/media/697287ad65a94b018a7a6cbe5c3b567531f1426a/26_0_6405_5125/master/6405.jpg?width=140&quality=85&auto=format&fit=max&s=66d86ee3e7bfe371aa5712aee6db7a58"
+      },
+      {
+        "title": "Daily horoscope December 10, 2026: Today’s predictions for your star sign",
+        "link": "https://metro.co.uk/2026/12/10/daily-horoscope-december-10-2026-predictions-star-sign-29842513/",
+        "published": "Thu, 10 Dec 2026 00:01:00 +0000",
+        "source": "Metro",
+        "provider": "METRO",
+        "categories": "Horoscopes Lifestyle Aquarius Aries Astrology Cancer (star sign) Capricorn Gemini Leo Libra Pisces Sagittarius Scorpio Taurus Virgo",
+        "image": "https://metro.co.uk/wp-content/uploads/2023/04/new-horoscope-2023-02-a5db.gif?w=646"
+      },
+      {
+        "title": "One year into Australia’s ‘world-leading’ social media ban, what has changed? It depends who you ask",
+        "link": "https://www.theguardian.com/australia-news/2026/dec/10/one-year-into-australias-world-leading-social-media-ban-what-has-changed-it-depends-who-you-ask",
+        "published": "Wed, 09 Dec 2026 22:43:14 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Social media ban Technology Social media Australian politics",
+        "image": "https://i.guim.co.uk/img/media/ba4f4efc378ff6fd7354bd8d295fd49c598e41b2/916_0_4698_3761/master/4698.jpg?width=140&quality=85&auto=format&fit=max&s=a246a58034935513a88398d19125e571"
+      },
+      {
+        "title": "Amazon trials step-climbing robot delivery dog in Texas",
+        "link": "https://www.theguardian.com/technology/2026/dec/09/amazon-trials-step-climbing-robot-delivery-dog-in-texas",
+        "published": "Wed, 09 Dec 2026 22:39:12 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Amazon Technology Robots Couriers/delivery industry Business AI (artificial intelligence) Texas Austin US news",
+        "image": "https://i.guim.co.uk/img/media/a8ac0c628c0ea994b50764c2243764ad5f67d160/2196_0_2924_2339/master/2924.jpg?width=140&quality=85&auto=format&fit=max&s=3d3c4ecce75da78dd5cd05ad2a886b14"
+      },
+      {
+        "title": "Elizabeth Warren suggests jail time for AI executives who ‘put people at risk’",
+        "link": "https://www.theguardian.com/us-news/2026/dec/09/elizabeth-warren-ai-executives-jail-time",
+        "published": "Wed, 09 Dec 2026 21:20:38 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Elizabeth Warren AI (artificial intelligence) US politics US news Technology",
+        "image": "https://i.guim.co.uk/img/media/d0c3d72aac881ce577ede27afb527c851f0e2f70/370_0_3684_2949/master/3684.jpg?width=140&quality=85&auto=format&fit=max&s=1c48daa823bbdc70dd1dc1205882b33e"
+      },
+      {
         "title": "Microsoft users warned to take ‘immediate action’ over ‘critical UK vulnerability’",
         "link": "https://metro.co.uk/2026/12/09/microsoft-users-warned-take-immediate-action-critical-uk-vulnerability-29843438/",
         "published": "Wed, 09 Dec 2026 17:40:46 +0000",
@@ -380,15 +425,6 @@
         "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_323517116-66c7.jpg?quality=90&strip=all&w=646"
       },
       {
-        "title": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
-        "link": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
-        "published": "Wed, 09 Dec 2026 17:11:36 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "AI (artificial intelligence) Hacking Open source Computing Data and computer security Cybercrime Anthropic Technology",
-        "image": "https://i.guim.co.uk/img/media/81fcb075f5eb538d8327f56e2ea009632c7e7e2d/567_0_5160_4128/master/5160.jpg?width=140&quality=85&auto=format&fit=max&s=85d09134efd10a8d299801df79c8da5f"
-      },
-      {
         "title": "Ram-raiders smash through high end store and steal £50,000-worth of Pokémon cards",
         "link": "https://metro.co.uk/2026/12/09/ram-raiders-smash-high-end-store-steal-50-000-worth-pokemon-cards-29842951/",
         "published": "Wed, 09 Dec 2026 15:24:49 +0000",
@@ -396,42 +432,6 @@
         "provider": "METRO",
         "categories": "News UK London Metropolitan Police Nike Nintendo Pokémon",
         "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_323630646-03eb.jpg?quality=90&strip=all&w=646"
-      },
-      {
-        "title": "​How to save Christmas when all the games consoles are sold out",
-        "link": "https://www.theguardian.com/games/2026/dec/09/how-to-save-christmas-when-all-the-games-consoles-are-sold-out",
-        "published": "Wed, 09 Dec 2026 15:00:42 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Games Culture PlayStation 5 Xbox Christmas",
-        "image": "https://i.guim.co.uk/img/media/58062b60733012b63c836a1df423f0181bd611a8/567_0_6497_5200/master/6497.jpg?width=140&quality=85&auto=format&fit=max&s=852f58852a1eb3a4e5226ce560af06b1"
-      },
-      {
-        "title": "27 of the best UK Christmas gifts for 12-year-olds – chosen by 12-year-olds",
-        "link": "https://www.theguardian.com/thefilter/2026/dec/09/best-toys-gifts-twelve-year-olds-uk",
-        "published": "Wed, 09 Dec 2026 15:00:41 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Christmas Toys Life and style Gadgets Technology Beauty Fashion Hobbies Games consoles",
-        "image": "https://i.guim.co.uk/img/media/4c8e8139348243443239928bc0fc96429c517af9/0_0_4000_3201/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=631f88a5ff54731c88137e6d5447ca35"
-      },
-      {
-        "title": "Countless UK women’s periods have dropped from seven days to four — this is why",
-        "link": "https://metro.co.uk/2026/12/09/countless-uk-womens-periods-dropped-seven-days-four-this-29842087/",
-        "published": "Wed, 09 Dec 2026 14:34:49 +0000",
-        "source": "Metro",
-        "provider": "METRO",
-        "categories": "Health Lifestyle Sexual health TikTok Wellness Women",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_323625219-3bcb.jpg?quality=90&strip=all&w=646"
-      },
-      {
-        "title": "Highly addictive game sweeps the globe with 6million users – how do you fare?",
-        "link": "https://metro.co.uk/2026/12/09/highly-addictive-game-sweeps-globe-6million-users-fare-29841727/",
-        "published": "Wed, 09 Dec 2026 11:28:08 +0000",
-        "source": "Metro",
-        "provider": "METRO",
-        "categories": "News Tech Artificial Intelligence BBC Google Pointless Richard Osman",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/12/ezgif.com-video-to-gif-converter-5-c873.gif?w=646"
       },
       {
         "title": "Australian bank and supermarket hit in AI-fuelled cyber attacks",
@@ -462,6 +462,24 @@
       }
     ],
     "ENTERTAINMENT": [
+      {
+        "title": "Dune 3 is a modern masterpiece with one massive problem I can’t get past",
+        "link": "https://metro.co.uk/2026/12/09/dune-3-review-a-modern-masterpiece-one-massive-problem-cant-get-past-29841690/",
+        "published": "Wed, 09 Dec 2026 22:00:00 +0000",
+        "source": "Metro",
+        "provider": "METRO",
+        "categories": "Entertainment Film English-language films Film reviews Robert Pattinson Timothee Chalamet Zendaya",
+        "image": "https://metro.co.uk/wp-content/uploads/2026/11/SEI_304561072-00d5.jpg?quality=90&strip=all&w=646"
+      },
+      {
+        "title": "Twin Peaks video game being developed in partnership with David Lynch estate",
+        "link": "https://www.theguardian.com/tv-and-radio/2026/dec/09/twin-peaks-video-game-david-lynch",
+        "published": "Wed, 09 Dec 2026 20:41:06 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Twin Peaks Games Television Culture David Lynch US television Kyle MacLachlan Television & radio US news",
+        "image": "https://i.guim.co.uk/img/media/b87ace9e90da600652aa803bceefd1965247f88a/0_159_2031_1625/master/2031.jpg?width=140&quality=85&auto=format&fit=max&s=d798dfd4f2c243a46e96ce2d63bdb7e6"
+      },
       {
         "title": "Keira Knightley, Connor Storrie and Amanda Seyfried lead 2027 Sundance lineup",
         "link": "https://www.theguardian.com/film/2026/dec/09/sundance-2027-lineup",
@@ -497,24 +515,6 @@
         "provider": "METRO",
         "categories": "Entertainment TV Ben Shephard Cat Deeley Jack Black This Morning",
         "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_323617164-91b6.jpg?quality=90&strip=all&w=646"
-      },
-      {
-        "title": "Seth Meyers on Trump’s DC vanity projects: ‘Blatantly unconstitutional stuff’",
-        "link": "https://www.theguardian.com/culture/2026/dec/09/seth-meyers-trump-construction-dc",
-        "published": "Wed, 09 Dec 2026 15:51:12 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Late-night TV roundup Jimmy Kimmel Seth Meyers TV comedy Comedy Culture Television Television & radio Donald Trump",
-        "image": "https://i.guim.co.uk/img/media/b61d9499af627548783741a7bd9379a8d6f5a822/269_0_1325_1060/master/1325.jpg?width=140&quality=85&auto=format&fit=max&s=cab3a03f4c55753c1b286afff07569a7"
-      },
-      {
-        "title": "‘Why am I doing your job for you?’ How the music industry is exploiting unpaid fans for their expertise",
-        "link": "https://www.theguardian.com/music/2026/dec/09/pop-fans-online-promotion-marketing-pages-accounts-unpaid-labour",
-        "published": "Wed, 09 Dec 2026 15:00:42 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Pop and rock Music Culture Music industry Marketing & PR Social media",
-        "image": "https://i.guim.co.uk/img/media/d3973151a1ff5385d379f4367af4f13c570813e9/0_0_3265_2612/master/3265.jpg?width=140&quality=85&auto=format&fit=max&s=32b1214b0924428ba65bc70e2fd10140"
       },
       {
         "title": "Jeremy Vine knows second male celebrity targeted with ‘a lot of allegations’",
@@ -555,27 +555,45 @@
     ],
     "STOCKS": [
       {
-        "title": "IBD Stock Of The Day Checks In To Buy Zone As Company Defies Inflation",
-        "link": "https://uk.finance.yahoo.com/m/f8e57947-a16f-3680-83d8-900f664e9941/ibd-stock-of-the-day-checks.html?.tsrc=rss",
-        "published": "Wed, 09 Dec 2026 18:30:50 +0000",
+        "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+        "link": "https://uk.finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures-fall%3B.html?.tsrc=rss",
+        "published": "Thu, 10 Dec 2026 02:52:06 +0000",
         "source": "Yahoo Finance",
         "provider": "YAHOO",
         "categories": "",
         "image": ""
       },
       {
-        "title": "FTSE 100 makes progress ahead of US rate call",
-        "link": "https://uk.finance.yahoo.com/news/ftse-100-makes-progress-ahead-172206508.html?.tsrc=rss",
-        "published": "Wed, 09 Dec 2026 17:22:06 +0000",
+        "title": "U.S. stock futures turn sharply lower as Nscale delay sparks AI funding fears",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-rise-nvidia-004018960.html?.tsrc=rss",
+        "published": "Thu, 10 Dec 2026 00:40:18 +0000",
         "source": "Yahoo Finance",
         "provider": "YAHOO",
         "categories": "",
         "image": ""
       },
       {
-        "title": "Bitcoin’s Wild Swings Are Taking Public Companies for a Ride. The Most Exposed Stocks.",
-        "link": "https://uk.finance.yahoo.com/m/b7f44eab-55fb-30de-899c-3c35dfe335f6/bitcoin%E2%80%99s-wild-swings-are.html?.tsrc=rss",
-        "published": "Wed, 09 Dec 2026 17:22:00 +0000",
+        "title": "Nvidia shares rise after it files its delayed quarterly report, slashes CEO Huang's pay",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPN3gzVjhzakNFVUhXYnEweWdoQWhXc2RESXU5SUFSLWtaOHBfYV9Lazh4Ymw1MXdxaFMyZTIybHhjdnNFYWdnOXhoUEdnREFmN2o2ZDR0ckhsMXhCbG55NnVjRVU1UWV5REtwUzExeTkwSTQ5MVdPNWVHS3hUM200cTZ1Z19yUHFYdGNhelh2VGhCdlZ3RTdReDdmNnE1Mk1XbUZQaWRxMUVuTDJ3MXRXd1RsMDItMl9DS2RheS1SaG5jQW5zN0E?oc=5",
+        "published": "Wed, 09 Dec 2026 22:57:10 GMT",
+        "source": "Reuters",
+        "provider": "REUTERS",
+        "categories": "",
+        "image": ""
+      },
+      {
+        "title": "BC-Select Stock Indices",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223013103.html?.tsrc=rss",
+        "published": "Wed, 09 Dec 2026 22:30:13 +0000",
+        "source": "Yahoo Finance",
+        "provider": "YAHOO",
+        "categories": "",
+        "image": ""
+      },
+      {
+        "title": "Why V.F. (VFC) Outpaced the Stock Market Today",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/why-v-f-vfc-outpaced-221502641.html?.tsrc=rss",
+        "published": "Wed, 09 Dec 2026 22:15:02 +0000",
         "source": "Yahoo Finance",
         "provider": "YAHOO",
         "categories": "",
@@ -589,15 +607,6 @@
         "provider": "MAGPIE",
         "categories": "Investing Articles Investing For Beginners",
         "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/10/Stock_CashWallet.jpeg"
-      },
-      {
-        "title": "Fed Meeting: Get Ready For S&P 500 Whiplash. Here's Why. (Live Coverage)",
-        "link": "https://uk.finance.yahoo.com/m/2b410be3-3f8d-37d4-890a-50ca0d805630/fed-meeting%3A-get-ready-for.html?.tsrc=rss",
-        "published": "Wed, 09 Dec 2026 17:17:27 +0000",
-        "source": "Yahoo Finance",
-        "provider": "YAHOO",
-        "categories": "",
-        "image": ""
       },
       {
         "title": "The FTSE 100’s newest member Airtel Money could be 23% undervalued",
@@ -630,15 +639,6 @@
         "title": "Wall Street indexes advance as tech rebounds, investors await Fed decision",
         "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1FneVpBMk4tTDlmeVlqeWFZRkZfMFBlMnBmUFZlQkZ6cXFpQzRldDBweGVrWVlkYnF6UDA1bHJFbGdWSENkZTFyeDNrVFlqVUlfQXNYMmZwY0ZlVWtFNTYzWHpYUFo3Yy1BYkNJQ1ZpeVNXVVFuVTZXdEc3eWZ3WjV5X0xqRlZuM0FLMlNZMTZqSzVHRGFZR0Ywaw?oc=5",
         "published": "Tue, 08 Dec 2026 11:02:00 GMT",
-        "source": "Reuters",
-        "provider": "REUTERS",
-        "categories": "",
-        "image": ""
-      },
-      {
-        "title": "China's November crude imports recover to prewar levels, onshore stocks rise",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRVc4Ymdwa0RPZkNPQTh6X1pGbkZtdk5FaGhSUTVMM1g3MWVwV3dqbUJva3pITVMyX3kwSU5aUVIxSTlvby1rcHZSYUxhdzA0SHNQdnhYeWVOY3MxLXNYQXFzTEVKNkJxTVNUY1cxajRDUk4yY1RpbUdlS2V2ZzdnRkR2eWVWcHYwdlNmczFtN1BXRTVwRHlDcDJCZ09McmVrNjd1cnJ1dFBkQkU?oc=5",
-        "published": "Tue, 08 Dec 2026 05:48:14 GMT",
         "source": "Reuters",
         "provider": "REUTERS",
         "categories": "",
@@ -744,7 +744,7 @@
           },
           "REUTERS": {
             "ok": true,
-            "count": 5,
+            "count": 6,
             "retainedPrevious": 0,
             "errors": [
               "https://www.reuters.com/arc/outboundfeeds/v3/all/?outputType=xml: 404 Not Found"
@@ -759,22 +759,22 @@
       "categories": {
         "UK": [
           {
-            "title": "Princess Diana's 'revenge' dress auctioned for world record price",
-            "link": "https://news.sky.com/story/princess-dianas-revenge-dress-sells-for-58m-13621874",
-            "published": "Wed, 09 Dec 2026 11:47:00 +0000",
+            "title": "Can you solve GCHQ's Christmas challenge set by codebreakers?",
+            "link": "https://news.sky.com/story/gchqs-christmas-challenge-solve-the-puzzles-set-by-its-secret-codebreakers-13622070",
+            "published": "Thu, 10 Dec 2026 03:02:00 +0000",
             "source": "Sky News",
             "provider": "SKY",
             "categories": "",
-            "image": "https://e3.365dm.com/26/09/1920x1080/skynews-diana-dress-revenge_7346770.jpg?20260910073600"
+            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-gchq-christmas_7429151.jpg?20261209195209"
           },
           {
-            "title": "'Client data obtained' in cyber attack on investment firm",
-            "link": "https://news.sky.com/story/hargreaves-lansdown-hacking-sees-some-client-data-obtained-13621973",
-            "published": "Wed, 09 Dec 2026 15:56:00 +0000",
+            "title": "Paedophile ex-DUP leader Jeffrey Donaldson attacked in prison, lawyer says",
+            "link": "https://news.sky.com/story/paedophile-ex-dup-leader-jeffrey-donaldson-attacked-in-prison-lawyer-says-13622013",
+            "published": "Wed, 09 Dec 2026 17:30:00 +0000",
             "source": "Sky News",
             "provider": "SKY",
             "categories": "",
-            "image": "https://e3.365dm.com/19/08/1920x1080/skynews-hargreaves-lansdown_4739294.jpg?20190808090357"
+            "image": "https://e3.365dm.com/26/10/1920x1080/skynews-jeffrey-donaldson-dup_7377456.jpg?20261015113626"
           },
           {
             "title": "Cold health alerts issued as temperatures set to drop",
@@ -786,13 +786,22 @@
             "image": "https://e3.365dm.com/26/12/1920x1080/skynews-snow-tow-law-cold-weather_7428934.jpg?20261209161726"
           },
           {
-            "title": "Mother of Henry Nowak's killer refused bail as deportation 'imminent'",
-            "link": "https://news.sky.com/story/mother-of-henry-nowaks-killer-refused-bail-as-she-fights-deportation-13621919",
-            "published": "Wed, 09 Dec 2026 14:00:00 +0000",
+            "title": "'Client data obtained' in cyber attack on investment firm",
+            "link": "https://news.sky.com/story/hargreaves-lansdown-hacking-sees-some-client-data-obtained-13621973",
+            "published": "Wed, 09 Dec 2026 15:56:00 +0000",
             "source": "Sky News",
             "provider": "SKY",
             "categories": "",
-            "image": "https://e3.365dm.com/26/07/1920x1080/skynews-kiran-kaur-henry-nowak_7306010.jpg?20260724184814"
+            "image": "https://e3.365dm.com/19/08/1920x1080/skynews-hargreaves-lansdown_4739294.jpg?20190808090357"
+          },
+          {
+            "title": "Man accused of spying for Iran by watching Foreign Office staff",
+            "link": "https://news.sky.com/story/man-accused-of-spying-for-iran-by-watching-foreign-office-staff-pleads-not-guilty-13621802",
+            "published": "Wed, 09 Dec 2026 07:42:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-siavash-rastinifard_7429124.jpg?20261209190322"
           },
           {
             "title": "Two charged after death of child migrant in English Channel",
@@ -802,51 +811,6 @@
             "provider": "SKY",
             "categories": "",
             "image": "https://e3.365dm.com/26/12/1920x1080/skynews-france-hardelot-migrants_7424175.jpg?20261204130908"
-          },
-          {
-            "title": "Three boys face murder charge after fatal brick attack on bus - with two more arrested",
-            "link": "https://news.sky.com/story/three-boys-charged-with-murder-after-woman-died-when-brick-thrown-at-bus-13621806",
-            "published": "Wed, 09 Dec 2026 08:16:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-sheila-pickering_7428154.jpg?20261208190840"
-          },
-          {
-            "title": "Four men arrested over RAF Fairford incident released with no further action",
-            "link": "https://news.sky.com/story/four-men-arrested-over-raf-fairford-incident-released-with-no-further-action-13619990",
-            "published": "Tue, 08 Dec 2026 15:18:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/26/11/1920x1080/skynews-fairford-raf-police_7411354.jpg?20261120115824"
-          },
-          {
-            "title": "Poundland rescue hopes take blow as German buyout firm abandons bid",
-            "link": "https://news.sky.com/story/poundland-rescue-hopes-take-blow-as-german-buyout-firm-abandons-bid-13621847",
-            "published": "Wed, 09 Dec 2026 10:37:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/26/10/1920x1080/skynews-poundland-croydon_7390974.jpg?20261029135737"
-          },
-          {
-            "title": "Teenager in court over fatal 'hit-and-run' crash",
-            "link": "https://news.sky.com/story/teenager-in-court-over-fatal-hit-and-run-crash-in-perth-13621821",
-            "published": "Wed, 09 Dec 2026 09:32:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-perth-perth-sheriff-court_7428564.jpg?20261209094350"
-          },
-          {
-            "title": "Britain urged to invest in second nuclear deterrent as threats rise",
-            "link": "https://news.sky.com/story/uk-urged-to-invest-in-second-nuclear-deterrent-as-threats-rise-13621764",
-            "published": "Wed, 09 Dec 2026 01:48:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/24/02/1920x1080/skynews-ministry-of-defence_6463070.jpg?20240220233339"
           }
         ],
         "WORLD": [
@@ -893,7 +857,7 @@
             "source": "Sky News",
             "provider": "SKY",
             "categories": "",
-            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-shivat-zion_7428947.png?20261209162406"
+            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-shivat-zion-israel_7429201.jpg?20261209211757"
           },
           {
             "title": "Far-right party to govern German state for first time since Second World War",
@@ -930,15 +894,6 @@
             "provider": "SKY",
             "categories": "",
             "image": "https://e3.365dm.com/26/12/1920x1080/skynews-belgium-jessica-lancini_7427487.jpg?20261208022319"
-          },
-          {
-            "title": "Eisenkot says he has reached deal to become Israel's next prime minister",
-            "link": "https://news.sky.com/story/netanyahus-rival-gadi-eisenkot-says-hes-ready-to-form-emergency-government-in-israel-13621025",
-            "published": "Mon, 07 Dec 2026 00:05:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-gadi-eisenkot-israel_7426704.jpg?20261207013605"
           }
         ],
         "POLITICS": [
@@ -958,7 +913,7 @@
             "source": "Sky News",
             "provider": "SKY",
             "categories": "",
-            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-shivat-zion_7428947.png?20261209162406"
+            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-shivat-zion-israel_7429201.jpg?20261209211757"
           },
           {
             "title": "Hospitals to be 'named and shamed' for high rates of corridor care",
@@ -1007,6 +962,15 @@
           }
         ],
         "BUSINESS": [
+          {
+            "title": "Trump hits out at US Federal Reserve after interest rate rise",
+            "link": "https://news.sky.com/story/federal-reserve-hikes-interest-rates-in-defiance-of-trump-13621933",
+            "published": "Wed, 09 Dec 2026 14:33:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-dollar-george-washington_7429159.jpg?20261209200921"
+          },
           {
             "title": "Poundland rescue hopes take blow as German buyout firm abandons bid",
             "link": "https://news.sky.com/story/poundland-rescue-hopes-take-blow-as-german-buyout-firm-abandons-bid-13621847",
@@ -1087,15 +1051,6 @@
             "provider": "SKY",
             "categories": "",
             "image": "https://e3.365dm.com/26/08/1920x1080/skynews-crufts-nec_7312187.jpg?20260802135300"
-          },
-          {
-            "title": "Tech wreck: How it affects me - and what can I do?",
-            "link": "https://news.sky.com/story/how-nvidia-led-stock-market-falls-affect-me-and-what-can-i-do-13616854",
-            "published": "Thu, 26 Nov 2026 14:46:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/26/11/1920x1080/skynews-tech-ai-artificial_7420333.jpg?20261130084052"
           }
         ],
         "TECH": [
@@ -1217,26 +1172,17 @@
             "provider": "SKY",
             "categories": "",
             "image": "https://e3.365dm.com/26/12/1920x1080/skynews-david-jason-sex-abuse_7423551.jpg?20261203165751"
-          },
-          {
-            "title": "Liam Payne's inquest delayed over missing Argentinian documents",
-            "link": "https://news.sky.com/story/liam-paynes-inquest-delayed-over-missing-argentinian-documents-13618698",
-            "published": "Tue, 01 Dec 2026 11:19:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/24/11/1920x1080/skynews-liam-payne-one-direction_6740978.jpg?20241106203038"
           }
         ]
       },
       "health": {
         "UK": {
           "ok": true,
-          "count": 10
+          "count": 6
         },
         "WORLD": {
           "ok": true,
-          "count": 10
+          "count": 9
         },
         "POLITICS": {
           "ok": true,
@@ -1252,7 +1198,7 @@
         },
         "ENTERTAINMENT": {
           "ok": true,
-          "count": 8
+          "count": 7
         }
       }
     },
@@ -1487,6 +1433,33 @@
             "image": "https://i.guim.co.uk/img/media/c2d860f4490114127113c02d02b699530fe52ab8/0_163_3377_2699/master/3377.jpg?width=140&quality=85&auto=format&fit=max&s=e2d41b18e002ff7c8253217c5b897528"
           },
           {
+            "title": "Colombia president says his helicopter targeted in drone attack",
+            "link": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
+            "published": "Wed, 09 Dec 2026 23:29:12 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Colombia Americas",
+            "image": "https://i.guim.co.uk/img/media/94d7856fa401ad97ee38c3b43a900bfb01b2f396/581_0_3769_3016/master/3769.jpg?width=140&quality=85&auto=format&fit=max&s=bc219b1c00f998b13533cae9590f252d"
+          },
+          {
+            "title": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
+            "link": "https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour",
+            "published": "Wed, 09 Dec 2026 22:21:04 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Haiti Americas Caribbean World news",
+            "image": "https://i.guim.co.uk/img/media/b2e12da9cf7c97dcd4805a0c80719abd1a6932a1/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=b8ea1660033e58cfbea113a5dbe2ebfe"
+          },
+          {
+            "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
+            "link": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
+            "published": "Wed, 09 Dec 2026 19:04:07 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Canada Americas World news Foreign policy",
+            "image": "https://i.guim.co.uk/img/media/00ec2c231c1ff9196462a7ad6c4f931209db2815/458_0_4583_3668/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=560518b8d871cc27e53ea56ea133e5fc"
+          },
+          {
             "title": "CIA downplayed Havana syndrome medical findings, House committee report finds",
             "link": "https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia",
             "published": "Wed, 09 Dec 2026 05:03:03 GMT",
@@ -1505,31 +1478,31 @@
             "image": "https://i.guim.co.uk/img/media/12ca461b8eaa07b337e65a8434a1c7f88b459982/293_0_2083_1667/master/2083.jpg?width=140&quality=85&auto=format&fit=max&s=7a5f55ac8e5179d68a4be05833965a1c"
           },
           {
-            "title": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
-            "link": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
-            "published": "Tue, 08 Dec 2026 16:52:36 GMT",
+            "title": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US",
+            "link": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might",
+            "published": "Thu, 10 Dec 2026 01:56:53 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "Canada Byelections Mark Carney Climate crisis Americas World news",
-            "image": "https://i.guim.co.uk/img/media/d071f1d83a867ff032473b6ae6c7813af4574a27/800_0_6115_4891/master/6115.jpg?width=140&quality=85&auto=format&fit=max&s=d5640a94636886a07481cb9741ec8764"
+            "categories": "China Asia Pacific",
+            "image": "https://i.guim.co.uk/img/media/ce23b1559b7e3043aa818bbefaf06fccfbe89ada/779_55_3159_2526/master/3159.jpg?width=140&quality=85&auto=format&fit=max&s=c5fa0266149c30617ad2e67cdd1cc8f5"
           },
           {
-            "title": "Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida",
-            "link": "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida",
-            "published": "Mon, 07 Dec 2026 17:22:04 GMT",
+            "title": "US seismologist was put on ‘secret’ trial in China because he is American, wife says",
+            "link": "https://www.theguardian.com/world/2026/dec/10/american-citizen-youlin-chen-secret-trial-china-nuclear-research-trump-xi-jinping-meeting",
+            "published": "Thu, 10 Dec 2026 01:08:08 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "Florida US news Cuba Canada Americas Air transport Caribbean World news",
-            "image": "https://i.guim.co.uk/img/media/60c431471fa429ecd6716ff9312bc7f9076459a7/31_0_1920_1536/master/1920.jpg?width=140&quality=85&auto=format&fit=max&s=7b923c5a56170f3391e1920ad62e26e5"
+            "categories": "China Asia Pacific Donald Trump Xi Jinping",
+            "image": "https://i.guim.co.uk/img/media/4eaa9f6713190298285be34698888e46d16b86dd/548_0_3536_2829/master/3536.jpg?width=140&quality=85&auto=format&fit=max&s=4720f7970cffc23ed432ae65648af2c6"
           },
           {
-            "title": "‘Black people are on the outskirts’: map project reveals racial segregation in Brazil",
-            "link": "https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil",
-            "published": "Mon, 07 Dec 2026 11:00:24 GMT",
+            "title": "Fiji and Papua New Guinea droughts caused by El Niño, say scientists",
+            "link": "https://www.theguardian.com/environment/2026/dec/10/fiji-papua-new-guinea-droughts-el-nino-climate-change",
+            "published": "Thu, 10 Dec 2026 00:01:12 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "Brazil World news Americas Race Rio de Janeiro",
-            "image": "https://i.guim.co.uk/img/media/5aba4d8e7606d18d8d06519ce540afb50895ad28/720_0_4419_3536/master/4419.jpg?width=140&quality=85&auto=format&fit=max&s=e7b327f0a92f917c8e6b7f919654f314"
+            "categories": "El Niño southern oscillation Environment World news Drought Fiji Papua New Guinea Water Pacific islands Asia Pacific",
+            "image": "https://i.guim.co.uk/img/media/94244caca07562c1f44c28d6af262126143a87f4/171_170_6131_4905/master/6131.jpg?width=140&quality=85&auto=format&fit=max&s=ff8a6b2a882eea0674e7fd49ac42a47e"
           },
           {
             "title": "New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules",
@@ -1550,79 +1523,88 @@
             "image": "https://i.guim.co.uk/img/media/6e3fadd88e699040e911adce20c00089d3fd4190/801_0_3992_3195/master/3992.jpg?width=140&quality=85&auto=format&fit=max&s=bf66cb4e1d3cecae6b647f82af2dc5e0"
           },
           {
-            "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
-            "link": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
-            "published": "Tue, 08 Dec 2026 20:05:39 GMT",
+            "title": "Australia cyber-attack live news: Woolworths, AusPost hack; 4WD Supacentre data breach; ; NAB online banking services return after outage – latest updates",
+            "link": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
+            "published": "Thu, 10 Dec 2026 03:14:06 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "Nvidia Jensen Huang Technology China Asia Pacific AI (artificial intelligence)",
-            "image": "https://i.guim.co.uk/img/media/39d0b4886ad6901374324fc7c924aee2cf93ed46/431_0_4316_3452/master/4316.jpg?width=140&quality=85&auto=format&fit=max&s=10f17560192b820831f3ba6a314dead0"
+            "categories": "Woolworths Business Australia news Technology Hacking",
+            "image": "https://i.guim.co.uk/img/media/1a8784442535682957178411b57700b6377c9827/1365_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=77bd243de9bbc87372a36858d9d4a4cd"
           },
           {
-            "title": "Audi clashes with unions over plans to cut 12,500 jobs to compete with rivals",
-            "link": "https://www.theguardian.com/business/2026/dec/08/audi-unions-carmaker-job-cuts-china-rivals",
-            "published": "Tue, 08 Dec 2026 15:27:35 GMT",
+            "title": "At least 11 Australian companies caught up in ‘new era’ of cyber-attacks as Woolworths outage continues",
+            "link": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
+            "published": "Thu, 10 Dec 2026 02:57:11 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "Automotive industry Volkswagen (VW) Manufacturing sector Business China World news Asia Pacific Germany Electric, hybrid and low-emission cars Unions Europe",
-            "image": "https://i.guim.co.uk/img/media/4db26549d67d1b1027a33b1b0fe3fb9aaadadb52/116_0_1559_1247/master/1559.jpg?width=140&quality=85&auto=format&fit=max&s=5b727193d357ecf1f17da6fc5856dc5a"
+            "categories": "Tony Burke Australia news Cybercrime Woolworths Supermarkets Hacking",
+            "image": "https://i.guim.co.uk/img/media/fecded438f4815d0a54d101fc13cb544f7e7818c/513_32_1734_1388/master/1734.jpg?width=140&quality=85&auto=format&fit=max&s=c0e5605ad94ab7b7ed9ff16c18361c6a"
           },
           {
-            "title": "‘Please don’t get angry’: South Korea’s banks struggle to keep up with demand for free calendars",
-            "link": "https://www.theguardian.com/world/2026/dec/08/south-korea-banks-free-calendars",
-            "published": "Tue, 08 Dec 2026 04:47:01 GMT",
+            "title": "NSW firefighter dies after ‘driving car full of accelerants’ into Gold Coast unit block in domestic violence attack",
+            "link": "https://www.theguardian.com/society/2026/dec/10/firefighter-dead-car-domestic-violence-fire-gold-coast-tugun-ntwnfb",
+            "published": "Thu, 10 Dec 2026 02:28:40 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "South Korea Asia Pacific Banking",
-            "image": "https://i.guim.co.uk/img/media/88a1bf204652cb9b61bfafafa0efd10a44d7baf2/125_73_809_647/master/809.jpg?width=140&quality=85&auto=format&fit=max&s=d82f9a2cf56ad32115829057df04b668"
+            "categories": "Gold Coast Crime - Australia Domestic violence Queensland Australia news Society New South Wales Firefighters",
+            "image": "https://i.guim.co.uk/img/media/b8b988017597e55d62df278f88c1ff3bd08af512/0_0_2362_1890/master/2362.jpg?width=140&quality=85&auto=format&fit=max&s=741c501c3f9818c474b9433c1af1decf"
           },
           {
-            "title": "‘Disturbing’ debt collection tactics see Australians pursued at work and threatened with homelessness, report says",
-            "link": "https://www.theguardian.com/australia-news/2026/dec/10/debt-collection-practices-australia-asic-report-lenders",
-            "published": "Wed, 09 Dec 2026 18:00:05 GMT",
+            "title": "Media mogul Antony Catalano admits to falsely imprisoning wife",
+            "link": "https://www.theguardian.com/media/2026/dec/10/media-mogul-antony-catalano-pleads-guilty-falsely-imprisoning-wife-ntwnfb",
+            "published": "Thu, 10 Dec 2026 02:20:20 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "Debt collection Money Business Australia news Banking",
-            "image": "https://i.guim.co.uk/img/media/1118ead6e61094c52944ed71c29987502d3d894f/2258_1136_5460_4368/master/5460.jpg?width=140&quality=85&auto=format&fit=max&s=3a1c52b0ebb9f6eded2faf0435bf3358"
+            "categories": "Australian media Media Business Australia news",
+            "image": "https://i.guim.co.uk/img/media/4648d3d5cea4b98ceb3d469360e312c07b30cb3d/380_0_3217_2575/master/3217.jpg?width=140&quality=85&auto=format&fit=max&s=470fcd20edd360011f697a8e645a9e26"
           },
           {
-            "title": "My Brilliant Career and Tenzing lead 2027 Aacta award nominations",
-            "link": "https://www.theguardian.com/tv-and-radio/2026/dec/10/aacta-award-nominations-my-brilliant-career-tenzing-2027",
-            "published": "Wed, 09 Dec 2026 14:01:40 GMT",
+            "title": "‘Exceptional and dangerous’ heatwave forecast for Australia’s eastern states",
+            "link": "https://www.theguardian.com/australia-news/2026/dec/10/exceptional-dangerous-heatwave-forecast-australia-eastern-states",
+            "published": "Thu, 10 Dec 2026 02:00:14 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "Australian television Aacta awards Television Culture Australian film Drama Horror films Film Television & radio Australia news",
-            "image": "https://i.guim.co.uk/img/media/7c98790a315852b490961b307e4dc98137037362/453_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=91f80a8e22ed7dfd07517b952e553e80"
-          },
-          {
-            "title": "Changes to Australia’s building code could lead to hotter homes and higher bills, housing advocates warn",
-            "link": "https://www.theguardian.com/australia-news/2026/dec/09/building-code-ncc-changes-energy-efficiency-disability-access-australia",
-            "published": "Wed, 09 Dec 2026 09:25:32 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Housing Clare O'Neil Australian politics Business Australia news",
-            "image": "https://i.guim.co.uk/img/media/1b7a81a14def47b6c20948dfdd968131d2cb8ec6/578_0_6650_5320/master/6650.jpg?width=140&quality=85&auto=format&fit=max&s=c9ac7c6a5965887338df992f019d6b0d"
-          },
-          {
-            "title": "‘People are desperate for truth-telling’: Labor figures urge Albanese to stand by Uluru pledge",
-            "link": "https://www.theguardian.com/australia-news/2026/dec/09/truth-telling-indigenous-australians-linda-burney-albanese-voice-to-parliament-ntwnfb",
-            "published": "Wed, 09 Dec 2026 07:19:04 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Indigenous Australians Uluru statement from the heart Linda Burney Australian politics Australia news",
-            "image": "https://i.guim.co.uk/img/media/0579d73d17d1c689b83a00c33ea9a86a08770ff0/683_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=71d36c434c2e75bfe3cf9b63ca0047af"
-          },
-          {
-            "title": "NAB internet banking access being restored after customers locked out of online accounts",
-            "link": "https://www.theguardian.com/australia-news/2026/dec/09/nab-customers-locked-out-of-online-accounts-as-internet-banking-goes-offline",
-            "published": "Wed, 09 Dec 2026 07:13:24 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Banking Australia news",
-            "image": "https://i.guim.co.uk/img/media/c45fedef9edcea3cbc6500f54f724382871782e5/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=19569bda84bac8747eecfb3dbf0404c3"
+            "categories": "Australia weather Australia news Climate crisis",
+            "image": "https://i.guim.co.uk/img/media/f4ec33ee9f3837d8267f095b7ab3c9143e9b8ea4/62_0_740_592/master/740.jpg?width=140&quality=85&auto=format&fit=max&s=865e66333ebf3802243cfe6521bf30ee"
           }
         ],
         "POLITICS": [
+          {
+            "title": "Labour investigating after ‘cyber incident’ hits party systems",
+            "link": "https://www.theguardian.com/uk-news/2026/dec/10/labour-party-cyber-security-attack-internal-systems",
+            "published": "Thu, 10 Dec 2026 01:10:36 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "UK news Politics Hacking Technology",
+            "image": "https://i.guim.co.uk/img/media/267d1653eb3db1b6889df9caeff4d4dbd268dc77/1705_0_8599_6880/master/8599.jpg?width=140&quality=85&auto=format&fit=max&s=7c0f55a85e8fd3abd94b0c7fa6936d70"
+          },
+          {
+            "title": "Andy Burnham expected to publish dossier of Man City links on Thursday",
+            "link": "https://www.theguardian.com/politics/2026/dec/09/andy-burnham-expected-to-publish-dossier-into-man-city-links-on-thursday",
+            "published": "Wed, 09 Dec 2026 23:41:22 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Andy Burnham UK news Greater Manchester Manchester City Football Politics",
+            "image": "https://i.guim.co.uk/img/media/c278668a9e0a3804d04677a7b01dec0fd838ca4b/394_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=16fa6418733f5efeae70156efb22ddad"
+          },
+          {
+            "title": "Health secretary pledges £70m to help end maternity care inequalities within 10 years",
+            "link": "https://www.theguardian.com/society/2026/dec/09/inequalities-maternity-neonatal-nhs-england-uk",
+            "published": "Wed, 09 Dec 2026 22:30:10 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Women's health Maternity & paternity rights Health NHS Midwifery Pregnancy Women Yvette Cooper Politics Society UK news Parents and parenting Healthcare industry Inequality",
+            "image": "https://i.guim.co.uk/img/media/7a005aa775f1dc9671450fec82c2ea1612353099/503_0_4234_3387/master/4234.jpg?width=140&quality=85&auto=format&fit=max&s=3097cef5629feb040065e26fd4de5f8e"
+          },
+          {
+            "title": "Abuse of women and girls through tech is increasing, UK attorney general says",
+            "link": "https://www.theguardian.com/technology/2026/dec/09/women-girls-targeted-ai-tech-devices-attorney-general-ellie-reeves",
+            "published": "Wed, 09 Dec 2026 19:30:06 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Violence against women and girls Technology UK news Ellie Reeves Politics Crown Prosecution Service AI (artificial intelligence) Sexual harassment Law Deepfake Society",
+            "image": "https://i.guim.co.uk/img/media/dadc0404a012f1337ee5302923a7bcae58f0cfcf/1120_0_5600_4480/master/5600.jpg?width=140&quality=85&auto=format&fit=max&s=403ed4d5fc536ffce4337af865601f47"
+          },
           {
             "title": "Farage says he would speak to Germany’s AfD – and Burnham should too",
             "link": "https://www.theguardian.com/politics/2026/dec/09/nigel-farage-germany-far-right-afd-andy-burnham",
@@ -1651,48 +1633,21 @@
             "image": "https://i.guim.co.uk/img/media/f129c67dab4a148ce750d3c4d035ece6f9c8dfd0/906_0_6591_5273/master/6591.jpg?width=140&quality=85&auto=format&fit=max&s=97a0f19d6be473807e751d562554e820"
           },
           {
-            "title": "Ed Davey says cross-party talks left him thinking leaders could find solution to social care crisis – as it happpened",
-            "link": "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates",
-            "published": "Wed, 09 Dec 2026 17:40:16 GMT",
+            "title": "The Guardian view on children and social media: putting barriers in big tech’s way | Editorial",
+            "link": "https://www.theguardian.com/commentisfree/2026/dec/09/the-guardian-view-on-children-and-social-media-putting-barriers-in-big-tech-way",
+            "published": "Wed, 09 Dec 2026 19:06:19 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "Politics UK news PMQs Andy Burnham Kemi Badenoch Social care Nigel Farage Reform UK House of Commons Dan Jarvis Cybercrime Technology Internet Brexit European Union Conservatives BBC Media Rupert Lowe Restore Britain Immigration and asylum Migration Lisa Nandy Ed Davey Liberal Democrats Douglas Alexander",
-            "image": "https://i.guim.co.uk/img/media/4b97bbd228c6b776b4bd3e18e01af9f5203f2f01/1007_442_5044_4036/master/5044.jpg?width=140&quality=85&auto=format&fit=max&s=4eb16013791fcaa4825f78c807159ec4"
-          },
-          {
-            "title": "Healey pledges to strip ‘unnecessary cost’ from multibillion-pound repair bill for parliament",
-            "link": "https://www.theguardian.com/uk-news/2026/dec/09/john-healey-pledges-cut-cost-multibillion-houses-of-parliament-repairs",
-            "published": "Wed, 09 Dec 2026 14:00:40 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Palace of Westminster House of Commons John Healey Politics UK news",
-            "image": "https://i.guim.co.uk/img/media/82626722ad3a2a82813d1ff8863a274571a8d8dc/1125_111_2466_1975/master/2466.jpg?width=140&quality=85&auto=format&fit=max&s=a3854f170caffb1a803d35058f6cfb10"
-          },
-          {
-            "title": "Christmas retail jobs in UK ‘could be at risk from employment reforms’",
-            "link": "https://www.theguardian.com/business/2026/dec/09/uk-christmas-retail-jobs-at-risk-employment-reforms",
-            "published": "Wed, 09 Dec 2026 12:07:03 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Retail industry Business Labour Youth unemployment Unemployment Christmas UK news TUC Trade unions Politics",
-            "image": "https://i.guim.co.uk/img/media/ebecb54e0093eda3244c0a1385032bb7dbfbdc2f/125_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=79d33f4a12c1c8e8909a7e2283eca23b"
-          },
-          {
-            "title": "‘Highly likely’ Iran was behind cyber-attack on UK firm, says security minister",
-            "link": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister",
-            "published": "Wed, 09 Dec 2026 11:45:11 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Hacking Iran Dan Jarvis UK news World news Technology Politics Middle East and north Africa Cybercrime UK security and counter-terrorism Counter-terrorism policy",
-            "image": "https://i.guim.co.uk/img/media/da34f13cf706ed3588748b35d5815d32acd8c4f3/986_0_4931_3945/master/4931.jpg?width=140&quality=85&auto=format&fit=max&s=b239cacf11421d313ca03e36bcc47370"
+            "categories": "Social media ban Social media bans Social media Mobile phones Meta Facebook Instagram Children Young people Digital media Social networking Society Technology Ofcom Politics UK news Australia news",
+            "image": "https://i.guim.co.uk/img/media/af905392cc7afa4b8a9e02d05de9ce610b040940/685_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=0b685aa5a0c11d48c003892a243a806b"
           },
           {
             "title": "Kemi wants to oppose whatever Burnham does with the BBC. The problem is, he can’t decide",
             "link": "https://www.theguardian.com/politics/2026/dec/09/kemi-wants-to-oppose-whatever-burnham-does-with-the-bbc-the-problem-is-he-cant-decide",
-            "published": "Wed, 09 Dec 2026 17:46:39 GMT",
+            "published": "Wed, 09 Dec 2026 18:47:08 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "Politics UK news BBC licence fee PMQs BBC House of Commons Media Andy Burnham Kemi Badenoch",
+            "categories": "Politics UK news BBC licence fee PMQs BBC House of Commons Media Andy Burnham Kemi Badenoch Lisa Nandy",
             "image": "https://i.guim.co.uk/img/media/3de9ad8a72dce30aea98d3732bfc9986ca0bb004/1512_351_5530_4424/master/5530.jpg?width=140&quality=85&auto=format&fit=max&s=d77b8a58697d3542cb546bf9ca8fa1e3"
           },
           {
@@ -1739,15 +1694,6 @@
             "provider": "GUARDIAN",
             "categories": "Labour Andy Burnham Politics UK news Housing Society Climate crisis Energy Renewable energy Tax and spending Health Social care Environment Europe European Union Education Work & careers",
             "image": "https://i.guim.co.uk/img/media/b72743bfb79ef488419a70280021aadc81d5d986/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=bebd2934b1e20082a512489fdf2cb305"
-          },
-          {
-            "title": "Stealth secretary’s late-night hospital visits remind me of my own post-heart attack corridor care | John Crace",
-            "link": "https://www.theguardian.com/politics/2026/dec/07/stealth-secretary-yvette-cooper-hospital-visits-corridor-care",
-            "published": "Mon, 07 Dec 2026 17:55:45 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Politics UK news NHS Labour Yvette Cooper Hospitals Heart attack Health Society A&E Health policy",
-            "image": "https://i.guim.co.uk/img/media/2f658641f8993c13ce614eaca02a3384845677d4/0_0_2171_1736/master/2171.jpg?width=140&quality=85&auto=format&fit=max&s=5e5b621f0e98fe32c4fd594cdccc8d99"
           },
           {
             "title": "Why the BBC and licence fee are under pressure, in six charts",
@@ -2029,7 +1975,7 @@
             "published": "Wed, 09 Dec 2026 13:01:39 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "Instagram Social media Australian law Digital media Technology Meta",
+            "categories": "Instagram Social media Australian law Digital media Technology Meta Australian politics",
             "image": "https://i.guim.co.uk/img/media/c951e833e397919ec46ac236ca6034246d2d7b50/0_0_3934_3149/master/3934.jpg?width=140&quality=85&auto=format&fit=max&s=a298a86d16e3bb77b2adf1378b0f8753"
           },
           {
@@ -2051,40 +1997,49 @@
             "image": "https://i.guim.co.uk/img/media/d9a8f99d18fb543b76c41516705403f535ae8c51/498_0_4977_3983/master/4977.jpg?width=140&quality=85&auto=format&fit=max&s=d537bd06300f7de7cbfae01002eae251"
           },
           {
-            "title": "Spotify cuts hundreds of jobs as it reshapes operations amid AI push",
-            "link": "https://www.theguardian.com/technology/2026/dec/09/spotify-layoffs-ai-piracy",
-            "published": "Wed, 09 Dec 2026 14:30:17 GMT",
+            "title": "AI attacks targeted at least 17 US states’ unemployment systems",
+            "link": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
+            "published": "Thu, 10 Dec 2026 02:11:31 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "Spotify AI (artificial intelligence) Technology Work & careers Job losses Digital music and audio Music streaming",
-            "image": "https://i.guim.co.uk/img/media/aa0f6d995448360899574f5f8c796f57ef688aa8/498_0_4168_3334/master/4168.jpg?width=140&quality=85&auto=format&fit=max&s=3e7835148b48d9d62a0a1e3799d0f367"
+            "categories": "US news AI (artificial intelligence) Unemployment",
+            "image": "https://i.guim.co.uk/img/media/697287ad65a94b018a7a6cbe5c3b567531f1426a/26_0_6405_5125/master/6405.jpg?width=140&quality=85&auto=format&fit=max&s=66d86ee3e7bfe371aa5712aee6db7a58"
           },
           {
-            "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
-            "link": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
-            "published": "Wed, 09 Dec 2026 00:37:21 GMT",
+            "title": "Amazon trials step-climbing robot delivery dog in Texas",
+            "link": "https://www.theguardian.com/technology/2026/dec/09/amazon-trials-step-climbing-robot-delivery-dog-in-texas",
+            "published": "Wed, 09 Dec 2026 22:39:12 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "ChatGPT Tumbler Ridge school shooting Gun crime Canada Chatbots OpenAI US crime California AI (artificial intelligence) Sam Altman Americas US news",
-            "image": "https://i.guim.co.uk/img/media/12ca461b8eaa07b337e65a8434a1c7f88b459982/293_0_2083_1667/master/2083.jpg?width=140&quality=85&auto=format&fit=max&s=7a5f55ac8e5179d68a4be05833965a1c"
+            "categories": "Amazon Technology Robots Couriers/delivery industry Business AI (artificial intelligence) Texas Austin US news",
+            "image": "https://i.guim.co.uk/img/media/a8ac0c628c0ea994b50764c2243764ad5f67d160/2196_0_2924_2339/master/2924.jpg?width=140&quality=85&auto=format&fit=max&s=3d3c4ecce75da78dd5cd05ad2a886b14"
           },
           {
-            "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
-            "link": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
-            "published": "Tue, 08 Dec 2026 20:05:39 GMT",
+            "title": "Elizabeth Warren suggests jail time for AI executives who ‘put people at risk’",
+            "link": "https://www.theguardian.com/us-news/2026/dec/09/elizabeth-warren-ai-executives-jail-time",
+            "published": "Wed, 09 Dec 2026 21:20:38 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "Nvidia Jensen Huang Technology China Asia Pacific AI (artificial intelligence)",
-            "image": "https://i.guim.co.uk/img/media/39d0b4886ad6901374324fc7c924aee2cf93ed46/431_0_4316_3452/master/4316.jpg?width=140&quality=85&auto=format&fit=max&s=10f17560192b820831f3ba6a314dead0"
+            "categories": "Elizabeth Warren AI (artificial intelligence) US politics US news Technology",
+            "image": "https://i.guim.co.uk/img/media/d0c3d72aac881ce577ede27afb527c851f0e2f70/370_0_3684_2949/master/3684.jpg?width=140&quality=85&auto=format&fit=max&s=1c48daa823bbdc70dd1dc1205882b33e"
           },
           {
-            "title": "Nick Clegg calls on ministers to protect children from AI chatbots that ‘dupe’ users",
-            "link": "https://www.theguardian.com/technology/2026/dec/08/nick-clegg-muse-children-ministers-urgent-ai-chatbots-dupe-users",
-            "published": "Tue, 08 Dec 2026 17:50:08 GMT",
+            "title": "Abuse of women and girls through tech is increasing, UK attorney general says",
+            "link": "https://www.theguardian.com/technology/2026/dec/09/women-girls-targeted-ai-tech-devices-attorney-general-ellie-reeves",
+            "published": "Wed, 09 Dec 2026 19:30:06 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "AI (artificial intelligence) Nick Clegg Computing Politics UK news Technology Chatbots Social media ban Internet safety",
-            "image": "https://i.guim.co.uk/img/media/54771ca72dfba09d32535c72c90ff667400f9d2e/405_0_3242_2593/master/3242.jpg?width=140&quality=85&auto=format&fit=max&s=16d8db7d6c55c8ea74f0c30b47e1dd75"
+            "categories": "Violence against women and girls Technology UK news Ellie Reeves Politics Crown Prosecution Service AI (artificial intelligence) Sexual harassment Law Deepfake Society",
+            "image": "https://i.guim.co.uk/img/media/dadc0404a012f1337ee5302923a7bcae58f0cfcf/1120_0_5600_4480/master/5600.jpg?width=140&quality=85&auto=format&fit=max&s=403ed4d5fc536ffce4337af865601f47"
+          },
+          {
+            "title": "One year into Australia’s ‘world-leading’ social media ban, what has changed? It depends who you ask",
+            "link": "https://www.theguardian.com/australia-news/2026/dec/10/one-year-into-australias-world-leading-social-media-ban-what-has-changed-it-depends-who-you-ask",
+            "published": "Wed, 09 Dec 2026 22:43:14 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Social media ban Technology Social media Australian politics",
+            "image": "https://i.guim.co.uk/img/media/ba4f4efc378ff6fd7354bd8d295fd49c598e41b2/916_0_4698_3761/master/4698.jpg?width=140&quality=85&auto=format&fit=max&s=a246a58034935513a88398d19125e571"
           },
           {
             "title": "27 of the best UK Christmas gifts for 12-year-olds – chosen by 12-year-olds",
@@ -2096,16 +2051,7 @@
             "image": "https://i.guim.co.uk/img/media/4c8e8139348243443239928bc0fc96429c517af9/0_0_4000_3201/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=631f88a5ff54731c88137e6d5447ca35"
           },
           {
-            "title": "One year into Australia’s ‘world-leading’ social media ban, what has changed? It depends who you ask",
-            "link": "https://www.theguardian.com/australia-news/2026/dec/10/one-year-into-australias-world-leading-social-media-ban-what-has-changed-it-depends-who-you-ask",
-            "published": "Wed, 09 Dec 2026 14:00:42 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Social media ban Technology Social media Australian politics",
-            "image": "https://i.guim.co.uk/img/media/ba4f4efc378ff6fd7354bd8d295fd49c598e41b2/916_0_4698_3761/master/4698.jpg?width=140&quality=85&auto=format&fit=max&s=a246a58034935513a88398d19125e571"
-          },
-          {
-            "title": "‘I can’t believe you fell for that’: how to protect a vulnerable loved one from scams",
+            "title": "‘Human emotions get exploited’: how to protect a vulnerable loved one from scams",
             "link": "https://www.theguardian.com/lifeandstyle/2026/dec/10/how-to-protect-a-vulnerable-loved-one-from-scams",
             "published": "Wed, 09 Dec 2026 14:00:40 GMT",
             "source": "The Guardian",
@@ -2169,6 +2115,15 @@
           }
         ],
         "ENTERTAINMENT": [
+          {
+            "title": "Twin Peaks video game being developed in partnership with David Lynch estate",
+            "link": "https://www.theguardian.com/tv-and-radio/2026/dec/09/twin-peaks-video-game-david-lynch",
+            "published": "Wed, 09 Dec 2026 20:41:06 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Twin Peaks Games Television Culture David Lynch US television Kyle MacLachlan Television & radio US news",
+            "image": "https://i.guim.co.uk/img/media/b87ace9e90da600652aa803bceefd1965247f88a/0_159_2031_1625/master/2031.jpg?width=140&quality=85&auto=format&fit=max&s=d798dfd4f2c243a46e96ce2d63bdb7e6"
+          },
           {
             "title": "Keira Knightley, Connor Storrie and Amanda Seyfried lead 2027 Sundance lineup",
             "link": "https://www.theguardian.com/film/2026/dec/09/sundance-2027-lineup",
@@ -2240,15 +2195,6 @@
             "provider": "GUARDIAN",
             "categories": "Art and design books Books Architecture Museums Art and design Culture",
             "image": "https://i.guim.co.uk/img/media/76d72e7e7837654c0ad4c28371ca91d2621328b4/296_0_6722_5378/master/6722.jpg?width=140&quality=85&auto=format&fit=max&s=01853adf337f2600fb4612d3edb1402f"
-          },
-          {
-            "title": "Tutu review – absorbing and revealing portrait of anti-apartheid hero’s long struggle",
-            "link": "https://www.theguardian.com/film/2026/dec/09/tutu-review-absorbing-and-revealing-portrait-of-anti-apartheid-heros-long-struggle",
-            "published": "Wed, 09 Dec 2026 10:00:06 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Film Documentary films Desmond Tutu South Africa Nelson Mandela Africa Culture World news",
-            "image": "https://i.guim.co.uk/img/media/c70a85a734670fed19ef0ec60112486c64442023/219_0_2773_2219/master/2773.jpg?width=140&quality=85&auto=format&fit=max&s=425b57dfea99142986a843f9aca18db9"
           },
           {
             "title": "Forget Barbenheimer! Brace yourself for Dunesday – and the $1,000 ticket",
@@ -2871,15 +2817,6 @@
             "provider": "METRO",
             "categories": "News Politics Crime News Racism Reform UK Social Media",
             "image": "https://metro.co.uk/wp-content/uploads/2026/11/SEI_320062486-ac77.jpg?quality=90&strip=all&w=646"
-          },
-          {
-            "title": "The story behind Diana’s ‘revenge dress’ that sold for more than £4,000,000",
-            "link": "https://metro.co.uk/2026/12/09/story-behind-dianas-revenge-dress-infamous-29842026/",
-            "published": "Wed, 09 Dec 2026 13:05:12 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "News UK Diana, Princess Of Wales King Charles III Royal Family",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_323614249-6104.jpg?quality=90&strip=all&w=646"
           }
         ],
         "BUSINESS": [
@@ -3046,6 +2983,15 @@
             "image": "https://metro.co.uk/wp-content/uploads/2026/07/coverimages55876646-8769.jpg?quality=90&strip=all&w=646"
           },
           {
+            "title": "The vitamins and supplements worth adding to your routine this winter, according to iHerb",
+            "link": "https://metro.co.uk/2026/12/09/iherb-supplements-shoppers-stocking-winter-really-hits-29838850/",
+            "published": "Wed, 09 Dec 2026 19:00:00 +0000",
+            "source": "Metro",
+            "provider": "METRO",
+            "categories": "Lifestyle Shopping Health Advice Metro newspaper Wellness",
+            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_323423045-6983.jpg?quality=90&strip=all&w=646"
+          },
+          {
             "title": "We regret to inform you Christmas is cancelled and it’s now Easter",
             "link": "https://metro.co.uk/2026/12/09/regret-inform-christmas-cancelled-now-easter-29842256/",
             "published": "Wed, 09 Dec 2026 13:19:55 +0000",
@@ -3056,6 +3002,15 @@
           }
         ],
         "TECH": [
+          {
+            "title": "Daily horoscope December 10, 2026: Today’s predictions for your star sign",
+            "link": "https://metro.co.uk/2026/12/10/daily-horoscope-december-10-2026-predictions-star-sign-29842513/",
+            "published": "Thu, 10 Dec 2026 00:01:00 +0000",
+            "source": "Metro",
+            "provider": "METRO",
+            "categories": "Horoscopes Lifestyle Aquarius Aries Astrology Cancer (star sign) Capricorn Gemini Leo Libra Pisces Sagittarius Scorpio Taurus Virgo",
+            "image": "https://metro.co.uk/wp-content/uploads/2023/04/new-horoscope-2023-02-a5db.gif?w=646"
+          },
           {
             "title": "Microsoft users warned to take ‘immediate action’ over ‘critical UK vulnerability’",
             "link": "https://metro.co.uk/2026/12/09/microsoft-users-warned-take-immediate-action-critical-uk-vulnerability-29843438/",
@@ -3082,18 +3037,18 @@
             "provider": "METRO",
             "categories": "Health Lifestyle Sexual health TikTok Wellness Women",
             "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_323625219-3bcb.jpg?quality=90&strip=all&w=646"
-          },
-          {
-            "title": "Highly addictive game sweeps the globe with 6million users – how do you fare?",
-            "link": "https://metro.co.uk/2026/12/09/highly-addictive-game-sweeps-globe-6million-users-fare-29841727/",
-            "published": "Wed, 09 Dec 2026 11:28:08 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "News Tech Artificial Intelligence BBC Google Pointless Richard Osman",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/12/ezgif.com-video-to-gif-converter-5-c873.gif?w=646"
           }
         ],
         "ENTERTAINMENT": [
+          {
+            "title": "Dune 3 is a modern masterpiece with one massive problem I can’t get past",
+            "link": "https://metro.co.uk/2026/12/09/dune-3-review-a-modern-masterpiece-one-massive-problem-cant-get-past-29841690/",
+            "published": "Wed, 09 Dec 2026 22:00:00 +0000",
+            "source": "Metro",
+            "provider": "METRO",
+            "categories": "Entertainment Film English-language films Film reviews Robert Pattinson Timothee Chalamet Zendaya",
+            "image": "https://metro.co.uk/wp-content/uploads/2026/11/SEI_304561072-00d5.jpg?quality=90&strip=all&w=646"
+          },
           {
             "title": "Taskmaster and Greg Davies taking over world’s most famous arena for huge global tour",
             "link": "https://metro.co.uk/2026/12/09/taskmaster-taking-worlds-famous-arena-huge-worldwide-tour-29841832/",
@@ -3264,15 +3219,6 @@
             "provider": "METRO",
             "categories": "Entertainment TV I'm A Celebrity Wayne Rooney",
             "image": "https://metro.co.uk/wp-content/uploads/2026/11/SEI_321127387-b49a.jpg?quality=90&strip=all&w=646"
-          },
-          {
-            "title": "I’m A Celebrity fans stunned after Wayne Rooney completes ‘one of the hardest trials ever’",
-            "link": "https://metro.co.uk/2026/12/07/im-a-celebrity-fans-stunned-wayne-rooney-completes-hardest-trial-ever-29839688/",
-            "published": "Mon, 07 Dec 2026 22:03:32 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "Entertainment TV I'm A Celebrity ITV Wayne Rooney",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_323406182-a99c.jpg?quality=90&strip=all&w=646"
           }
         ]
       },
@@ -3287,11 +3233,11 @@
         },
         "POLITICS": {
           "ok": true,
-          "count": 20
+          "count": 19
         },
         "BUSINESS": {
           "ok": true,
-          "count": 19
+          "count": 20
         },
         "TECH": {
           "ok": true,
@@ -3412,108 +3358,108 @@
         "STOCK_MARKET": [],
         "STOCKS": [
           {
-            "title": "IBD Stock Of The Day Checks In To Buy Zone As Company Defies Inflation",
-            "link": "https://uk.finance.yahoo.com/m/f8e57947-a16f-3680-83d8-900f664e9941/ibd-stock-of-the-day-checks.html?.tsrc=rss",
-            "published": "Wed, 09 Dec 2026 18:30:50 +0000",
+            "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+            "link": "https://uk.finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures-fall%3B.html?.tsrc=rss",
+            "published": "Thu, 10 Dec 2026 02:52:06 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
             "image": ""
           },
           {
-            "title": "FTSE 100 makes progress ahead of US rate call",
-            "link": "https://uk.finance.yahoo.com/news/ftse-100-makes-progress-ahead-172206508.html?.tsrc=rss",
-            "published": "Wed, 09 Dec 2026 17:22:06 +0000",
+            "title": "U.S. stock futures turn sharply lower as Nscale delay sparks AI funding fears",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-rise-nvidia-004018960.html?.tsrc=rss",
+            "published": "Thu, 10 Dec 2026 00:40:18 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
             "image": ""
           },
           {
-            "title": "Bitcoin’s Wild Swings Are Taking Public Companies for a Ride. The Most Exposed Stocks.",
-            "link": "https://uk.finance.yahoo.com/m/b7f44eab-55fb-30de-899c-3c35dfe335f6/bitcoin%E2%80%99s-wild-swings-are.html?.tsrc=rss",
-            "published": "Wed, 09 Dec 2026 17:22:00 +0000",
+            "title": "BC-Select Stock Indices",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223013103.html?.tsrc=rss",
+            "published": "Wed, 09 Dec 2026 22:30:13 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
             "image": ""
           },
           {
-            "title": "Fed Meeting: Get Ready For S&P 500 Whiplash. Here's Why. (Live Coverage)",
-            "link": "https://uk.finance.yahoo.com/m/2b410be3-3f8d-37d4-890a-50ca0d805630/fed-meeting%3A-get-ready-for.html?.tsrc=rss",
-            "published": "Wed, 09 Dec 2026 17:17:27 +0000",
+            "title": "Why V.F. (VFC) Outpaced the Stock Market Today",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/why-v-f-vfc-outpaced-221502641.html?.tsrc=rss",
+            "published": "Wed, 09 Dec 2026 22:15:02 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
             "image": ""
           },
           {
-            "title": "Stocks Are Beating Their Warsh Fed Day Average. That’s Not Saying Much.",
-            "link": "https://uk.finance.yahoo.com/m/9f50965a-9049-37cf-95da-51f56f7d1209/stocks-are-beating-their.html?.tsrc=rss",
-            "published": "Wed, 09 Dec 2026 17:15:51 +0000",
+            "title": "Whirlpool (WHR) Laps the Stock Market: Here's Why",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/whirlpool-whr-laps-stock-market-221502142.html?.tsrc=rss",
+            "published": "Wed, 09 Dec 2026 22:15:02 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
             "image": ""
           },
           {
-            "title": "The FTSE 100’s newest member Airtel Money could be 23% undervalued",
-            "link": "https://www.twelfthmagpie.com/2026/12/09/the-ftse-100s-newest-member-airtel-money-could-be-23-undervalued/?.tsrc=rss",
-            "published": "Wed, 09 Dec 2026 17:05:00 +0000",
-            "source": "Yahoo Finance",
-            "provider": "YAHOO",
-            "categories": "",
-            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2022/03/Stock-Market-Returns.jpg"
-          },
-          {
-            "title": "Is the ‘boring’ British stock market finally having the last laugh?",
-            "link": "https://www.twelfthmagpie.com/2026/12/09/is-the-boring-british-stock-market-finally-having-the-last-laugh/?.tsrc=rss",
-            "published": "Wed, 09 Dec 2026 17:02:00 +0000",
-            "source": "Yahoo Finance",
-            "provider": "YAHOO",
-            "categories": "",
-            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2024/07/UK-stocks-1200x675.jpg"
-          },
-          {
-            "title": "British Stocks Rise; Melrose Soars on Takeover Approach",
-            "link": "https://uk.finance.yahoo.com/news/british-stocks-rise-melrose-soars-164707080.html?.tsrc=rss",
-            "published": "Wed, 09 Dec 2026 16:47:07 +0000",
+            "title": "BellRing Brands (BRBR) Stock Dips While Market Gains: Key Facts",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/bellring-brands-brbr-stock-dips-221501191.html?.tsrc=rss",
+            "published": "Wed, 09 Dec 2026 22:15:01 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
             "image": ""
           },
           {
-            "title": "Micron Stock Is Soaring but the Buyback Party Hasn’t Even Begun",
-            "link": "https://uk.finance.yahoo.com/m/0aaed7c4-365d-3c6b-bb25-679954acd633/micron-stock-is-soaring-but.html?.tsrc=rss",
-            "published": "Wed, 09 Dec 2026 16:47:00 +0000",
+            "title": "Tyson Foods (TSN) Stock Dips While Market Gains: Key Facts",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/tyson-foods-tsn-stock-dips-220002340.html?.tsrc=rss",
+            "published": "Wed, 09 Dec 2026 22:00:02 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
             "image": ""
           },
           {
-            "title": "Server Utilization Demand and Strong Earnings Strengthen Nutanix (NTNX)",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/server-utilization-demand-strong-earnings-161949540.html?.tsrc=rss",
-            "published": "Wed, 09 Dec 2026 16:19:49 +0000",
+            "title": "Booz Allen Hamilton (BAH) Stock Declines While Market Improves: Some Information for Investors",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/booz-allen-hamilton-bah-stock-220002649.html?.tsrc=rss",
+            "published": "Wed, 09 Dec 2026 22:00:02 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
             "image": ""
           },
           {
-            "title": "Strong Construction Equipment Growth Protects Deere & Company’s (DE) Earnings Amid Agricultural Softness",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/strong-construction-equipment-growth-protects-155620114.html?.tsrc=rss",
-            "published": "Wed, 09 Dec 2026 15:56:20 +0000",
+            "title": "MPLX LP (MPLX) Stock Drops Despite Market Gains: Important Facts to Note",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/mplx-lp-mplx-stock-drops-220002701.html?.tsrc=rss",
+            "published": "Wed, 09 Dec 2026 22:00:02 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
             "image": ""
           },
           {
-            "title": "Extended Market Hours Mean Opportunity for Nasdaq",
-            "link": "https://finance.yahoo.com/video/extended-market-hours-mean-opportunity-153829800.html?.tsrc=rss",
-            "published": "Wed, 09 Dec 2026 15:38:29 +0000",
+            "title": "US stocks end near flat after rollercoaster sparked by latest Fed rate hike",
+            "link": "https://uk.finance.yahoo.com/news/stocks-diverge-dollar-edges-fed-113057418.html?.tsrc=rss",
+            "published": "Wed, 09 Dec 2026 21:59:30 +0000",
+            "source": "Yahoo Finance",
+            "provider": "YAHOO",
+            "categories": "",
+            "image": ""
+          },
+          {
+            "title": "Why Interactive Brokers Group, Inc. (IBKR) Outpaced the Stock Market Today",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/why-interactive-brokers-group-inc-215001606.html?.tsrc=rss",
+            "published": "Wed, 09 Dec 2026 21:50:01 +0000",
+            "source": "Yahoo Finance",
+            "provider": "YAHOO",
+            "categories": "",
+            "image": ""
+          },
+          {
+            "title": "Intuitive Surgical, Inc. (ISRG) Stock Sinks As Market Gains: What You Should Know",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/intuitive-surgical-inc-isrg-stock-215001497.html?.tsrc=rss",
+            "published": "Wed, 09 Dec 2026 21:50:01 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
@@ -3673,6 +3619,15 @@
         ],
         "STOCKS": [
           {
+            "title": "Nvidia shares rise after it files its delayed quarterly report, slashes CEO Huang's pay",
+            "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPN3gzVjhzakNFVUhXYnEweWdoQWhXc2RESXU5SUFSLWtaOHBfYV9Lazh4Ymw1MXdxaFMyZTIybHhjdnNFYWdnOXhoUEdnREFmN2o2ZDR0ckhsMXhCbG55NnVjRVU1UWV5REtwUzExeTkwSTQ5MVdPNWVHS3hUM200cTZ1Z19yUHFYdGNhelh2VGhCdlZ3RTdReDdmNnE1Mk1XbUZQaWRxMUVuTDJ3MXRXd1RsMDItMl9DS2RheS1SaG5jQW5zN0E?oc=5",
+            "published": "Wed, 09 Dec 2026 22:57:10 GMT",
+            "source": "Reuters",
+            "provider": "REUTERS",
+            "categories": "",
+            "image": ""
+          },
+          {
             "title": "Stocks rise along with tech shares; US dollar up before Fed decision",
             "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2hRWHhYbU0zWTZPeGxSVjZjR1hUeER5UGhjV1FzNjAxYkxCTWMydk1HVFhkRnctUzJJbUpMZVFjUEp0N2tEMjFFb1NjVHdtdmFfLVFNbjFsR1ZBWV90X1RuOWJvVld0OTJCWUtMUEpYdHVyNnJuYU9ScUFpeWRVOWkzQQ?oc=5",
             "published": "Tue, 08 Dec 2026 22:24:33 GMT",
@@ -3728,7 +3683,7 @@
         },
         "STOCKS": {
           "ok": true,
-          "count": 5,
+          "count": 6,
           "retainedPrevious": 0,
           "errors": [
             "https://www.reuters.com/arc/outboundfeeds/v3/all/?outputType=xml: 404 Not Found"
@@ -3843,5 +3798,5 @@
       }
     }
   },
-  "stocksUpdated": "2026-12-09T18:49:22.524Z"
+  "stocksUpdated": "2026-12-10T03:17:58.272Z"
 }

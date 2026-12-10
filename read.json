@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T18:49:22.575Z",
+  "updated": "2026-12-10T03:17:58.325Z",
   "charts": {
     "AUDIOBOOKS": [
       {
@@ -87,7 +87,7 @@
       {
         "title": "Is This a Plum?",
         "author": "",
-        "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978024/9780241770511.jpg"
+        "image": "http://www.bibdsl.co.uk/bds-images/l/978024/9780241770535.jpg"
       },
       {
         "title": "The Killer Isn't™ Alice",
@@ -97,7 +97,7 @@
       {
         "title": "Bored of Lunch. Prep & Go",
         "author": "Nathan Anthony",
-        "image": "https://storage.googleapis.com/lr-assets/bds-images/m/978024/9780241745212.jpg"
+        "image": "http://www.bibdsl.co.uk/bds-images/l/978152/9781529954340.jpg"
       },
       {
         "title": "Fight or Flight",
@@ -112,7 +112,7 @@
       {
         "title": "Sunrise on the Reaping",
         "author": "Suzanne Collins",
-        "image": "http://www.bibdsl.co.uk/bds-images/l/978070/9780702350283.jpg"
+        "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978070/9780702349072.jpg"
       }
     ]
   },
@@ -123,15 +123,15 @@
   "health": {
     "BOOKS": {
       "status": "healthy",
-      "checkedAt": "2026-12-09T18:49:22.575Z",
-      "lastSuccessfulRefresh": "2026-12-09T18:49:22.575Z",
+      "checkedAt": "2026-12-10T03:17:58.326Z",
+      "lastSuccessfulRefresh": "2026-12-10T03:17:58.326Z",
       "reason": ""
     },
     "AUDIOBOOKS": {
-      "status": "healthy",
-      "checkedAt": "2026-12-09T18:49:58.001Z",
+      "status": "stale",
+      "checkedAt": "2026-12-10T03:18:13.523Z",
       "lastSuccessfulRefresh": "2026-12-09T18:49:58.001Z",
-      "reason": ""
+      "reason": "503 https://www.audible.co.uk/charts/best"
     }
   }
 }
