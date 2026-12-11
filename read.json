@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T01:56:01.526Z",
+  "updated": "2026-12-11T15:21:59.601Z",
   "charts": {
     "AUDIOBOOKS": [
       {
@@ -82,7 +82,7 @@
       {
         "title": "Michael",
         "author": "Bob Mortimer",
-        "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978139/9781398548091.jpg"
+        "image": "http://www.bibdsl.co.uk/bds-images/l/978139/9781398548138.jpg"
       },
       {
         "title": "Is This a Plum?",
@@ -123,13 +123,13 @@
   "health": {
     "BOOKS": {
       "status": "healthy",
-      "checkedAt": "2026-12-11T01:56:01.526Z",
-      "lastSuccessfulRefresh": "2026-12-11T01:56:01.526Z",
+      "checkedAt": "2026-12-11T15:21:59.601Z",
+      "lastSuccessfulRefresh": "2026-12-11T15:21:59.601Z",
       "reason": ""
     },
     "AUDIOBOOKS": {
       "status": "stale",
-      "checkedAt": "2026-12-11T01:56:14.257Z",
+      "checkedAt": "2026-12-11T15:22:12.456Z",
       "lastSuccessfulRefresh": "2026-12-10T23:03:08.939Z",
       "reason": "503 https://www.audible.co.uk/charts/best"
     }
