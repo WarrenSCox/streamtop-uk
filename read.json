@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T17:58:46.814Z",
+  "updated": "2026-12-12T09:23:15.863Z",
   "charts": {
     "AUDIOBOOKS": [
       {
@@ -112,7 +112,7 @@
       {
         "title": "Sunrise on the Reaping",
         "author": "Suzanne Collins",
-        "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978070/9780702349072.jpg"
+        "image": "http://www.bibdsl.co.uk/bds-images/l/978070/9780702350283.jpg"
       }
     ]
   },
@@ -123,13 +123,13 @@
   "health": {
     "BOOKS": {
       "status": "healthy",
-      "checkedAt": "2026-12-11T17:58:46.814Z",
-      "lastSuccessfulRefresh": "2026-12-11T17:58:46.814Z",
+      "checkedAt": "2026-12-12T09:23:15.863Z",
+      "lastSuccessfulRefresh": "2026-12-12T09:23:15.863Z",
       "reason": ""
     },
     "AUDIOBOOKS": {
       "status": "stale",
-      "checkedAt": "2026-12-11T17:59:00.722Z",
+      "checkedAt": "2026-12-12T09:23:26.561Z",
       "lastSuccessfulRefresh": "2026-12-10T23:03:08.939Z",
       "reason": "503 https://www.audible.co.uk/charts/best"
     }
