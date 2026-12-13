@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T04:38:54.630Z",
+  "updated": "2026-12-13T14:57:58.190Z",
   "charts": {
     "AUDIOBOOKS": [
       {
@@ -9,22 +9,10 @@
         "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/a8/5c/e4a85c40-36a7-ac29-d01b-b4e7d92e76b1/9781398548121.jpg/600x600bb.jpg"
       },
       {
-        "title": "The Primal Hunter 16: A LitRPG Adventure",
-        "author": "Zogarth",
-        "narrator": "Travis Baldree",
-        "image": ""
-      },
-      {
         "title": "All She Wants for Christmas",
         "author": "Lisa Jewell",
         "narrator": "Ruth Wilson , Matthew Rhys , Phoebe Dynevor , Harriet Walter",
         "image": "https://m.media-amazon.com/images/I/51sHa2PFlvL._SL500_.jpg"
-      },
-      {
-        "title": "Last Ride",
-        "author": "Craig Alanson",
-        "narrator": "R.C. Bray",
-        "image": ""
       },
       {
         "title": "Dungeon Crawler Carl",
@@ -39,10 +27,22 @@
         "image": "https://covers.openlibrary.org/b/id/15288868-L.jpg"
       },
       {
+        "title": "The Primal Hunter 16: A LitRPG Adventure",
+        "author": "Zogarth",
+        "narrator": "Travis Baldree",
+        "image": "https://m.media-amazon.com/images/I/51Yphdj7lFL._SL500_.jpg"
+      },
+      {
         "title": "Sunrise on the Reaping (The Hunger Games)",
         "author": "Suzanne Collins",
         "narrator": "Jefferson White",
-        "image": "https://m.media-amazon.com/images/I/51aRJv+TnTL._SL500_.jpg"
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f0/5c/b6/f05cb68a-da4c-f986-ebf3-14af7fbaf690/9781546171492.png/600x600bb.jpg"
+      },
+      {
+        "title": "The Honeymoon Cruise",
+        "author": "Jenny Blackhurst",
+        "narrator": "Maxine Peake",
+        "image": ""
       },
       {
         "title": "Carl's Doomsday Scenario",
@@ -51,10 +51,10 @@
         "image": "https://covers.openlibrary.org/b/id/11702962-L.jpg"
       },
       {
-        "title": "The Art of Allowing",
-        "author": "Esther Hicks",
-        "narrator": "Esther Hicks",
-        "image": "https://m.media-amazon.com/images/I/51Hy+N4HQCL._SL500_.jpg"
+        "title": "Last Ride",
+        "author": "Craig Alanson",
+        "narrator": "R.C. Bray",
+        "image": "https://m.media-amazon.com/images/I/51Y0ZBze5NL._SL500_.jpg"
       },
       {
         "title": "The Dungeon Anarchist's Cookbook",
@@ -72,7 +72,7 @@
       {
         "title": "Guinness World Records 2027",
         "author": "",
-        "image": "https://storage.googleapis.com/lr-assets/bds-images/m/978140/9781405985451.jpg"
+        "image": "http://www.bibdsl.co.uk/bds-images/l/978180/9781806500222.jpg"
       },
       {
         "title": "Murdoku",
@@ -97,7 +97,7 @@
       {
         "title": "Bored of Lunch. Prep & Go",
         "author": "Nathan Anthony",
-        "image": "https://storage.googleapis.com/lr-assets/bds-images/m/978024/9780241745212.jpg"
+        "image": "http://www.bibdsl.co.uk/bds-images/l/978152/9781529954340.jpg"
       },
       {
         "title": "Fight or Flight",
@@ -123,15 +123,15 @@
   "health": {
     "BOOKS": {
       "status": "healthy",
-      "checkedAt": "2026-12-13T04:38:54.631Z",
-      "lastSuccessfulRefresh": "2026-12-13T04:38:54.631Z",
+      "checkedAt": "2026-12-13T14:57:58.190Z",
+      "lastSuccessfulRefresh": "2026-12-13T14:57:58.190Z",
       "reason": ""
     },
     "AUDIOBOOKS": {
-      "status": "stale",
-      "checkedAt": "2026-12-13T04:39:54.252Z",
-      "lastSuccessfulRefresh": "2026-12-10T23:03:08.939Z",
-      "reason": "503 https://www.audible.co.uk/charts/best"
+      "status": "healthy",
+      "checkedAt": "2026-12-13T14:58:11.256Z",
+      "lastSuccessfulRefresh": "2026-12-13T14:58:11.256Z",
+      "reason": ""
     }
   }
 }
