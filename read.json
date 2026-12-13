@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T01:29:10.962Z",
+  "updated": "2026-12-13T04:38:54.630Z",
   "charts": {
     "AUDIOBOOKS": [
       {
@@ -72,7 +72,7 @@
       {
         "title": "Guinness World Records 2027",
         "author": "",
-        "image": "http://www.bibdsl.co.uk/bds-images/l/978180/9781806500222.jpg"
+        "image": "https://storage.googleapis.com/lr-assets/bds-images/m/978140/9781405985451.jpg"
       },
       {
         "title": "Murdoku",
@@ -90,14 +90,14 @@
         "image": "http://www.bibdsl.co.uk/bds-images/l/978024/9780241770535.jpg"
       },
       {
-        "title": "The Killer Isn't™ Alice",
+        "title": "The Killer Isn't Alice",
         "author": "Iris Starling",
         "image": "http://www.bibdsl.co.uk/bds-images/m/978152/9781529954340.jpg"
       },
       {
         "title": "Bored of Lunch. Prep & Go",
         "author": "Nathan Anthony",
-        "image": "http://www.bibdsl.co.uk/bds-images/l/978152/9781529954340.jpg"
+        "image": "https://storage.googleapis.com/lr-assets/bds-images/m/978024/9780241745212.jpg"
       },
       {
         "title": "Fight or Flight",
@@ -112,7 +112,7 @@
       {
         "title": "Sunrise on the Reaping",
         "author": "Suzanne Collins",
-        "image": "http://www.bibdsl.co.uk/bds-images/l/978070/9780702350283.jpg"
+        "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978070/9780702349072.jpg"
       }
     ]
   },
@@ -123,13 +123,13 @@
   "health": {
     "BOOKS": {
       "status": "healthy",
-      "checkedAt": "2026-12-13T01:29:10.962Z",
-      "lastSuccessfulRefresh": "2026-12-13T01:29:10.962Z",
+      "checkedAt": "2026-12-13T04:38:54.631Z",
+      "lastSuccessfulRefresh": "2026-12-13T04:38:54.631Z",
       "reason": ""
     },
     "AUDIOBOOKS": {
       "status": "stale",
-      "checkedAt": "2026-12-13T01:29:22.836Z",
+      "checkedAt": "2026-12-13T04:39:54.252Z",
       "lastSuccessfulRefresh": "2026-12-10T23:03:08.939Z",
       "reason": "503 https://www.audible.co.uk/charts/best"
     }
