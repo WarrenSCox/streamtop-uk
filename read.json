@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T21:54:23.074Z",
+  "updated": "2026-12-14T05:34:39.895Z",
   "charts": {
     "AUDIOBOOKS": [
       {
@@ -30,7 +30,7 @@
         "title": "Exoplanet",
         "author": "Benjamin Percy",
         "narrator": "Anthony Mackie , Ariana DeBose , John Leguizamo , Ray Porter , Cherry Jones , Aida Osman , Charlie Plummer , Sufe Bradshaw , Full cast",
-        "image": "https://m.media-amazon.com/images/I/51QMmltt5IL._SL500_.jpg"
+        "image": "https://covers.openlibrary.org/b/id/15288868-L.jpg"
       },
       {
         "title": "Carl's Doomsday Scenario",
@@ -60,7 +60,7 @@
         "title": "The Hunger Games",
         "author": "Suzanne Collins",
         "narrator": "Tatiana Maslany",
-        "image": "https://covers.openlibrary.org/b/id/12646537-L.jpg"
+        "image": "https://m.media-amazon.com/images/I/410kujB9VGL._SL500_.jpg"
       }
     ],
     "BOOKS": [
@@ -112,7 +112,7 @@
       {
         "title": "Sunrise on the Reaping",
         "author": "Suzanne Collins",
-        "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978070/9780702349072.jpg"
+        "image": "http://www.bibdsl.co.uk/bds-images/l/978070/9780702349065.jpg"
       }
     ]
   },
@@ -123,14 +123,14 @@
   "health": {
     "BOOKS": {
       "status": "healthy",
-      "checkedAt": "2026-12-13T21:54:23.074Z",
-      "lastSuccessfulRefresh": "2026-12-13T21:54:23.074Z",
+      "checkedAt": "2026-12-14T05:34:39.895Z",
+      "lastSuccessfulRefresh": "2026-12-14T05:34:39.895Z",
       "reason": ""
     },
     "AUDIOBOOKS": {
       "status": "healthy",
-      "checkedAt": "2026-12-13T21:54:38.562Z",
-      "lastSuccessfulRefresh": "2026-12-13T21:54:38.562Z",
+      "checkedAt": "2026-12-14T05:34:52.617Z",
+      "lastSuccessfulRefresh": "2026-12-14T05:34:52.617Z",
       "reason": ""
     }
   }
