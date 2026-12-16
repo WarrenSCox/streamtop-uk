@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-16T07:58:31.776Z",
+  "updated": "2026-12-16T08:41:53.343Z",
   "categories": {
     "UK": [
+      {
+        "title": "Body found in search for boy, five, who went missing from golf course",
+        "link": "https://metro.co.uk/2026/12/16/body-found-search-boy-five-went-missing-golf-course-29851942/",
+        "published": "Wed, 16 Dec 2026 08:09:01 +0000",
+        "source": "Metro",
+        "provider": "METRO",
+        "categories": "News UK Berkshire Missing Thames Valley Police",
+        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_324336405-200e.jpg?quality=90&strip=all&w=646"
+      },
       {
         "title": "Deportation date for mum of Henry Nowak’s killer confirmed after early prison release",
         "link": "https://metro.co.uk/2026/12/16/deportation-date-mum-henry-nowaks-killer-confirmed-early-prison-release-29851891/",
@@ -82,22 +91,13 @@
         "provider": "SKY",
         "categories": "",
         "image": "https://e3.365dm.com/26/12/1920x1080/skynews-trump-g20-summit-putin_7433261.jpg?20261214175808"
-      },
-      {
-        "title": "‘Petrified’ mum ‘begged’ to be rehoused before arson attack killed her children",
-        "link": "https://metro.co.uk/2026/12/15/petrified-mum-begged-rehoused-arson-attack-killed-children-29851674/",
-        "published": "Tue, 15 Dec 2026 17:05:59 +0000",
-        "source": "Metro",
-        "provider": "METRO",
-        "categories": "News UK Crime News Inquest",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_315422453-92ad.jpg?quality=90&strip=all&w=646"
       }
     ],
     "WORLD": [
       {
         "title": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
         "link": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
-        "published": "Wed, 16 Dec 2026 07:24:19 GMT",
+        "published": "Wed, 16 Dec 2026 07:54:15 GMT",
         "source": "The Guardian",
         "provider": "GUARDIAN",
         "categories": "Woolworths Retail industry Cybercrime Australia news",
@@ -149,15 +149,6 @@
         "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_323886462-839b.jpg?quality=90&strip=all&w=646"
       },
       {
-        "title": "Mystery of a bracelet-wearing goat that was given a lavish burial ‘fit for a king’",
-        "link": "https://metro.co.uk/2026/12/15/mystery-a-bracelet-wearing-goat-given-a-lavish-burial-fit-a-king-29850169/",
-        "published": "Tue, 15 Dec 2026 14:55:46 +0000",
-        "source": "Metro",
-        "provider": "METRO",
-        "categories": "News Weird Animals Archaeology Iran",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/12/coverimages56243514-4081.jpg?quality=90&strip=all&w=646"
-      },
-      {
         "title": "Europe agrees funds to kickstart its own human spaceflight programme",
         "link": "https://news.sky.com/story/europe-agrees-funds-to-kickstart-human-spaceflight-programme-13624052",
         "published": "Tue, 15 Dec 2026 11:12:00 +0000",
@@ -183,9 +174,36 @@
         "provider": "SKY",
         "categories": "",
         "image": "https://e3.365dm.com/26/12/1920x1080/skynews-harry-marchant-oland_7432834.jpg?20261214110801"
+      },
+      {
+        "title": "Palestinian baby delivered with shrapnel wound after Israeli strike killed parents",
+        "link": "https://metro.co.uk/2026/12/12/palestinian-baby-delivered-shrapnel-back-israeli-strike-killed-parents-29847405/",
+        "published": "Sat, 12 Dec 2026 15:17:40 +0000",
+        "source": "Metro",
+        "provider": "METRO",
+        "categories": "News World Benjamin Netanyahu Donald Trump Gaza Hamas Israel Israel-Hamas war Palestine",
+        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_323967912-2c8a.jpg?quality=90&strip=all&w=646"
       }
     ],
     "POLITICS": [
+      {
+        "title": "Badenoch calls Burnham’s £150 BBC fee a ‘poll tax on every family’ and accuses Labour of breaking manifesto promise – UK politics live",
+        "link": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news",
+        "published": "Wed, 16 Dec 2026 08:34:42 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Politics UK news Andy Burnham BBC Media BBC licence fee Public service broadcasting European Union Brexit Lisa Nandy Louise Haigh PMQs",
+        "image": "https://i.guim.co.uk/img/media/0e6d9d082cdb04cc566ff5479bf961451704d0c7/680_0_5950_4759/master/5950.jpg?width=140&quality=85&auto=format&fit=max&s=a8a44f58efacfc98f1c4bcc3f44eedd1"
+      },
+      {
+        "title": "BT takeover of TalkTalk cleared by Lisa Nandy despite competition watchdog concerns",
+        "link": "https://www.theguardian.com/business/2026/dec/16/bt-takeover-talktalk-cleared-lisa-nandy",
+        "published": "Wed, 16 Dec 2026 08:31:18 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "TalkTalk Lisa Nandy BT Broadband Business Internet Technology Telecommunications industry Mergers and acquisitions Telecoms Internet, phones & broadband Mergers, acquisitions and funding Politics",
+        "image": "https://i.guim.co.uk/img/media/3616794cc5bf0fe4886c63f912c067f410f3145b/495_0_3021_2417/master/3021.jpg?width=140&quality=85&auto=format&fit=max&s=b169135b2e935f179d2105e9bcc9fd40"
+      },
       {
         "title": "Burnham unsure if UK should rejoin EU given unpredictable change in Europe",
         "link": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-unsure-uk-rejoin-eu-europe-brexit",
@@ -212,24 +230,6 @@
         "provider": "GUARDIAN",
         "categories": "Cybercrime UK news Politics Andy Burnham AI (artificial intelligence) Technology",
         "image": "https://i.guim.co.uk/img/media/e168084c746402a0c0b7a38329c75d51ef00927d/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=87f63eeb4a0e034c208b072393581ad8"
-      },
-      {
-        "title": "Burnham’s growth plans implausible without Heathrow expansion, says ex-NatWest chair",
-        "link": "https://www.theguardian.com/business/2026/dec/16/burnham-growth-plan-implausible-without-heathrow-expansion-says-city-grandee",
-        "published": "Wed, 16 Dec 2026 06:00:30 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Economic growth (GDP) UK news Andy Burnham Politics Business Economics Heathrow third runway Airline industry Heathrow airport Travel and transport Welfare",
-        "image": "https://i.guim.co.uk/img/media/e72b412ab0e0948a85b428302ae4f74aaaf813bb/84_0_2025_1620/master/2025.jpg?width=140&quality=85&auto=format&fit=max&s=5fd13032cd8e48987701c640baa6f058"
-      },
-      {
-        "title": "BBC to be funded by all households regardless of whether they use the broadcaster",
-        "link": "https://www.theguardian.com/media/2026/dec/16/bbc-licence-fee-all-households-universal-levy-cut-150-burnham",
-        "published": "Wed, 16 Dec 2026 06:00:29 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "BBC Andy Burnham Politics Media BBC licence fee Public service broadcasting",
-        "image": "https://i.guim.co.uk/img/media/424a8f8a490c3ee137cb54cc2f77670940e1e2cd/891_674_3074_2459/master/3074.jpg?width=140&quality=85&auto=format&fit=max&s=f8cea3a924d6406960ed13d3ddf1fed2"
       },
       {
         "title": "'No contingency plan' for UK's 'alarmingly exposed' food supply, MPs warn",
@@ -371,6 +371,15 @@
     ],
     "TECH": [
       {
+        "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
+        "link": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
+        "published": "Wed, 16 Dec 2026 06:02:47 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Cybercrime UK news Politics Andy Burnham AI (artificial intelligence) Technology",
+        "image": "https://i.guim.co.uk/img/media/e168084c746402a0c0b7a38329c75d51ef00927d/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=87f63eeb4a0e034c208b072393581ad8"
+      },
+      {
         "title": "Betting on rage: the rogue gambling website making millions off toxic online content",
         "link": "https://www.theguardian.com/society/2026/dec/16/gambling-website-rainbet-crypto-casino-safety-controls",
         "published": "Wed, 16 Dec 2026 06:00:30 GMT",
@@ -416,15 +425,6 @@
         "image": "https://metro.co.uk/wp-content/uploads/2023/04/new-horoscope-2023-02-a5db.gif?w=646"
       },
       {
-        "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
-        "link": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
-        "published": "Tue, 15 Dec 2026 21:42:25 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "AI (artificial intelligence) Andy Burnham Donald Trump G20 World news Politics Technology",
-        "image": "https://i.guim.co.uk/img/media/e634a4fde122b588ce8220293eb972d695d89663/556_0_6337_5071/master/6337.jpg?width=140&quality=85&auto=format&fit=max&s=46db5dac0468a905aa193223a77a69f4"
-      },
-      {
         "title": "The National Trust just released new merch – and it’s given itself a new Gen Z name",
         "link": "https://metro.co.uk/2026/12/15/national-trust-just-released-new-merch-given-a-new-gen-z-name-29850829/",
         "published": "Tue, 15 Dec 2026 16:20:53 +0000",
@@ -452,13 +452,13 @@
         "image": "https://e3.365dm.com/26/12/1920x1080/skynews-new-look-website_7432958.png?20261214122802"
       },
       {
-        "title": "Hackers access Sainsbury’s customers’ personal data after cyber-attack",
-        "link": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
-        "published": "Tue, 15 Dec 2026 16:08:57 GMT",
+        "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
+        "link": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
+        "published": "Tue, 15 Dec 2026 21:42:25 GMT",
         "source": "The Guardian",
         "provider": "GUARDIAN",
-        "categories": "J Sainsbury Business Cybercrime Retail industry Technology Supermarkets Internet Hacking UK news",
-        "image": "https://i.guim.co.uk/img/media/fbaf59ce12ee3edef5ca35f8f2ccc0457b5ec7f4/414_192_3995_3197/master/3995.jpg?width=140&quality=85&auto=format&fit=max&s=e2e41a11f70e969a4fb89e0f26797859"
+        "categories": "AI (artificial intelligence) Andy Burnham Donald Trump G20 World news Politics Technology",
+        "image": "https://i.guim.co.uk/img/media/e634a4fde122b588ce8220293eb972d695d89663/556_0_6337_5071/master/6337.jpg?width=140&quality=85&auto=format&fit=max&s=46db5dac0468a905aa193223a77a69f4"
       }
     ],
     "ENTERTAINMENT": [
@@ -555,6 +555,24 @@
     ],
     "STOCKS": [
       {
+        "title": "EXCLUSIVE: India to allow private stock lending deals to aid short selling, sources say",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa3YtZW9hSUVGckh4VlVLSG1nTjNjaEttMDJTV0Zya281MFBBSDlBVmR4QWRQZ0d1eXlnMmJQSVhKdDJzZ3BiR0hlQV9kNHpjQXJnZkNxS0VRcnBpMmExeHJzellMN1VEdjBFMHRwWUFpSVBrN213UEtlOHJ0WC1tYzlacC1JUlAtcTc0dG52Smgxd3dnOVVCWXVDbjZzOFBKdnBObG1Vc1JmYWQ5Q1VGRVhUeE5JVzlXcHhBRnUzaw?oc=5",
+        "published": "Wed, 16 Dec 2026 08:26:09 GMT",
+        "source": "Reuters",
+        "provider": "REUTERS",
+        "categories": "",
+        "image": ""
+      },
+      {
+        "title": "Meet the income share that’s turned £10k into £26k over 5 years – now tell me dividends don’t matter",
+        "link": "https://www.twelfthmagpie.com/2026/12/16/meet-the-income-share-thats-turned-10k-into-26k-over-5-years-now-tell-me-dividends-dont-matter/",
+        "published": "Wed, 16 Dec 2026 08:08:39 +0000",
+        "source": "The Twelfth Magpie",
+        "provider": "MAGPIE",
+        "categories": "Dividend Shares Investing Articles",
+        "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/06/AdobeStock_680954671-1200x800.jpeg"
+      },
+      {
         "title": "Capita revealed a £190m fundraising plan, and the share price crashed – should I invest now?",
         "link": "https://www.twelfthmagpie.com/2026/12/16/capita-revealed-a-190m-fundraising-plan-and-the-share-price-crashed-should-i-invest-now/",
         "published": "Wed, 16 Dec 2026 07:41:00 +0000",
@@ -573,17 +591,8 @@
         "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/07/AdobeStock_981476672_Editorial_Use_Only-1200x800.jpeg"
       },
       {
-        "title": "Where will the AstraZeneca share price be in 1 year?",
-        "link": "https://www.twelfthmagpie.com/2026/12/16/where-will-the-astrazeneca-share-price-be-in-1-year/",
-        "published": "Wed, 16 Dec 2026 07:21:00 +0000",
-        "source": "The Twelfth Magpie",
-        "provider": "MAGPIE",
-        "categories": "Investing Articles Investing For Beginners",
-        "image": "https://www.twelfthmagpie.com/wp-content/uploads/2022/04/Lab-technicians.jpg"
-      },
-      {
-        "title": "MARKETS LIVE: London set for subdued start ahead of UK inflation figures",
-        "link": "https://www.proactiveinvestors.com/companies/news/1103639/markets-live-london-set-for-subdued-start-ahead-of-uk-inflation-figures-1103639.html?.tsrc=rss",
+        "title": "MARKETS LIVE: FTSE 100 opens lower as retail stocks slide and global sell-off weighs",
+        "link": "https://www.proactiveinvestors.com/companies/news/1103639/markets-live-ftse-100-opens-lower-as-retail-stocks-slide-and-global-sell-off-weighs-1103639.html?.tsrc=rss",
         "published": "Wed, 16 Dec 2026 07:21:00 +0000",
         "source": "Yahoo Finance",
         "provider": "YAHOO",
@@ -592,11 +601,11 @@
       },
       {
         "title": "Meet the only UK stock more popular than Rolls-Royce in 2026 – it yields a stunning 7.5%!",
-        "link": "https://www.twelfthmagpie.com/2026/12/16/meet-the-only-uk-stock-more-popular-than-rolls-royce-shares-in-2026-it-yields-a-stunning-7-5/",
+        "link": "https://www.twelfthmagpie.com/2026/12/16/meet-the-only-uk-stock-more-popular-than-rolls-royce-shares-in-2026-it-yields-a-stunning-7-5/?.tsrc=rss",
         "published": "Wed, 16 Dec 2026 07:19:00 +0000",
-        "source": "The Twelfth Magpie",
-        "provider": "MAGPIE",
-        "categories": "Dividend Shares Investing Articles",
+        "source": "Yahoo Finance",
+        "provider": "YAHOO",
+        "categories": "",
         "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/10/Stock_HappyWoman.jpeg"
       },
       {
@@ -609,18 +618,9 @@
         "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/11/AdobeStock_2223073894-1200x675.jpeg"
       },
       {
-        "title": "UK Stock Market Today: FTSE 100 Futures Weaken As Traders Focus On CPI And BOE",
-        "link": "https://finance.yahoo.com/markets/world-indices/articles/uk-stock-market-today-ftse-071057021.html?.tsrc=rss",
-        "published": "Wed, 16 Dec 2026 07:10:57 +0000",
-        "source": "Yahoo Finance",
-        "provider": "YAHOO",
-        "categories": "",
-        "image": ""
-      },
-      {
-        "title": "Asian stocks struggle as worries over AI trade, US rate hikes weigh",
+        "title": "Asian stocks struggle as worries over AI, US rates sap sentiment",
         "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5",
-        "published": "Wed, 16 Dec 2026 04:12:07 GMT",
+        "published": "Wed, 16 Dec 2026 06:43:14 GMT",
         "source": "Reuters",
         "provider": "REUTERS",
         "categories": "",
@@ -1660,7 +1660,7 @@
           {
             "title": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
             "link": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
-            "published": "Wed, 16 Dec 2026 07:24:19 GMT",
+            "published": "Wed, 16 Dec 2026 07:54:15 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
             "categories": "Woolworths Retail industry Cybercrime Australia news",
@@ -1705,6 +1705,24 @@
         ],
         "POLITICS": [
           {
+            "title": "Badenoch calls Burnham’s £150 BBC fee a ‘poll tax on every family’ and accuses Labour of breaking manifesto promise – UK politics live",
+            "link": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news",
+            "published": "Wed, 16 Dec 2026 08:34:42 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Politics UK news Andy Burnham BBC Media BBC licence fee Public service broadcasting European Union Brexit Lisa Nandy Louise Haigh PMQs",
+            "image": "https://i.guim.co.uk/img/media/0e6d9d082cdb04cc566ff5479bf961451704d0c7/680_0_5950_4759/master/5950.jpg?width=140&quality=85&auto=format&fit=max&s=a8a44f58efacfc98f1c4bcc3f44eedd1"
+          },
+          {
+            "title": "BT takeover of TalkTalk cleared by Lisa Nandy despite competition watchdog concerns",
+            "link": "https://www.theguardian.com/business/2026/dec/16/bt-takeover-talktalk-cleared-lisa-nandy",
+            "published": "Wed, 16 Dec 2026 08:31:18 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "TalkTalk Lisa Nandy BT Broadband Business Internet Technology Telecommunications industry Mergers and acquisitions Telecoms Internet, phones & broadband Mergers, acquisitions and funding Politics",
+            "image": "https://i.guim.co.uk/img/media/3616794cc5bf0fe4886c63f912c067f410f3145b/495_0_3021_2417/master/3021.jpg?width=140&quality=85&auto=format&fit=max&s=b169135b2e935f179d2105e9bcc9fd40"
+          },
+          {
             "title": "Burnham unsure if UK should rejoin EU given unpredictable change in Europe",
             "link": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-unsure-uk-rejoin-eu-europe-brexit",
             "published": "Wed, 16 Dec 2026 07:12:46 GMT",
@@ -1732,7 +1750,7 @@
             "image": "https://i.guim.co.uk/img/media/e72b412ab0e0948a85b428302ae4f74aaaf813bb/84_0_2025_1620/master/2025.jpg?width=140&quality=85&auto=format&fit=max&s=5fd13032cd8e48987701c640baa6f058"
           },
           {
-            "title": "BBC to be funded by all households regardless of whether they use the broadcaster",
+            "title": "BBC to be funded by £150 fee for all households",
             "link": "https://www.theguardian.com/media/2026/dec/16/bbc-licence-fee-all-households-universal-levy-cut-150-burnham",
             "published": "Wed, 16 Dec 2026 06:00:29 GMT",
             "source": "The Guardian",
@@ -1748,24 +1766,6 @@
             "provider": "GUARDIAN",
             "categories": "BBC BBC licence fee Samir Shah Public service broadcasting Andy Burnham Politics UK news Media",
             "image": "https://i.guim.co.uk/img/media/4282e575b452cbcaa37240a5902e8ee29ed44dfd/386_0_4806_3847/master/4806.jpg?width=140&quality=85&auto=format&fit=max&s=e42187fcdfddefdef68e3264a1d71012"
-          },
-          {
-            "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
-            "link": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
-            "published": "Tue, 15 Dec 2026 21:42:25 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "AI (artificial intelligence) Andy Burnham Donald Trump G20 World news Politics Technology",
-            "image": "https://i.guim.co.uk/img/media/e634a4fde122b588ce8220293eb972d695d89663/556_0_6337_5071/master/6337.jpg?width=140&quality=85&auto=format&fit=max&s=46db5dac0468a905aa193223a77a69f4"
-          },
-          {
-            "title": "Privately prescribed cannabis may be riskier than illicit drug, UK advisers warn",
-            "link": "https://www.theguardian.com/society/2026/dec/15/privately-prescribed-cannabis-risk-illicit-drug-advisers-warn",
-            "published": "Tue, 15 Dec 2026 19:24:45 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Cannabis Drugs Drugs policy Drugs Health UK news Mental health Politics Society",
-            "image": "https://i.guim.co.uk/img/media/ff9c177a1006be0273471641eb678d15e285d0c0/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=c7c56e0e482c00bbabb52aa1e9346ceb"
           },
           {
             "title": "The Guardian view on Andy Burnham’s 10-year plan: taking back control of the cost of living | Editorial",
@@ -2105,6 +2105,15 @@
             "image": "https://i.guim.co.uk/img/media/18996d308ec5c9d47ca2d020d0e27ed42cf8f744/207_0_2917_2334/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=c787667590cbad7e29c5808fb9461186"
           },
           {
+            "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
+            "link": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
+            "published": "Wed, 16 Dec 2026 06:02:47 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Cybercrime UK news Politics Andy Burnham AI (artificial intelligence) Technology",
+            "image": "https://i.guim.co.uk/img/media/e168084c746402a0c0b7a38329c75d51ef00927d/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=87f63eeb4a0e034c208b072393581ad8"
+          },
+          {
             "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
             "link": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
             "published": "Wed, 16 Dec 2026 05:06:20 GMT",
@@ -2130,15 +2139,6 @@
             "provider": "GUARDIAN",
             "categories": "AI (artificial intelligence) Andy Burnham Donald Trump G20 World news Politics Technology",
             "image": "https://i.guim.co.uk/img/media/e634a4fde122b588ce8220293eb972d695d89663/556_0_6337_5071/master/6337.jpg?width=140&quality=85&auto=format&fit=max&s=46db5dac0468a905aa193223a77a69f4"
-          },
-          {
-            "title": "Guardian Essential poll: Australians end 2026 pessimistic, with more than half worried about AI and affording basics",
-            "link": "https://www.theguardian.com/australia-news/2026/dec/16/guardian-essential-poll-australians-end-2026-pessimistic",
-            "published": "Tue, 15 Dec 2026 14:00:03 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Essential poll Australia news Australian politics Anthony Albanese Cost of living crisis AI (artificial intelligence)",
-            "image": "https://i.guim.co.uk/img/media/2e594595c5e55f32f2e557a763b2e6d55c225aaf/540_0_3946_3159/master/3946.jpg?width=140&quality=85&auto=format&fit=max&s=266a6cfb9200b7b2d13884c37385e2a2"
           },
           {
             "title": "Betting on rage: the rogue gambling website making millions off toxic online content",
@@ -2437,6 +2437,15 @@
       "categories": {
         "UK": [
           {
+            "title": "Body found in search for boy, five, who went missing from golf course",
+            "link": "https://metro.co.uk/2026/12/16/body-found-search-boy-five-went-missing-golf-course-29851942/",
+            "published": "Wed, 16 Dec 2026 08:09:01 +0000",
+            "source": "Metro",
+            "provider": "METRO",
+            "categories": "News UK Berkshire Missing Thames Valley Police",
+            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_324336405-200e.jpg?quality=90&strip=all&w=646"
+          },
+          {
             "title": "Deportation date for mum of Henry Nowak’s killer confirmed after early prison release",
             "link": "https://metro.co.uk/2026/12/16/deportation-date-mum-henry-nowaks-killer-confirmed-early-prison-release-29851891/",
             "published": "Wed, 16 Dec 2026 07:16:53 +0000",
@@ -2509,7 +2518,7 @@
             "image": "https://metro.co.uk/wp-content/uploads/2026/12/coverimages56243514-4081.jpg?quality=90&strip=all&w=646"
           },
           {
-            "title": "Blow for Count Binface after London’s iconic Trocadero is reopening as a 24-hour casino",
+            "title": "Binface’s damning response after his London Trocedero dream is dashed by casino plan",
             "link": "https://metro.co.uk/2026/12/15/blow-count-binface-londons-iconic-trocadero-reopening-a-24-hour-casino-29850872/",
             "published": "Tue, 15 Dec 2026 14:29:24 +0000",
             "source": "Metro",
@@ -2606,15 +2615,6 @@
             "provider": "METRO",
             "categories": "News UK Court Crime News Leeds",
             "image": "https://metro.co.uk/wp-content/uploads/2026/11/SEI_320296489-1913.jpg?quality=90&strip=all&w=646"
-          },
-          {
-            "title": "Woman and children crushed after logs fall from lorry and flatten car",
-            "link": "https://metro.co.uk/2026/12/14/woman-children-crushed-logs-fall-lorry-flatten-car-29849807/",
-            "published": "Mon, 14 Dec 2026 18:53:38 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "News US",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_324126862-ccb2.jpg?quality=90&strip=all&w=646"
           }
         ],
         "WORLD": [
@@ -2770,15 +2770,6 @@
             "provider": "METRO",
             "categories": "Football Sport Arsenal Arsenal transfer news Bundesliga Leipzig Mikel Arteta Paris Saint-Germain Premier League Transfer News and Rumours",
             "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_323886462-839b.jpg?quality=90&strip=all&w=646"
-          },
-          {
-            "title": "Mystery of a bracelet-wearing goat that was given a lavish burial ‘fit for a king’",
-            "link": "https://metro.co.uk/2026/12/15/mystery-a-bracelet-wearing-goat-given-a-lavish-burial-fit-a-king-29850169/",
-            "published": "Tue, 15 Dec 2026 14:55:46 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "News Weird Animals Archaeology Iran",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/12/coverimages56243514-4081.jpg?quality=90&strip=all&w=646"
           }
         ],
         "POLITICS": [
@@ -3337,7 +3328,7 @@
         },
         "WORLD": {
           "ok": true,
-          "count": 18
+          "count": 17
         },
         "POLITICS": {
           "ok": true,
@@ -3466,8 +3457,17 @@
         "STOCK_MARKET": [],
         "STOCKS": [
           {
-            "title": "MARKETS LIVE: London set for subdued start ahead of UK inflation figures",
-            "link": "https://www.proactiveinvestors.com/companies/news/1103639/markets-live-london-set-for-subdued-start-ahead-of-uk-inflation-figures-1103639.html?.tsrc=rss",
+            "title": "Meet the income share that’s turned £10k into £26k over 5 years – now tell me dividends don’t matter",
+            "link": "https://www.twelfthmagpie.com/2026/12/16/meet-the-income-share-thats-turned-10k-into-26k-over-5-years-now-tell-me-dividends-dont-matter/?.tsrc=rss",
+            "published": "Wed, 16 Dec 2026 08:08:39 +0000",
+            "source": "Yahoo Finance",
+            "provider": "YAHOO",
+            "categories": "",
+            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/06/AdobeStock_680954671-1200x800.jpeg"
+          },
+          {
+            "title": "MARKETS LIVE: FTSE 100 opens lower as retail stocks slide and global sell-off weighs",
+            "link": "https://www.proactiveinvestors.com/companies/news/1103639/markets-live-ftse-100-opens-lower-as-retail-stocks-slide-and-global-sell-off-weighs-1103639.html?.tsrc=rss",
             "published": "Wed, 16 Dec 2026 07:21:00 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
@@ -3530,12 +3530,12 @@
           },
           {
             "title": "Trading Day: S&P 500 posts lowest close since April",
-            "link": "https://finance.yahoo.com/news/trading-day-p-500-posts-222000461.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/news/trading-day-p-500-posts-222000461.html",
             "published": "Tue, 15 Dec 2026 22:20:00 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
-            "image": ""
+            "image": "https://s.yimg.com/lo/mysterio/api/50ae9b277cefb5ff131df7436a6451f0bc187f20ba0996d890970bc59ce8d37f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F77e2e37d32b29530fc49b6ddf530ea5b.jpg_up.jpg"
           },
           {
             "title": "V.F. (VFC) Stock Moves -1.30%: What You Should Know",
@@ -3559,15 +3559,6 @@
             "title": "Nucor (NUE) Falls More Steeply Than Broader Market: What Investors Need to Know",
             "link": "https://finance.yahoo.com/markets/stocks/articles/nucor-nue-falls-more-steeply-221503966.html?.tsrc=rss",
             "published": "Tue, 15 Dec 2026 22:15:03 +0000",
-            "source": "Yahoo Finance",
-            "provider": "YAHOO",
-            "categories": "",
-            "image": ""
-          },
-          {
-            "title": "American Airlines (AAL) Declines More Than Market: Some Information for Investors",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/american-airlines-aal-declines-more-221502356.html?.tsrc=rss",
-            "published": "Tue, 15 Dec 2026 22:15:02 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
@@ -3727,9 +3718,18 @@
         ],
         "STOCKS": [
           {
-            "title": "Asian stocks struggle as worries over AI trade, US rate hikes weigh",
+            "title": "EXCLUSIVE: India to allow private stock lending deals to aid short selling, sources say",
+            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa3YtZW9hSUVGckh4VlVLSG1nTjNjaEttMDJTV0Zya281MFBBSDlBVmR4QWRQZ0d1eXlnMmJQSVhKdDJzZ3BiR0hlQV9kNHpjQXJnZkNxS0VRcnBpMmExeHJzellMN1VEdjBFMHRwWUFpSVBrN213UEtlOHJ0WC1tYzlacC1JUlAtcTc0dG52Smgxd3dnOVVCWXVDbjZzOFBKdnBObG1Vc1JmYWQ5Q1VGRVhUeE5JVzlXcHhBRnUzaw?oc=5",
+            "published": "Wed, 16 Dec 2026 08:26:09 GMT",
+            "source": "Reuters",
+            "provider": "REUTERS",
+            "categories": "",
+            "image": ""
+          },
+          {
+            "title": "Asian stocks struggle as worries over AI, US rates sap sentiment",
             "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5",
-            "published": "Wed, 16 Dec 2026 04:12:07 GMT",
+            "published": "Wed, 16 Dec 2026 06:43:14 GMT",
             "source": "Reuters",
             "provider": "REUTERS",
             "categories": "",
@@ -3781,6 +3781,15 @@
             "image": ""
           },
           {
+            "title": "India to drop additional disclosure rules for foreign investors next week, sources say",
+            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTktwRHJnbF9sOVZXeTU0QS1BWThUY3dzMUU1ZGN3TXZGLVpIZkNCVGJCbm5ja1h2a2VFUlAySjBtTi1MWV9wQjJ5cEZJSnVBMDR6TFJFMmFrYlVuRlZDaWhNMDJPZXhsdm9vQWZncGJNY3RFMkpRTlNGakpxbjRGS2NBcmNwT0Rfb2lPVXUxYVhPOVR0VWY3T1ZEMDVwakEtTGFYcWFzTFo1VDE5MERXNHR1NWVJUFdqR1NNcTRTNlBaa2diS1VPUTZtYw?oc=5",
+            "published": "Mon, 14 Dec 2026 21:02:03 GMT",
+            "source": "Reuters",
+            "provider": "REUTERS",
+            "categories": "",
+            "image": ""
+          },
+          {
             "title": "US stocks end mostly higher and bonds gain as oil drops",
             "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5",
             "published": "Sat, 12 Dec 2026 01:45:49 GMT",
@@ -3815,24 +3824,6 @@
             "provider": "REUTERS",
             "categories": "",
             "image": ""
-          },
-          {
-            "title": "IT, Reliance lead decline as Indian shares fall after US rate hike",
-            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWxNQlZHWndidDNrSkZJT3FXa3lCamIwQzFUR2lBdV85R2RKcVJPTWJGaDFSMHkwdVhCWDFqSTNJcVZJYy16QlpZTDJ3eUdJbEx1b3hxTXVjMjRuemQtNmdkcnNLSlJ3ZnRnRVl2RmdrUVVXU0hVam4tcmI3a08yS3dQNFVvNlhrOWphYjFlSUpWSFl6ZFFNMVd6TW9kVUN6Ui1rMWg1YldUWXM?oc=5",
-            "published": "Thu, 10 Dec 2026 11:17:46 GMT",
-            "source": "Reuters",
-            "provider": "REUTERS",
-            "categories": "",
-            "image": ""
-          },
-          {
-            "title": "Oil settles $1 lower on hefty US crude stock build",
-            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA?oc=5",
-            "published": "Wed, 09 Dec 2026 22:26:59 GMT",
-            "source": "Reuters",
-            "provider": "REUTERS",
-            "categories": "",
-            "image": ""
           }
         ]
       },
@@ -3856,6 +3847,15 @@
     "MAGPIE": {
       "categories": {
         "STOCKS": [
+          {
+            "title": "Meet the income share that’s turned £10k into £26k over 5 years – now tell me dividends don’t matter",
+            "link": "https://www.twelfthmagpie.com/2026/12/16/meet-the-income-share-thats-turned-10k-into-26k-over-5-years-now-tell-me-dividends-dont-matter/",
+            "published": "Wed, 16 Dec 2026 08:08:39 +0000",
+            "source": "The Twelfth Magpie",
+            "provider": "MAGPIE",
+            "categories": "Dividend Shares Investing Articles",
+            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/06/AdobeStock_680954671-1200x800.jpeg"
+          },
           {
             "title": "Capita revealed a £190m fundraising plan, and the share price crashed – should I invest now?",
             "link": "https://www.twelfthmagpie.com/2026/12/16/capita-revealed-a-190m-fundraising-plan-and-the-share-price-crashed-should-i-invest-now/",
@@ -3936,15 +3936,6 @@
             "provider": "MAGPIE",
             "categories": "Growth Shares Investing Articles",
             "image": "https://www.twelfthmagpie.com/wp-content/uploads/2023/10/Rolls-Royce-Hydrogen-Test-Rig-1200x675.jpg"
-          },
-          {
-            "title": "Up 175%, is this booming ETF still worth buying for an ISA in 2027",
-            "link": "https://www.twelfthmagpie.com/2026/12/15/up-175-is-this-booming-etf-still-worth-buying-for-an-isa-in-2027/",
-            "published": "Tue, 15 Dec 2026 17:05:40 +0000",
-            "source": "The Twelfth Magpie",
-            "provider": "MAGPIE",
-            "categories": "Investing Articles Investing For Beginners",
-            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/11/AdobeStock_166977036-1200x675.jpeg"
           }
         ]
       },
@@ -3960,5 +3951,5 @@
       }
     }
   },
-  "stocksUpdated": "2026-12-16T07:58:40.419Z"
+  "stocksUpdated": "2026-12-16T08:42:01.510Z"
 }
