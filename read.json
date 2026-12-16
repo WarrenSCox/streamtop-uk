@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T08:42:01.552Z",
+  "updated": "2026-12-16T18:51:26.048Z",
   "charts": {
     "AUDIOBOOKS": [
       {
@@ -65,16 +65,6 @@
     ],
     "BOOKS": [
       {
-        "title": "Gruffalo Granny",
-        "author": "Julia Donaldson. New",
-        "image": "https://storage.googleapis.com/lr-assets/main/covers/1780656267-9781035065516-324x400.jpg"
-      },
-      {
-        "title": "Guinness World Records 2027",
-        "author": "",
-        "image": "http://www.bibdsl.co.uk/bds-images/l/978180/9781806500222.jpg"
-      },
-      {
         "title": "Murdoku",
         "author": "M. Garand",
         "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978140/9781405985451.jpg"
@@ -85,24 +75,24 @@
         "image": "http://www.bibdsl.co.uk/bds-images/l/978139/9781398548138.jpg"
       },
       {
+        "title": "Gruffalo Granny",
+        "author": "",
+        "image": "https://storage.googleapis.com/lr-assets/main/covers/1780656267-9781035065516-324x400.jpg"
+      },
+      {
         "title": "Is This a Plum?",
         "author": "",
         "image": "http://www.bibdsl.co.uk/bds-images/l/978024/9780241770535.jpg"
       },
       {
+        "title": "Guinness World Records 2027",
+        "author": "",
+        "image": "http://www.bibdsl.co.uk/bds-images/l/978180/9781806500222.jpg"
+      },
+      {
         "title": "The Killer Isn't Alice",
         "author": "Iris Starling",
-        "image": "http://www.bibdsl.co.uk/bds-images/m/978152/9781529954340.jpg"
-      },
-      {
-        "title": "Bored of Lunch. Prep & Go",
-        "author": "Nathan Anthony",
-        "image": "http://www.bibdsl.co.uk/bds-images/l/978152/9781529954340.jpg"
-      },
-      {
-        "title": "Fight or Flight",
-        "author": "",
-        "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978024/9780241745212.jpg"
+        "image": "https://storage.googleapis.com/lr-assets/bds-images/m/978024/9780241799536.jpg"
       },
       {
         "title": "Is It Too Late to Make a Run for It?",
@@ -110,9 +100,19 @@
         "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978024/9780241799536.jpg"
       },
       {
-        "title": "Sunrise on the Reaping",
+        "title": "The Correspondent",
+        "author": "Virginia Evans",
+        "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978024/9780241869895.jpg"
+      },
+      {
+        "title": "London Falling",
+        "author": "Patrick Radden Keefe",
+        "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978103/9781035056279.jpg"
+      },
+      {
+        "title": "Fight or Flight",
         "author": "Suzanne Collins",
-        "image": "http://www.bibdsl.co.uk/bds-images/l/978070/9780702349065.jpg"
+        "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978024/9780241745212.jpg"
       }
     ]
   },
@@ -122,14 +122,14 @@
   },
   "health": {
     "BOOKS": {
-      "status": "stale",
-      "checkedAt": "2026-12-16T08:42:01.552Z",
-      "lastSuccessfulRefresh": "2026-12-16T07:58:40.469Z",
-      "reason": "expected exactly 10 ranked titles, got 0"
+      "status": "healthy",
+      "checkedAt": "2026-12-16T18:51:26.048Z",
+      "lastSuccessfulRefresh": "2026-12-16T18:51:26.048Z",
+      "reason": ""
     },
     "AUDIOBOOKS": {
       "status": "stale",
-      "checkedAt": "2026-12-16T08:42:01.787Z",
+      "checkedAt": "2026-12-16T18:51:38.455Z",
       "lastSuccessfulRefresh": "2026-12-14T05:34:52.617Z",
       "reason": "503 https://www.audible.co.uk/charts/best"
     }
