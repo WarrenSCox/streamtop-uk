@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T07:05:57.484Z",
+  "updated": "2026-12-17T13:24:14.043Z",
   "charts": {
     "AUDIOBOOKS": [
       {
@@ -72,7 +72,7 @@
       {
         "title": "Michael",
         "author": "Bob Mortimer",
-        "image": "http://www.bibdsl.co.uk/bds-images/l/978139/9781398548138.jpg"
+        "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978139/9781398548091.jpg"
       },
       {
         "title": "Gruffalo Granny",
@@ -123,15 +123,15 @@
   "health": {
     "BOOKS": {
       "status": "healthy",
-      "checkedAt": "2026-12-17T07:05:57.484Z",
-      "lastSuccessfulRefresh": "2026-12-17T07:05:57.484Z",
+      "checkedAt": "2026-12-17T13:24:14.043Z",
+      "lastSuccessfulRefresh": "2026-12-17T13:24:14.043Z",
       "reason": ""
     },
     "AUDIOBOOKS": {
-      "status": "healthy",
-      "checkedAt": "2026-12-17T07:06:11.074Z",
+      "status": "stale",
+      "checkedAt": "2026-12-17T13:24:28.847Z",
       "lastSuccessfulRefresh": "2026-12-17T07:06:11.074Z",
-      "reason": ""
+      "reason": "503 https://www.audible.co.uk/charts/best"
     }
   }
 }
