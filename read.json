@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T06:04:27.883Z",
+  "updated": "2026-12-17T07:05:57.484Z",
   "charts": {
     "AUDIOBOOKS": [
       {
@@ -7,6 +7,12 @@
         "author": "Bob Mortimer",
         "narrator": "Bob Mortimer , Matt Berry",
         "image": "https://m.media-amazon.com/images/I/416cTSKa0GL._SL500_.jpg"
+      },
+      {
+        "title": "A Knock at the Door",
+        "author": "Louise Candlish",
+        "narrator": "Nicola Walker , Julia Bird , Oliver Hembrough",
+        "image": "https://m.media-amazon.com/images/I/51e6W2HBbnL._SL500_.jpg"
       },
       {
         "title": "All She Wants for Christmas",
@@ -18,7 +24,19 @@
         "title": "Dungeon Crawler Carl",
         "author": "Matt Dinniman",
         "narrator": "Jeff Hays",
-        "image": "https://m.media-amazon.com/images/I/51HIZdnqASL._SL500_.jpg"
+        "image": "https://covers.openlibrary.org/b/id/15143022-L.jpg"
+      },
+      {
+        "title": "London Falling",
+        "author": "Patrick Radden Keefe",
+        "narrator": "Patrick Radden Keefe",
+        "image": "https://m.media-amazon.com/images/I/51maOuU++ZL._SL500_.jpg"
+      },
+      {
+        "title": "Mad Mabel",
+        "author": "Sally Hepworth",
+        "narrator": "Hannah Fredrickson , Jenny Seedsman",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c2/a7/3e/c2a73e92-c28e-2b33-b798-74a210ba3d4b/9781035096206.jpg/600x600bb.jpg"
       },
       {
         "title": "Carl's Doomsday Scenario",
@@ -27,40 +45,22 @@
         "image": "https://m.media-amazon.com/images/I/51e1PKKdv8L._SL500_.jpg"
       },
       {
+        "title": "Harry Potter and the Philosopher&rsquo;s Stone (Full-Cast Edition)",
+        "author": "J.K. Rowling",
+        "narrator": "Hugh Laurie , Matthew Macfadyen , Riz Ahmed , Michelle Gomez , Cush Jumbo , Frankie Treadaway , Max Lester , Arabella Stanton , Mark Addy , Indira Varma , Sacha Dhawan , Nina Wadia , Joel Fry , Adeel Akhtar , Tracy Ann Oberman",
+        "image": ""
+      },
+      {
         "title": "The Dungeon Anarchist's Cookbook",
         "author": "Matt Dinniman",
         "narrator": "Jeff Hays , The Critical Drinker",
-        "image": "https://m.media-amazon.com/images/I/518nfG1FaYL._SL500_.jpg"
+        "image": "https://covers.openlibrary.org/b/id/15277856-L.jpg"
       },
       {
         "title": "Exoplanet",
         "author": "Benjamin Percy",
         "narrator": "Anthony Mackie , Ariana DeBose , John Leguizamo , Ray Porter , Cherry Jones , Aida Osman , Charlie Plummer , Sufe Bradshaw , Full cast",
         "image": "https://covers.openlibrary.org/b/id/15288868-L.jpg"
-      },
-      {
-        "title": "The Primal Hunter 16: A LitRPG Adventure",
-        "author": "Zogarth",
-        "narrator": "Travis Baldree",
-        "image": "https://m.media-amazon.com/images/I/51Yphdj7lFL._SL500_.jpg"
-      },
-      {
-        "title": "The Gate of the Feral Gods",
-        "author": "Matt Dinniman",
-        "narrator": "Jeff Hays",
-        "image": "https://m.media-amazon.com/images/I/51rmyTTWPsL._SL500_.jpg"
-      },
-      {
-        "title": "Sunrise on the Reaping (The Hunger Games)",
-        "author": "Suzanne Collins",
-        "narrator": "Jefferson White",
-        "image": "https://m.media-amazon.com/images/I/51aRJv+TnTL._SL500_.jpg"
-      },
-      {
-        "title": "A Court of Splintered Harmony",
-        "author": "Sarah J. Maas",
-        "narrator": "Elizabeth Evans",
-        "image": "https://covers.openlibrary.org/b/id/15273593-L.jpg"
       }
     ],
     "BOOKS": [
@@ -123,14 +123,14 @@
   "health": {
     "BOOKS": {
       "status": "healthy",
-      "checkedAt": "2026-12-17T06:04:27.884Z",
-      "lastSuccessfulRefresh": "2026-12-17T06:04:27.884Z",
+      "checkedAt": "2026-12-17T07:05:57.484Z",
+      "lastSuccessfulRefresh": "2026-12-17T07:05:57.484Z",
       "reason": ""
     },
     "AUDIOBOOKS": {
       "status": "healthy",
-      "checkedAt": "2026-12-17T06:04:39.181Z",
-      "lastSuccessfulRefresh": "2026-12-17T06:04:39.181Z",
+      "checkedAt": "2026-12-17T07:06:11.074Z",
+      "lastSuccessfulRefresh": "2026-12-17T07:06:11.074Z",
       "reason": ""
     }
   }
