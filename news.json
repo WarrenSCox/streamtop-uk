@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T13:24:04.906Z",
+  "updated": "2026-12-17T14:14:53.563Z",
   "categories": {
     "UK": [
       {
@@ -19,6 +19,15 @@
         "provider": "METRO",
         "categories": "News UK Court Merseyside",
         "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_324312728-2f86.jpg?quality=90&strip=all&w=591"
+      },
+      {
+        "title": "Double jeopardy killer's release on hold after justice secretary seeks review",
+        "link": "https://news.sky.com/story/double-jeopardy-killer-william-dunlops-release-on-hold-after-justice-secretary-seeks-review-13624822",
+        "published": "Thu, 17 Dec 2026 11:07:00 +0000",
+        "source": "Sky News",
+        "provider": "SKY",
+        "categories": "",
+        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-hogg-william-dunlop_7435371.jpg?20261217112319"
       },
       {
         "title": "I went to my son’s grave in my wedding dress – I wanted him to see me first",
@@ -82,18 +91,45 @@
         "provider": "METRO",
         "categories": "News UK Cybercrime",
         "image": "https://metro.co.uk/wp-content/uploads/2026/12/shop-glitch-6ced.gif?w=646"
-      },
-      {
-        "title": "Blair was keen to build strong relationship with Putin, newly released files reveal",
-        "link": "https://news.sky.com/story/blair-was-keen-to-build-strong-relationship-with-putin-newly-released-files-reveal-13624701",
-        "published": "Thu, 17 Dec 2026 08:05:00 +0000",
-        "source": "Sky News",
-        "provider": "SKY",
-        "categories": "",
-        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-tony-blair-vladimir-putin_7435167.jpg?20261217085419"
       }
     ],
     "WORLD": [
+      {
+        "title": "The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?",
+        "link": "https://www.theguardian.com/technology/2026/dec/18/cyberattack-stockpile-labor-australia-uk-new-zealand",
+        "published": "Thu, 17 Dec 2026 14:00:42 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Hacking Cybercrime Australia news Australian politics",
+        "image": "https://i.guim.co.uk/img/media/0f27ddeb5a18fcf05120839d5f9752758b2775c8/175_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=4df5a7fb1382744718eeef8b6c447d4a"
+      },
+      {
+        "title": "A disabled 13-year-old has been locked in a Brisbane house for 18 months. Queensland authorities have fought to keep him there",
+        "link": "https://www.theguardian.com/australia-news/2026/dec/18/disabled-13-year-old-locked-in-brisbane-house-18-months-queensland-ntwnfb",
+        "published": "Thu, 17 Dec 2026 14:00:41 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Queensland Indigenous Australians Australian police and policing Youth justice Australia news",
+        "image": "https://i.guim.co.uk/img/media/f0856c5aaf69b535f7404279ebf9cbb57d456274/550_0_5504_4403/master/5504.jpg?width=140&quality=85&auto=format&fit=max&s=dcfa4e5664334c30e4d4e15d6cc2555a"
+      },
+      {
+        "title": "One Nation candidate donated $400,000 to his own Victorian election campaign but failed to win a seat",
+        "link": "https://www.theguardian.com/australia-news/2026/dec/18/one-nation-allan-doensen-donation-victorian-election-campaign-ntwnfb",
+        "published": "Thu, 17 Dec 2026 14:00:40 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Victoria state election 2026 One Nation Victoria Victorian politics Australia news Australian politics",
+        "image": "https://i.guim.co.uk/img/media/3b350a0456707101e4981ee1e1815b9d31444adc/821_1_2939_2351/master/2939.jpg?width=140&quality=85&auto=format&fit=max&s=68539a6a629b692c854fbf8100c2fb18"
+      },
+      {
+        "title": "Venezuela’s Nicolás Maduro returns to US court to press immunity claim",
+        "link": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
+        "published": "Thu, 17 Dec 2026 13:24:54 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Nicolás Maduro World news Venezuela New York US news Americas",
+        "image": "https://i.guim.co.uk/img/media/c52384bf5d8dfddb331c0fccdc9e88f1a667dfb1/390_0_3903_3123/master/3903.jpg?width=140&quality=85&auto=format&fit=max&s=3e3e8d5716c584696716b6e8aa5b606e"
+      },
       {
         "title": "The huge risk Arsenal are taking if they break their transfer record to sign Antonio Nusa",
         "link": "https://metro.co.uk/2026/12/17/huge-risk-arsenal-taking-smash-record-sign-antonio-nusa-29854096/",
@@ -111,33 +147,6 @@
         "provider": "SKY",
         "categories": "",
         "image": "https://e3.365dm.com/26/12/1920x1080/skynews-sara-duterte-impeachment_7435387.jpg?20261217113723"
-      },
-      {
-        "title": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
-        "link": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
-        "published": "Thu, 17 Dec 2026 11:00:40 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Caribbean Religion Catholicism Christianity St Lucia Jamaica Americas World news",
-        "image": "https://i.guim.co.uk/img/media/b88e2831b2f292773e136fbee85a4675dd921a1b/1362_0_6829_5463/master/6829.jpg?width=140&quality=85&auto=format&fit=max&s=1367cd5050ca7535ee484ae12875d44d"
-      },
-      {
-        "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
-        "link": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
-        "published": "Thu, 17 Dec 2026 10:38:15 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Philippines Asia Pacific Rodrigo Duterte World news",
-        "image": "https://i.guim.co.uk/img/media/e3bb48988f9abd919ff2ba6e2c7926319236c979/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=464ce98e0bdd2128264ff315987480fc"
-      },
-      {
-        "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
-        "link": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
-        "published": "Thu, 17 Dec 2026 09:45:09 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Global development Uganda Africa Yoweri Museveni World news LGBTQ+ rights",
-        "image": "https://i.guim.co.uk/img/media/cf13b842e1e60225e6d8cacd4ae0fb4c8c0cebd8/15_0_1650_1320/master/1650.jpg?width=140&quality=85&auto=format&fit=max&s=1d7e9700831fd2e063d6dbab80b3e2e0"
       },
       {
         "title": "Blair was keen to build strong relationship with Putin, newly released files reveal",
@@ -174,26 +183,26 @@
         "provider": "METRO",
         "categories": "News World Benjamin Netanyahu Donald Trump Gaza Hamas Israel Israel-Hamas war Palestine",
         "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_323967912-2c8a.jpg?quality=90&strip=all&w=646"
-      },
-      {
-        "title": "British toddler saved by nurse after choking on her food while on holiday",
-        "link": "https://metro.co.uk/2026/12/11/british-toddler-saved-nurse-choking-food-holiday-29845745/",
-        "published": "Fri, 11 Dec 2026 09:49:37 +0000",
-        "source": "Metro",
-        "provider": "METRO",
-        "categories": "News World Spain",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_323849346-ee61.jpg?quality=90&strip=all&w=646"
       }
     ],
     "POLITICS": [
       {
-        "title": "House of Lords to be replaced by an elected senate, Burnham tells MPs as he sets out his 10-year plan – UK politics live",
+        "title": "House of Lords to be replaced by indirectly elected senate, says Burnham as he sets out 10-year plan – UK politics live",
         "link": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
-        "published": "Thu, 17 Dec 2026 12:58:29 GMT",
+        "published": "Thu, 17 Dec 2026 14:02:23 GMT",
         "source": "The Guardian",
         "provider": "GUARDIAN",
         "categories": "Politics UK news Andy Burnham Labour Economic policy UK cost of living crisis Tax and spending Public services policy Society Bus fares Carbon capture and storage (CCS) Housing Young people Privatisation Water industry House of Lords Kemi Badenoch Russia",
         "image": "https://i.guim.co.uk/img/media/3cc10d36cb0f2de2caf517ce40d6bc6d4c89413e/491_0_3338_2671/master/3338.jpg?width=140&quality=85&auto=format&fit=max&s=a0ab270ba3d23ce812bd13e8539e126a"
+      },
+      {
+        "title": "Who runs Britain, and for whom? With this 10-year plan, this country is run by you, for you | Andy Burnham",
+        "link": "https://www.theguardian.com/commentisfree/2026/dec/17/britain-10-year-plan-andy-burnham-housing-transport-energy-water",
+        "published": "Thu, 17 Dec 2026 13:31:29 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Andy Burnham Politics UK news Labour Transport UK cost of living crisis Business Housing Water industry",
+        "image": "https://i.guim.co.uk/img/media/9b6e2d49f5ec222c3bd78bb6b721b097ba46db92/616_0_3554_2843/master/3554.jpg?width=140&quality=85&auto=format&fit=max&s=640ca9749b9cddff9c3f413b34457708"
       },
       {
         "title": "Lords to be scrapped and replaced with elected senate by 2030 under Burnham’s 10-year plan",
@@ -212,15 +221,6 @@
         "provider": "GUARDIAN",
         "categories": "John Prescott Tony Blair Nuclear weapons Trident Defence policy Military Politics UK news",
         "image": "https://i.guim.co.uk/img/media/c22c0a26d97f30de78cd41309d62484ae93c0a4f/8_0_1584_1267/master/1584.jpg?width=140&quality=85&auto=format&fit=max&s=e801169ffc056c88d4761b8f214e019d"
-      },
-      {
-        "title": "Thames Water deliberately underinvested for years causing serious pollution, court rules",
-        "link": "https://www.theguardian.com/business/2026/dec/17/thames-water-deliberately-underinvested-pollution-court-rules-ofwat",
-        "published": "Thu, 17 Dec 2026 11:44:11 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Thames Water Business Pollution Regulators Water Politics Andy Burnham Environment UK news Law",
-        "image": "https://i.guim.co.uk/img/media/8957d7306c3b1ae26be9ecf8e420b919c506afb8/164_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=97010bad8ad468aef29b44bfbe0b959a"
       },
       {
         "title": "Blair was keen to build strong relationship with Putin, newly released files reveal",
@@ -279,6 +279,15 @@
     ],
     "BUSINESS": [
       {
+        "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
+        "link": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
+        "published": "Thu, 17 Dec 2026 13:16:11 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "TikTok Technology European Union Regulators Social media Digital media Internet safety Europe World news Business",
+        "image": "https://i.guim.co.uk/img/media/bf83f57cae3fc83bbc4f6febd796355ec3038e10/312_0_2502_2001/master/2502.jpg?width=140&quality=85&auto=format&fit=max&s=417cb9837e650c48ad1697c86efba4f6"
+      },
+      {
         "title": "Tesco shoppers are divided over ‘dystopian’ new supermarket delivery tech trial",
         "link": "https://metro.co.uk/2026/12/17/tesco-shoppers-divided-dystopian-new-supermarket-delivery-tech-trial-29854290/",
         "published": "Thu, 17 Dec 2026 12:31:38 +0000",
@@ -286,6 +295,15 @@
         "provider": "METRO",
         "categories": "Lifestyle Shopping Robots Supermarkets Tesco",
         "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_324510663-cc05.jpg?quality=90&strip=all&w=646"
+      },
+      {
+        "title": "Fired Apple employees set up worker-owned rival to company’s ‘Genius Bar’",
+        "link": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
+        "published": "Thu, 17 Dec 2026 12:00:38 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Maryland Apple US unions Technology Business US news",
+        "image": "https://i.guim.co.uk/img/media/814b236505dc3fdbf27cbdb13dbc3a56978467e4/472_0_2501_2000/master/2501.jpg?width=140&quality=85&auto=format&fit=max&s=872d3ffc931b12de99dc43ca804ac91b"
       },
       {
         "title": "Early Revolut backer Balderton leads deal for cyberthreat specialist Sablefell",
@@ -342,15 +360,6 @@
         "image": "https://i.guim.co.uk/img/media/4d2f46cb73e869174dbbe9bb140d67ea4497db23/646_0_6829_5464/master/6829.jpg?width=140&quality=85&auto=format&fit=max&s=bade19e95373b0caa6d8cb7d310d3f89"
       },
       {
-        "title": "Kourtney Kardashian Barker’s gummy supplements brand sold for reported $1bn",
-        "link": "https://www.theguardian.com/business/2026/dec/16/kourtney-kardashian-barker-gummy-supplements-brand-lemme-sold-for-1bn",
-        "published": "Wed, 16 Dec 2026 12:25:49 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Mergers and acquisitions Business Health & wellbeing Celebrity",
-        "image": "https://i.guim.co.uk/img/media/85a38a1b0a421ab53972a6dfb341461f91f84722/903_48_2021_1617/master/2021.jpg?width=140&quality=85&auto=format&fit=max&s=bfd85de8cc09645cbc67c607440cc7a3"
-      },
-      {
         "title": "Tinie Tempah backs £1,000,000 initiative to support Britain’s high streets",
         "link": "https://metro.co.uk/2026/11/27/tinie-tempah-backs-1-000-000-initiative-support-britains-high-streets-29822408/",
         "published": "Fri, 27 Nov 2026 07:47:59 +0000",
@@ -358,18 +367,18 @@
         "provider": "METRO",
         "categories": "News UK Business Economy High Street Tinie Tempah",
         "image": "https://metro.co.uk/wp-content/uploads/2026/11/55671672723_9f812d335b_o-436c.jpg?quality=90&strip=all&w=646"
-      },
-      {
-        "title": "Russian oligarch got George Michael to sing for ex-wife who is now demanding £2.1billion payout",
-        "link": "https://metro.co.uk/2026/11/19/russian-oligarch-got-george-michael-sing-ex-wife-now-demanding-2-1billion-payout-29803405/",
-        "published": "Thu, 19 Nov 2026 09:48:24 +0000",
-        "source": "Metro",
-        "provider": "METRO",
-        "categories": "News UK Business Court George Michael High Court Russia",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/11/PRI_79174084-feb4.jpg?quality=90&strip=all&w=646"
       }
     ],
     "TECH": [
+      {
+        "title": "HSBC prevents AI agents from accessing customer accounts",
+        "link": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+        "published": "Thu, 17 Dec 2026 13:33:05 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "HSBC AI (artificial intelligence) Banking Business Technology sector Technology UK news Europe World news Meta OpenAI Consumer affairs",
+        "image": "https://i.guim.co.uk/img/media/de38ed069a25b74ed73272559d522330463e1147/292_30_3679_2942/master/3679.jpg?width=140&quality=85&auto=format&fit=max&s=c88f234ffce2fa0266d72302365121e8"
+      },
       {
         "title": "London has a new obsession — everyone wants a fox bestie right now",
         "link": "https://metro.co.uk/2026/12/17/london-a-new-obsession-everyone-wants-a-fox-bestie-right-now-29853208/",
@@ -450,18 +459,18 @@
         "provider": "GUARDIAN",
         "categories": "Art AI (artificial intelligence) Art and design Culture",
         "image": "https://i.guim.co.uk/img/media/f271984770f0267a43bddb14081b0c2984924a64/50_15_2854_2283/master/2854.jpg?width=140&quality=85&auto=format&fit=max&s=4e9b81b3ddb1513ca031a438cd77e2fc"
-      },
-      {
-        "title": "Stuck in a call centre doom loop? Gaslit by an AI chatbot? I blame Jensen Huang syndrome | Stefan Stern",
-        "link": "https://www.theguardian.com/commentisfree/2026/dec/17/jensen-huang-syndrome-ai-nvidia",
-        "published": "Thu, 17 Dec 2026 06:00:05 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Jensen Huang Nvidia AI (artificial intelligence) Technology US politics Computing US news China Asia Pacific World news",
-        "image": "https://i.guim.co.uk/img/media/4659dc6cdb730edca58a7efb697bae2e27a62d3c/385_0_3018_2415/master/3018.jpg?width=140&quality=85&auto=format&fit=max&s=9fa305c17ec08304ad6c640564044635"
       }
     ],
     "ENTERTAINMENT": [
+      {
+        "title": "Sue Perkins claims doctor refused to give her fertility treatment because she was gay",
+        "link": "https://metro.co.uk/2026/12/17/sue-perkins-claims-doctor-refused-give-fertility-treatment-gay-29854403/",
+        "published": "Thu, 17 Dec 2026 14:13:28 +0000",
+        "source": "Metro",
+        "provider": "METRO",
+        "categories": "Entertainment Showbiz Sue Perkins",
+        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_324503858-6ef7.jpg?quality=90&strip=all&w=646"
+      },
       {
         "title": "Best movies of 2026 in the US: No 2 – Artificial",
         "link": "https://www.theguardian.com/film/2026/dec/17/best-movies-2026-us-no-2-artificial-garfield-luca-guadagnino",
@@ -517,15 +526,6 @@
         "image": "https://i.guim.co.uk/img/media/2057069a50ca25091c7fbd85f4bdef99f420c47b/344_0_4500_3600/master/4500.jpg?width=140&quality=85&auto=format&fit=max&s=410e1d4b42669e45018fa24688ec1e07"
       },
       {
-        "title": "The man who took a walk through every American state – in pictures",
-        "link": "https://www.theguardian.com/artanddesign/gallery/2026/dec/17/the-man-who-took-a-walk-through-every-american-state-in-pictures",
-        "published": "Thu, 17 Dec 2026 07:00:06 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Photography Art and design books Art and design Culture Books Art US news Social history",
-        "image": "https://i.guim.co.uk/img/media/b0e9074e930c6135476d54adf4f61f03b037bd9b/1184_1102_4525_3622/master/4525.jpg?width=140&quality=85&auto=format&fit=max&s=e4c320e061400d3b6bdc231b67419337"
-      },
-      {
         "title": "Mourners at Eamonn Holmes' funeral gather to remember 'titan of broadcasting'",
         "link": "https://news.sky.com/story/mourners-at-eamonn-holmes-funeral-gather-to-remember-titan-of-broadcasting-13623729",
         "published": "Mon, 14 Dec 2026 11:58:00 +0000",
@@ -555,6 +555,60 @@
     ],
     "STOCKS": [
       {
+        "title": "Stock Market Today: Dow Rallies Ahead Of Lutnick Testimony; Micron Jumps With Earnings On Tap (Live Coverage)",
+        "link": "https://uk.finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow.html?.tsrc=rss",
+        "published": "Thu, 17 Dec 2026 14:03:14 +0000",
+        "source": "Yahoo Finance",
+        "provider": "YAHOO",
+        "categories": "",
+        "image": ""
+      },
+      {
+        "title": "Why I think Glencore could be the FTSE 100’s best beaten-down copper play of 2027",
+        "link": "https://www.twelfthmagpie.com/2026/12/17/why-i-think-glencore-could-be-the-ftse-100s-best-beaten-down-copper-play-of-2027/",
+        "published": "Thu, 17 Dec 2026 13:40:45 +0000",
+        "source": "The Twelfth Magpie",
+        "provider": "MAGPIE",
+        "categories": "Growth Shares Investing Articles",
+        "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/07/AdobeStock_137417730-1200x800.jpeg"
+      },
+      {
+        "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
+        "published": "Thu, 17 Dec 2026 13:28:16 GMT",
+        "source": "Reuters",
+        "provider": "REUTERS",
+        "categories": "",
+        "image": ""
+      },
+      {
+        "title": "US Stock Market Today: S&P 500 Futures Climb On Tech Rally And Firm Yields",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-131322124.html?.tsrc=rss",
+        "published": "Thu, 17 Dec 2026 13:13:22 +0000",
+        "source": "Yahoo Finance",
+        "provider": "YAHOO",
+        "categories": "",
+        "image": ""
+      },
+      {
+        "title": "Canadian Stock Market Today: TSX Futures Inch Higher On US Tech Strength And Data Watch",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/canadian-stock-market-today-tsx-131313203.html?.tsrc=rss",
+        "published": "Thu, 17 Dec 2026 13:13:13 +0000",
+        "source": "Yahoo Finance",
+        "provider": "YAHOO",
+        "categories": "",
+        "image": ""
+      },
+      {
+        "title": "Pinterest, Inc. (PINS) is Attracting Investor Attention: Here is What You Should Know",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/pinterest-inc-pins-attracting-investor-130006261.html?.tsrc=rss",
+        "published": "Thu, 17 Dec 2026 13:00:06 +0000",
+        "source": "Yahoo Finance",
+        "provider": "YAHOO",
+        "categories": "",
+        "image": ""
+      },
+      {
         "title": "Just how low could Lloyds shares go before buyers step in?",
         "link": "https://www.twelfthmagpie.com/2026/12/17/just-how-low-could-lloyds-shares-go-before-buyers-step-in/",
         "published": "Thu, 17 Dec 2026 12:41:34 +0000",
@@ -573,72 +627,18 @@
         "image": "https://www.twelfthmagpie.com/wp-content/uploads/2022/06/Perturbed.jpg"
       },
       {
-        "title": "AI spending could keep growing and stocks could still get crushed, Goldman Sachs warns",
-        "link": "https://finance.yahoo.com/markets/article/ai-spending-could-keep-growing-and-stocks-could-still-get-crushed-goldman-sachs-warns-114316989.html?.tsrc=rss",
-        "published": "Thu, 17 Dec 2026 11:43:16 +0000",
-        "source": "Yahoo Finance",
-        "provider": "YAHOO",
-        "categories": "",
-        "image": ""
-      },
-      {
-        "title": "London technology stocks rally as Nasdaq and Asian chipmakers rebound",
-        "link": "https://www.proactiveinvestors.com/companies/news/1103745/london-technology-stocks-rally-as-nasdaq-and-asian-chipmakers-rebound-1103745.html?.tsrc=rss",
-        "published": "Thu, 17 Dec 2026 11:30:00 +0000",
-        "source": "Yahoo Finance",
-        "provider": "YAHOO",
-        "categories": "",
-        "image": "https://cdn.proactiveinvestors.com/eyJidWNrZXQiOiJwYS1jZG4iLCJrZXkiOiJ1cGxvYWRcL05ld3NcL0ltYWdlXC8yMDI2XzEyXC8xOTUwMzU4OTA4OC1jMzg5NTMyNWYxLWtfNmIyM2I3NDk3M2EyMS5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEyMDAsImhlaWdodCI6NjMwLCJmaXQiOiJjb3ZlciJ9fX0="
-      },
-      {
-        "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
-        "published": "Thu, 17 Dec 2026 11:18:37 GMT",
+        "title": "US stocks rally, powered by tech shares",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
+        "published": "Thu, 17 Dec 2026 00:14:49 GMT",
         "source": "Reuters",
         "provider": "REUTERS",
         "categories": "",
         "image": ""
-      },
-      {
-        "title": "Why UBS favors Eurozone stocks over U.S. equities heading into 2027",
-        "link": "https://finance.yahoo.com/markets/world-indices/articles/why-ubs-favors-eurozone-stocks-110753707.html?.tsrc=rss",
-        "published": "Thu, 17 Dec 2026 11:07:53 +0000",
-        "source": "Yahoo Finance",
-        "provider": "YAHOO",
-        "categories": "",
-        "image": ""
-      },
-      {
-        "title": "If we get a stock market crash this Christmas I’m buying these 3 FTSE 100 bargains",
-        "link": "https://www.twelfthmagpie.com/2026/12/17/if-we-get-a-stock-market-crash-this-christmas-im-buying-these-3-ftse-100-bargains/",
-        "published": "Thu, 17 Dec 2026 10:50:29 +0000",
-        "source": "The Twelfth Magpie",
-        "provider": "MAGPIE",
-        "categories": "Investing Articles Value Shares",
-        "image": "https://www.twelfthmagpie.com/wp-content/uploads/2024/07/Shopping-1200x800.jpg"
-      },
-      {
-        "title": "With a 6.2% yield and 61 years of dividend increases, is it time to consider this US income stock?",
-        "link": "https://www.twelfthmagpie.com/2026/12/17/with-a-6-2-yield-and-61-years-of-dividend-increases-is-it-time-to-consider-this-us-income-stock/",
-        "published": "Thu, 17 Dec 2026 10:15:00 +0000",
-        "source": "The Twelfth Magpie",
-        "provider": "MAGPIE",
-        "categories": "Dividend Shares Investing Articles",
-        "image": "https://www.twelfthmagpie.com/wp-content/uploads/2022/10/US-flag.jpg"
       },
       {
         "title": "US stocks jump with tech; US yields, dollar also rise",
         "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5",
         "published": "Wed, 16 Dec 2026 22:53:11 GMT",
-        "source": "Reuters",
-        "provider": "REUTERS",
-        "categories": "",
-        "image": ""
-      },
-      {
-        "title": "European shares slide as soft euro zone PMI data adds to growth fears",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMjdPYVFpSGEyZUFaNzRaM25laGpZdktpelh3alVlaUlaTjlUSjR1QXFiUWNHZTVTMDBMQUNzRWVRRElIbzBQY2tVelFMdDJrVWJzQUl0V0NVTExYUi10WGxKbDB0ZWVnUlBtWU9LSEQ3TlhjZ0Vjc1Y2MHhrMGgzRUZxTEIyMkJWQU5wRkdCWFZuanNuUHN4UUIxM29iMWJyd3Z0VGpEM2V2bG85VFdDOFZ4ZXR4RkNERVBTbTVhSjBpRWplRFZJQzNrTQ?oc=5",
-        "published": "Wed, 16 Dec 2026 18:01:21 GMT",
         "source": "Reuters",
         "provider": "REUTERS",
         "categories": "",
@@ -736,7 +736,7 @@
           },
           "YAHOO": {
             "ok": true,
-            "count": 10,
+            "count": 12,
             "retainedPrevious": 0,
             "errors": [
               "https://finance.yahoo.com/news/rssindex: 404 Not Found"
@@ -744,7 +744,7 @@
           },
           "REUTERS": {
             "ok": true,
-            "count": 10,
+            "count": 11,
             "retainedPrevious": 0,
             "errors": [
               "https://www.reuters.com/arc/outboundfeeds/v3/all/?outputType=xml: 404 Not Found"
@@ -786,7 +786,7 @@
             "image": "https://e3.365dm.com/26/11/1920x1080/skynews-calum-inglis-covid_7398968.jpg?20261217090543"
           },
           {
-            "title": "Driver pleads guilty to causing deaths of two people while fleeing police",
+            "title": "Driver jailed after pleading guilty to causing deaths of two people while fleeing police",
             "link": "https://news.sky.com/story/driver-pleads-guilty-to-causing-deaths-of-two-people-while-fleeing-police-13624219",
             "published": "Thu, 17 Dec 2026 00:01:00 +0000",
             "source": "Sky News",
@@ -802,6 +802,15 @@
             "provider": "SKY",
             "categories": "",
             "image": "https://e3.365dm.com/26/12/1920x1080/skynews-police-iopc_7435527.png?20261217132031"
+          },
+          {
+            "title": "Double jeopardy killer's release on hold after justice secretary seeks review",
+            "link": "https://news.sky.com/story/double-jeopardy-killer-william-dunlops-release-on-hold-after-justice-secretary-seeks-review-13624822",
+            "published": "Thu, 17 Dec 2026 11:07:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-hogg-william-dunlop_7435371.jpg?20261217112319"
           },
           {
             "title": "Woman denies killing two girls by dangerous driving in Wimbledon school crash",
@@ -838,15 +847,6 @@
             "provider": "SKY",
             "categories": "",
             "image": "https://e3.365dm.com/26/12/1920x1080/skynews-blood-donation_7435131.jpg?20261217071555"
-          },
-          {
-            "title": "This year will be the UK's hottest ever, Met Office says",
-            "link": "https://news.sky.com/story/uk-weather-this-year-will-be-the-hottest-on-record-met-office-says-13624659",
-            "published": "Thu, 17 Dec 2026 03:29:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/26/08/1920x1080/skynews-sunrise-glastonbury-tor_7320320.jpg?20260813090338"
           }
         ],
         "WORLD": [
@@ -1062,6 +1062,15 @@
             "image": "https://e3.365dm.com/26/12/1920x1080/skynews-energy-price_7422096.jpg?20261216035555"
           },
           {
+            "title": "TikTok fined record £1.6bn by EU",
+            "link": "https://news.sky.com/story/tiktok-fined-record-16bn-by-eu-13624220",
+            "published": "Thu, 17 Dec 2026 00:01:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-tiktok-tiktok-logo_7435370.jpg?20261217112335"
+          },
+          {
             "title": "Early Revolut backer Balderton leads deal for cyberthreat specialist Sablefell",
             "link": "https://news.sky.com/story/early-revolut-backer-balderton-leads-deal-for-cyberthreat-specialist-sablefell-13624828",
             "published": "Thu, 17 Dec 2026 11:19:00 +0000",
@@ -1114,15 +1123,6 @@
             "provider": "SKY",
             "categories": "",
             "image": "https://e3.365dm.com/25/12/1920x1080/skynews-zilch-fintech_7106806.png?20251210200407"
-          },
-          {
-            "title": "Evri accused of defrauding 'hundreds of couriers' - as senior staff arrested",
-            "link": "https://news.sky.com/story/evri-accused-of-defrauding-hundreds-of-couriers-as-senior-staff-arrested-13623666",
-            "published": "Wed, 16 Dec 2026 15:28:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-sfo-serious-fraud-office_7434557.jpg?20261216130729"
           }
         ],
         "TECH": [
@@ -1568,6 +1568,15 @@
             "image": "https://i.guim.co.uk/img/media/941097716aec0d13622772ab9fe5f7488c8d9c6e/417_0_4167_3333/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=97ba4bfa44d80c54972f4466d4be51bd"
           },
           {
+            "title": "Venezuela’s Nicolás Maduro returns to US court to press immunity claim",
+            "link": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
+            "published": "Thu, 17 Dec 2026 13:24:54 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Nicolás Maduro World news Venezuela New York US news Americas",
+            "image": "https://i.guim.co.uk/img/media/c52384bf5d8dfddb331c0fccdc9e88f1a667dfb1/390_0_3903_3123/master/3903.jpg?width=140&quality=85&auto=format&fit=max&s=3e3e8d5716c584696716b6e8aa5b606e"
+          },
+          {
             "title": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
             "link": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
             "published": "Thu, 17 Dec 2026 11:00:40 GMT",
@@ -1602,15 +1611,6 @@
             "provider": "GUARDIAN",
             "categories": "Environment Datacenters – US AI (artificial intelligence) Greenhouse gas emissions Gas Canada Germany US news Americas Computing Energy Business",
             "image": "https://i.guim.co.uk/img/media/9975a179887b4f45b8facbe7d96f408e7235b509/440_0_4400_3520/master/4400.jpg?width=140&quality=85&auto=format&fit=max&s=c5eb9c266a2f368fca5a507ff59436c0"
-          },
-          {
-            "title": "Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years",
-            "link": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird",
-            "published": "Tue, 15 Dec 2026 17:31:49 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Canada Birds Environment Climate crisis Endangered species Extinct wildlife Animals Conservation Wildlife World news Americas",
-            "image": "https://i.guim.co.uk/img/media/3ab5b8427a23fa04527f90ab3c458bbfe990262e/0_0_1333_1066/master/1333.jpg?width=140&quality=85&auto=format&fit=max&s=95171ce1730e98c348ff08aa6cc8ac5d"
           },
           {
             "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
@@ -1658,6 +1658,33 @@
             "image": "https://i.guim.co.uk/img/media/7951109da59b77ba75442dcd6118339669eba673/383_0_3600_2880/master/3600.jpg?width=140&quality=85&auto=format&fit=max&s=af03686696c9a3c624d222f2919ed273"
           },
           {
+            "title": "The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?",
+            "link": "https://www.theguardian.com/technology/2026/dec/18/cyberattack-stockpile-labor-australia-uk-new-zealand",
+            "published": "Thu, 17 Dec 2026 14:00:42 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Hacking Cybercrime Australia news Australian politics",
+            "image": "https://i.guim.co.uk/img/media/0f27ddeb5a18fcf05120839d5f9752758b2775c8/175_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=4df5a7fb1382744718eeef8b6c447d4a"
+          },
+          {
+            "title": "A disabled 13-year-old has been locked in a Brisbane house for 18 months. Queensland authorities have fought to keep him there",
+            "link": "https://www.theguardian.com/australia-news/2026/dec/18/disabled-13-year-old-locked-in-brisbane-house-18-months-queensland-ntwnfb",
+            "published": "Thu, 17 Dec 2026 14:00:41 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Queensland Indigenous Australians Australian police and policing Youth justice Australia news",
+            "image": "https://i.guim.co.uk/img/media/f0856c5aaf69b535f7404279ebf9cbb57d456274/550_0_5504_4403/master/5504.jpg?width=140&quality=85&auto=format&fit=max&s=dcfa4e5664334c30e4d4e15d6cc2555a"
+          },
+          {
+            "title": "One Nation candidate donated $400,000 to his own Victorian election campaign but failed to win a seat",
+            "link": "https://www.theguardian.com/australia-news/2026/dec/18/one-nation-allan-doensen-donation-victorian-election-campaign-ntwnfb",
+            "published": "Thu, 17 Dec 2026 14:00:40 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Victoria state election 2026 One Nation Victoria Victorian politics Australia news Australian politics",
+            "image": "https://i.guim.co.uk/img/media/3b350a0456707101e4981ee1e1815b9d31444adc/821_1_2939_2351/master/2939.jpg?width=140&quality=85&auto=format&fit=max&s=68539a6a629b692c854fbf8100c2fb18"
+          },
+          {
             "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
             "link": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
             "published": "Thu, 17 Dec 2026 06:45:48 GMT",
@@ -1674,40 +1701,13 @@
             "provider": "GUARDIAN",
             "categories": "Woolworths Cybercrime Business Australian politics Labor party Australia news Banking Hacking Australian economy Business Internet",
             "image": "https://i.guim.co.uk/img/media/5d9f491e680c3ece2638cac68d15609a8083b239/1066_428_5904_4723/master/5904.jpg?width=140&quality=85&auto=format&fit=max&s=d3bb12fe709c650ad6defda4ecd5b0f9"
-          },
-          {
-            "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
-            "link": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
-            "published": "Thu, 17 Dec 2026 05:43:29 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Hacking Cybercrime Technology Woolworths Business Internet Australia news",
-            "image": "https://i.guim.co.uk/img/media/6b961e4f8c3531e975953297286215ec3918a213/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=e19d07c550889f09a9c5abea2ef61a46"
-          },
-          {
-            "title": "Australians should ‘only buy what they require’ to avoid shortages after cyber-attacks, Tony Burke says",
-            "link": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
-            "published": "Thu, 17 Dec 2026 05:32:49 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Woolworths Australia news Cybercrime Business",
-            "image": "https://i.guim.co.uk/img/media/9eda8e25ed1ec2e5f1c8601b2f960f951677e002/634_0_5753_4605/master/5753.jpg?width=140&quality=85&auto=format&fit=max&s=09a81ee11cb87026a9d0645dbd8a3818"
-          },
-          {
-            "title": "Australian net migration figures fall to lowest point in four years",
-            "link": "https://www.theguardian.com/australia-news/2026/dec/17/australian-net-migration-falls-lowest-in-four-years",
-            "published": "Thu, 17 Dec 2026 05:18:05 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Australian immigration and asylum Australian economy Business Business Australia news Australian politics Migration",
-            "image": "https://i.guim.co.uk/img/media/87d68dfe6a9229def04175e828a97d2d7c6e6d74/391_0_4229_3383/master/4229.jpg?width=140&quality=85&auto=format&fit=max&s=ddb6f2305e91911ec31c278abe748d74"
           }
         ],
         "POLITICS": [
           {
-            "title": "House of Lords to be replaced by an elected senate, Burnham tells MPs as he sets out his 10-year plan – UK politics live",
+            "title": "House of Lords to be replaced by indirectly elected senate, says Burnham as he sets out 10-year plan – UK politics live",
             "link": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
-            "published": "Thu, 17 Dec 2026 12:58:29 GMT",
+            "published": "Thu, 17 Dec 2026 14:02:23 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
             "categories": "Politics UK news Andy Burnham Labour Economic policy UK cost of living crisis Tax and spending Public services policy Society Bus fares Carbon capture and storage (CCS) Housing Young people Privatisation Water industry House of Lords Kemi Badenoch Russia",
@@ -1768,6 +1768,15 @@
             "image": "https://i.guim.co.uk/img/media/75b11cc35834cfa229943300dadec773fad8cc2a/1199_504_3770_3016/master/3770.jpg?width=140&quality=85&auto=format&fit=max&s=b10a3745c6d00ead4a527aae05cbaad2"
           },
           {
+            "title": "Who runs Britain, and for whom? With this 10-year plan, this country is run by you, for you | Andy Burnham",
+            "link": "https://www.theguardian.com/commentisfree/2026/dec/17/britain-10-year-plan-andy-burnham-housing-transport-energy-water",
+            "published": "Thu, 17 Dec 2026 13:31:29 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Andy Burnham Politics UK news Labour Transport UK cost of living crisis Business Housing Water industry",
+            "image": "https://i.guim.co.uk/img/media/9b6e2d49f5ec222c3bd78bb6b721b097ba46db92/616_0_3554_2843/master/3554.jpg?width=140&quality=85&auto=format&fit=max&s=640ca9749b9cddff9c3f413b34457708"
+          },
+          {
             "title": "The Guardian view on funding the BBC: a botched public argument has jeopardised trust | Editorial",
             "link": "https://www.theguardian.com/commentisfree/2026/dec/16/the-guardian-view-on-funding-the-bbc-a-botched-public-argument-has-jeopardised-trust",
             "published": "Wed, 16 Dec 2026 18:35:33 GMT",
@@ -1820,15 +1829,6 @@
             "provider": "GUARDIAN",
             "categories": "Andy Burnham Labour Politics UK news",
             "image": "https://i.guim.co.uk/img/media/175c4408d87dc5bb7cfa8e86a9beb30ee02cd171/458_0_3543_2834/master/3543.jpg?width=140&quality=85&auto=format&fit=max&s=db0a97ec331b8ce23c237bb4c55f28b3"
-          },
-          {
-            "title": "The Guardian view on Andy Burnham’s 10-year plan: taking back control of the cost of living | Editorial",
-            "link": "https://www.theguardian.com/commentisfree/2026/dec/15/the-guardian-view-on-andy-burnhams-10-year-plan-taking-back-control-of-the-cost-of-living",
-            "published": "Tue, 15 Dec 2026 18:30:09 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Economic policy Politics Andy Burnham UK cost of living crisis Business UK news Inflation Retail industry Nationalisation Thames Water Utilities Economics Household bills",
-            "image": "https://i.guim.co.uk/img/media/a0c341b6885db98f21de735c4544233c88778090/1004_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=0a057e70e790279b74bcef5ebfd4c23f"
           },
           {
             "title": "‘I was labelled a fun sponge’: Hannah Spencer on the highs and lows of her year as a Green MP",
@@ -1887,13 +1887,22 @@
         ],
         "BUSINESS": [
           {
-            "title": "‘My children lost coverage too’: Trump’s Medicaid cuts leave healthcare workers reeling",
-            "link": "https://www.theguardian.com/us-news/2026/dec/16/medicaid-cuts-healthcare-workers",
-            "published": "Wed, 16 Dec 2026 12:00:37 GMT",
+            "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
+            "link": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
+            "published": "Thu, 17 Dec 2026 13:16:11 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "US healthcare Healthcare industry US economy Business Trump administration Medicaid US Medicare US news US politics Health insurance",
-            "image": "https://i.guim.co.uk/img/media/669848f99172df5af7716c292db1f1254618425c/162_0_3280_2624/master/3280.jpg?width=140&quality=85&auto=format&fit=max&s=5ccd007c9de47b49411a3957b620ae63"
+            "categories": "TikTok Technology European Union Regulators Social media Digital media Internet safety Europe World news Business",
+            "image": "https://i.guim.co.uk/img/media/bf83f57cae3fc83bbc4f6febd796355ec3038e10/312_0_2502_2001/master/2502.jpg?width=140&quality=85&auto=format&fit=max&s=417cb9837e650c48ad1697c86efba4f6"
+          },
+          {
+            "title": "Fired Apple employees set up worker-owned rival to company’s ‘Genius Bar’",
+            "link": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
+            "published": "Thu, 17 Dec 2026 12:00:38 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Maryland Apple US unions Technology Business US news",
+            "image": "https://i.guim.co.uk/img/media/814b236505dc3fdbf27cbdb13dbc3a56978467e4/472_0_2501_2000/master/2501.jpg?width=140&quality=85&auto=format&fit=max&s=872d3ffc931b12de99dc43ca804ac91b"
           },
           {
             "title": "Voting firm Smartmatic asks judge to force Fox to share details on ouster of Maria Bartiromo",
@@ -1959,22 +1968,13 @@
             "image": "https://i.guim.co.uk/img/media/d74524224e6cbb5f4aedae46565b2c2d2ecbdd5a/0_0_2839_2272/master/2839.jpg?width=140&quality=85&auto=format&fit=max&s=ed2c0c09dd71dfa38e2a070acff60da7"
           },
           {
-            "title": "Three people injured in plane collision on the ground at New York’s JFK airport",
-            "link": "https://www.theguardian.com/us-news/2026/dec/15/plane-collision-jfk-airport",
-            "published": "Tue, 15 Dec 2026 13:55:23 GMT",
+            "title": "‘My children lost coverage too’: Trump’s Medicaid cuts leave healthcare workers reeling",
+            "link": "https://www.theguardian.com/us-news/2026/dec/16/medicaid-cuts-healthcare-workers",
+            "published": "Wed, 16 Dec 2026 12:00:37 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "New York Air transport US news Business",
-            "image": "https://i.guim.co.uk/img/media/a3c163ce83a38b347e77f47952bd3534831ab17d/327_0_3265_2612/master/3265.jpg?width=140&quality=85&auto=format&fit=max&s=24bab3f9898a0b669499bc18f1233419"
-          },
-          {
-            "title": "Trump’s side hustles turn G20 into deal-making bazaar focused on US interests",
-            "link": "https://www.theguardian.com/world/2026/dec/15/trump-side-hustles-turn-g20-deal-making-bazaar-us-interests",
-            "published": "Tue, 15 Dec 2026 17:03:47 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "G20 Donald Trump US foreign policy International trade Economics US news World news Azerbaijan Armenia Vietnam India Kenya Turkey Kazakhstan Uzbekistan Business Global economy",
-            "image": "https://i.guim.co.uk/img/media/afc1e9f92d3c9a44fbacdfa22b88e38571778bce/470_0_6472_5178/master/6472.jpg?width=140&quality=85&auto=format&fit=max&s=4a8541d48d633b7682705cca8eca541b"
+            "categories": "US healthcare Healthcare industry US economy Business Trump administration Medicaid US Medicare US news US politics Health insurance",
+            "image": "https://i.guim.co.uk/img/media/669848f99172df5af7716c292db1f1254618425c/162_0_3280_2624/master/3280.jpg?width=140&quality=85&auto=format&fit=max&s=5ccd007c9de47b49411a3957b620ae63"
           },
           {
             "title": "Kristen Welker on prepping for Meet the Press, exhilarating interviews – and grilling Trump",
@@ -2132,6 +2132,15 @@
             "image": "https://i.guim.co.uk/img/media/e168084c746402a0c0b7a38329c75d51ef00927d/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=87f63eeb4a0e034c208b072393581ad8"
           },
           {
+            "title": "HSBC prevents AI agents from accessing customer accounts",
+            "link": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+            "published": "Thu, 17 Dec 2026 13:33:05 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "HSBC AI (artificial intelligence) Banking Business Technology sector Technology UK news Europe World news Meta OpenAI Consumer affairs",
+            "image": "https://i.guim.co.uk/img/media/de38ed069a25b74ed73272559d522330463e1147/292_30_3679_2942/master/3679.jpg?width=140&quality=85&auto=format&fit=max&s=c88f234ffce2fa0266d72302365121e8"
+          },
+          {
             "title": "‘I think my dad would be honoured’: Clark Gable’s son defends licensing his father’s likeness for an AI-generated ‘microdrama’",
             "link": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
             "published": "Thu, 17 Dec 2026 12:02:40 GMT",
@@ -2157,15 +2166,6 @@
             "provider": "GUARDIAN",
             "categories": "G20 Donald Trump Xi Jinping China AI (artificial intelligence) US news Technology",
             "image": "https://i.guim.co.uk/img/media/b66fe537ddf2dc842bded63d8b2bb4d56bd89c04/397_0_3729_2984/master/3729.jpg?width=140&quality=85&auto=format&fit=max&s=89fa4c2c7129a21adc72174e3ba0d670"
-          },
-          {
-            "title": "‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda",
-            "link": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
-            "published": "Wed, 16 Dec 2026 03:54:28 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Australian music Music OpenAI Culture Sam Altman Anthony Albanese Australia news AI (artificial intelligence)",
-            "image": "https://i.guim.co.uk/img/media/d386d7b30dd979061d64f8c3dbc1a456b62131cf/528_0_8171_6537/master/8171.jpg?width=140&quality=85&auto=format&fit=max&s=3c44449e201d4fb839d0c19a529735b0"
           },
           {
             "title": "Is the Simba Hybrid Pro mattress worth the hype? I slept on it for five months to find out",
@@ -2509,7 +2509,7 @@
             "image": "https://metro.co.uk/wp-content/uploads/2026/12/shop-glitch-6ced.gif?w=646"
           },
           {
-            "title": "Republican’s incredible response after Trump blocks release of more Epstein files",
+            "title": "Donald Trump says he’ll block the Epstein files bill again if it’s resubmitted",
             "link": "https://metro.co.uk/2026/12/17/donald-trump-blocks-release-epstein-files-last-minute-29853680/",
             "published": "Thu, 17 Dec 2026 07:26:24 +0000",
             "source": "Metro",
@@ -3176,6 +3176,15 @@
         ],
         "ENTERTAINMENT": [
           {
+            "title": "Sue Perkins claims doctor refused to give her fertility treatment because she was gay",
+            "link": "https://metro.co.uk/2026/12/17/sue-perkins-claims-doctor-refused-give-fertility-treatment-gay-29854403/",
+            "published": "Thu, 17 Dec 2026 14:13:28 +0000",
+            "source": "Metro",
+            "provider": "METRO",
+            "categories": "Entertainment Showbiz Sue Perkins",
+            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_324503858-6ef7.jpg?quality=90&strip=all&w=646"
+          },
+          {
             "title": "James Bond director reveals why he chose ‘extraordinary’ Robert Pattinson",
             "link": "https://metro.co.uk/2026/12/17/james-bond-director-reveals-chose-extraordinary-robert-pattinson-29854100/",
             "published": "Thu, 17 Dec 2026 11:34:47 +0000",
@@ -3345,15 +3354,6 @@
             "provider": "METRO",
             "categories": "Entertainment TV Jason Bateman US Showbiz news US TV news",
             "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_324308472-3fac.jpg?quality=90&strip=all&w=646"
-          },
-          {
-            "title": "Line of Duty fans refuse to believe BBC’s shock claim about TV thriller’s future",
-            "link": "https://metro.co.uk/2026/12/15/bbc-show-end-once-all-15-years-29850407/",
-            "published": "Tue, 15 Dec 2026 10:26:54 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "Entertainment TV Adrian Dunbar BBC Line of Duty Martin Compston Robert Carlyle Vicky McClure",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_324308370-29bc.jpg?quality=90&strip=all&w=646"
           }
         ]
       },
@@ -3493,90 +3493,108 @@
         "STOCK_MARKET": [],
         "STOCKS": [
           {
-            "title": "AI spending could keep growing and stocks could still get crushed, Goldman Sachs warns",
-            "link": "https://finance.yahoo.com/markets/article/ai-spending-could-keep-growing-and-stocks-could-still-get-crushed-goldman-sachs-warns-114316989.html?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 11:43:16 +0000",
+            "title": "Stock Market Today: Dow Rallies Ahead Of Lutnick Testimony; Micron Jumps With Earnings On Tap (Live Coverage)",
+            "link": "https://uk.finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow.html?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 14:03:14 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
             "image": ""
           },
           {
-            "title": "London technology stocks rally as Nasdaq and Asian chipmakers rebound",
-            "link": "https://www.proactiveinvestors.com/companies/news/1103745/london-technology-stocks-rally-as-nasdaq-and-asian-chipmakers-rebound-1103745.html?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 11:30:00 +0000",
+            "title": "Why I think Glencore could be the FTSE 100’s best beaten-down copper play of 2027",
+            "link": "https://www.twelfthmagpie.com/2026/12/17/why-i-think-glencore-could-be-the-ftse-100s-best-beaten-down-copper-play-of-2027/?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 13:40:45 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
-            "image": "https://cdn.proactiveinvestors.com/eyJidWNrZXQiOiJwYS1jZG4iLCJrZXkiOiJ1cGxvYWRcL05ld3NcL0ltYWdlXC8yMDI2XzEyXC8xOTUwMzU4OTA4OC1jMzg5NTMyNWYxLWtfNmIyM2I3NDk3M2EyMS5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEyMDAsImhlaWdodCI6NjMwLCJmaXQiOiJjb3ZlciJ9fX0="
+            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/07/AdobeStock_137417730-1200x800.jpeg"
           },
           {
-            "title": "Why UBS favors Eurozone stocks over U.S. equities heading into 2027",
-            "link": "https://finance.yahoo.com/markets/world-indices/articles/why-ubs-favors-eurozone-stocks-110753707.html?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 11:07:53 +0000",
-            "source": "Yahoo Finance",
-            "provider": "YAHOO",
-            "categories": "",
-            "image": ""
-          },
-          {
-            "title": "Nvidia stock got cut in half — and the bond market saw it coming: Chart of the Day",
-            "link": "https://finance.yahoo.com/markets/article/nvidia-stock-got-cut-in-half--and-the-bond-market-saw-it-coming-chart-of-the-day-110000732.html?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 11:00:00 +0000",
+            "title": "US Stock Market Today: S&P 500 Futures Climb On Tech Rally And Firm Yields",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-131322124.html?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 13:13:22 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
             "image": ""
           },
           {
-            "title": "If we get a stock market crash this Christmas I’m buying these 3 FTSE 100 bargains",
-            "link": "https://www.twelfthmagpie.com/2026/12/17/if-we-get-a-stock-market-crash-this-christmas-im-buying-these-3-ftse-100-bargains/?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 10:50:29 +0000",
-            "source": "Yahoo Finance",
-            "provider": "YAHOO",
-            "categories": "",
-            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2024/07/Shopping-1200x800.jpg"
-          },
-          {
-            "title": "Bill Ackman says stocks are 'stupid cheap' as he looks to call a market bottom",
-            "link": "https://finance.yahoo.com/markets/article/bill-ackman-says-stocks-are-stupid-cheap-as-he-looks-to-call-a-market-bottom-103835736.html?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 10:38:35 +0000",
+            "title": "Canadian Stock Market Today: TSX Futures Inch Higher On US Tech Strength And Data Watch",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/canadian-stock-market-today-tsx-131313203.html?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 13:13:13 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
             "image": ""
           },
           {
-            "title": "Wall Street Futures Gain 1.3% as AI Spending Announcements and Micron Earnings Take Centre Stage: Dow Jones, S&P, Nasdaq",
-            "link": "https://uk.advfn.com/market-news/article/28073/wall-street-futures-gain-1-3-as-ai-spending-announcements-and-micron-earnings-take-centre-stage-dow-jones-sp-nasdaq?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 10:09:01 +0000",
-            "source": "Yahoo Finance",
-            "provider": "YAHOO",
-            "categories": "",
-            "image": "https://uk.advfn-editors.com/wp-content/uploads/2026/09/AI-circuit.png"
-          },
-          {
-            "title": "Stock Futures Rally for a Second Day. It's Too Soon to Signal the All-Clear.",
-            "link": "https://uk.finance.yahoo.com/m/7de86e81-5f42-3d5f-a6a8-f18da87e15fd/stock-futures-rally-for-a.html?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 10:06:07 +0000",
+            "title": "Pinterest, Inc. (PINS) is Attracting Investor Attention: Here is What You Should Know",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/pinterest-inc-pins-attracting-investor-130006261.html?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 13:00:06 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
             "image": ""
           },
           {
-            "title": "AI stocks are sinking. You may own more than you know",
-            "link": "https://www.usatoday.com/story/money/personal-finance/2026/12/17/do-american-investors-own-too-much-ai-stock/93259468007/?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 10:04:02 +0000",
+            "title": "NIO Inc. (NIO) Is a Trending Stock: Facts to Know Before Betting on It",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/nio-inc-nio-trending-stock-130005930.html?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 13:00:05 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
             "image": ""
           },
           {
-            "title": "Micron's Stock Is Caught Between Hot Growth and AI 'Tug-of-War'",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-caught-between-hot-100000685.html?.tsrc=rss",
-            "published": "Thu, 17 Dec 2026 10:00:00 +0000",
+            "title": "First Solar, Inc. (FSLR) Is a Trending Stock: Facts to Know Before Betting on It",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/first-solar-inc-fslr-trending-130005854.html?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 13:00:05 +0000",
+            "source": "Yahoo Finance",
+            "provider": "YAHOO",
+            "categories": "",
+            "image": ""
+          },
+          {
+            "title": "Johnson & Johnson (JNJ) Is a Trending Stock: Facts to Know Before Betting on It",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/johnson-johnson-jnj-trending-stock-130005719.html?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 13:00:05 +0000",
+            "source": "Yahoo Finance",
+            "provider": "YAHOO",
+            "categories": "",
+            "image": ""
+          },
+          {
+            "title": "Bristol Myers Squibb Company (BMY) Is a Trending Stock: Facts to Know Before Betting on It",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/bristol-myers-squibb-company-bmy-130004390.html?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 13:00:04 +0000",
+            "source": "Yahoo Finance",
+            "provider": "YAHOO",
+            "categories": "",
+            "image": ""
+          },
+          {
+            "title": "Here is What to Know Beyond Why Norwegian Cruise Line Holdings Ltd. (NCLH) is a Trending Stock",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-norwegian-cruise-130004123.html?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 13:00:04 +0000",
+            "source": "Yahoo Finance",
+            "provider": "YAHOO",
+            "categories": "",
+            "image": ""
+          },
+          {
+            "title": "Is Trending Stock Altria Group, Inc. (MO) a Buy Now?",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/trending-stock-altria-group-inc-130004145.html?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 13:00:04 +0000",
+            "source": "Yahoo Finance",
+            "provider": "YAHOO",
+            "categories": "",
+            "image": ""
+          },
+          {
+            "title": "Investors Heavily Search Gilead Sciences, Inc. (GILD): Here is What You Need to Know",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-gilead-sciences-130004615.html?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 13:00:04 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
@@ -3596,7 +3614,7 @@
         },
         "STOCKS": {
           "ok": true,
-          "count": 10,
+          "count": 12,
           "retainedPrevious": 0,
           "errors": [
             "https://finance.yahoo.com/news/rssindex: 404 Not Found"
@@ -3738,7 +3756,16 @@
           {
             "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
             "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
-            "published": "Thu, 17 Dec 2026 11:18:37 GMT",
+            "published": "Thu, 17 Dec 2026 13:28:16 GMT",
+            "source": "Reuters",
+            "provider": "REUTERS",
+            "categories": "",
+            "image": ""
+          },
+          {
+            "title": "US stocks rally, powered by tech shares",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
+            "published": "Thu, 17 Dec 2026 00:14:49 GMT",
             "source": "Reuters",
             "provider": "REUTERS",
             "categories": "",
@@ -3836,7 +3863,7 @@
         },
         "STOCKS": {
           "ok": true,
-          "count": 10,
+          "count": 11,
           "retainedPrevious": 0,
           "errors": [
             "https://www.reuters.com/arc/outboundfeeds/v3/all/?outputType=xml: 404 Not Found"
@@ -3847,6 +3874,15 @@
     "MAGPIE": {
       "categories": {
         "STOCKS": [
+          {
+            "title": "Why I think Glencore could be the FTSE 100’s best beaten-down copper play of 2027",
+            "link": "https://www.twelfthmagpie.com/2026/12/17/why-i-think-glencore-could-be-the-ftse-100s-best-beaten-down-copper-play-of-2027/",
+            "published": "Thu, 17 Dec 2026 13:40:45 +0000",
+            "source": "The Twelfth Magpie",
+            "provider": "MAGPIE",
+            "categories": "Growth Shares Investing Articles",
+            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/07/AdobeStock_137417730-1200x800.jpeg"
+          },
           {
             "title": "Just how low could Lloyds shares go before buyers step in?",
             "link": "https://www.twelfthmagpie.com/2026/12/17/just-how-low-could-lloyds-shares-go-before-buyers-step-in/",
@@ -3927,15 +3963,6 @@
             "provider": "MAGPIE",
             "categories": "Dividend Shares Investing Articles",
             "image": "https://www.twelfthmagpie.com/wp-content/uploads/2022/10/Stock-analysis.jpg"
-          },
-          {
-            "title": "2 UK shares tipped to rise 41% and 61% by December 2027",
-            "link": "https://www.twelfthmagpie.com/2026/12/16/2-uk-shares-tipped-to-rise-41-and-61-by-december-2027/",
-            "published": "Wed, 16 Dec 2026 17:07:35 +0000",
-            "source": "The Twelfth Magpie",
-            "provider": "MAGPIE",
-            "categories": "Growth Shares Investing Articles",
-            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2024/07/Happy-couple-1200x800.jpg"
           }
         ]
       },
@@ -3951,5 +3978,5 @@
       }
     }
   },
-  "stocksUpdated": "2026-12-17T13:24:13.986Z"
+  "stocksUpdated": "2026-12-17T14:15:02.085Z"
 }
