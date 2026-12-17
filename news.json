@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-17T00:52:18.870Z",
+  "updated": "2026-12-17T06:04:22.182Z",
   "categories": {
     "UK": [
+      {
+        "title": "This year will be the UK's hottest ever, Met Office says",
+        "link": "https://news.sky.com/story/uk-weather-this-year-will-be-the-hottest-on-record-met-office-says-13624659",
+        "published": "Thu, 17 Dec 2026 03:29:00 +0000",
+        "source": "Sky News",
+        "provider": "SKY",
+        "categories": "",
+        "image": "https://e3.365dm.com/26/08/1920x1080/skynews-sunrise-glastonbury-tor_7320320.jpg?20260813090338"
+      },
+      {
+        "title": "Half of UK homes to spend 10% of income on energy next year",
+        "link": "https://news.sky.com/story/nearly-half-of-uk-households-to-spend-a-tenth-of-income-on-energy-from-next-month-analysis-suggests-13624660",
+        "published": "Thu, 17 Dec 2026 01:38:00 +0000",
+        "source": "Sky News",
+        "provider": "SKY",
+        "categories": "",
+        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-energy-price_7422096.jpg?20261216035555"
+      },
       {
         "title": "PM strikes agreement to list Kazakh and Uzbek firms worth up to £65bn on UK stock market",
         "link": "https://news.sky.com/story/pm-strikes-agreement-with-kazakh-and-uzbek-companies-worth-up-to-65bn-13624606",
@@ -57,15 +75,6 @@
         "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_324423361-6c8e.jpg?quality=90&strip=all&w=646"
       },
       {
-        "title": "Evri accused of defrauding 'hundreds of couriers' - as senior staff arrested",
-        "link": "https://news.sky.com/story/evri-accused-of-defrauding-hundreds-of-couriers-as-senior-staff-arrested-13623666",
-        "published": "Wed, 16 Dec 2026 15:28:00 +0000",
-        "source": "Sky News",
-        "provider": "SKY",
-        "categories": "",
-        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-sfo-serious-fraud-office_7434557.jpg?20261216130729"
-      },
-      {
         "title": "Christmas attraction slammed as families fork out £200-plus for festive letdown",
         "link": "https://metro.co.uk/2026/12/16/christmas-attraction-slammed-families-fork-200-plus-festive-letdown-29852988/",
         "published": "Wed, 16 Dec 2026 14:09:28 +0000",
@@ -82,53 +91,44 @@
         "provider": "METRO",
         "categories": "News UK Crime News Royal Family Windsor Castle",
         "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_302970709-764f.jpg?quality=90&strip=all&w=646"
-      },
-      {
-        "title": "Newcastle United agree plan to explore building new 'world class' stadium",
-        "link": "https://news.sky.com/story/newcastle-united-agree-plan-to-explore-building-new-world-class-stadium-13624456",
-        "published": "Wed, 16 Dec 2026 12:53:00 +0000",
-        "source": "Sky News",
-        "provider": "SKY",
-        "categories": "",
-        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-st-james-park-newcastle-united_7434561.jpg?20261216130404"
       }
     ],
     "WORLD": [
       {
-        "title": "Australia cyber-attack live updates: Labor tells Australians to ‘shop normally’ as Woolworths CEO hopes online shopping back ‘well before Easter’",
+        "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
+        "link": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
+        "published": "Thu, 17 Dec 2026 05:43:29 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Hacking Cybercrime Technology Woolworths Business Internet Australia news",
+        "image": "https://i.guim.co.uk/img/media/6b961e4f8c3531e975953297286215ec3918a213/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=e19d07c550889f09a9c5abea2ef61a46"
+      },
+      {
+        "title": "Cyber-attack live updates: Australians urged to only ‘buy what you need’ and resist panic-buying amid ‘challenging’ shortages",
         "link": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-        "published": "Thu, 17 Dec 2026 00:41:26 GMT",
+        "published": "Thu, 17 Dec 2026 05:38:40 GMT",
         "source": "The Guardian",
         "provider": "GUARDIAN",
-        "categories": "Woolworths Cybercrime Business Australian politics Labor party Australia news",
-        "image": "https://i.guim.co.uk/img/media/884e1cb6065da54206dee322939347c03b949852/684_0_4916_3933/master/4916.jpg?width=140&quality=85&auto=format&fit=max&s=ec7224cc6fba51f91dd8f8a531136457"
+        "categories": "Woolworths Cybercrime Business Australian politics Labor party Australia news Banking Hacking Australian economy Business Internet",
+        "image": "https://i.guim.co.uk/img/media/5d9f491e680c3ece2638cac68d15609a8083b239/1066_428_5904_4723/master/5904.jpg?width=140&quality=85&auto=format&fit=max&s=d3bb12fe709c650ad6defda4ecd5b0f9"
       },
       {
-        "title": "Australia’s unemployment rate drops to 4.8%, reversing recent run of job losses",
-        "link": "https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living",
-        "published": "Thu, 17 Dec 2026 00:36:27 GMT",
+        "title": "Australians should ‘only buy what they require’ to avoid shortages after cyber-attacks, Tony Burke says",
+        "link": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
+        "published": "Thu, 17 Dec 2026 05:32:49 GMT",
         "source": "The Guardian",
         "provider": "GUARDIAN",
-        "categories": "Economics Unemployment Australia news",
-        "image": "https://i.guim.co.uk/img/media/8362169840454dd049e32c64643f29748c51910b/462_0_4623_3698/master/4623.jpg?width=140&quality=85&auto=format&fit=max&s=b91d6bafba5609a709d71a0252f609c9"
+        "categories": "Woolworths Australia news Cybercrime Business",
+        "image": "https://i.guim.co.uk/img/media/9eda8e25ed1ec2e5f1c8601b2f960f951677e002/634_0_5753_4605/master/5753.jpg?width=140&quality=85&auto=format&fit=max&s=09a81ee11cb87026a9d0645dbd8a3818"
       },
       {
-        "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
-        "link": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
-        "published": "Wed, 16 Dec 2026 23:09:10 GMT",
+        "title": "Australian net migration figures fall to lowest point in four years",
+        "link": "https://www.theguardian.com/australia-news/2026/dec/17/australian-net-migration-falls-lowest-in-four-years",
+        "published": "Thu, 17 Dec 2026 05:18:05 GMT",
         "source": "The Guardian",
         "provider": "GUARDIAN",
-        "categories": "Great Barrier Reef Australia news Climate crisis",
-        "image": "https://i.guim.co.uk/img/media/c66385dcfc392b2cd5c2f22ab5d4cb699d498005/456_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=609e6f459c3eff49397a658cad187958"
-      },
-      {
-        "title": "Final Victorian election results show Coalition to rely on One Nation, Greens or Labor to pass legislation",
-        "link": "https://www.theguardian.com/australia-news/2026/dec/17/victorian-election-results-final-upper-house-coalition-one-nation-greens-labor-ntwnfb",
-        "published": "Wed, 16 Dec 2026 22:50:11 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Victoria state election 2026 Victorian politics Victoria Australia news",
-        "image": "https://i.guim.co.uk/img/media/8c8c835f7f4cb20444a4a928ad006a2cfbdcc387/460_0_4595_3677/master/4595.jpg?width=140&quality=85&auto=format&fit=max&s=bafd885f9be79a55fba9d825883e3559"
+        "categories": "Australian immigration and asylum Australian economy Business Business Australia news Australian politics Migration",
+        "image": "https://i.guim.co.uk/img/media/87d68dfe6a9229def04175e828a97d2d7c6e6d74/391_0_4229_3383/master/4229.jpg?width=140&quality=85&auto=format&fit=max&s=ddb6f2305e91911ec31c278abe748d74"
       },
       {
         "title": "FIFA to 'revamp' Peace Prize after Trump controversy",
@@ -149,7 +149,7 @@
         "image": "https://e3.365dm.com/26/12/1920x1080/skynews-andyburnham-g20_7434961.jpg?20261216205605"
       },
       {
-        "title": "No agreement on next UN leader - as Guterres prepares to step down",
+        "title": "No deal on next UN leader - as Guterres prepares to step down",
         "link": "https://news.sky.com/story/no-agreement-on-next-un-leader-as-guterres-prepares-to-step-down-13624607",
         "published": "Wed, 16 Dec 2026 20:49:00 +0000",
         "source": "Sky News",
@@ -187,6 +187,15 @@
     ],
     "POLITICS": [
       {
+        "title": "‘I was labelled a fun sponge’: Hannah Spencer on the highs and lows of her year as a Green MP",
+        "link": "https://www.theguardian.com/politics/2026/dec/17/i-was-labelled-a-fun-sponge-hannah-spencer-on-the-highs-and-lows-of-her-year-as-a-green-mp",
+        "published": "Thu, 17 Dec 2026 05:00:04 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Hannah Spencer Green party Politics UK news Manchester Greater Manchester",
+        "image": "https://i.guim.co.uk/img/media/9494325b901967019090a86bca2f0a045aa9af68/1603_699_6312_5052/master/6312.jpg?width=140&quality=85&auto=format&fit=max&s=04aba7cd31d0e884601eee8318f31953"
+      },
+      {
         "title": "Blair wished to do business with Putin despite Chechen casualties, archives reveal",
         "link": "https://www.theguardian.com/world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives",
         "published": "Thu, 17 Dec 2026 00:01:58 GMT",
@@ -212,15 +221,6 @@
         "provider": "GUARDIAN",
         "categories": "Andy Burnham Politics UK news Public services policy Public sector cuts Public finance Society Economic policy",
         "image": "https://i.guim.co.uk/img/media/6d8ab8bf1b5b5510dee702656ea48789b30ad824/0_0_4753_3802/master/4753.jpg?width=140&quality=85&auto=format&fit=max&s=4eec9adb1b5e2ca4d66cf3b97578474d"
-      },
-      {
-        "title": "Burnham to bring in laws for openness about lobbying after Mandelson scandal",
-        "link": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-to-bring-in-laws-to-shine-light-on-lobbying-after-mandelson-scandal",
-        "published": "Wed, 16 Dec 2026 19:43:18 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Lobbying Peter Mandelson Labour Politics UK news",
-        "image": "https://i.guim.co.uk/img/media/682d5bca18ad7a7cca23db3cc0f513c8587e1701/0_93_1305_1043/master/1305.jpg?width=140&quality=85&auto=format&fit=max&s=f0bc8836810629e1d218fb30beca1f4c"
       },
       {
         "title": "PM speaks to Manchester City chairman for first time since financial ruling",
@@ -278,6 +278,15 @@
       }
     ],
     "BUSINESS": [
+      {
+        "title": "Half of UK homes to spend 10% of income on energy next year",
+        "link": "https://news.sky.com/story/nearly-half-of-uk-households-to-spend-a-tenth-of-income-on-energy-from-next-month-analysis-suggests-13624660",
+        "published": "Thu, 17 Dec 2026 01:38:00 +0000",
+        "source": "Sky News",
+        "provider": "SKY",
+        "categories": "",
+        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-energy-price_7422096.jpg?20261216035555"
+      },
       {
         "title": "PM strikes agreement to list Kazakh and Uzbek firms worth up to £65bn on UK stock market",
         "link": "https://news.sky.com/story/pm-strikes-agreement-with-kazakh-and-uzbek-companies-worth-up-to-65bn-13624606",
@@ -351,15 +360,6 @@
         "image": "https://e3.365dm.com/26/12/1920x1080/skynews-maidenhead-the-range_7434433.jpg?20261216105124"
       },
       {
-        "title": "Consumer finance platform Zilch picks banks to lead £2bn London float",
-        "link": "https://news.sky.com/story/consumer-finance-platform-zilch-picks-banks-to-lead-2bn-london-float-13624372",
-        "published": "Wed, 16 Dec 2026 09:24:00 +0000",
-        "source": "Sky News",
-        "provider": "SKY",
-        "categories": "",
-        "image": "https://e3.365dm.com/25/12/1920x1080/skynews-zilch-fintech_7106806.png?20251210200407"
-      },
-      {
         "title": "Tinie Tempah backs £1,000,000 initiative to support Britain’s high streets",
         "link": "https://metro.co.uk/2026/11/27/tinie-tempah-backs-1-000-000-initiative-support-britains-high-streets-29822408/",
         "published": "Fri, 27 Nov 2026 07:47:59 +0000",
@@ -380,6 +380,15 @@
         "image": "https://metro.co.uk/wp-content/uploads/2023/04/new-horoscope-2023-02-a5db.gif?w=646"
       },
       {
+        "title": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
+        "link": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
+        "published": "Wed, 16 Dec 2026 19:09:31 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Google Technology AI (artificial intelligence) US education Alphabet Chatbots Search engines Children's tech",
+        "image": "https://i.guim.co.uk/img/media/a2822da8cc25563517dfe9429eba3429a8fd42f8/554_0_4990_3993/master/4990.jpg?width=140&quality=85&auto=format&fit=max&s=1fe5e2166d51fd41e14779aa17f05d8d"
+      },
+      {
         "title": "Meta planned to scan and destroy books to train AI systems, documents show",
         "link": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
         "published": "Wed, 16 Dec 2026 18:39:55 GMT",
@@ -396,15 +405,6 @@
         "provider": "GUARDIAN",
         "categories": "Job losses AI (artificial intelligence) Employment Work & careers Technology Job hunting Oracle Business",
         "image": "https://i.guim.co.uk/img/media/a91116248ad92cefa51ff5c66284c810ca203ccd/336_0_3329_2663/master/3329.jpg?width=140&quality=85&auto=format&fit=max&s=8982e0bb08444646fd46b89b967c4a5a"
-      },
-      {
-        "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
-        "link": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
-        "published": "Wed, 16 Dec 2026 15:25:57 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "US news AI (artificial intelligence) New Mexico Kentucky Rhode Island New Hampshire Technology Computing OpenAI Anthropic Meta SpaceX Google Alphabet World news China DeepSeek",
-        "image": "https://i.guim.co.uk/img/media/b9aa4726255bbce369ecc6d76d08ef4827be059d/21_0_3663_2933/master/3663.jpg?width=140&quality=85&auto=format&fit=max&s=cf330c4251c3bcf38c3eeb132671b440"
       },
       {
         "title": "Europe agrees funds to kickstart its own human spaceflight programme",
@@ -434,6 +434,15 @@
         "image": "https://e3.365dm.com/26/12/1920x1080/skynews-microsoft-cyber_7430095.jpg?20261210205039"
       },
       {
+        "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
+        "link": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+        "published": "Wed, 16 Dec 2026 15:25:57 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "US news AI (artificial intelligence) New Mexico Kentucky Rhode Island New Hampshire Technology Computing OpenAI Anthropic Meta SpaceX Google Alphabet World news China DeepSeek",
+        "image": "https://i.guim.co.uk/img/media/b9aa4726255bbce369ecc6d76d08ef4827be059d/21_0_3663_2933/master/3663.jpg?width=140&quality=85&auto=format&fit=max&s=cf330c4251c3bcf38c3eeb132671b440"
+      },
+      {
         "title": "The 16 best gifts for minimalists who don’t need more clutter – from a slim backpack to better bath towels",
         "link": "https://www.theguardian.com/thefilter-us/2026/dec/02/best-holiday-gifts-ideas-minimalists",
         "published": "Wed, 16 Dec 2026 15:19:12 GMT",
@@ -450,15 +459,6 @@
         "provider": "GUARDIAN",
         "categories": "Games Culture Game culture Games consoles Gaming awards Palestine",
         "image": "https://i.guim.co.uk/img/media/c2a250ac9ef6e22391066e9fe0d7581658aa3dd8/0_231_2394_1915/master/2394.jpg?width=140&quality=85&auto=format&fit=max&s=9b84e3172daa8ddf82da78189d986ee2"
-      },
-      {
-        "title": "The best vacuum cleaners in the UK for hard floors, carpet and pet hair – tested",
-        "link": "https://www.theguardian.com/thefilter/2026/feb/13/best-vacuum-cleaners-uk-tested",
-        "published": "Wed, 16 Dec 2026 15:00:20 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Homes Interiors Life and style Gadgets Technology",
-        "image": "https://i.guim.co.uk/img/media/e852a11f56767da7011f5c1a36e345ab5e73d789/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=3113edd22ce2220c8b3ffb5cbebd630b"
       }
     ],
     "ENTERTAINMENT": [
@@ -555,6 +555,42 @@
     ],
     "STOCKS": [
       {
+        "title": "Asia stocks rise on chipmaker gains; central bank decisions loom",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-rise-chipmaker-gains-035205001.html?.tsrc=rss",
+        "published": "Thu, 17 Dec 2026 03:52:05 +0000",
+        "source": "Yahoo Finance",
+        "provider": "YAHOO",
+        "categories": "",
+        "image": ""
+      },
+      {
+        "title": "U.S. stock futures upbeat after tech rebound boosts Wall St",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-upbeat-tech-004548022.html?.tsrc=rss",
+        "published": "Thu, 17 Dec 2026 00:45:48 +0000",
+        "source": "Yahoo Finance",
+        "provider": "YAHOO",
+        "categories": "",
+        "image": ""
+      },
+      {
+        "title": "US stocks rally, powered by tech shares",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
+        "published": "Thu, 17 Dec 2026 00:14:49 GMT",
+        "source": "Reuters",
+        "provider": "REUTERS",
+        "categories": "",
+        "image": ""
+      },
+      {
+        "title": "US stocks jump with tech; US yields, dollar also rise",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5",
+        "published": "Wed, 16 Dec 2026 22:53:11 GMT",
+        "source": "Reuters",
+        "provider": "REUTERS",
+        "categories": "",
+        "image": ""
+      },
+      {
         "title": "BC-Select Stock Indices",
         "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223013166.html?.tsrc=rss",
         "published": "Wed, 16 Dec 2026 22:30:13 +0000",
@@ -565,30 +601,12 @@
       },
       {
         "title": "Astrazeneca (AZN) Stock Sinks As Market Gains: What You Should Know",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/astrazeneca-azn-stock-sinks-market-221503911.html?.tsrc=rss",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/astrazeneca-azn-stock-sinks-market-221503911.html",
         "published": "Wed, 16 Dec 2026 22:15:03 +0000",
         "source": "Yahoo Finance",
         "provider": "YAHOO",
         "categories": "",
-        "image": ""
-      },
-      {
-        "title": "BlackRock (BLK) Outpaces Stock Market Gains: What You Should Know",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/blackrock-blk-outpaces-stock-market-221502267.html?.tsrc=rss",
-        "published": "Wed, 16 Dec 2026 22:15:02 +0000",
-        "source": "Yahoo Finance",
-        "provider": "YAHOO",
-        "categories": "",
-        "image": ""
-      },
-      {
-        "title": "Why Halliburton (HAL) Outpaced the Stock Market Today",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/why-halliburton-hal-outpaced-stock-221502888.html?.tsrc=rss",
-        "published": "Wed, 16 Dec 2026 22:15:02 +0000",
-        "source": "Yahoo Finance",
-        "provider": "YAHOO",
-        "categories": "",
-        "image": ""
+        "image": "https://s.yimg.com/lo/mysterio/api/3436d9f4157f148f03176ef19ff249c8553d0d27b8dd54d45f4342bd16e96704/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2Fa7cdcede0bb5a646be035f4a7e678781.jpg_up.jpg"
       },
       {
         "title": "If we get a market dip in 2027, I’m snapping up this high-yielding FTSE share",
@@ -618,27 +636,9 @@
         "image": "https://www.twelfthmagpie.com/wp-content/uploads/2024/04/Defence-systems-1200x641.jpg"
       },
       {
-        "title": "World stocks wobble as Santa rally hopes fade, dollar shines",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5",
-        "published": "Wed, 16 Dec 2026 13:41:41 GMT",
-        "source": "Reuters",
-        "provider": "REUTERS",
-        "categories": "",
-        "image": ""
-      },
-      {
-        "title": "Imperial shares rise as investors bet on higher takeover bid",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeVdIeHVGT0stV09yZ2ZhZEF4OFZOX1A3UmRKanl5V1BkOVd6elRRQXlnWXJaZ2pqTkZxRGFELUd0SHBobmUxLXdONDhzbVU3d1hGb2lRZ21FZmlRbUEwOVpPVV9vWHpxYlVVczR0LWlaLU1fTWZ3OGdFSzZJRFVYWGJOMldhRW9pc0FidXMwUGp0dUt2LUkzXzZMdVM1Uk5K?oc=5",
-        "published": "Wed, 16 Dec 2026 12:24:11 GMT",
-        "source": "Reuters",
-        "provider": "REUTERS",
-        "categories": "",
-        "image": ""
-      },
-      {
-        "title": "European shares at three-week low as business activity data, rate outlook weigh",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMjdPYVFpSGEyZUFaNzRaM25laGpZdktpelh3alVlaUlaTjlUSjR1QXFiUWNHZTVTMDBMQUNzRWVRRElIbzBQY2tVelFMdDJrVWJzQUl0V0NVTExYUi10WGxKbDB0ZWVnUlBtWU9LSEQ3TlhjZ0Vjc1Y2MHhrMGgzRUZxTEIyMkJWQU5wRkdCWFZuanNuUHN4UUIxM29iMWJyd3Z0VGpEM2V2bG85VFdDOFZ4ZXR4RkNERVBTbTVhSjBpRWplRFZJQzNrTQ?oc=5",
-        "published": "Wed, 16 Dec 2026 10:19:34 GMT",
+        "title": "European luxury stocks hit four-year lows as 2027 recovery hopes fade",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUURUNE5Iem52bFNGQnZELUhPUDZLZUV3T2lCNzlwZjVpUEZwSE1WalhHekJIaS02OEJ6N0J3SzBIbml2dDB3ZEtkenRuMkNVclMwMEd1djNEbmJxTWFjR3AzRmEwX3RydktTQ2JBRjkycEtuNVRvY0YzZmRFdHdGSVB2Q2ZFZjh2ZzZjVXRVOTU4emlHVmpxaTNyNk52bk11cGJoT1ZrdXhjQ1BYUkRGQWExcEszdW5zOEJtVlAwQ1lsRkRZSWc?oc=5",
+        "published": "Wed, 16 Dec 2026 13:38:09 GMT",
         "source": "Reuters",
         "provider": "REUTERS",
         "categories": "",
@@ -759,6 +759,24 @@
       "categories": {
         "UK": [
           {
+            "title": "This year will be the UK's hottest ever, Met Office says",
+            "link": "https://news.sky.com/story/uk-weather-this-year-will-be-the-hottest-on-record-met-office-says-13624659",
+            "published": "Thu, 17 Dec 2026 03:29:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/26/08/1920x1080/skynews-sunrise-glastonbury-tor_7320320.jpg?20260813090338"
+          },
+          {
+            "title": "Half of UK homes to spend 10% of income on energy next year",
+            "link": "https://news.sky.com/story/nearly-half-of-uk-households-to-spend-a-tenth-of-income-on-energy-from-next-month-analysis-suggests-13624660",
+            "published": "Thu, 17 Dec 2026 01:38:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-energy-price_7422096.jpg?20261216035555"
+          },
+          {
             "title": "Former Labour MP found guilty of sexual assault",
             "link": "https://news.sky.com/story/former-labour-mp-conor-mcginn-found-guilty-of-sexual-assault-13623595",
             "published": "Mon, 14 Dec 2026 06:42:00 +0000",
@@ -829,29 +847,11 @@
             "provider": "SKY",
             "categories": "",
             "image": "https://e3.365dm.com/26/12/1920x1080/skynews-st-james-park-newcastle-united_7434561.jpg?20261216130404"
-          },
-          {
-            "title": "'No contingency plan' for UK's 'alarmingly exposed' food supply, MPs warn",
-            "link": "https://news.sky.com/story/uks-alarmingly-exposed-food-supply-at-risk-from-extreme-weather-and-cyber-attacks-mps-warn-13624286",
-            "published": "Wed, 16 Dec 2026 04:02:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-food-supermarket-supply_7434208.jpg?20261216043130"
-          },
-          {
-            "title": "Harry and Meghan reveal Christmas portrait featuring children",
-            "link": "https://news.sky.com/story/harry-and-meghan-reveal-christmas-portrait-featuring-archie-and-lilibet-13624356",
-            "published": "Wed, 16 Dec 2026 09:00:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-prince-harry-meghan_7433750.jpg?20261215132437"
           }
         ],
         "WORLD": [
           {
-            "title": "No agreement on next UN leader - as Guterres prepares to step down",
+            "title": "No deal on next UN leader - as Guterres prepares to step down",
             "link": "https://news.sky.com/story/no-agreement-on-next-un-leader-as-guterres-prepares-to-step-down-13624607",
             "published": "Wed, 16 Dec 2026 20:49:00 +0000",
             "source": "Sky News",
@@ -1035,6 +1035,15 @@
         ],
         "BUSINESS": [
           {
+            "title": "Half of UK homes to spend 10% of income on energy next year",
+            "link": "https://news.sky.com/story/nearly-half-of-uk-households-to-spend-a-tenth-of-income-on-energy-from-next-month-analysis-suggests-13624660",
+            "published": "Thu, 17 Dec 2026 01:38:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-energy-price_7422096.jpg?20261216035555"
+          },
+          {
             "title": "PM strikes agreement to list Kazakh and Uzbek firms worth up to £65bn on UK stock market",
             "link": "https://news.sky.com/story/pm-strikes-agreement-with-kazakh-and-uzbek-companies-worth-up-to-65bn-13624606",
             "published": "Wed, 16 Dec 2026 22:00:00 +0000",
@@ -1114,15 +1123,6 @@
             "provider": "SKY",
             "categories": "",
             "image": "https://e3.365dm.com/25/01/1920x1080/skynews-pay-slip-pay-wage_6795175.jpg?20250109123444"
-          },
-          {
-            "title": "Daily Mirror owner reaches for turnaround veteran Whiley as new chair",
-            "link": "https://news.sky.com/story/daily-mirror-owner-reaches-for-turnaround-veteran-whiley-as-new-chair-13624214",
-            "published": "Tue, 15 Dec 2026 20:17:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/23/12/1920x1080/skynews-mirror-express_6395288.jpg?20231216182959"
           }
         ],
         "TECH": [
@@ -1568,6 +1568,15 @@
             "image": "https://i.guim.co.uk/img/media/8c1378114a6fcda31427c319936026d6d1ee2539/816_65_2381_1904/master/2381.jpg?width=140&quality=85&auto=format&fit=max&s=c947ddb78985e95e936772a0c94ed54f"
           },
           {
+            "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
+            "link": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
+            "published": "Thu, 17 Dec 2026 05:00:05 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Peru Germany Climate crisis RWE npower Americas Europe World news Environment",
+            "image": "https://i.guim.co.uk/img/media/334e4edd2b3406dee47ad8ca2c0cfb9dfc4abde9/570_0_5840_4672/master/5840.jpg?width=140&quality=85&auto=format&fit=max&s=370be0d366615f25927589490f828ae6"
+          },
+          {
             "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
             "link": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
             "published": "Wed, 16 Dec 2026 20:48:09 GMT",
@@ -1604,13 +1613,13 @@
             "image": "https://i.guim.co.uk/img/media/6d16b408d15c9e10b80530605b9be9a1fb032de4/125_0_3319_2655/master/3319.jpg?width=140&quality=85&auto=format&fit=max&s=9d65466506a33814e674bb12aa4d2c7c"
           },
           {
-            "title": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
-            "link": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
-            "published": "Tue, 15 Dec 2026 13:52:00 GMT",
+            "title": "Beijing ‘distorting’ US position on Taiwan after Trump-Xi meeting, Taipei claims",
+            "link": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims",
+            "published": "Thu, 17 Dec 2026 04:40:14 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "Venezuela Delcy Rodríguez Americas World news",
-            "image": "https://i.guim.co.uk/img/media/d11df97b63982787a6ea7d37e78a6dd83d9879ca/780_0_4611_3689/master/4611.jpg?width=140&quality=85&auto=format&fit=max&s=86876647783d64aab0cd8556d0b68848"
+            "categories": "China Taiwan G20 Xi Jinping Donald Trump Trump administration Asia Pacific",
+            "image": "https://i.guim.co.uk/img/media/cc945e30e77e65d9dfadc579c65284346c9b9aa8/192_0_1641_1313/master/1641.jpg?width=140&quality=85&auto=format&fit=max&s=ec097d2d57d0bf693b2b60be9f1161a9"
           },
           {
             "title": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
@@ -1649,58 +1658,49 @@
             "image": "https://i.guim.co.uk/img/media/d8c82c0de90b413b1affaf2852bea5009f7a0ed6/0_0_3167_2534/master/3167.jpg?width=140&quality=85&auto=format&fit=max&s=c89595fde5d8e045388357372b81e43a"
           },
           {
-            "title": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
-            "link": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
-            "published": "Fri, 11 Dec 2026 10:32:12 GMT",
+            "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
+            "link": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
+            "published": "Thu, 17 Dec 2026 05:43:29 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "Animals Japan World news Asia Pacific",
-            "image": "https://i.guim.co.uk/img/media/76e3cd325c01f09ec46760ee6c9b42e9a3c8a654/288_0_2333_1866/master/2333.jpg?width=140&quality=85&auto=format&fit=max&s=7aa1ea1e332510edc25b18a8c68b0a8b"
+            "categories": "Hacking Cybercrime Technology Woolworths Business Internet Australia news",
+            "image": "https://i.guim.co.uk/img/media/6b961e4f8c3531e975953297286215ec3918a213/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=e19d07c550889f09a9c5abea2ef61a46"
           },
           {
-            "title": "Australia cyber-attack live updates: Labor tells Australians to ‘shop normally’ as Woolworths CEO hopes online shopping back ‘well before Easter’",
+            "title": "Cyber-attack live updates: Australians urged to only ‘buy what you need’ and resist panic-buying amid ‘challenging’ shortages",
             "link": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-            "published": "Thu, 17 Dec 2026 00:41:26 GMT",
+            "published": "Thu, 17 Dec 2026 05:38:40 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "Woolworths Cybercrime Business Australian politics Labor party Australia news",
-            "image": "https://i.guim.co.uk/img/media/884e1cb6065da54206dee322939347c03b949852/684_0_4916_3933/master/4916.jpg?width=140&quality=85&auto=format&fit=max&s=ec7224cc6fba51f91dd8f8a531136457"
+            "categories": "Woolworths Cybercrime Business Australian politics Labor party Australia news Banking Hacking Australian economy Business Internet",
+            "image": "https://i.guim.co.uk/img/media/5d9f491e680c3ece2638cac68d15609a8083b239/1066_428_5904_4723/master/5904.jpg?width=140&quality=85&auto=format&fit=max&s=d3bb12fe709c650ad6defda4ecd5b0f9"
           },
           {
-            "title": "Australia’s unemployment rate drops to 4.8%, reversing recent run of job losses",
-            "link": "https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living",
-            "published": "Thu, 17 Dec 2026 00:36:27 GMT",
+            "title": "Australians should ‘only buy what they require’ to avoid shortages after cyber-attacks, Tony Burke says",
+            "link": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
+            "published": "Thu, 17 Dec 2026 05:32:49 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "Economics Unemployment Australia news",
-            "image": "https://i.guim.co.uk/img/media/8362169840454dd049e32c64643f29748c51910b/462_0_4623_3698/master/4623.jpg?width=140&quality=85&auto=format&fit=max&s=b91d6bafba5609a709d71a0252f609c9"
+            "categories": "Woolworths Australia news Cybercrime Business",
+            "image": "https://i.guim.co.uk/img/media/9eda8e25ed1ec2e5f1c8601b2f960f951677e002/634_0_5753_4605/master/5753.jpg?width=140&quality=85&auto=format&fit=max&s=09a81ee11cb87026a9d0645dbd8a3818"
           },
           {
-            "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
-            "link": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
-            "published": "Wed, 16 Dec 2026 23:09:10 GMT",
+            "title": "Australian net migration figures fall to lowest point in four years",
+            "link": "https://www.theguardian.com/australia-news/2026/dec/17/australian-net-migration-falls-lowest-in-four-years",
+            "published": "Thu, 17 Dec 2026 05:18:05 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "Great Barrier Reef Australia news Climate crisis",
-            "image": "https://i.guim.co.uk/img/media/c66385dcfc392b2cd5c2f22ab5d4cb699d498005/456_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=609e6f459c3eff49397a658cad187958"
+            "categories": "Australian immigration and asylum Australian economy Business Business Australia news Australian politics Migration",
+            "image": "https://i.guim.co.uk/img/media/87d68dfe6a9229def04175e828a97d2d7c6e6d74/391_0_4229_3383/master/4229.jpg?width=140&quality=85&auto=format&fit=max&s=ddb6f2305e91911ec31c278abe748d74"
           },
           {
-            "title": "Final Victorian election results show Coalition to rely on One Nation, Greens or Labor to pass legislation",
-            "link": "https://www.theguardian.com/australia-news/2026/dec/17/victorian-election-results-final-upper-house-coalition-one-nation-greens-labor-ntwnfb",
-            "published": "Wed, 16 Dec 2026 22:50:11 GMT",
+            "title": "Queensland health service apologises after wrong body buried due to hospital mix-up",
+            "link": "https://www.theguardian.com/australia-news/2026/dec/17/queensland-health-service-apologises-after-wrong-body-buried-due-to-hospital-mix-up",
+            "published": "Thu, 17 Dec 2026 04:35:14 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "Victoria state election 2026 Victorian politics Victoria Australia news",
-            "image": "https://i.guim.co.uk/img/media/8c8c835f7f4cb20444a4a928ad006a2cfbdcc387/460_0_4595_3677/master/4595.jpg?width=140&quality=85&auto=format&fit=max&s=bafd885f9be79a55fba9d825883e3559"
-          },
-          {
-            "title": "Elevated metal levels found in blood tests of residents near NSW goldmine, sparking calls for investigation",
-            "link": "https://www.theguardian.com/australia-news/2026/dec/17/elevated-metal-levels-found-in-blood-tests-of-residents-near-nsw-goldmine-sparking-calls-for-investigation",
-            "published": "Wed, 16 Dec 2026 14:00:41 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "New South Wales Pfas Australia news Health Environment Mining Pollution",
-            "image": "https://i.guim.co.uk/img/media/657663fbc1e5be802d589d7a7a0d47af1ec43e33/296_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=08cf7926f3986ae750111348426970cf"
+            "categories": "Queensland Health Death and dying Hospitals Australia news",
+            "image": "https://i.guim.co.uk/img/media/ad7de56d2091f8476b3257d6486cb8642c46b57e/145_0_1442_1153/master/1442.jpg?width=140&quality=85&auto=format&fit=max&s=c51c71655be93a4a1579e4d76f2047ae"
           }
         ],
         "POLITICS": [
@@ -1831,6 +1831,15 @@
             "image": "https://i.guim.co.uk/img/media/a0c341b6885db98f21de735c4544233c88778090/1004_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=0a057e70e790279b74bcef5ebfd4c23f"
           },
           {
+            "title": "‘I was labelled a fun sponge’: Hannah Spencer on the highs and lows of her year as a Green MP",
+            "link": "https://www.theguardian.com/politics/2026/dec/17/i-was-labelled-a-fun-sponge-hannah-spencer-on-the-highs-and-lows-of-her-year-as-a-green-mp",
+            "published": "Thu, 17 Dec 2026 05:00:04 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Hannah Spencer Green party Politics UK news Manchester Greater Manchester",
+            "image": "https://i.guim.co.uk/img/media/9494325b901967019090a86bca2f0a045aa9af68/1603_699_6312_5052/master/6312.jpg?width=140&quality=85&auto=format&fit=max&s=04aba7cd31d0e884601eee8318f31953"
+          },
+          {
             "title": "The £150 question: winners and losers from the new model of BBC funding | Daniel Boffey",
             "link": "https://www.theguardian.com/media/2026/dec/16/will-upsides-of-new-universal-bbc-tv-licence-fee-outweigh-downsides",
             "published": "Wed, 16 Dec 2026 14:17:07 GMT",
@@ -1856,15 +1865,6 @@
             "provider": "GUARDIAN",
             "categories": "Cyberwar Cybercrime Russia MI6 UK news Dan Jarvis Hacking Internet Politics Technology World news UK security and counter-terrorism Espionage",
             "image": "https://i.guim.co.uk/img/media/5f1cc3f560be6e6da24d4935c62727d4e5a47c5d/1070_1542_2919_2335/master/2919.jpg?width=140&quality=85&auto=format&fit=max&s=20c5dc13c2c8a790358ff3d132af99bc"
-          },
-          {
-            "title": "Par for the course: Burnham swings into Miami to discuss priorities at G20",
-            "link": "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai",
-            "published": "Sat, 12 Dec 2026 17:00:40 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Andy Burnham G20 Foreign policy Donald Trump US news Politics UK news United Nations AI (artificial intelligence)",
-            "image": "https://i.guim.co.uk/img/media/e0f396214eee36167d6dc43043c9013803feb65b/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=052a36b1fb39e45986db705f668c7766"
           },
           {
             "title": "Ben Jennings on Andy Burnham at the G20 – cartoon",
@@ -2132,6 +2132,15 @@
             "image": "https://i.guim.co.uk/img/media/4f1356823052f403fc9b5a13c8f45e5e5aa596d6/584_0_5840_4672/master/5840.jpg?width=140&quality=85&auto=format&fit=max&s=e8f8dc25c3b34a42d44f891bdb85bb30"
           },
           {
+            "title": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
+            "link": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
+            "published": "Wed, 16 Dec 2026 19:09:31 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Google Technology AI (artificial intelligence) US education Alphabet Chatbots Search engines Children's tech",
+            "image": "https://i.guim.co.uk/img/media/a2822da8cc25563517dfe9429eba3429a8fd42f8/554_0_4990_3993/master/4990.jpg?width=140&quality=85&auto=format&fit=max&s=1fe5e2166d51fd41e14779aa17f05d8d"
+          },
+          {
             "title": "Meta planned to scan and destroy books to train AI systems, documents show",
             "link": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
             "published": "Wed, 16 Dec 2026 18:39:55 GMT",
@@ -2157,15 +2166,6 @@
             "provider": "GUARDIAN",
             "categories": "AI (artificial intelligence) Andy Burnham Donald Trump G20 World news Politics Technology",
             "image": "https://i.guim.co.uk/img/media/e634a4fde122b588ce8220293eb972d695d89663/556_0_6337_5071/master/6337.jpg?width=140&quality=85&auto=format&fit=max&s=46db5dac0468a905aa193223a77a69f4"
-          },
-          {
-            "title": "Guardian Essential poll: Australians end 2026 pessimistic, with more than half worried about AI and affording basics",
-            "link": "https://www.theguardian.com/australia-news/2026/dec/16/guardian-essential-poll-australians-end-2026-pessimistic",
-            "published": "Tue, 15 Dec 2026 14:00:03 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Essential poll Australia news Australian politics Anthony Albanese Cost of living crisis AI (artificial intelligence)",
-            "image": "https://i.guim.co.uk/img/media/2e594595c5e55f32f2e557a763b2e6d55c225aaf/540_0_3946_3159/master/3946.jpg?width=140&quality=85&auto=format&fit=max&s=266a6cfb9200b7b2d13884c37385e2a2"
           },
           {
             "title": "They were laid off in the AI boom. But they’re still betting on tech",
@@ -3520,6 +3520,24 @@
         "STOCK_MARKET": [],
         "STOCKS": [
           {
+            "title": "Asia stocks rise on chipmaker gains; central bank decisions loom",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-rise-chipmaker-gains-035205001.html?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 03:52:05 +0000",
+            "source": "Yahoo Finance",
+            "provider": "YAHOO",
+            "categories": "",
+            "image": ""
+          },
+          {
+            "title": "U.S. stock futures upbeat after tech rebound boosts Wall St",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-upbeat-tech-004548022.html?.tsrc=rss",
+            "published": "Thu, 17 Dec 2026 00:45:48 +0000",
+            "source": "Yahoo Finance",
+            "provider": "YAHOO",
+            "categories": "",
+            "image": ""
+          },
+          {
             "title": "BC-Select Stock Indices",
             "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223013166.html?.tsrc=rss",
             "published": "Wed, 16 Dec 2026 22:30:13 +0000",
@@ -3530,12 +3548,12 @@
           },
           {
             "title": "Astrazeneca (AZN) Stock Sinks As Market Gains: What You Should Know",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/astrazeneca-azn-stock-sinks-market-221503911.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/astrazeneca-azn-stock-sinks-market-221503911.html",
             "published": "Wed, 16 Dec 2026 22:15:03 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
-            "image": ""
+            "image": "https://s.yimg.com/lo/mysterio/api/3436d9f4157f148f03176ef19ff249c8553d0d27b8dd54d45f4342bd16e96704/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2Fa7cdcede0bb5a646be035f4a7e678781.jpg_up.jpg"
           },
           {
             "title": "BlackRock (BLK) Outpaces Stock Market Gains: What You Should Know",
@@ -3604,24 +3622,6 @@
             "title": "Alaska Air Group (ALK) Stock Falls Amid Market Uptick: What Investors Need to Know",
             "link": "https://finance.yahoo.com/markets/stocks/articles/alaska-air-group-alk-stock-220001593.html?.tsrc=rss",
             "published": "Wed, 16 Dec 2026 22:00:01 +0000",
-            "source": "Yahoo Finance",
-            "provider": "YAHOO",
-            "categories": "",
-            "image": ""
-          },
-          {
-            "title": "J-Star Holding Co., Ltd. Regains Compliance with Nasdaq Minimum Publicly Held Shares Requirement",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/j-star-holding-co-ltd-220000872.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 22:00:00 +0000",
-            "source": "Yahoo Finance",
-            "provider": "YAHOO",
-            "categories": "",
-            "image": ""
-          },
-          {
-            "title": "Canopy Growth Corporation (CGC) Stock Sinks As Market Gains: What You Should Know",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/canopy-growth-corporation-cgc-stock-215004675.html?.tsrc=rss",
-            "published": "Wed, 16 Dec 2026 21:50:04 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
@@ -3781,18 +3781,27 @@
         ],
         "STOCKS": [
           {
-            "title": "World stocks wobble as Santa rally hopes fade, dollar shines",
-            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5",
-            "published": "Wed, 16 Dec 2026 13:41:41 GMT",
+            "title": "US stocks rally, powered by tech shares",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
+            "published": "Thu, 17 Dec 2026 00:14:49 GMT",
             "source": "Reuters",
             "provider": "REUTERS",
             "categories": "",
             "image": ""
           },
           {
-            "title": "Imperial shares rise as investors bet on higher takeover bid",
-            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeVdIeHVGT0stV09yZ2ZhZEF4OFZOX1A3UmRKanl5V1BkOVd6elRRQXlnWXJaZ2pqTkZxRGFELUd0SHBobmUxLXdONDhzbVU3d1hGb2lRZ21FZmlRbUEwOVpPVV9vWHpxYlVVczR0LWlaLU1fTWZ3OGdFSzZJRFVYWGJOMldhRW9pc0FidXMwUGp0dUt2LUkzXzZMdVM1Uk5K?oc=5",
-            "published": "Wed, 16 Dec 2026 12:24:11 GMT",
+            "title": "US stocks jump with tech; US yields, dollar also rise",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5",
+            "published": "Wed, 16 Dec 2026 22:53:11 GMT",
+            "source": "Reuters",
+            "provider": "REUTERS",
+            "categories": "",
+            "image": ""
+          },
+          {
+            "title": "European luxury stocks hit four-year lows as 2027 recovery hopes fade",
+            "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUURUNE5Iem52bFNGQnZELUhPUDZLZUV3T2lCNzlwZjVpUEZwSE1WalhHekJIaS02OEJ6N0J3SzBIbml2dDB3ZEtkenRuMkNVclMwMEd1djNEbmJxTWFjR3AzRmEwX3RydktTQ2JBRjkycEtuNVRvY0YzZmRFdHdGSVB2Q2ZFZjh2ZzZjVXRVOTU4emlHVmpxaTNyNk52bk11cGJoT1ZrdXhjQ1BYUkRGQWExcEszdW5zOEJtVlAwQ1lsRkRZSWc?oc=5",
+            "published": "Wed, 16 Dec 2026 13:38:09 GMT",
             "source": "Reuters",
             "provider": "REUTERS",
             "categories": "",
@@ -3837,7 +3846,7 @@
           {
             "title": "Europe's market rally faces a 2027 stress test",
             "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSWVSekt2V1FqaDNBVlpSaWh4b08zbThDblpvNEpLQ1UzTl91OEw0SWE5cjhZMjg1cTNyU3dUeDQ1ZTZkcmVwcGtLTThMS1RyUW9kbTNlNTRPaXRJS3I5UEZfdlgtYTA0ZWZyMUl6azN0UHZjbjA5c1dhVERjdFhSblNzZnlRdHAwM1k3b1FGNFVmU2tNV1VFbDdmLVY?oc=5",
-            "published": "Tue, 15 Dec 2026 10:09:57 GMT",
+            "published": "Tue, 15 Dec 2026 05:04:08 GMT",
             "source": "Reuters",
             "provider": "REUTERS",
             "categories": "",
@@ -3874,15 +3883,6 @@
             "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
             "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
             "published": "Fri, 11 Dec 2026 10:46:00 GMT",
-            "source": "Reuters",
-            "provider": "REUTERS",
-            "categories": "",
-            "image": ""
-          },
-          {
-            "title": "Stocks sell off with AI shares, bonds get safe-haven bid",
-            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PbVRRbzZDZXZrUXNNOVNteFhjMDZlejdqMFREclFDS3V4cGtyQjVSWXlIVUJLVlk1Sk10MmRYZFVsV0hCX0VGR2VSbWQ2WDVZbmVfZVd0ZGdwOHVOWVNTVVVVRTdRSEFqN2o0OGxQTHpUUzBUellvZmZVaw?oc=5",
-            "published": "Thu, 10 Dec 2026 22:54:50 GMT",
             "source": "Reuters",
             "provider": "REUTERS",
             "categories": "",
@@ -4014,5 +4014,5 @@
       }
     }
   },
-  "stocksUpdated": "2026-12-17T00:52:24.404Z"
+  "stocksUpdated": "2026-12-17T06:04:27.839Z"
 }
