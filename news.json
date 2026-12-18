@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-18T19:40:04.327Z",
+  "updated": "2026-12-18T22:09:35.087Z",
   "categories": {
     "UK": [
+      {
+        "title": "Luigi Mangione spared life in jail for CEO killing after sobbing he is ‘no hero’",
+        "link": "https://metro.co.uk/2026/12/18/sons-luigi-mangiones-victim-watch-strangers-villainise-hero-29856685/",
+        "published": "Fri, 18 Dec 2026 21:06:52 +0000",
+        "source": "Metro",
+        "provider": "METRO",
+        "categories": "News US Crime News",
+        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_324601588-4d0e.jpg?quality=90&strip=all&w=646"
+      },
+      {
+        "title": "Woman fighting for life and girl, 9, hurt on Irn-Bru Carnival ride",
+        "link": "https://metro.co.uk/2026/12/18/woman-fighting-life-girl-9-hurt-irn-bru-carnival-ride-29856656/",
+        "published": "Fri, 18 Dec 2026 19:55:02 +0000",
+        "source": "Metro",
+        "provider": "METRO",
+        "categories": "News UK Glasgow",
+        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_324610098-5bff.jpg?quality=90&strip=all&w=646"
+      },
       {
         "title": "Afghan migrants jailed for 33 years over ‘sickening’ train sex attack on vulnerable girl",
         "link": "https://metro.co.uk/2026/12/18/afghan-migrants-jailed-33-years-sickening-train-sex-attack-vulnerable-girl-29856573/",
@@ -39,15 +57,6 @@
         "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_324589630-adc3.jpg?quality=90&strip=all&w=646"
       },
       {
-        "title": "Britain’s oldest Indian restaurant to close after losing eviction battle",
-        "link": "https://metro.co.uk/2026/12/18/britains-oldest-indian-restaurant-close-losing-eviction-battle-29855970/",
-        "published": "Fri, 18 Dec 2026 14:16:26 +0000",
-        "source": "Metro",
-        "provider": "METRO",
-        "categories": "News UK Buckingham Palace Charlie Chaplin Gordon Ramsay King Charles III London Marlon Brando Restaurants Winston Churchill",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/11/SEI_320073414-5fa5.jpg?quality=90&strip=all&w=646"
-      },
-      {
         "title": "Government grid freeze could delay major projects for years",
         "link": "https://news.sky.com/story/government-grid-pause-could-delay-major-projects-by-years-13625322",
         "published": "Fri, 18 Dec 2026 14:06:00 +0000",
@@ -55,15 +64,6 @@
         "provider": "SKY",
         "categories": "",
         "image": "https://e3.365dm.com/26/12/1920x1080/skynews-pylon-uk_7436556.jpg?20261218141951"
-      },
-      {
-        "title": "Cat café closed over ‘mouse infestation’ and everyone’s saying the same thing",
-        "link": "https://metro.co.uk/2026/12/18/cat-cafe-closed-mouse-infestation-everyones-saying-thing-29855795/",
-        "published": "Fri, 18 Dec 2026 14:05:19 +0000",
-        "source": "Metro",
-        "provider": "METRO",
-        "categories": "News UK Animals Birmingham",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_301936608-c21f.jpg?quality=90&strip=all&w=646"
       },
       {
         "title": "Dealz owner Modella scrapped royalty demand to pave way for Poundland sale",
@@ -95,7 +95,25 @@
     ],
     "WORLD": [
       {
-        "title": "Landslide kills 20 in Peru as El Niño continues to devastate Latin America",
+        "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+        "link": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
+        "published": "Fri, 18 Dec 2026 20:48:02 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Film Canada Richard Burton Culture Americas",
+        "image": "https://i.guim.co.uk/img/media/2b3fd70b82927bc37728029a9d62c1993e630769/20_0_4788_3832/master/4788.jpg?width=140&quality=85&auto=format&fit=max&s=2de15adac9c07a8ab452e48308612d90"
+      },
+      {
+        "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+        "link": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+        "published": "Fri, 18 Dec 2026 20:06:26 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Trump administration US immigration US news United Nations Equatorial Guinea Eritrea US politics Africa",
+        "image": "https://i.guim.co.uk/img/media/7ed364a2f3e83f4e855b77a14807ebc4f3a06742/336_0_3363_2691/master/3363.jpg?width=140&quality=85&auto=format&fit=max&s=d19c72aad785e1a8dea0d253c95520d3"
+      },
+      {
+        "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
         "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
         "published": "Fri, 18 Dec 2026 19:23:13 GMT",
         "source": "The Guardian",
@@ -110,25 +128,7 @@
         "source": "The Guardian",
         "provider": "GUARDIAN",
         "categories": "China Film Dalai Lama Culture World news Science fiction and fantasy films Asia Pacific Censorship",
-        "image": "https://i.guim.co.uk/img/media/84f776367259219bd89d30f434ee997c3ddcaf50/436_14_3764_3012/master/3764.jpg?width=140&quality=85&auto=format&fit=max&s=b57e61be336d2f586f7a0281e91ac9d0"
-      },
-      {
-        "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
-        "link": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
-        "published": "Fri, 18 Dec 2026 17:58:54 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Robert F Kennedy Jr Samoa US Senate Vaccines and immunisation MMR Infectious diseases Trump administration US Congress US politics US news Pacific islands South Pacific Asia Pacific World news",
-        "image": "https://i.guim.co.uk/img/media/7f4521033b6c41ad7c41f64b9938c367b81c8f36/499_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=e671fe114779126af0c530a3a6c5879e"
-      },
-      {
-        "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
-        "link": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
-        "published": "Fri, 18 Dec 2026 17:18:16 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Canada Race Law Americas",
-        "image": "https://i.guim.co.uk/img/media/9a7d855fc69e741316920971e3b70e7ece2aad10/0_0_4132_3281/master/4132.jpg?width=140&quality=85&auto=format&fit=max&s=81f573b503b52d064bc1aaf9b3dc0aeb"
+        "image": "https://i.guim.co.uk/img/media/95a2e76347b385597fbfdc7c540ecf7d4e26db32/250_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=f9e3951d8080211898452498b91332a6"
       },
       {
         "title": "German states back motion which could lead to ban of far-right AfD party",
@@ -333,6 +333,15 @@
         "image": "https://e3.365dm.com/26/06/1920x1080/skynews-poland-dealz_7264248.jpg?20261130100816"
       },
       {
+        "title": "Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free",
+        "link": "https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work",
+        "published": "Fri, 18 Dec 2026 06:00:02 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Business Minimum wage UK news",
+        "image": "https://i.guim.co.uk/img/media/ebc86d5859fc83c15b2029761fe470f297179196/849_694_6810_5448/master/6810.jpg?width=140&quality=85&auto=format&fit=max&s=0eb9c191ad0a2a42801172ff7cb5b836"
+      },
+      {
         "title": "California passes historic ban on some artificial stone products amid lung disease crisis",
         "link": "https://www.theguardian.com/us-news/2026/dec/17/california-ban-artificial-stone-countertops-silicosis",
         "published": "Fri, 18 Dec 2026 01:28:32 GMT",
@@ -340,15 +349,6 @@
         "provider": "GUARDIAN",
         "categories": "California Health Law (US) Business West Coast US news US politics Society",
         "image": "https://i.guim.co.uk/img/media/9433492dc35aeecbbbc9376480365500744936ec/132_0_3001_2400/master/3001.jpg?width=140&quality=85&auto=format&fit=max&s=9b6d6f53452b51bfb843c4b0767dc9a0"
-      },
-      {
-        "title": "New York City passes law to regulate Amazon deliveries in win for Mamdani",
-        "link": "https://www.theguardian.com/us-news/2026/dec/17/nyc-amazon-delivery-bill-fees",
-        "published": "Thu, 17 Dec 2026 23:08:01 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "New York Amazon Law (US) Workers' rights US news Business US work & careers E-commerce",
-        "image": "https://i.guim.co.uk/img/media/3afb89cdfa4b7a5387c91c21642e40dede179a97/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=ce0e13a7834a71b8ef468cda5d9470ed"
       },
       {
         "title": "Tinie Tempah backs £1,000,000 initiative to support Britain’s high streets",
@@ -370,6 +370,15 @@
       }
     ],
     "TECH": [
+      {
+        "title": "Anthropic paid UK staff £1.2m on average last year",
+        "link": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+        "published": "Fri, 18 Dec 2026 14:57:29 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Anthropic Dario Amodei Technology Business AI (artificial intelligence) Computing Technology sector",
+        "image": "https://i.guim.co.uk/img/media/67f42190b143c9d90cc3711e7cdaa019b4359603/359_0_3335_2668/master/3335.jpg?width=140&quality=85&auto=format&fit=max&s=f8898f29b4aab5ca8405be50f0e1d2e7"
+      },
       {
         "title": "‘We found an amazing Bond’: a sequel to 007 First Light is in development",
         "link": "https://www.theguardian.com/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development",
@@ -450,15 +459,6 @@
         "provider": "SKY",
         "categories": "",
         "image": "https://e3.365dm.com/26/12/1920x1080/skynews-mark-carney-canada_7436003.jpg?20261217201918"
-      },
-      {
-        "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
-        "link": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
-        "published": "Thu, 17 Dec 2026 19:15:50 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Trump administration US Senate Nvidia Technology Jensen Huang US news US politics Elizabeth Warren World news",
-        "image": "https://i.guim.co.uk/img/media/1f52d4114eae1e2baaf762573c06598e5cdd2cb4/268_0_6035_4827/master/6035.jpg?width=140&quality=85&auto=format&fit=max&s=138be425c7ba5f67ba3556bdfbce3613"
       }
     ],
     "ENTERTAINMENT": [
@@ -555,20 +555,47 @@
     ],
     "STOCKS": [
       {
-        "title": "Security group Verisure in talks with CVC over takeover approach",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcF9MLTZRUThHclViNjJHeHNBTnczdjBleFhBRnNueElyUjJOa2JjdVcybml4aFpPcEE3NW9fVVFuX3NyUmR3Q2RxXzV1cmM3T0QzaUgxMzQ2a01EZktDTlBFc1pVXzluMTZLbTNkOWF0VHBXVDkzSVNUcE52RmthQm5FV1ZPRXYxRDNoX20tR0VHRTF4SDJKWDFnb2x3d2o2cUVCdHNXWTdtc1I3UjJj?oc=5",
-        "published": "Fri, 18 Dec 2026 18:58:52 GMT",
-        "source": "Reuters",
-        "provider": "REUTERS",
+        "title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-rise-us-tech-015018982.html?.tsrc=rss",
+        "published": "Fri, 18 Dec 2026 22:06:06 +0000",
+        "source": "Yahoo Finance",
+        "provider": "YAHOO",
         "categories": "",
         "image": ""
       },
       {
-        "title": "Stock Market Today: Dow Jumps 600 Points As Cisco Hits All-Time High; Tesla Makes Bullish Move (Live Coverage)",
-        "link": "https://uk.finance.yahoo.com/m/acf2efb4-8ba2-3f9e-9ab0-fc3070256a92/stock-market-today%3A-dow-jumps.html?.tsrc=rss",
-        "published": "Fri, 18 Dec 2026 18:21:19 +0000",
+        "title": "Hepsiburada Announces Intent to Delist American Depositary Shares from NASDAQ and Deregister with the SEC",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/hepsiburada-announces-intent-delist-american-220000902.html?.tsrc=rss",
+        "published": "Fri, 18 Dec 2026 22:00:00 +0000",
         "source": "Yahoo Finance",
         "provider": "YAHOO",
+        "categories": "",
+        "image": ""
+      },
+      {
+        "title": "Bragg Gaming Group Receives NASDAQ Notification Regarding Minimum Bid Price Deficiency",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/bragg-gaming-group-receives-nasdaq-220000547.html?.tsrc=rss",
+        "published": "Fri, 18 Dec 2026 22:00:00 +0000",
+        "source": "Yahoo Finance",
+        "provider": "YAHOO",
+        "categories": "",
+        "image": ""
+      },
+      {
+        "title": "Early Entry On Cloudflare Stock Kept It Profitable When It Came Back To Earth",
+        "link": "https://uk.finance.yahoo.com/m/ece4f902-f9a9-315e-b642-a90fbb09d073/early-entry-on-cloudflare.html?.tsrc=rss",
+        "published": "Fri, 18 Dec 2026 21:58:49 +0000",
+        "source": "Yahoo Finance",
+        "provider": "YAHOO",
+        "categories": "",
+        "image": ""
+      },
+      {
+        "title": "Security group Verisure in talks with CVC over takeover approach",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcF9MLTZRUThHclViNjJHeHNBTnczdjBleFhBRnNueElyUjJOa2JjdVcybml4aFpPcEE3NW9fVVFuX3NyUmR3Q2RxXzV1cmM3T0QzaUgxMzQ2a01EZktDTlBFc1pVXzluMTZLbTNkOWF0VHBXVDkzSVNUcE52RmthQm5FV1ZPRXYxRDNoX20tR0VHRTF4SDJKWDFnb2x3d2o2cUVCdHNXWTdtc1I3UjJj?oc=5",
+        "published": "Fri, 18 Dec 2026 19:11:10 GMT",
+        "source": "Reuters",
+        "provider": "REUTERS",
         "categories": "",
         "image": ""
       },
@@ -580,24 +607,6 @@
         "provider": "MAGPIE",
         "categories": "Investing Articles Investing For Beginners",
         "image": "https://www.twelfthmagpie.com/wp-content/uploads/2021/04/InvestedMoney1.jpg"
-      },
-      {
-        "title": "Stock indexes up more than 1%; yen briefly strengthens after BoJ hike",
-        "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-rise-us-tech-015018982.html?.tsrc=rss",
-        "published": "Fri, 18 Dec 2026 17:54:57 +0000",
-        "source": "Yahoo Finance",
-        "provider": "YAHOO",
-        "categories": "",
-        "image": ""
-      },
-      {
-        "title": "FTSE 100 joins global stocks in end of week rally",
-        "link": "https://uk.finance.yahoo.com/news/ftse-100-joins-global-stocks-172711954.html?.tsrc=rss",
-        "published": "Fri, 18 Dec 2026 17:27:11 +0000",
-        "source": "Yahoo Finance",
-        "provider": "YAHOO",
-        "categories": "",
-        "image": ""
       },
       {
         "title": "Why did Lloyds shares fall after the motor finance scheme collapse?",
@@ -621,15 +630,6 @@
         "title": "French economic recovery on hold as central bank downgrades outlook",
         "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQXltTW0xYjUxMHVuYXlfUGUwd292TW5UbjR5c19Hc3hsTWRpcXFvMjNjQi1EWTVIdVRkd1pCODUwamE0dF9KWHRSallUbl9fUHd1eWZtWExZbmM3SVozZ085cVo2c054b2ZHVHhEekVGN2tfV1ZnbWtydm1hS0RPTGJrNGh4RXdMVTFPQ0FmdFE2TmxkRG9sNkRPdW9TRXFoWUhvWkx2bFh3ckd2VVRnZzR3?oc=5",
         "published": "Fri, 18 Dec 2026 09:57:47 GMT",
-        "source": "Reuters",
-        "provider": "REUTERS",
-        "categories": "",
-        "image": ""
-      },
-      {
-        "title": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
-        "published": "Thu, 17 Dec 2026 20:01:35 GMT",
         "source": "Reuters",
         "provider": "REUTERS",
         "categories": "",
@@ -737,7 +737,7 @@
           },
           "YAHOO": {
             "ok": true,
-            "count": 12,
+            "count": 11,
             "retainedPrevious": 0,
             "errors": [
               "https://finance.yahoo.com/news/rssindex: 404 Not Found"
@@ -1515,6 +1515,15 @@
         ],
         "WORLD": [
           {
+            "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+            "link": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+            "published": "Fri, 18 Dec 2026 20:06:26 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Trump administration US immigration US news United Nations Equatorial Guinea Eritrea US politics Africa",
+            "image": "https://i.guim.co.uk/img/media/7ed364a2f3e83f4e855b77a14807ebc4f3a06742/336_0_3363_2691/master/3363.jpg?width=140&quality=85&auto=format&fit=max&s=d19c72aad785e1a8dea0d253c95520d3"
+          },
+          {
             "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
             "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
             "published": "Thu, 17 Dec 2026 21:58:47 GMT",
@@ -1551,16 +1560,16 @@
             "image": "https://i.guim.co.uk/img/media/628383985bba8d4c0dec7493763826bfa99d9c6c/56_0_834_667/master/834.jpg?width=140&quality=85&auto=format&fit=max&s=182ba925e707ff4a4a80cdfd0ec6483b"
           },
           {
-            "title": "Morocco appoints first ambassador to Israel to deepen ties",
-            "link": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
-            "published": "Mon, 14 Dec 2026 22:54:23 GMT",
+            "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+            "link": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
+            "published": "Fri, 18 Dec 2026 20:48:02 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "Morocco Israel World news Middle East and north Africa Africa Gadi Eisenkot",
-            "image": "https://i.guim.co.uk/img/media/c278db3fac13f8e6ff9f0460a8bee23c1564c5e0/531_0_4764_3814/master/4764.jpg?width=140&quality=85&auto=format&fit=max&s=d1a916872776cdd7c7671b44f25580e4"
+            "categories": "Film Canada Richard Burton Culture Americas",
+            "image": "https://i.guim.co.uk/img/media/2b3fd70b82927bc37728029a9d62c1993e630769/20_0_4788_3832/master/4788.jpg?width=140&quality=85&auto=format&fit=max&s=2de15adac9c07a8ab452e48308612d90"
           },
           {
-            "title": "Landslide kills 20 in Peru as El Niño continues to devastate Latin America",
+            "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
             "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
             "published": "Fri, 18 Dec 2026 19:23:13 GMT",
             "source": "The Guardian",
@@ -1596,22 +1605,13 @@
             "image": "https://i.guim.co.uk/img/media/c52384bf5d8dfddb331c0fccdc9e88f1a667dfb1/390_0_3903_3123/master/3903.jpg?width=140&quality=85&auto=format&fit=max&s=3e3e8d5716c584696716b6e8aa5b606e"
           },
           {
-            "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
-            "link": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship",
-            "published": "Thu, 17 Dec 2026 16:38:44 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Mark Carney Ethics Canada Americas World news",
-            "image": "https://i.guim.co.uk/img/media/3a24769b0834d2309a4b7e69709e5d154b732765/625_0_6251_5004/master/6251.jpg?width=140&quality=85&auto=format&fit=max&s=cf0e3661ce84f21de82613af5413d608"
-          },
-          {
             "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
             "link": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
             "published": "Fri, 18 Dec 2026 19:13:43 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
             "categories": "China Film Dalai Lama Culture World news Science fiction and fantasy films Asia Pacific Censorship",
-            "image": "https://i.guim.co.uk/img/media/84f776367259219bd89d30f434ee997c3ddcaf50/436_14_3764_3012/master/3764.jpg?width=140&quality=85&auto=format&fit=max&s=b57e61be336d2f586f7a0281e91ac9d0"
+            "image": "https://i.guim.co.uk/img/media/95a2e76347b385597fbfdc7c540ecf7d4e26db32/250_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=f9e3951d8080211898452498b91332a6"
           },
           {
             "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
@@ -1987,6 +1987,15 @@
             "image": "https://i.guim.co.uk/img/media/230381dfdd0827d380cf845e3efb73db90e2ef12/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=4f52e79892b9cfaa5f2e7190a0d1f6fa"
           },
           {
+            "title": "Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free",
+            "link": "https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work",
+            "published": "Fri, 18 Dec 2026 06:00:02 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Business Minimum wage UK news",
+            "image": "https://i.guim.co.uk/img/media/ebc86d5859fc83c15b2029761fe470f297179196/849_694_6810_5448/master/6810.jpg?width=140&quality=85&auto=format&fit=max&s=0eb9c191ad0a2a42801172ff7cb5b836"
+          },
+          {
             "title": "The store that lost its way: historic Paris emporium BHV facing collapse",
             "link": "https://www.theguardian.com/world/2026/dec/17/bhv-facing-collapse-paris-france",
             "published": "Thu, 17 Dec 2026 15:49:29 GMT",
@@ -2012,15 +2021,6 @@
             "provider": "GUARDIAN",
             "categories": "Manufacturing sector Economics Food & drink industry Business International trade Europe Germany Switzerland China World news",
             "image": "https://i.guim.co.uk/img/media/a5c03d1b346b11c617e183c64c13486c0e009a92/87_0_931_745/master/931.jpg?width=140&quality=85&auto=format&fit=max&s=91c38c2b06ee902167772e9df9223513"
-          },
-          {
-            "title": "Plain cakes and fewer parties: Santa tightens his belt in Japan amid surging prices",
-            "link": "https://www.theguardian.com/world/2026/dec/11/japan-inflation-surging-prices-food-costs-christmas",
-            "published": "Fri, 11 Dec 2026 04:54:06 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Japan Asia Pacific",
-            "image": "https://i.guim.co.uk/img/media/ba7961067eab6406c4629e2bfdbd7742a799f8a2/115_20_1002_801/master/1002.jpg?width=140&quality=85&auto=format&fit=max&s=50db1ba7260d460d5c029b049afb415c"
           },
           {
             "title": "When her ‘soul cat’ died, she was bereft. Now she designs memorial jewelry to help others with pet loss",
@@ -2124,6 +2124,15 @@
             "image": "https://i.guim.co.uk/img/media/bf83f57cae3fc83bbc4f6febd796355ec3038e10/312_0_2502_2001/master/2502.jpg?width=140&quality=85&auto=format&fit=max&s=417cb9837e650c48ad1697c86efba4f6"
           },
           {
+            "title": "Anthropic paid UK staff £1.2m on average last year",
+            "link": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+            "published": "Fri, 18 Dec 2026 14:57:29 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Anthropic Dario Amodei Technology Business AI (artificial intelligence) Computing Technology sector",
+            "image": "https://i.guim.co.uk/img/media/67f42190b143c9d90cc3711e7cdaa019b4359603/359_0_3335_2668/master/3335.jpg?width=140&quality=85&auto=format&fit=max&s=f8898f29b4aab5ca8405be50f0e1d2e7"
+          },
+          {
             "title": "‘I think my dad would be honoured’: Clark Gable’s son defends licensing his father’s likeness for an AI-generated ‘microdrama’",
             "link": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
             "published": "Thu, 17 Dec 2026 12:02:40 GMT",
@@ -2149,15 +2158,6 @@
             "provider": "GUARDIAN",
             "categories": "AI (artificial intelligence) Meta Books",
             "image": "https://i.guim.co.uk/img/media/f08bc69f7c287bc38d47c342528b604b2f0d869b/178_0_1875_1500/master/1875.jpg?width=140&quality=85&auto=format&fit=max&s=b23d872e4fb4f0f35f1506e88007e2cb"
-          },
-          {
-            "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
-            "link": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
-            "published": "Wed, 16 Dec 2026 15:25:57 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "US news AI (artificial intelligence) New Mexico Kentucky Rhode Island New Hampshire Technology Computing OpenAI Anthropic Meta SpaceX Google Alphabet World news China DeepSeek",
-            "image": "https://i.guim.co.uk/img/media/b9aa4726255bbce369ecc6d76d08ef4827be059d/21_0_3663_2933/master/3663.jpg?width=140&quality=85&auto=format&fit=max&s=cf330c4251c3bcf38c3eeb132671b440"
           },
           {
             "title": "‘It’s a little bit scary’: AI clones are flooding the gaming market – and developers can’t keep up",
@@ -2456,6 +2456,24 @@
       "categories": {
         "UK": [
           {
+            "title": "Luigi Mangione spared life in jail for CEO killing after sobbing he is ‘no hero’",
+            "link": "https://metro.co.uk/2026/12/18/sons-luigi-mangiones-victim-watch-strangers-villainise-hero-29856685/",
+            "published": "Fri, 18 Dec 2026 21:06:52 +0000",
+            "source": "Metro",
+            "provider": "METRO",
+            "categories": "News US Crime News",
+            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_324601588-4d0e.jpg?quality=90&strip=all&w=646"
+          },
+          {
+            "title": "Woman fighting for life and girl, 9, hurt on Irn-Bru Carnival ride",
+            "link": "https://metro.co.uk/2026/12/18/woman-fighting-life-girl-9-hurt-irn-bru-carnival-ride-29856656/",
+            "published": "Fri, 18 Dec 2026 19:55:02 +0000",
+            "source": "Metro",
+            "provider": "METRO",
+            "categories": "News UK Glasgow",
+            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_324610098-5bff.jpg?quality=90&strip=all&w=646"
+          },
+          {
             "title": "Afghan migrants jailed for 33 years over ‘sickening’ train sex attack on vulnerable girl",
             "link": "https://metro.co.uk/2026/12/18/afghan-migrants-jailed-33-years-sickening-train-sex-attack-vulnerable-girl-29856573/",
             "published": "Fri, 18 Dec 2026 17:50:32 +0000",
@@ -2616,24 +2634,6 @@
             "provider": "METRO",
             "categories": "News UK Norfolk",
             "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_324495137-8eda.jpg?quality=90&strip=all&w=646"
-          },
-          {
-            "title": "What would happen if the UK’s food supply suddenly stopped?",
-            "link": "https://metro.co.uk/2026/12/17/scenarios-unfold-uks-food-supply-hit-a-cyber-attack-29852573/",
-            "published": "Thu, 17 Dec 2026 08:09:33 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "News UK Cybercrime",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/12/shop-glitch-6ced.gif?w=646"
-          },
-          {
-            "title": "Donald Trump says he’ll block the Epstein files bill again if it’s resubmitted",
-            "link": "https://metro.co.uk/2026/12/17/donald-trump-blocks-release-epstein-files-last-minute-29853680/",
-            "published": "Thu, 17 Dec 2026 07:26:24 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "News US Donald Trump Jeffrey Epstein",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_324387478-54e8.jpg?quality=90&strip=all&w=646"
           }
         ],
         "WORLD": [
@@ -3495,108 +3495,99 @@
         "STOCK_MARKET": [],
         "STOCKS": [
           {
-            "title": "Stock Market Today: Dow Jumps 600 Points As Cisco Hits All-Time High; Tesla Makes Bullish Move (Live Coverage)",
-            "link": "https://uk.finance.yahoo.com/m/acf2efb4-8ba2-3f9e-9ab0-fc3070256a92/stock-market-today%3A-dow-jumps.html?.tsrc=rss",
-            "published": "Fri, 18 Dec 2026 18:21:19 +0000",
-            "source": "Yahoo Finance",
-            "provider": "YAHOO",
-            "categories": "",
-            "image": ""
-          },
-          {
-            "title": "Stock indexes up more than 1%; yen briefly strengthens after BoJ hike",
+            "title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike",
             "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-rise-us-tech-015018982.html?.tsrc=rss",
-            "published": "Fri, 18 Dec 2026 17:54:57 +0000",
+            "published": "Fri, 18 Dec 2026 22:06:06 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
             "image": ""
           },
           {
-            "title": "FTSE 100 joins global stocks in end of week rally",
-            "link": "https://uk.finance.yahoo.com/news/ftse-100-joins-global-stocks-172711954.html?.tsrc=rss",
-            "published": "Fri, 18 Dec 2026 17:27:11 +0000",
+            "title": "Hepsiburada Announces Intent to Delist American Depositary Shares from NASDAQ and Deregister with the SEC",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/hepsiburada-announces-intent-delist-american-220000902.html?.tsrc=rss",
+            "published": "Fri, 18 Dec 2026 22:00:00 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
             "image": ""
           },
           {
-            "title": "The Triple Threat That Could Trip Up Stocks in 2027",
-            "link": "https://uk.finance.yahoo.com/m/43cb220c-bf45-379b-a6e8-2eeb593207a4/the-triple-threat-that-could.html?.tsrc=rss",
-            "published": "Fri, 18 Dec 2026 16:52:00 +0000",
+            "title": "Bragg Gaming Group Receives NASDAQ Notification Regarding Minimum Bid Price Deficiency",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/bragg-gaming-group-receives-nasdaq-220000547.html?.tsrc=rss",
+            "published": "Fri, 18 Dec 2026 22:00:00 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
             "image": ""
           },
           {
-            "title": "British Equities Rise Amid Stable Consumer Confidence, Manufacturing Output",
-            "link": "https://uk.finance.yahoo.com/news/british-equities-rise-amid-stable-165016037.html?.tsrc=rss",
-            "published": "Fri, 18 Dec 2026 16:50:16 +0000",
+            "title": "Early Entry On Cloudflare Stock Kept It Profitable When It Came Back To Earth",
+            "link": "https://uk.finance.yahoo.com/m/ece4f902-f9a9-315e-b642-a90fbb09d073/early-entry-on-cloudflare.html?.tsrc=rss",
+            "published": "Fri, 18 Dec 2026 21:58:49 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
             "image": ""
           },
           {
-            "title": "A Covered Call Is One Way To Boost JPMorgan Stock's Dividend",
-            "link": "https://uk.finance.yahoo.com/m/f612f8f1-8117-3a29-bc40-937be07ceb0a/a-covered-call-is-one-way-to.html?.tsrc=rss",
-            "published": "Fri, 18 Dec 2026 16:18:42 +0000",
+            "title": "Stock Market Today: Dow Jumps 600, Nasdaq Extends Rally; BlackBerry, Carnival Surge",
+            "link": "https://uk.finance.yahoo.com/m/acf2efb4-8ba2-3f9e-9ab0-fc3070256a92/stock-market-today%3A-dow-jumps.html?.tsrc=rss",
+            "published": "Fri, 18 Dec 2026 21:49:32 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
             "image": ""
           },
           {
-            "title": "Nike Stock Tumbles After Earnings. Could It Get Booted From the Dow?",
-            "link": "https://uk.finance.yahoo.com/m/adac8235-cfa4-3384-b5f0-5e27eae822c5/nike-stock-tumbles-after.html?.tsrc=rss",
-            "published": "Fri, 18 Dec 2026 16:09:00 +0000",
+            "title": "Markets close out a roller-coaster week as chip stocks rebound",
+            "link": "https://finance.yahoo.com/video/markets-close-out-a-roller-coaster-week-as-chip-stocks-rebound-213031565.html?.tsrc=rss",
+            "published": "Fri, 18 Dec 2026 21:30:31 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
             "image": ""
           },
           {
-            "title": "Is Palantir Headed For Another Massive Inning As Stock Breaks Out?",
-            "link": "https://uk.finance.yahoo.com/m/efa36ce0-bbe2-38b6-aea5-42c0e63545b6/is-palantir-headed-for.html?.tsrc=rss",
-            "published": "Fri, 18 Dec 2026 16:06:08 +0000",
+            "title": "How major US stock indexes fared Friday 12/18/2026",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212032624.html?.tsrc=rss",
+            "published": "Fri, 18 Dec 2026 21:20:32 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
             "image": ""
           },
           {
-            "title": "Stock Market Stages Powerful Rebound; Oracle, Micron, Tesla In Focus: Weekly Review",
-            "link": "https://uk.finance.yahoo.com/m/e59a8876-2c8b-3a89-9a89-6b9aafa56101/stock-market-stages-powerful.html?.tsrc=rss",
-            "published": "Fri, 18 Dec 2026 15:49:43 +0000",
+            "title": "Grandstand Announces Receipt of Nasdaq Notification Letter Regarding Minimum Price Deficiency",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/grandstand-announces-receipt-nasdaq-notification-211500261.html?.tsrc=rss",
+            "published": "Fri, 18 Dec 2026 21:15:00 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
             "image": ""
           },
           {
-            "title": "BlackBerry Stock Is Rallying and It’s All Thanks to Cars",
-            "link": "https://uk.finance.yahoo.com/m/36a0e4f5-0005-3ff9-88ed-2faa4b207b79/blackberry-stock-is-rallying.html?.tsrc=rss",
-            "published": "Fri, 18 Dec 2026 15:38:00 +0000",
+            "title": "This S&P 500 Chart Explains Today’s Stock Market Surge",
+            "link": "https://uk.finance.yahoo.com/m/a99eddde-2b72-3e9a-a1ea-e4e466e84818/this-s%26p-500-chart-explains.html?.tsrc=rss",
+            "published": "Fri, 18 Dec 2026 19:52:07 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
             "image": ""
           },
           {
-            "title": "Qualcomm Layoffs Are the Least of the Stock’s Worries",
-            "link": "https://uk.finance.yahoo.com/m/c765b099-be1d-3389-9cee-8e87b263e9bc/qualcomm-layoffs-are-the.html?.tsrc=rss",
-            "published": "Fri, 18 Dec 2026 15:34:00 +0000",
+            "title": "Christmas Tree Sales Offer Clues for Consumer Stocks This Holiday Season",
+            "link": "https://uk.finance.yahoo.com/m/1310816e-32af-378d-be85-911aa5771793/christmas-tree-sales-offer.html?.tsrc=rss",
+            "published": "Fri, 18 Dec 2026 19:24:00 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
             "image": ""
           },
           {
-            "title": "When The Stock Market Bottoms, Focus On The Group Leaders. Use Stock Checkup To Find Them.",
-            "link": "https://uk.finance.yahoo.com/m/52574557-6336-3bff-a8dc-36871dc363e2/when-the-stock-market.html?.tsrc=rss",
-            "published": "Fri, 18 Dec 2026 15:20:31 +0000",
+            "title": "Santa Claus Rally 2026: 3 AI Infrastructure Stocks to Buy Before Year-End",
+            "link": "https://finance.yahoo.com/technology/ai/articles/santa-claus-rally-2026-3-190000299.html?.tsrc=rss",
+            "published": "Fri, 18 Dec 2026 19:00:00 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
@@ -3616,7 +3607,7 @@
         },
         "STOCKS": {
           "ok": true,
-          "count": 12,
+          "count": 11,
           "retainedPrevious": 0,
           "errors": [
             "https://finance.yahoo.com/news/rssindex: 404 Not Found"
@@ -3758,7 +3749,7 @@
           {
             "title": "Security group Verisure in talks with CVC over takeover approach",
             "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcF9MLTZRUThHclViNjJHeHNBTnczdjBleFhBRnNueElyUjJOa2JjdVcybml4aFpPcEE3NW9fVVFuX3NyUmR3Q2RxXzV1cmM3T0QzaUgxMzQ2a01EZktDTlBFc1pVXzluMTZLbTNkOWF0VHBXVDkzSVNUcE52RmthQm5FV1ZPRXYxRDNoX20tR0VHRTF4SDJKWDFnb2x3d2o2cUVCdHNXWTdtc1I3UjJj?oc=5",
-            "published": "Fri, 18 Dec 2026 18:58:52 GMT",
+            "published": "Fri, 18 Dec 2026 19:11:10 GMT",
             "source": "Reuters",
             "provider": "REUTERS",
             "categories": "",
@@ -3768,15 +3759,6 @@
             "title": "French economic recovery on hold as central bank downgrades outlook",
             "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQXltTW0xYjUxMHVuYXlfUGUwd292TW5UbjR5c19Hc3hsTWRpcXFvMjNjQi1EWTVIdVRkd1pCODUwamE0dF9KWHRSallUbl9fUHd1eWZtWExZbmM3SVozZ085cVo2c054b2ZHVHhEekVGN2tfV1ZnbWtydm1hS0RPTGJrNGh4RXdMVTFPQ0FmdFE2TmxkRG9sNkRPdW9TRXFoWUhvWkx2bFh3ckd2VVRnZzR3?oc=5",
             "published": "Fri, 18 Dec 2026 09:57:47 GMT",
-            "source": "Reuters",
-            "provider": "REUTERS",
-            "categories": "",
-            "image": ""
-          },
-          {
-            "title": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns",
-            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
-            "published": "Thu, 17 Dec 2026 20:01:35 GMT",
             "source": "Reuters",
             "provider": "REUTERS",
             "categories": "",
@@ -3795,6 +3777,15 @@
             "title": "Traders brace for more rate hikes as ECB and BoE flag inflation risks",
             "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONlYxLWpEMllWb3diNHVxTFJFdGFMRkNkMEk1NzFBemxUbXNweWpnaDlFUkxqSWJwRTB2Sk93WGtldXlvRDY4VHhndU90Rk1jNzFtV2JBcGFrc1Y5bllycC1ZWGM5MU9BMWNQY09wdk84bzJIQjRMOThlOHVydkhad2I4ZU1DbW80czdQNEh4Tl81amtyeU12dDg4R2t3dUlGVEdUMVdWTTludHc?oc=5",
             "published": "Thu, 17 Dec 2026 17:12:52 GMT",
+            "source": "Reuters",
+            "provider": "REUTERS",
+            "categories": "",
+            "image": ""
+          },
+          {
+            "title": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns",
+            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
+            "published": "Thu, 17 Dec 2026 12:49:58 GMT",
             "source": "Reuters",
             "provider": "REUTERS",
             "categories": "",
@@ -3989,5 +3980,5 @@
       }
     }
   },
-  "stocksUpdated": "2026-12-18T19:40:10.962Z"
+  "stocksUpdated": "2026-12-18T22:09:39.768Z"
 }
