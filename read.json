@@ -1,18 +1,12 @@
 {
-  "updated": "2026-12-17T23:00:46.208Z",
+  "updated": "2026-12-18T02:06:13.671Z",
   "charts": {
     "AUDIOBOOKS": [
       {
         "title": "Michael",
         "author": "Bob Mortimer",
         "narrator": "Bob Mortimer , Matt Berry",
-        "image": "https://m.media-amazon.com/images/I/416cTSKa0GL._SL500_.jpg"
-      },
-      {
-        "title": "A Knock at the Door",
-        "author": "Louise Candlish",
-        "narrator": "Nicola Walker , Julia Bird , Oliver Hembrough",
-        "image": "https://m.media-amazon.com/images/I/51e6W2HBbnL._SL500_.jpg"
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/a8/5c/e4a85c40-36a7-ac29-d01b-b4e7d92e76b1/9781398548121.jpg/600x600bb.jpg"
       },
       {
         "title": "All She Wants for Christmas",
@@ -27,40 +21,46 @@
         "image": "https://covers.openlibrary.org/b/id/15143022-L.jpg"
       },
       {
-        "title": "London Falling",
-        "author": "Patrick Radden Keefe",
-        "narrator": "Patrick Radden Keefe",
-        "image": "https://m.media-amazon.com/images/I/51maOuU++ZL._SL500_.jpg"
-      },
-      {
-        "title": "Mad Mabel",
-        "author": "Sally Hepworth",
-        "narrator": "Hannah Fredrickson , Jenny Seedsman",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c2/a7/3e/c2a73e92-c28e-2b33-b798-74a210ba3d4b/9781035096206.jpg/600x600bb.jpg"
-      },
-      {
         "title": "Carl's Doomsday Scenario",
         "author": "Matt Dinniman",
         "narrator": "Jeff Hays",
         "image": "https://m.media-amazon.com/images/I/51e1PKKdv8L._SL500_.jpg"
       },
       {
-        "title": "Harry Potter and the Philosopher&rsquo;s Stone (Full-Cast Edition)",
-        "author": "J.K. Rowling",
-        "narrator": "Hugh Laurie , Matthew Macfadyen , Riz Ahmed , Michelle Gomez , Cush Jumbo , Frankie Treadaway , Max Lester , Arabella Stanton , Mark Addy , Indira Varma , Sacha Dhawan , Nina Wadia , Joel Fry , Adeel Akhtar , Tracy Ann Oberman",
-        "image": ""
+        "title": "Exoplanet",
+        "author": "Benjamin Percy",
+        "narrator": "Anthony Mackie , Ariana DeBose , John Leguizamo , Ray Porter , Cherry Jones , Aida Osman , Charlie Plummer , Sufe Bradshaw , Full cast",
+        "image": "https://covers.openlibrary.org/b/id/15288868-L.jpg"
+      },
+      {
+        "title": "The Hellweathers",
+        "author": "Richard Armitage",
+        "narrator": "Richard Armitage , Jade Anouka , Indira Varma",
+        "image": "https://m.media-amazon.com/images/I/513uyrtIX2L._SL500_.jpg"
       },
       {
         "title": "The Dungeon Anarchist's Cookbook",
         "author": "Matt Dinniman",
         "narrator": "Jeff Hays , The Critical Drinker",
-        "image": "https://covers.openlibrary.org/b/id/15277856-L.jpg"
+        "image": "https://m.media-amazon.com/images/I/518nfG1FaYL._SL500_.jpg"
       },
       {
-        "title": "Exoplanet",
-        "author": "Benjamin Percy",
-        "narrator": "Anthony Mackie , Ariana DeBose , John Leguizamo , Ray Porter , Cherry Jones , Aida Osman , Charlie Plummer , Sufe Bradshaw , Full cast",
-        "image": "https://covers.openlibrary.org/b/id/15288868-L.jpg"
+        "title": "The Gate of the Feral Gods",
+        "author": "Matt Dinniman",
+        "narrator": "Jeff Hays",
+        "image": "https://covers.openlibrary.org/b/id/15268853-L.jpg"
+      },
+      {
+        "title": "Sunrise on the Reaping (The Hunger Games)",
+        "author": "Suzanne Collins",
+        "narrator": "Jefferson White",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f0/5c/b6/f05cb68a-da4c-f986-ebf3-14af7fbaf690/9781546171492.png/600x600bb.jpg"
+      },
+      {
+        "title": "The Primal Hunter 16: A LitRPG Adventure",
+        "author": "Zogarth",
+        "narrator": "Travis Baldree",
+        "image": "https://m.media-amazon.com/images/I/51Yphdj7lFL._SL500_.jpg"
       }
     ],
     "BOOKS": [
@@ -87,7 +87,7 @@
       {
         "title": "Guinness World Records 2027",
         "author": "",
-        "image": "http://www.bibdsl.co.uk/bds-images/m/978180/9781807845827.jpg"
+        "image": "http://www.bibdsl.co.uk/bds-images/l/978180/9781806500222.jpg"
       },
       {
         "title": "The Killer Isn't Alice",
@@ -122,16 +122,16 @@
   },
   "health": {
     "BOOKS": {
-      "status": "stale",
-      "checkedAt": "2026-12-17T23:00:46.209Z",
-      "lastSuccessfulRefresh": "2026-12-17T22:14:24.874Z",
-      "reason": "expected exactly 10 ranked titles, got 0"
+      "status": "healthy",
+      "checkedAt": "2026-12-18T02:06:13.671Z",
+      "lastSuccessfulRefresh": "2026-12-18T02:06:13.671Z",
+      "reason": ""
     },
     "AUDIOBOOKS": {
-      "status": "stale",
-      "checkedAt": "2026-12-17T23:00:46.450Z",
-      "lastSuccessfulRefresh": "2026-12-17T07:06:11.074Z",
-      "reason": "expected exactly 10 ranked titles, got 0"
+      "status": "healthy",
+      "checkedAt": "2026-12-18T02:06:27.869Z",
+      "lastSuccessfulRefresh": "2026-12-18T02:06:27.869Z",
+      "reason": ""
     }
   }
 }
