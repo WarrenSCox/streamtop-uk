@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T22:09:35.087Z",
+  "updated": "2026-12-18T23:34:04.193Z",
   "categories": {
     "UK": [
       {
@@ -95,6 +95,15 @@
     ],
     "WORLD": [
       {
+        "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
+        "link": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
+        "published": "Fri, 18 Dec 2026 22:26:37 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Space Australia news International Space Station",
+        "image": "https://i.guim.co.uk/img/media/c6baf78604459d8fb5c9a31d3660562e2b810638/2549_920_4733_3787/master/4733.jpg?width=140&quality=85&auto=format&fit=max&s=765de6579d1365b59f599351d229e652"
+      },
+      {
         "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
         "link": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
         "published": "Fri, 18 Dec 2026 20:48:02 GMT",
@@ -120,15 +129,6 @@
         "provider": "GUARDIAN",
         "categories": "El Niño southern oscillation Peru Paraguay Americas Environment World news",
         "image": "https://i.guim.co.uk/img/media/fff9b22904fe63977fc7baedd48818fde0425f3a/557_0_5574_4459/master/5574.jpg?width=140&quality=85&auto=format&fit=max&s=69ef1a554613e00e2fc44d16e974d08e"
-      },
-      {
-        "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
-        "link": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
-        "published": "Fri, 18 Dec 2026 19:13:43 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "China Film Dalai Lama Culture World news Science fiction and fantasy films Asia Pacific Censorship",
-        "image": "https://i.guim.co.uk/img/media/95a2e76347b385597fbfdc7c540ecf7d4e26db32/250_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=f9e3951d8080211898452498b91332a6"
       },
       {
         "title": "German states back motion which could lead to ban of far-right AfD party",
@@ -555,36 +555,36 @@
     ],
     "STOCKS": [
       {
-        "title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike",
-        "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-rise-us-tech-015018982.html?.tsrc=rss",
-        "published": "Fri, 18 Dec 2026 22:06:06 +0000",
+        "title": "Rigetti and Other Quantum Stocks Suddenly Rebounded After a Rough Patch",
+        "link": "https://uk.finance.yahoo.com/m/dd69c64a-e9c5-3a11-99d8-8e84b10c57dc/rigetti-and-other-quantum.html?.tsrc=rss",
+        "published": "Fri, 18 Dec 2026 22:54:00 +0000",
         "source": "Yahoo Finance",
         "provider": "YAHOO",
         "categories": "",
         "image": ""
       },
       {
-        "title": "Hepsiburada Announces Intent to Delist American Depositary Shares from NASDAQ and Deregister with the SEC",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/hepsiburada-announces-intent-delist-american-220000902.html?.tsrc=rss",
-        "published": "Fri, 18 Dec 2026 22:00:00 +0000",
+        "title": "BC-Select Stock Indices",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223013714.html?.tsrc=rss",
+        "published": "Fri, 18 Dec 2026 22:30:13 +0000",
         "source": "Yahoo Finance",
         "provider": "YAHOO",
         "categories": "",
         "image": ""
       },
       {
-        "title": "Bragg Gaming Group Receives NASDAQ Notification Regarding Minimum Bid Price Deficiency",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/bragg-gaming-group-receives-nasdaq-220000547.html?.tsrc=rss",
-        "published": "Fri, 18 Dec 2026 22:00:00 +0000",
+        "title": "Wall Street stocks rally rolls on",
+        "link": "https://uk.finance.yahoo.com/news/asian-stock-markets-head-weekend-024227585.html?.tsrc=rss",
+        "published": "Fri, 18 Dec 2026 22:12:14 +0000",
         "source": "Yahoo Finance",
         "provider": "YAHOO",
         "categories": "",
         "image": ""
       },
       {
-        "title": "Early Entry On Cloudflare Stock Kept It Profitable When It Came Back To Earth",
-        "link": "https://uk.finance.yahoo.com/m/ece4f902-f9a9-315e-b642-a90fbb09d073/early-entry-on-cloudflare.html?.tsrc=rss",
-        "published": "Fri, 18 Dec 2026 21:58:49 +0000",
+        "title": "RELX (LSE:REL) Stock Trades Below Fair Value After AI Optimism",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/relx-lse-rel-stock-trades-220945263.html?.tsrc=rss",
+        "published": "Fri, 18 Dec 2026 22:09:45 +0000",
         "source": "Yahoo Finance",
         "provider": "YAHOO",
         "categories": "",
@@ -737,7 +737,7 @@
           },
           "YAHOO": {
             "ok": true,
-            "count": 11,
+            "count": 12,
             "retainedPrevious": 0,
             "errors": [
               "https://finance.yahoo.com/news/rssindex: 404 Not Found"
@@ -1650,6 +1650,15 @@
             "image": "https://i.guim.co.uk/img/media/e689158a6a7a041a11675180d58a839ca6294f94/86_0_4846_3878/master/4846.jpg?width=140&quality=85&auto=format&fit=max&s=4ff91d1a7eaf4d4564625efae0af70eb"
           },
           {
+            "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
+            "link": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
+            "published": "Fri, 18 Dec 2026 22:26:37 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Space Australia news International Space Station",
+            "image": "https://i.guim.co.uk/img/media/c6baf78604459d8fb5c9a31d3660562e2b810638/2549_920_4733_3787/master/4733.jpg?width=140&quality=85&auto=format&fit=max&s=765de6579d1365b59f599351d229e652"
+          },
+          {
             "title": "Attempt to widen eligibility of Australia’s PBS subsidy for weight loss drug Wegovy rejected",
             "link": "https://www.theguardian.com/science/2026/dec/19/glp-1-drugs-obesity-weight-loss-wegovy-rejected",
             "published": "Fri, 18 Dec 2026 14:00:08 GMT",
@@ -1684,15 +1693,6 @@
             "provider": "GUARDIAN",
             "categories": "Indigenous Australians Indigenous recognition Australia news Indigenous peoples Colonialism World news University of Cambridge Museums Taxonomy Science Culture UK news",
             "image": "https://i.guim.co.uk/img/media/2c3324742133bf81cc28b0e608e584dc8afb56d0/612_0_4666_3734/master/4666.jpg?width=140&quality=85&auto=format&fit=max&s=f94e04da687f388a532fd3678ef67e5b"
-          },
-          {
-            "title": "‘Toughest battle of my life’: Helen Haines sends Christmas message to supporters after alleged attack",
-            "link": "https://www.theguardian.com/australia-news/2026/dec/18/mp-helen-haines-christmas-message-after-alleged-attack-ntwnfb",
-            "published": "Fri, 18 Dec 2026 07:31:00 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Helen Haines Australia news Victoria Victorian politics",
-            "image": "https://i.guim.co.uk/img/media/c7ac19eecb06c29a92b35f3120a178fffdff549d/766_85_2918_2334/master/2918.jpg?width=140&quality=85&auto=format&fit=max&s=e178e83fc2928df8be7c7c207d67e962"
           }
         ],
         "POLITICS": [
@@ -3495,6 +3495,42 @@
         "STOCK_MARKET": [],
         "STOCKS": [
           {
+            "title": "Rigetti and Other Quantum Stocks Suddenly Rebounded After a Rough Patch",
+            "link": "https://uk.finance.yahoo.com/m/dd69c64a-e9c5-3a11-99d8-8e84b10c57dc/rigetti-and-other-quantum.html?.tsrc=rss",
+            "published": "Fri, 18 Dec 2026 22:54:00 +0000",
+            "source": "Yahoo Finance",
+            "provider": "YAHOO",
+            "categories": "",
+            "image": ""
+          },
+          {
+            "title": "BC-Select Stock Indices",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223013714.html?.tsrc=rss",
+            "published": "Fri, 18 Dec 2026 22:30:13 +0000",
+            "source": "Yahoo Finance",
+            "provider": "YAHOO",
+            "categories": "",
+            "image": ""
+          },
+          {
+            "title": "Wall Street stocks rally rolls on",
+            "link": "https://uk.finance.yahoo.com/news/asian-stock-markets-head-weekend-024227585.html?.tsrc=rss",
+            "published": "Fri, 18 Dec 2026 22:12:14 +0000",
+            "source": "Yahoo Finance",
+            "provider": "YAHOO",
+            "categories": "",
+            "image": ""
+          },
+          {
+            "title": "RELX (LSE:REL) Stock Trades Below Fair Value After AI Optimism",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/relx-lse-rel-stock-trades-220945263.html?.tsrc=rss",
+            "published": "Fri, 18 Dec 2026 22:09:45 +0000",
+            "source": "Yahoo Finance",
+            "provider": "YAHOO",
+            "categories": "",
+            "image": ""
+          },
+          {
             "title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike",
             "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-rise-us-tech-015018982.html?.tsrc=rss",
             "published": "Fri, 18 Dec 2026 22:06:06 +0000",
@@ -3505,7 +3541,7 @@
           },
           {
             "title": "Hepsiburada Announces Intent to Delist American Depositary Shares from NASDAQ and Deregister with the SEC",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/hepsiburada-announces-intent-delist-american-220000902.html?.tsrc=rss",
+            "link": "https://uk.finance.yahoo.com/news/hepsiburada-announces-intent-delist-american-220000840.html?.tsrc=rss",
             "published": "Fri, 18 Dec 2026 22:00:00 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
@@ -3549,45 +3585,18 @@
             "image": ""
           },
           {
+            "title": "The Nasdaq Composite Is Out of Correction Territory",
+            "link": "https://uk.finance.yahoo.com/m/d2a5b70e-590c-3476-9dcb-161a616d3747/the-nasdaq-composite-is-out.html?.tsrc=rss",
+            "published": "Fri, 18 Dec 2026 21:23:27 +0000",
+            "source": "Yahoo Finance",
+            "provider": "YAHOO",
+            "categories": "",
+            "image": ""
+          },
+          {
             "title": "How major US stock indexes fared Friday 12/18/2026",
             "link": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212032624.html?.tsrc=rss",
             "published": "Fri, 18 Dec 2026 21:20:32 +0000",
-            "source": "Yahoo Finance",
-            "provider": "YAHOO",
-            "categories": "",
-            "image": ""
-          },
-          {
-            "title": "Grandstand Announces Receipt of Nasdaq Notification Letter Regarding Minimum Price Deficiency",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/grandstand-announces-receipt-nasdaq-notification-211500261.html?.tsrc=rss",
-            "published": "Fri, 18 Dec 2026 21:15:00 +0000",
-            "source": "Yahoo Finance",
-            "provider": "YAHOO",
-            "categories": "",
-            "image": ""
-          },
-          {
-            "title": "This S&P 500 Chart Explains Today’s Stock Market Surge",
-            "link": "https://uk.finance.yahoo.com/m/a99eddde-2b72-3e9a-a1ea-e4e466e84818/this-s%26p-500-chart-explains.html?.tsrc=rss",
-            "published": "Fri, 18 Dec 2026 19:52:07 +0000",
-            "source": "Yahoo Finance",
-            "provider": "YAHOO",
-            "categories": "",
-            "image": ""
-          },
-          {
-            "title": "Christmas Tree Sales Offer Clues for Consumer Stocks This Holiday Season",
-            "link": "https://uk.finance.yahoo.com/m/1310816e-32af-378d-be85-911aa5771793/christmas-tree-sales-offer.html?.tsrc=rss",
-            "published": "Fri, 18 Dec 2026 19:24:00 +0000",
-            "source": "Yahoo Finance",
-            "provider": "YAHOO",
-            "categories": "",
-            "image": ""
-          },
-          {
-            "title": "Santa Claus Rally 2026: 3 AI Infrastructure Stocks to Buy Before Year-End",
-            "link": "https://finance.yahoo.com/technology/ai/articles/santa-claus-rally-2026-3-190000299.html?.tsrc=rss",
-            "published": "Fri, 18 Dec 2026 19:00:00 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
@@ -3607,7 +3616,7 @@
         },
         "STOCKS": {
           "ok": true,
-          "count": 11,
+          "count": 12,
           "retainedPrevious": 0,
           "errors": [
             "https://finance.yahoo.com/news/rssindex: 404 Not Found"
@@ -3980,5 +3989,5 @@
       }
     }
   },
-  "stocksUpdated": "2026-12-18T22:09:39.768Z"
+  "stocksUpdated": "2026-12-18T23:34:11.745Z"
 }

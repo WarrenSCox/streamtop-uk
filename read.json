@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T22:09:39.813Z",
+  "updated": "2026-12-18T23:34:11.896Z",
   "charts": {
     "AUDIOBOOKS": [
       {
@@ -87,7 +87,7 @@
       {
         "title": "Guinness World Records 2027",
         "author": "",
-        "image": "http://www.bibdsl.co.uk/bds-images/l/978180/9781806500222.jpg"
+        "image": "http://www.bibdsl.co.uk/bds-images/m/978180/9781807845827.jpg"
       },
       {
         "title": "The Killer Isn't Alice",
@@ -123,13 +123,13 @@
   "health": {
     "BOOKS": {
       "status": "healthy",
-      "checkedAt": "2026-12-18T22:09:39.813Z",
-      "lastSuccessfulRefresh": "2026-12-18T22:09:39.813Z",
+      "checkedAt": "2026-12-18T23:34:11.896Z",
+      "lastSuccessfulRefresh": "2026-12-18T23:34:11.896Z",
       "reason": ""
     },
     "AUDIOBOOKS": {
       "status": "stale",
-      "checkedAt": "2026-12-18T22:09:50.104Z",
+      "checkedAt": "2026-12-18T23:34:48.280Z",
       "lastSuccessfulRefresh": "2026-12-18T02:06:27.869Z",
       "reason": "503 https://www.audible.co.uk/charts/best"
     }
