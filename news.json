@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-19T05:25:50.906Z",
+  "updated": "2026-12-19T08:30:24.564Z",
   "categories": {
     "UK": [
+      {
+        "title": "Cambridge chancellor steps back from some duties after serious misconduct probe",
+        "link": "https://news.sky.com/story/cambridge-universitys-chancellor-steps-back-from-some-duties-after-serious-misconduct-probe-13625530",
+        "published": "Sat, 19 Dec 2026 04:50:00 +0000",
+        "source": "Sky News",
+        "provider": "SKY",
+        "categories": "",
+        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-lord-smith-of-finsbury_7437055.jpg?20261219050521"
+      },
+      {
+        "title": "Burnham vows extra police and new powers in anti-social behaviour clampdown",
+        "link": "https://news.sky.com/story/andy-burnham-announces-extra-police-and-new-powers-to-clamp-down-on-anti-social-behaviour-13625529",
+        "published": "Sat, 19 Dec 2026 02:29:00 +0000",
+        "source": "Sky News",
+        "provider": "SKY",
+        "categories": "",
+        "image": "https://e3.365dm.com/26/10/1920x1080/skynews-met-police-london_7371047.jpg?20261008080127"
+      },
       {
         "title": "Luigi Mangione spared life in jail for CEO killing after sobbing he is ‘no hero’",
         "link": "https://metro.co.uk/2026/12/18/sons-luigi-mangiones-victim-watch-strangers-villainise-hero-29856685/",
@@ -73,31 +91,13 @@
         "provider": "SKY",
         "categories": "",
         "image": "https://e3.365dm.com/26/06/1920x1080/skynews-poland-dealz_7264248.jpg?20261130100816"
-      },
-      {
-        "title": "Meta's legal challenge against Ofcom fails",
-        "link": "https://news.sky.com/story/metas-legal-challenge-against-ofcom-fails-13625228",
-        "published": "Fri, 18 Dec 2026 09:12:00 +0000",
-        "source": "Sky News",
-        "provider": "SKY",
-        "categories": "",
-        "image": "https://e3.365dm.com/26/03/1920x1080/skynews-social-media-meta-facebook_7202675.jpg?20261218091827"
-      },
-      {
-        "title": "Ex-England captain charged with assaulting police officer",
-        "link": "https://news.sky.com/story/former-england-footballer-paul-ince-charged-with-assaulting-police-officer-13625204",
-        "published": "Fri, 18 Dec 2026 07:16:00 +0000",
-        "source": "Sky News",
-        "provider": "SKY",
-        "categories": "",
-        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-paul-ince_7436287.jpg?20261218072928"
       }
     ],
     "WORLD": [
       {
         "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
         "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-        "published": "Sat, 19 Dec 2026 05:08:46 GMT",
+        "published": "Sat, 19 Dec 2026 06:49:56 GMT",
         "source": "The Guardian",
         "provider": "GUARDIAN",
         "categories": "El Niño southern oscillation Peru Paraguay Americas Environment World news Climate crisis Flooding",
@@ -167,15 +167,6 @@
         "image": "https://metro.co.uk/wp-content/uploads/2026/11/SEI_320073414-5fa5.jpg?quality=90&strip=all&w=646"
       },
       {
-        "title": "‘Prettiest Italian island’ has quaint streets, volcanic beaches — and hardly any crowds",
-        "link": "https://metro.co.uk/2026/12/18/prettiest-italian-island-quaint-streets-volcanic-beaches-hardly-crowds-29855521/",
-        "published": "Fri, 18 Dec 2026 13:28:31 +0000",
-        "source": "Metro",
-        "provider": "METRO",
-        "categories": "Lifestyle Travel Europe Travel Italy Travel Inspiration",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_324586189-ac01.jpg?quality=90&strip=all&w=646"
-      },
-      {
         "title": "Bondi inquiry finds no intelligence failure before deadly attack on Jewish event",
         "link": "https://news.sky.com/story/bondi-beach-shooting-inquiry-finds-no-intelligence-failure-before-attack-on-jewish-hanukkah-event-13625223",
         "published": "Fri, 18 Dec 2026 08:56:00 +0000",
@@ -183,9 +174,45 @@
         "provider": "SKY",
         "categories": "",
         "image": "https://e3.365dm.com/25/12/1920x1080/skynews-bondi-beach-shooting_7109666.jpg?20261218101213"
+      },
+      {
+        "title": "Paranoid Putin fears his ‘life is in danger from own elite’ and retreats to bunker palace",
+        "link": "https://metro.co.uk/2026/12/15/paranoid-putin-fears-life-danger-elite-retreats-bunker-palace-29850390/",
+        "published": "Tue, 15 Dec 2026 10:10:27 +0000",
+        "source": "Metro",
+        "provider": "METRO",
+        "categories": "News World Andy Burnham Donald Trump Russia Russia-Ukraine war Ukraine Vladimir Putin Volodymyr Zelensky Youtube",
+        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_324300093-8800.jpg?quality=90&strip=all&w=646"
       }
     ],
     "POLITICS": [
+      {
+        "title": "The UK’s House of Lords has been around for 700 years. Can it be abolished just like that?",
+        "link": "https://www.theguardian.com/uk-news/2026/dec/19/can-andy-burnham-abolish-uk-house-of-lords",
+        "published": "Sat, 19 Dec 2026 08:00:30 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "UK news House of Lords Andy Burnham Labour Politics King Charles III Monarchy",
+        "image": "https://i.guim.co.uk/img/media/87917c807d12ef322a6597e34f92f19ad6b9c6f0/310_0_7130_5704/master/7130.jpg?width=140&quality=85&auto=format&fit=max&s=1d41de324f69ef339d974696fcf63dff"
+      },
+      {
+        "title": "End of the line for extortionate fares? Passengers react to Burnham’s rail plans",
+        "link": "https://www.theguardian.com/money/2026/dec/19/andy-burnham-rail-fare-cap-passenger-reaction",
+        "published": "Sat, 19 Dec 2026 07:00:32 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Rail fares Transport policy Transport Andy Burnham Rail transport Money Politics UK news",
+        "image": "https://i.guim.co.uk/img/media/06a71da0e48cf08ea0b8c97a4fd47ecc9415c77d/0_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=b41160336ebc6d5209398457f9e0ea12"
+      },
+      {
+        "title": "‘We should be winning’: how 2026 became Nigel Farage’s annus horribilis",
+        "link": "https://www.theguardian.com/news/2026/dec/19/we-should-be-winning-how-2026-became-nigel-farages-annus-horribilis",
+        "published": "Sat, 19 Dec 2026 06:50:21 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Nigel Farage Reform UK Party funding Politics UK news Local politics Restore Britain",
+        "image": "https://i.guim.co.uk/img/media/2cad9221591dc08843aa6252d545b8132beb1868/735_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=99ac6462c06464a33b1dc968fbe9fca8"
+      },
       {
         "title": "Ten lessons for leaders and for life – from the man who rescued Barcelona | Elena Moya i Pereira",
         "link": "https://www.theguardian.com/commentisfree/2026/dec/19/barcelona-catalonia-mayor-president-pasqual-maragall-death-lessons-socialism-celebration",
@@ -196,31 +223,13 @@
         "image": "https://i.guim.co.uk/img/media/6467c413b6ded14b65c9620b1a2a1ed8987b0fdd/159_0_2457_1965/master/2457.jpg?width=140&quality=85&auto=format&fit=max&s=6091b356ef18908a91687ece149a8586"
       },
       {
-        "title": "UK politics: ‘I sent 10-year plan to the king in advance,’ says Burnham – as it happened",
-        "link": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
-        "published": "Fri, 18 Dec 2026 17:56:38 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Andy Burnham Politics UK news House of Lords King Charles III",
-        "image": "https://i.guim.co.uk/img/media/480234dc8f2c7028fe6af68979e8d67d250ec1b1/437_69_2694_2157/master/2694.jpg?width=140&quality=85&auto=format&fit=max&s=17e287692f952546070f206e7ab99299"
-      },
-      {
-        "title": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
-        "link": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention",
-        "published": "Fri, 18 Dec 2026 17:47:02 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Lords reform House of Lords Andy Burnham King Charles III Politics Constitutional reform Labour Monarchy UK news",
-        "image": "https://i.guim.co.uk/img/media/480234dc8f2c7028fe6af68979e8d67d250ec1b1/457_19_2692_2154/master/2692.jpg?width=140&quality=85&auto=format&fit=max&s=316cc2416dfbee721f6295d09c2881be"
-      },
-      {
-        "title": "‘It makes us worried about the future’: the growing fears of Britain’s Muslim communities",
-        "link": "https://www.theguardian.com/news/2026/dec/18/worried-about-future-inside-growing-security-fears-britain-muslim-communities",
-        "published": "Fri, 18 Dec 2026 17:36:42 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Islamophobia UK news Hate crime Far right Islam Politics Religion Society",
-        "image": "https://i.guim.co.uk/img/media/14fa5604779f103fd4d0380e5b1bb59895ee4292/299_0_8852_7086/master/8852.jpg?width=140&quality=85&auto=format&fit=max&s=7e6c1fa54f2117b66d594fee0862abe7"
+        "title": "Burnham vows extra police and new powers in anti-social behaviour clampdown",
+        "link": "https://news.sky.com/story/andy-burnham-announces-extra-police-and-new-powers-to-clamp-down-on-anti-social-behaviour-13625529",
+        "published": "Sat, 19 Dec 2026 02:29:00 +0000",
+        "source": "Sky News",
+        "provider": "SKY",
+        "categories": "",
+        "image": "https://e3.365dm.com/26/10/1920x1080/skynews-met-police-london_7371047.jpg?20261008080127"
       },
       {
         "title": "Blair was keen to build strong relationship with Putin, newly released files reveal",
@@ -239,15 +248,6 @@
         "provider": "SKY",
         "categories": "",
         "image": "https://e3.365dm.com/26/08/1920x1080/skynews-pasaa-sam-and-anne_7332493.png?20260827102415"
-      },
-      {
-        "title": "PM speaks to Manchester City chairman for first time since financial ruling",
-        "link": "https://news.sky.com/story/pm-speaks-to-manchester-city-chairman-for-first-time-since-financial-ruling-13624575",
-        "published": "Wed, 16 Dec 2026 19:18:00 +0000",
-        "source": "Sky News",
-        "provider": "SKY",
-        "categories": "",
-        "image": "https://e3.365dm.com/26/10/1920x1080/skynews-khaldoon-al-mubarak_7367140.jpg?20261003105649"
       },
       {
         "title": "What do the ‘biggest changes to stalking laws in a decade’ mean?",
@@ -463,6 +463,24 @@
     ],
     "ENTERTAINMENT": [
       {
+        "title": "Britain’s Got Talent icon dies aged 69 after 14-year entertainment career",
+        "link": "https://metro.co.uk/2026/12/19/britains-got-talent-icon-dies-aged-69-14-year-entertainment-career-29856801/",
+        "published": "Sat, 19 Dec 2026 08:11:13 +0000",
+        "source": "Metro",
+        "provider": "METRO",
+        "categories": "Entertainment TV Britain's Got Talent ITV",
+        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_207097706-dc64.jpg?quality=90&strip=all&w=646"
+      },
+      {
+        "title": "2026 was the year of the bizarre celebrity scandal",
+        "link": "https://metro.co.uk/2026/12/19/2026-year-bizarre-celebrity-scandal-29848859/",
+        "published": "Sat, 19 Dec 2026 06:00:00 +0000",
+        "source": "Metro",
+        "provider": "METRO",
+        "categories": "Entertainment Showbiz Brooklyn Beckham Chappell Roan David Beckham Jim Carrey Katie Price Kelly Clarkson Steven Bartlett Victoria Beckham",
+        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_324231244-764f.jpg?quality=90&strip=all&w=646"
+      },
+      {
         "title": "Anton Du Beke’s wife left in tears on holiday over crushing health battle",
         "link": "https://metro.co.uk/2026/12/18/anton-du-bekes-wife-left-tears-holiday-crushing-health-battle-29856260/",
         "published": "Fri, 18 Dec 2026 18:00:00 +0000",
@@ -499,15 +517,6 @@
         "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_324599334-38a3.jpg?quality=90&strip=all&w=646"
       },
       {
-        "title": "Adam Peaty vows estranged family will ‘never meet newborn daughter’",
-        "link": "https://metro.co.uk/2026/12/18/adam-peaty-vows-estranged-family-will-never-meet-newborn-daughter-29855958/",
-        "published": "Fri, 18 Dec 2026 14:01:23 +0000",
-        "source": "Metro",
-        "provider": "METRO",
-        "categories": "Entertainment Showbiz Adam Peaty Gordon Ramsay",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_306619221-ab86.jpg?quality=90&strip=all&w=646"
-      },
-      {
         "title": "‘We found an amazing Bond’: a sequel to 007 First Light is in development",
         "link": "https://www.theguardian.com/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development",
         "published": "Fri, 18 Dec 2026 14:00:10 GMT",
@@ -515,15 +524,6 @@
         "provider": "GUARDIAN",
         "categories": "Games Action games Culture Doja Cat",
         "image": "https://i.guim.co.uk/img/media/9dd3538778503aa26c46570594f71fe6d1075036/215_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=6df29c25abea7df1864234725fcf3bb4"
-      },
-      {
-        "title": "Stormzy sounds exactly like Homer Simpson as he’s blindsided by a goose",
-        "link": "https://metro.co.uk/2026/12/18/stormzy-sounds-exactly-like-homer-simpson-attacked-a-goose-29855830/",
-        "published": "Fri, 18 Dec 2026 13:50:56 +0000",
-        "source": "Metro",
-        "provider": "METRO",
-        "categories": "Entertainment Showbiz Homer Simpson Stormzy The Simpsons",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_250131810-0b18.jpg?quality=90&strip=all&w=646"
       },
       {
         "title": "Live Aid promoter Harvey Goldsmith dies",
@@ -555,6 +555,15 @@
     ],
     "STOCKS": [
       {
+        "title": "Prediction: Burberry shares to outperform the FTSE 100 in 2027",
+        "link": "https://www.twelfthmagpie.com/2026/12/19/prediction-burberry-shares-to-outperform-the-ftse-100-in-2027/",
+        "published": "Sat, 19 Dec 2026 08:06:00 +0000",
+        "source": "The Twelfth Magpie",
+        "provider": "MAGPIE",
+        "categories": "Growth Shares Investing Articles",
+        "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/11/AdobeStock_2215135273-1200x666.jpeg"
+      },
+      {
         "title": "Nvidia Stock’s Recovery Is an Uphill Battle",
         "link": "https://uk.finance.yahoo.com/m/f0ca9ce8-911a-3723-9cb0-06b52d9f23c4/nvidia-stock%E2%80%99s-recovery-is-an.html?.tsrc=rss",
         "published": "Sat, 19 Dec 2026 00:49:00 +0000",
@@ -576,15 +585,6 @@
         "title": "Rigetti and Other Quantum Stocks Suddenly Rebounded After a Rough Patch",
         "link": "https://uk.finance.yahoo.com/m/dd69c64a-e9c5-3a11-99d8-8e84b10c57dc/rigetti-and-other-quantum.html?.tsrc=rss",
         "published": "Fri, 18 Dec 2026 22:54:00 +0000",
-        "source": "Yahoo Finance",
-        "provider": "YAHOO",
-        "categories": "",
-        "image": ""
-      },
-      {
-        "title": "BC-Select Stock Indices",
-        "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223013714.html?.tsrc=rss",
-        "published": "Fri, 18 Dec 2026 22:30:13 +0000",
         "source": "Yahoo Finance",
         "provider": "YAHOO",
         "categories": "",
@@ -759,6 +759,33 @@
       "categories": {
         "UK": [
           {
+            "title": "Cambridge chancellor steps back from some duties after serious misconduct probe",
+            "link": "https://news.sky.com/story/cambridge-universitys-chancellor-steps-back-from-some-duties-after-serious-misconduct-probe-13625530",
+            "published": "Sat, 19 Dec 2026 04:50:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-lord-smith-of-finsbury_7437055.jpg?20261219050521"
+          },
+          {
+            "title": "Burnham vows extra police and new powers in anti-social behaviour clampdown",
+            "link": "https://news.sky.com/story/andy-burnham-announces-extra-police-and-new-powers-to-clamp-down-on-anti-social-behaviour-13625529",
+            "published": "Sat, 19 Dec 2026 02:29:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/26/10/1920x1080/skynews-met-police-london_7371047.jpg?20261008080127"
+          },
+          {
+            "title": "Wife of Sir Ranulph Fiennes has power of attorney suspended",
+            "link": "https://news.sky.com/story/wife-of-adventurer-sir-ranulph-fiennes-has-power-of-attorney-suspended-13625340",
+            "published": "Fri, 18 Dec 2026 15:01:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/26/10/1920x1080/skynews-sir-ranulph-fiennes_7390006.jpg?20261028164505"
+          },
+          {
             "title": "Parents who kill partners to lose rights over their children",
             "link": "https://news.sky.com/story/parents-who-kill-partner-will-automatically-lose-rights-over-children-under-jades-law-13624904",
             "published": "Fri, 18 Dec 2026 03:29:00 +0000",
@@ -775,15 +802,6 @@
             "provider": "SKY",
             "categories": "",
             "image": "https://e3.365dm.com/26/12/1920x1080/skynews-norfolk-thorpe-st-andrew-school_7436595.jpg?20261218150023"
-          },
-          {
-            "title": "Wife of Sir Ranulph Fiennes has power of attorney suspended",
-            "link": "https://news.sky.com/story/wife-of-adventurer-sir-ranulph-fiennes-has-power-of-attorney-suspended-13625340",
-            "published": "Fri, 18 Dec 2026 15:01:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/26/10/1920x1080/skynews-sir-ranulph-fiennes_7390006.jpg?20261028164505"
           },
           {
             "title": "Ex-England captain charged with assaulting police officer",
@@ -829,36 +847,9 @@
             "provider": "SKY",
             "categories": "",
             "image": "https://e3.365dm.com/26/06/1920x1080/skynews-poland-dealz_7264248.jpg?20261130100816"
-          },
-          {
-            "title": "Tiger victim's parents disappointed by medics who 'disrespected' his body",
-            "link": "https://news.sky.com/story/tiger-victims-parents-disappointed-by-medics-who-disrespected-his-body-13625101",
-            "published": "Thu, 17 Dec 2026 21:15:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/26/10/1920x1080/skynews-william-chapman-tiger_7376418.jpg?20261013230801"
-          },
-          {
-            "title": "Strongest Black Friday effect for three years fails to ignite retail sales",
-            "link": "https://news.sky.com/story/strongest-black-friday-effect-for-three-years-fails-to-ignite-retail-sales-13625177",
-            "published": "Fri, 18 Dec 2026 05:44:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/26/11/1920x1080/skynews-black-friday-shop-oxford-street_7417796.jpg?20261127122826"
           }
         ],
         "WORLD": [
-          {
-            "title": "German states back motion which could lead to ban of far-right AfD party",
-            "link": "https://news.sky.com/story/german-states-back-motion-which-could-lead-to-ban-of-far-right-afd-party-13625362",
-            "published": "Fri, 18 Dec 2026 15:46:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-germany-afd_7436663.jpg?20261218155551"
-          },
           {
             "title": "US soldier who bet over $400k on Maduro's capture found guilty of wire fraud",
             "link": "https://news.sky.com/story/us-soldier-who-helped-capture-nicolas-maduro-guilty-of-wire-fraud-after-betting-over-400k-on-his-removal-13625528",
@@ -867,6 +858,15 @@
             "provider": "SKY",
             "categories": "",
             "image": "https://e3.365dm.com/26/12/1920x1080/skynews-gannon-ken-van-dyke_7437053.jpg?20261219015658"
+          },
+          {
+            "title": "German states back motion which could lead to ban of far-right AfD party",
+            "link": "https://news.sky.com/story/german-states-back-motion-which-could-lead-to-ban-of-far-right-afd-party-13625362",
+            "published": "Fri, 18 Dec 2026 15:46:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-germany-afd_7436663.jpg?20261218155551"
           },
           {
             "title": "Israel approves new West Bank settler plans - but orders illegal homes evacuation",
@@ -942,6 +942,15 @@
           }
         ],
         "POLITICS": [
+          {
+            "title": "Burnham vows extra police and new powers in anti-social behaviour clampdown",
+            "link": "https://news.sky.com/story/andy-burnham-announces-extra-police-and-new-powers-to-clamp-down-on-anti-social-behaviour-13625529",
+            "published": "Sat, 19 Dec 2026 02:29:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/26/10/1920x1080/skynews-met-police-london_7371047.jpg?20261008080127"
+          },
           {
             "title": "Blair was keen to build strong relationship with Putin, newly released files reveal",
             "link": "https://news.sky.com/story/blair-was-keen-to-build-strong-relationship-with-putin-newly-released-files-reveal-13624701",
@@ -1312,7 +1321,7 @@
         },
         "POLITICS": {
           "ok": true,
-          "count": 9
+          "count": 10
         },
         "BUSINESS": {
           "ok": true,
@@ -1561,7 +1570,7 @@
           {
             "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
             "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-            "published": "Sat, 19 Dec 2026 05:08:46 GMT",
+            "published": "Sat, 19 Dec 2026 06:49:56 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
             "categories": "El Niño southern oscillation Peru Paraguay Americas Environment World news Climate crisis Flooding",
@@ -1696,6 +1705,15 @@
         ],
         "POLITICS": [
           {
+            "title": "The UK’s House of Lords has been around for 700 years. Can it be abolished just like that?",
+            "link": "https://www.theguardian.com/uk-news/2026/dec/19/can-andy-burnham-abolish-uk-house-of-lords",
+            "published": "Sat, 19 Dec 2026 08:00:30 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "UK news House of Lords Andy Burnham Labour Politics King Charles III Monarchy",
+            "image": "https://i.guim.co.uk/img/media/87917c807d12ef322a6597e34f92f19ad6b9c6f0/310_0_7130_5704/master/7130.jpg?width=140&quality=85&auto=format&fit=max&s=1d41de324f69ef339d974696fcf63dff"
+          },
+          {
             "title": "UK politics: ‘I sent 10-year plan to the king in advance,’ says Burnham – as it happened",
             "link": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
             "published": "Fri, 18 Dec 2026 17:56:38 GMT",
@@ -1748,15 +1766,6 @@
             "provider": "GUARDIAN",
             "categories": "Global development Home Office AI (artificial intelligence) Technology Immigration and asylum UK news Migration and development Migration Facial recognition World news Politics",
             "image": "https://i.guim.co.uk/img/media/39952824b3751d8fe2de000c9f6162a4e0db60ca/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=1b5e85e98436a7e71984761b9cc892a8"
-          },
-          {
-            "title": "UK senate would have 400 members, says PM as he vows to consult King Charles",
-            "link": "https://www.theguardian.com/politics/2026/dec/18/burnham-proposes-400-member-uk-senate-consult-king-charles-lords",
-            "published": "Fri, 18 Dec 2026 08:52:43 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Lords reform House of Lords Andy Burnham UK news Politics Monarchy King Charles III Constitutional reform",
-            "image": "https://i.guim.co.uk/img/media/7abc5163e0b46da11e7ec537d83a74954fef18a4/886_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=6ce3074186d34cdee0bcd65bbd846d5f"
           },
           {
             "title": "Ten lessons for leaders and for life – from the man who rescued Barcelona | Elena Moya i Pereira",
@@ -1822,6 +1831,24 @@
             "image": "https://i.guim.co.uk/img/media/9da08b53b1de57c6714b2d31a4823c97299d0378/148_0_4680_3744/master/4680.jpg?width=140&quality=85&auto=format&fit=max&s=b3155e60659e6265b7c6169d914d86bf"
           },
           {
+            "title": "End of the line for extortionate fares? Passengers react to Burnham’s rail plans",
+            "link": "https://www.theguardian.com/money/2026/dec/19/andy-burnham-rail-fare-cap-passenger-reaction",
+            "published": "Sat, 19 Dec 2026 07:00:32 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Rail fares Transport policy Transport Andy Burnham Rail transport Money Politics UK news",
+            "image": "https://i.guim.co.uk/img/media/06a71da0e48cf08ea0b8c97a4fd47ecc9415c77d/0_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=b41160336ebc6d5209398457f9e0ea12"
+          },
+          {
+            "title": "‘We should be winning’: how 2026 became Nigel Farage’s annus horribilis",
+            "link": "https://www.theguardian.com/news/2026/dec/19/we-should-be-winning-how-2026-became-nigel-farages-annus-horribilis",
+            "published": "Sat, 19 Dec 2026 06:50:21 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Nigel Farage Reform UK Party funding Politics UK news Local politics Restore Britain",
+            "image": "https://i.guim.co.uk/img/media/2cad9221591dc08843aa6252d545b8132beb1868/735_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=99ac6462c06464a33b1dc968fbe9fca8"
+          },
+          {
             "title": "‘It makes us worried about the future’: the growing fears of Britain’s Muslim communities",
             "link": "https://www.theguardian.com/news/2026/dec/18/worried-about-future-inside-growing-security-fears-britain-muslim-communities",
             "published": "Fri, 18 Dec 2026 17:36:42 GMT",
@@ -1838,24 +1865,6 @@
             "provider": "GUARDIAN",
             "categories": "Lords reform House of Lords Politics UK news King Charles III Monarchy Andy Burnham",
             "image": "https://i.guim.co.uk/img/media/24ed2855507af57b9e516af96cfc52a24c02694c/730_0_4468_3574/master/4468.jpg?width=140&quality=85&auto=format&fit=max&s=666cc8b9693ce56901d22a043f577a43"
-          },
-          {
-            "title": "Recent bans over lobbying rules put behaviour of peers at heart of Lords debate",
-            "link": "https://www.theguardian.com/politics/2026/dec/18/bans-lobbying-rules-behaviour-peers-heart-of-lords-debate",
-            "published": "Fri, 18 Dec 2026 14:23:03 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Politics House of Lords Lobbying Lords reform Richard Dannatt UK news",
-            "image": "https://i.guim.co.uk/img/media/b2b0a3794106898559d29087a40e9e2f12dfc8c8/981_0_6766_5413/master/6766.jpg?width=140&quality=85&auto=format&fit=max&s=7d0d5db0236cb558b302a77efbdaf8a6"
-          },
-          {
-            "title": "Plenty to cheer for climate in 10-year plan but key questions left unanswered",
-            "link": "https://www.theguardian.com/environment/2026/dec/18/10-year-plan-climate-environment-nature",
-            "published": "Fri, 18 Dec 2026 06:00:04 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Environment policy Andy Burnham Labour Energy efficiency Renewable energy Oil Fossil fuels Energy Carbon capture and storage (CCS) Greenhouse gas emissions Climate crisis Electric, hybrid and low-emission cars Conservation Water Environment Politics UK news",
-            "image": "https://i.guim.co.uk/img/media/2d375aa34b1f8c5118382b85d07e3bb722412f40/693_0_6830_5464/master/6830.jpg?width=140&quality=85&auto=format&fit=max&s=9d9d9f0f8d6fb1d817e574832dffc714"
           },
           {
             "title": "Martin Rowson on King Charles’s intervention on the House of Lords – cartoon",
@@ -2797,15 +2806,6 @@
             "provider": "METRO",
             "categories": "News UK Buckingham Palace Charlie Chaplin Gordon Ramsay King Charles III London Marlon Brando Restaurants Winston Churchill",
             "image": "https://metro.co.uk/wp-content/uploads/2026/11/SEI_320073414-5fa5.jpg?quality=90&strip=all&w=646"
-          },
-          {
-            "title": "‘Prettiest Italian island’ has quaint streets, volcanic beaches — and hardly any crowds",
-            "link": "https://metro.co.uk/2026/12/18/prettiest-italian-island-quaint-streets-volcanic-beaches-hardly-crowds-29855521/",
-            "published": "Fri, 18 Dec 2026 13:28:31 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "Lifestyle Travel Europe Travel Italy Travel Inspiration",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_324586189-ac01.jpg?quality=90&strip=all&w=646"
           }
         ],
         "POLITICS": [
@@ -3158,6 +3158,24 @@
         ],
         "ENTERTAINMENT": [
           {
+            "title": "Britain’s Got Talent icon dies aged 69 after 14-year entertainment career",
+            "link": "https://metro.co.uk/2026/12/19/britains-got-talent-icon-dies-aged-69-14-year-entertainment-career-29856801/",
+            "published": "Sat, 19 Dec 2026 08:11:13 +0000",
+            "source": "Metro",
+            "provider": "METRO",
+            "categories": "Entertainment TV Britain's Got Talent ITV",
+            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_207097706-dc64.jpg?quality=90&strip=all&w=646"
+          },
+          {
+            "title": "2026 was the year of the bizarre celebrity scandal",
+            "link": "https://metro.co.uk/2026/12/19/2026-year-bizarre-celebrity-scandal-29848859/",
+            "published": "Sat, 19 Dec 2026 06:00:00 +0000",
+            "source": "Metro",
+            "provider": "METRO",
+            "categories": "Entertainment Showbiz Brooklyn Beckham Chappell Roan David Beckham Jim Carrey Katie Price Kelly Clarkson Steven Bartlett Victoria Beckham",
+            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_324231244-764f.jpg?quality=90&strip=all&w=646"
+          },
+          {
             "title": "Anton Du Beke’s wife left in tears on holiday over crushing health battle",
             "link": "https://metro.co.uk/2026/12/18/anton-du-bekes-wife-left-tears-holiday-crushing-health-battle-29856260/",
             "published": "Fri, 18 Dec 2026 18:00:00 +0000",
@@ -3318,24 +3336,6 @@
             "provider": "METRO",
             "categories": "Entertainment TV BBC Ellie Taylor Lacey Turner Strictly Come Dancing",
             "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_314195603-4dce-e1797418742521.jpg?quality=90&strip=all&w=646"
-          },
-          {
-            "title": "Two Strictly Come Dancing finalists promise to get tattoos if they win show",
-            "link": "https://metro.co.uk/2026/12/16/two-strictly-come-dancing-finalists-promise-get-tattoos-win-show-29852889/",
-            "published": "Wed, 16 Dec 2026 19:00:00 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "Entertainment TV Delta Goodrem Exclusive Kai Widdrington Katya Jones Strictly Come Dancing",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI324411957-ef03.jpg?quality=90&strip=all&w=646"
-          },
-          {
-            "title": "Justin Timberlake addresses Britney Spears’ abortion after she said ‘he didn’t want to be a father’",
-            "link": "https://metro.co.uk/2026/12/16/justin-timberlake-addresses-britney-spears-abortion-29852972/",
-            "published": "Wed, 16 Dec 2026 15:59:23 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "Entertainment Showbiz Britney Spears Justin Timberlake",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_323874893-5cb1-e1797435712968.jpg?quality=90&strip=all&w=646"
           }
         ]
       },
@@ -3346,7 +3346,7 @@
         },
         "WORLD": {
           "ok": true,
-          "count": 19
+          "count": 18
         },
         "POLITICS": {
           "ok": true,
@@ -3475,6 +3475,15 @@
         "STOCK_MARKET": [],
         "STOCKS": [
           {
+            "title": "Prediction: Burberry shares to outperform the FTSE 100 in 2027",
+            "link": "https://www.twelfthmagpie.com/2026/12/19/prediction-burberry-shares-to-outperform-the-ftse-100-in-2027/?.tsrc=rss",
+            "published": "Sat, 19 Dec 2026 08:06:00 +0000",
+            "source": "Yahoo Finance",
+            "provider": "YAHOO",
+            "categories": "",
+            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/11/AdobeStock_2215135273-1200x666.jpeg"
+          },
+          {
             "title": "Nvidia Stock’s Recovery Is an Uphill Battle",
             "link": "https://uk.finance.yahoo.com/m/f0ca9ce8-911a-3723-9cb0-06b52d9f23c4/nvidia-stock%E2%80%99s-recovery-is-an.html?.tsrc=rss",
             "published": "Sat, 19 Dec 2026 00:49:00 +0000",
@@ -3539,7 +3548,7 @@
           },
           {
             "title": "Hepsiburada Announces Intent to Delist American Depositary Shares from NASDAQ and Deregister with the SEC",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/hepsiburada-announces-intent-delist-american-220000902.html?.tsrc=rss",
+            "link": "https://uk.finance.yahoo.com/news/hepsiburada-announces-intent-delist-american-220000840.html?.tsrc=rss",
             "published": "Fri, 18 Dec 2026 22:00:00 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
@@ -3548,12 +3557,12 @@
           },
           {
             "title": "Bragg Gaming Group Receives NASDAQ Notification Regarding Minimum Bid Price Deficiency",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/bragg-gaming-group-receives-nasdaq-220000547.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/bragg-gaming-group-receives-nasdaq-220000547.html",
             "published": "Fri, 18 Dec 2026 22:00:00 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
-            "image": ""
+            "image": "https://s.yimg.com/lo/mysterio/api/85dae19375e11933b01e3e077eae9c48484c38cfb103541e1de927892912f325/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbusiness-wire.com%2F2a5a7d7c1c1d2e85357a665b9a448b1d.jpg"
           },
           {
             "title": "Early Entry On Cloudflare Stock Kept It Profitable When It Came Back To Earth",
@@ -3568,15 +3577,6 @@
             "title": "Stock Market Today: Dow Jumps 600, Nasdaq Extends Rally; BlackBerry, Carnival Surge",
             "link": "https://uk.finance.yahoo.com/m/acf2efb4-8ba2-3f9e-9ab0-fc3070256a92/stock-market-today%3A-dow-jumps.html?.tsrc=rss",
             "published": "Fri, 18 Dec 2026 21:49:32 +0000",
-            "source": "Yahoo Finance",
-            "provider": "YAHOO",
-            "categories": "",
-            "image": ""
-          },
-          {
-            "title": "Markets close out a roller-coaster week as chip stocks rebound",
-            "link": "https://finance.yahoo.com/video/markets-close-out-a-roller-coaster-week-as-chip-stocks-rebound-213031565.html?.tsrc=rss",
-            "published": "Fri, 18 Dec 2026 21:30:31 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
@@ -3781,15 +3781,6 @@
             "image": ""
           },
           {
-            "title": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns",
-            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
-            "published": "Thu, 17 Dec 2026 12:49:58 GMT",
-            "source": "Reuters",
-            "provider": "REUTERS",
-            "categories": "",
-            "image": ""
-          },
-          {
             "title": "US stocks jump with tech; US yields, dollar also rise",
             "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5",
             "published": "Thu, 17 Dec 2026 01:18:36 GMT",
@@ -3842,6 +3833,15 @@
             "provider": "REUTERS",
             "categories": "",
             "image": ""
+          },
+          {
+            "title": "AI reality check shifts Asia 2027 IPO spotlight to safer bets",
+            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX1hNbTgxc1YyTkdDS0RCNzQ4eTgxUFBPTnJDRnVyaXd6MXh1Yy1qVG4xNV9KcjUzajh5YUpBbDc5VUdyZFJrRVNwU1doUnI4cldIZUstLW5aaWtpN0IwVHBqY2FXcGxiME1XZUxTS0RDRm9pYlVReTFITmxrRFNBYUdpS2RQcVl3YTlEUzlXeUNiVXVjZHZ2aHJDRm01Z2FKTVoyOVB3aVBrTGFlVDNEMg?oc=5",
+            "published": "Tue, 15 Dec 2026 02:11:00 GMT",
+            "source": "Reuters",
+            "provider": "REUTERS",
+            "categories": "",
+            "image": ""
           }
         ]
       },
@@ -3865,6 +3865,15 @@
     "MAGPIE": {
       "categories": {
         "STOCKS": [
+          {
+            "title": "Prediction: Burberry shares to outperform the FTSE 100 in 2027",
+            "link": "https://www.twelfthmagpie.com/2026/12/19/prediction-burberry-shares-to-outperform-the-ftse-100-in-2027/",
+            "published": "Sat, 19 Dec 2026 08:06:00 +0000",
+            "source": "The Twelfth Magpie",
+            "provider": "MAGPIE",
+            "categories": "Growth Shares Investing Articles",
+            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/11/AdobeStock_2215135273-1200x666.jpeg"
+          },
           {
             "title": "How feasible is a 9% passive income return in a Stocks and Shares ISA?",
             "link": "https://www.twelfthmagpie.com/2026/12/18/how-feasible-is-a-9-passive-income-return-in-a-stocks-and-shares-isa/",
@@ -3945,15 +3954,6 @@
             "provider": "MAGPIE",
             "categories": "Investing Articles Value Shares",
             "image": "https://www.twelfthmagpie.com/wp-content/uploads/2022/10/Houses-of-Parliament.jpg"
-          },
-          {
-            "title": "Are Lloyds or National Grid shares the best way to generate dividend income and growth in 2027?",
-            "link": "https://www.twelfthmagpie.com/2026/12/18/are-lloyds-shares-or-national-grid-the-best-way-to-generate-dividend-income-and-growth-in-2027/",
-            "published": "Fri, 18 Dec 2026 07:19:00 +0000",
-            "source": "The Twelfth Magpie",
-            "provider": "MAGPIE",
-            "categories": "Dividend Shares Investing Articles",
-            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/11/AdobeStock_2223073894-1200x675.jpeg"
           }
         ]
       },
@@ -3969,5 +3969,5 @@
       }
     }
   },
-  "stocksUpdated": "2026-12-19T05:25:57.038Z"
+  "stocksUpdated": "2026-12-19T08:30:32.229Z"
 }
