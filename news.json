@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T23:34:04.193Z",
+  "updated": "2026-12-19T02:35:12.781Z",
   "categories": {
     "UK": [
       {
@@ -95,9 +95,18 @@
     ],
     "WORLD": [
       {
+        "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+        "link": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+        "published": "Sat, 19 Dec 2026 01:17:07 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "South Korea North Korea Lee Jae Myung Kim Jong-un Donald Trump Trump administration Asia Pacific US politics",
+        "image": "https://i.guim.co.uk/img/media/e0018e5b32435840e823cc01d5950dd5867598d9/229_0_3339_2672/master/3339.jpg?width=140&quality=85&auto=format&fit=max&s=3b36015f74147d91b08914053d50c828"
+      },
+      {
         "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
         "link": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
-        "published": "Fri, 18 Dec 2026 22:26:37 GMT",
+        "published": "Sat, 19 Dec 2026 00:16:00 GMT",
         "source": "The Guardian",
         "provider": "GUARDIAN",
         "categories": "Space Australia news International Space Station",
@@ -120,15 +129,6 @@
         "provider": "GUARDIAN",
         "categories": "Trump administration US immigration US news United Nations Equatorial Guinea Eritrea US politics Africa",
         "image": "https://i.guim.co.uk/img/media/7ed364a2f3e83f4e855b77a14807ebc4f3a06742/336_0_3363_2691/master/3363.jpg?width=140&quality=85&auto=format&fit=max&s=d19c72aad785e1a8dea0d253c95520d3"
-      },
-      {
-        "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-        "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-        "published": "Fri, 18 Dec 2026 19:23:13 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "El Niño southern oscillation Peru Paraguay Americas Environment World news",
-        "image": "https://i.guim.co.uk/img/media/fff9b22904fe63977fc7baedd48818fde0425f3a/557_0_5574_4459/master/5574.jpg?width=140&quality=85&auto=format&fit=max&s=69ef1a554613e00e2fc44d16e974d08e"
       },
       {
         "title": "German states back motion which could lead to ban of far-right AfD party",
@@ -297,15 +297,6 @@
         "image": "https://e3.365dm.com/26/12/1920x1080/skynews-pylon-uk_7436556.jpg?20261218141951"
       },
       {
-        "title": "Woman jailed over £591k fraud that ruined lives, marriage and business",
-        "link": "https://metro.co.uk/2026/12/18/woman-jailed-591k-fraud-ruined-lives-marriage-business-29855667/",
-        "published": "Fri, 18 Dec 2026 11:28:29 +0000",
-        "source": "Metro",
-        "provider": "METRO",
-        "categories": "News UK Crime News Devon and Cornwall Police",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_324526595-af90.jpg?quality=90&strip=all&w=646"
-      },
-      {
         "title": "Lina Khan on the ‘cowardice and complicity’ of corporate America",
         "link": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
         "published": "Fri, 18 Dec 2026 11:00:05 GMT",
@@ -367,9 +358,27 @@
         "provider": "METRO",
         "categories": "News UK Business Court George Michael High Court Russia",
         "image": "https://metro.co.uk/wp-content/uploads/2026/11/PRI_79174084-feb4.jpg?quality=90&strip=all&w=646"
+      },
+      {
+        "title": "Job adverts to be legally required to include salary information",
+        "link": "https://metro.co.uk/2026/11/05/job-adverts-legally-required-include-salary-information-29770124/",
+        "published": "Thu, 05 Nov 2026 22:30:00 +0000",
+        "source": "Metro",
+        "provider": "METRO",
+        "categories": "News Politics Andy Burnham British Government Business Work",
+        "image": "https://metro.co.uk/wp-content/uploads/2026/11/SEI_305078487-3c32.jpg?quality=90&strip=all&w=646"
       }
     ],
     "TECH": [
+      {
+        "title": "Daily horoscope December 19, 2026: Today’s predictions for your star sign",
+        "link": "https://metro.co.uk/2026/12/19/daily-horoscope-december-19-2026-predictions-star-sign-29842551/",
+        "published": "Sat, 19 Dec 2026 00:01:00 +0000",
+        "source": "Metro",
+        "provider": "METRO",
+        "categories": "Horoscopes Lifestyle Aquarius Aries Astrology Cancer (star sign) Capricorn Gemini Leo Libra Pisces Sagittarius Scorpio Taurus Virgo",
+        "image": "https://metro.co.uk/wp-content/uploads/2023/04/new-horoscope-2023-02-a5db.gif?w=646"
+      },
       {
         "title": "Anthropic paid UK staff £1.2m on average last year",
         "link": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
@@ -450,15 +459,6 @@
         "provider": "SKY",
         "categories": "",
         "image": "https://e3.365dm.com/26/12/1920x1080/skynews-grok-ai_7436229.jpg?20261218052317"
-      },
-      {
-        "title": "Cyber attacks could cut off entire cities, warns Canadian PM",
-        "link": "https://news.sky.com/story/cyber-attacks-could-cut-off-entire-cities-warns-canadian-pm-13625063",
-        "published": "Thu, 17 Dec 2026 19:42:00 +0000",
-        "source": "Sky News",
-        "provider": "SKY",
-        "categories": "",
-        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-mark-carney-canada_7436003.jpg?20261217201918"
       }
     ],
     "ENTERTAINMENT": [
@@ -555,6 +555,24 @@
     ],
     "STOCKS": [
       {
+        "title": "Nvidia Stock’s Recovery Is an Uphill Battle",
+        "link": "https://uk.finance.yahoo.com/m/f0ca9ce8-911a-3723-9cb0-06b52d9f23c4/nvidia-stock%E2%80%99s-recovery-is-an.html?.tsrc=rss",
+        "published": "Sat, 19 Dec 2026 00:49:00 +0000",
+        "source": "Yahoo Finance",
+        "provider": "YAHOO",
+        "categories": "",
+        "image": ""
+      },
+      {
+        "title": "GoodVision AI Rings the Nasdaq Closing Bell to Celebrate Its Listing",
+        "link": "https://finance.yahoo.com/technology/ai/articles/goodvision-ai-rings-nasdaq-closing-004400918.html?.tsrc=rss",
+        "published": "Sat, 19 Dec 2026 00:44:00 +0000",
+        "source": "Yahoo Finance",
+        "provider": "YAHOO",
+        "categories": "",
+        "image": ""
+      },
+      {
         "title": "Rigetti and Other Quantum Stocks Suddenly Rebounded After a Rough Patch",
         "link": "https://uk.finance.yahoo.com/m/dd69c64a-e9c5-3a11-99d8-8e84b10c57dc/rigetti-and-other-quantum.html?.tsrc=rss",
         "published": "Fri, 18 Dec 2026 22:54:00 +0000",
@@ -567,24 +585,6 @@
         "title": "BC-Select Stock Indices",
         "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223013714.html?.tsrc=rss",
         "published": "Fri, 18 Dec 2026 22:30:13 +0000",
-        "source": "Yahoo Finance",
-        "provider": "YAHOO",
-        "categories": "",
-        "image": ""
-      },
-      {
-        "title": "Wall Street stocks rally rolls on",
-        "link": "https://uk.finance.yahoo.com/news/asian-stock-markets-head-weekend-024227585.html?.tsrc=rss",
-        "published": "Fri, 18 Dec 2026 22:12:14 +0000",
-        "source": "Yahoo Finance",
-        "provider": "YAHOO",
-        "categories": "",
-        "image": ""
-      },
-      {
-        "title": "RELX (LSE:REL) Stock Trades Below Fair Value After AI Optimism",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/relx-lse-rel-stock-trades-220945263.html?.tsrc=rss",
-        "published": "Fri, 18 Dec 2026 22:09:45 +0000",
         "source": "Yahoo Finance",
         "provider": "YAHOO",
         "categories": "",
@@ -627,18 +627,18 @@
         "image": "https://www.twelfthmagpie.com/wp-content/uploads/2024/03/Shopping-1200x675.jpg"
       },
       {
-        "title": "French economic recovery on hold as central bank downgrades outlook",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQXltTW0xYjUxMHVuYXlfUGUwd292TW5UbjR5c19Hc3hsTWRpcXFvMjNjQi1EWTVIdVRkd1pCODUwamE0dF9KWHRSallUbl9fUHd1eWZtWExZbmM3SVozZ085cVo2c054b2ZHVHhEekVGN2tfV1ZnbWtydm1hS0RPTGJrNGh4RXdMVTFPQ0FmdFE2TmxkRG9sNkRPdW9TRXFoWUhvWkx2bFh3ckd2VVRnZzR3?oc=5",
-        "published": "Fri, 18 Dec 2026 09:57:47 GMT",
+        "title": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5",
+        "published": "Fri, 18 Dec 2026 11:11:53 GMT",
         "source": "Reuters",
         "provider": "REUTERS",
         "categories": "",
         "image": ""
       },
       {
-        "title": "European shares rebound as tech, commodity stocks gain; ECB raises rates",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcHZmRGNyVjVzOG5TN3dfMFY1Q3hRSEtNQjViejdCUnJhZjZMU3EyNTJlY0Y2UW1GNG9iTzZpT3BwT09sM3RuWnZ5V1A0UW9yUXpVb1RiblpfeVpNSk15T3VORkJqcDNFLVQteG9SMlNBRFlzNlY2R2w4NGdSM3p4QVNFM3RMdUhKbmN6cUFtZy1TanFWRmNIRHR4TmZLQ2Z1VzVrNVdibw?oc=5",
-        "published": "Thu, 17 Dec 2026 17:41:28 GMT",
+        "title": "French economic recovery on hold as central bank downgrades outlook",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQXltTW0xYjUxMHVuYXlfUGUwd292TW5UbjR5c19Hc3hsTWRpcXFvMjNjQi1EWTVIdVRkd1pCODUwamE0dF9KWHRSallUbl9fUHd1eWZtWExZbmM3SVozZ085cVo2c054b2ZHVHhEekVGN2tfV1ZnbWtydm1hS0RPTGJrNGh4RXdMVTFPQ0FmdFE2TmxkRG9sNkRPdW9TRXFoWUhvWkx2bFh3ckd2VVRnZzR3?oc=5",
+        "published": "Fri, 18 Dec 2026 09:57:47 GMT",
         "source": "Reuters",
         "provider": "REUTERS",
         "categories": "",
@@ -697,11 +697,10 @@
         "status": "healthy",
         "liveProviders": [
           "SKY",
-          "GUARDIAN"
-        ],
-        "failedProviders": [
+          "GUARDIAN",
           "METRO"
         ],
+        "failedProviders": [],
         "retainedPrevious": 0,
         "count": 10
       },
@@ -1605,6 +1604,15 @@
             "image": "https://i.guim.co.uk/img/media/c52384bf5d8dfddb331c0fccdc9e88f1a667dfb1/390_0_3903_3123/master/3903.jpg?width=140&quality=85&auto=format&fit=max&s=3e3e8d5716c584696716b6e8aa5b606e"
           },
           {
+            "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+            "link": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+            "published": "Sat, 19 Dec 2026 01:17:07 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "South Korea North Korea Lee Jae Myung Kim Jong-un Donald Trump Trump administration Asia Pacific US politics",
+            "image": "https://i.guim.co.uk/img/media/e0018e5b32435840e823cc01d5950dd5867598d9/229_0_3339_2672/master/3339.jpg?width=140&quality=85&auto=format&fit=max&s=3b36015f74147d91b08914053d50c828"
+          },
+          {
             "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
             "link": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
             "published": "Fri, 18 Dec 2026 19:13:43 GMT",
@@ -1641,18 +1649,9 @@
             "image": "https://i.guim.co.uk/img/media/84f30d4adbcfa41fee44763d0d67e0ec9cf30c1b/320_0_2678_2143/master/2678.jpg?width=140&quality=85&auto=format&fit=max&s=47af7a24c369f5a67c6540e1e041bfa5"
           },
           {
-            "title": "Japan announces record defence spending as it tells citizens to prepare for conflict",
-            "link": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict",
-            "published": "Fri, 18 Dec 2026 10:14:12 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Japan China Asia Pacific World news",
-            "image": "https://i.guim.co.uk/img/media/e689158a6a7a041a11675180d58a839ca6294f94/86_0_4846_3878/master/4846.jpg?width=140&quality=85&auto=format&fit=max&s=4ff91d1a7eaf4d4564625efae0af70eb"
-          },
-          {
             "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
             "link": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
-            "published": "Fri, 18 Dec 2026 22:26:37 GMT",
+            "published": "Sat, 19 Dec 2026 00:16:00 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
             "categories": "Space Australia news International Space Station",
@@ -3144,35 +3143,17 @@
             "provider": "METRO",
             "categories": "Lifestyle Shopping Aldi Christmas Foodie Lidl Morrisons Supermarkets",
             "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_324598725-0bbf.jpg?quality=90&strip=all&w=646"
-          },
-          {
-            "title": "Woman jailed over £591k fraud that ruined lives, marriage and business",
-            "link": "https://metro.co.uk/2026/12/18/woman-jailed-591k-fraud-ruined-lives-marriage-business-29855667/",
-            "published": "Fri, 18 Dec 2026 11:28:29 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "News UK Crime News Devon and Cornwall Police",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_324526595-af90.jpg?quality=90&strip=all&w=646"
           }
         ],
         "TECH": [
           {
-            "title": "Man, 103, can’t get a passport because a computer glitch thinks he’s three",
-            "link": "https://metro.co.uk/2026/12/18/man-103-cant-get-a-passport-a-computer-glitch-thinks-three-29855472/",
-            "published": "Fri, 18 Dec 2026 10:40:21 +0000",
+            "title": "Daily horoscope December 19, 2026: Today’s predictions for your star sign",
+            "link": "https://metro.co.uk/2026/12/19/daily-horoscope-december-19-2026-predictions-star-sign-29842551/",
+            "published": "Sat, 19 Dec 2026 00:01:00 +0000",
             "source": "Metro",
             "provider": "METRO",
-            "categories": "News",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_324587085-fcd4.jpg?quality=90&strip=all&w=646"
-          },
-          {
-            "title": "Villages ‘renamed’ in protest against data centre – with billboards designed by AI",
-            "link": "https://metro.co.uk/2026/12/18/villages-renamed-protest-data-centre-billboards-designed-ai-29853791/",
-            "published": "Fri, 18 Dec 2026 10:40:04 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "News Weird Artificial Intelligence Norfolk",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/12/coverimages56247877-a631.jpg?quality=90&strip=all&w=646"
+            "categories": "Horoscopes Lifestyle Aquarius Aries Astrology Cancer (star sign) Capricorn Gemini Leo Libra Pisces Sagittarius Scorpio Taurus Virgo",
+            "image": "https://metro.co.uk/wp-content/uploads/2023/04/new-horoscope-2023-02-a5db.gif?w=646"
           }
         ],
         "ENTERTAINMENT": [
@@ -3373,12 +3354,11 @@
         },
         "BUSINESS": {
           "ok": true,
-          "count": 20
+          "count": 19
         },
         "TECH": {
-          "ok": false,
-          "count": 0,
-          "reason": "No correctly classified live stories"
+          "ok": true,
+          "count": 1
         },
         "ENTERTAINMENT": {
           "ok": true,
@@ -3495,6 +3475,24 @@
         "STOCK_MARKET": [],
         "STOCKS": [
           {
+            "title": "Nvidia Stock’s Recovery Is an Uphill Battle",
+            "link": "https://uk.finance.yahoo.com/m/f0ca9ce8-911a-3723-9cb0-06b52d9f23c4/nvidia-stock%E2%80%99s-recovery-is-an.html?.tsrc=rss",
+            "published": "Sat, 19 Dec 2026 00:49:00 +0000",
+            "source": "Yahoo Finance",
+            "provider": "YAHOO",
+            "categories": "",
+            "image": ""
+          },
+          {
+            "title": "GoodVision AI Rings the Nasdaq Closing Bell to Celebrate Its Listing",
+            "link": "https://finance.yahoo.com/technology/ai/articles/goodvision-ai-rings-nasdaq-closing-004400918.html?.tsrc=rss",
+            "published": "Sat, 19 Dec 2026 00:44:00 +0000",
+            "source": "Yahoo Finance",
+            "provider": "YAHOO",
+            "categories": "",
+            "image": ""
+          },
+          {
             "title": "Rigetti and Other Quantum Stocks Suddenly Rebounded After a Rough Patch",
             "link": "https://uk.finance.yahoo.com/m/dd69c64a-e9c5-3a11-99d8-8e84b10c57dc/rigetti-and-other-quantum.html?.tsrc=rss",
             "published": "Fri, 18 Dec 2026 22:54:00 +0000",
@@ -3523,12 +3521,12 @@
           },
           {
             "title": "RELX (LSE:REL) Stock Trades Below Fair Value After AI Optimism",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/relx-lse-rel-stock-trades-220945263.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/relx-lse-rel-stock-trades-220945263.html",
             "published": "Fri, 18 Dec 2026 22:09:45 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
-            "image": ""
+            "image": "https://s.yimg.com/lo/mysterio/api/18e4f9f6745ff7bd3e74127b066ddb4f5c3be788b84983352d9035bd5d5fab1d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Fcdacd0e3080c0a83e5f8f9ac7661b427.jpg"
           },
           {
             "title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike",
@@ -3541,7 +3539,7 @@
           },
           {
             "title": "Hepsiburada Announces Intent to Delist American Depositary Shares from NASDAQ and Deregister with the SEC",
-            "link": "https://uk.finance.yahoo.com/news/hepsiburada-announces-intent-delist-american-220000840.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/hepsiburada-announces-intent-delist-american-220000902.html?.tsrc=rss",
             "published": "Fri, 18 Dec 2026 22:00:00 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
@@ -3550,12 +3548,12 @@
           },
           {
             "title": "Bragg Gaming Group Receives NASDAQ Notification Regarding Minimum Bid Price Deficiency",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/bragg-gaming-group-receives-nasdaq-220000547.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/bragg-gaming-group-receives-nasdaq-220000547.html",
             "published": "Fri, 18 Dec 2026 22:00:00 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
-            "image": ""
+            "image": "https://s.yimg.com/lo/mysterio/api/85dae19375e11933b01e3e077eae9c48484c38cfb103541e1de927892912f325/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbusiness-wire.com%2F2a5a7d7c1c1d2e85357a665b9a448b1d.jpg"
           },
           {
             "title": "Early Entry On Cloudflare Stock Kept It Profitable When It Came Back To Earth",
@@ -3577,30 +3575,12 @@
           },
           {
             "title": "Markets close out a roller-coaster week as chip stocks rebound",
-            "link": "https://finance.yahoo.com/video/markets-close-out-a-roller-coaster-week-as-chip-stocks-rebound-213031565.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/video/markets-close-out-a-roller-coaster-week-as-chip-stocks-rebound-213031565.html",
             "published": "Fri, 18 Dec 2026 21:30:31 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
-            "image": ""
-          },
-          {
-            "title": "The Nasdaq Composite Is Out of Correction Territory",
-            "link": "https://uk.finance.yahoo.com/m/d2a5b70e-590c-3476-9dcb-161a616d3747/the-nasdaq-composite-is-out.html?.tsrc=rss",
-            "published": "Fri, 18 Dec 2026 21:23:27 +0000",
-            "source": "Yahoo Finance",
-            "provider": "YAHOO",
-            "categories": "",
-            "image": ""
-          },
-          {
-            "title": "How major US stock indexes fared Friday 12/18/2026",
-            "link": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212032624.html?.tsrc=rss",
-            "published": "Fri, 18 Dec 2026 21:20:32 +0000",
-            "source": "Yahoo Finance",
-            "provider": "YAHOO",
-            "categories": "",
-            "image": ""
+            "image": "https://s.yimg.com/lo/mysterio/api/bf19fcb80599abadc827f5a5c405eea2763cdd2397375eab277347950e90afd7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fba1ad22b-3bee-48b7-86cb-b143b9e9a945_2414.jpeg"
           }
         ]
       },
@@ -3765,6 +3745,15 @@
             "image": ""
           },
           {
+            "title": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5",
+            "published": "Fri, 18 Dec 2026 11:11:53 GMT",
+            "source": "Reuters",
+            "provider": "REUTERS",
+            "categories": "",
+            "image": ""
+          },
+          {
             "title": "French economic recovery on hold as central bank downgrades outlook",
             "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQXltTW0xYjUxMHVuYXlfUGUwd292TW5UbjR5c19Hc3hsTWRpcXFvMjNjQi1EWTVIdVRkd1pCODUwamE0dF9KWHRSallUbl9fUHd1eWZtWExZbmM3SVozZ085cVo2c054b2ZHVHhEekVGN2tfV1ZnbWtydm1hS0RPTGJrNGh4RXdMVTFPQ0FmdFE2TmxkRG9sNkRPdW9TRXFoWUhvWkx2bFh3ckd2VVRnZzR3?oc=5",
             "published": "Fri, 18 Dec 2026 09:57:47 GMT",
@@ -3792,18 +3781,18 @@
             "image": ""
           },
           {
-            "title": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns",
-            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
-            "published": "Thu, 17 Dec 2026 12:49:58 GMT",
+            "title": "US bank stocks endure worst rout in decades as pitfalls multiply",
+            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRVBUTTBmaGh2VWFjSzZMa0VXSzBuRU95YVVkVlJkY0FvbmNDSjl0OTZrYy1LenBFNk0zbGg5cW9OdzJjNTRUWFpqaFZFY253THNxek5GSHcwUFZya2lzeFB6VU5DZDc5cXNlU1pualZ3bzI5UU9IS3BoVmE3bHhXdllfdzBSSGl3M0FkNXYzTXVWSHluR2hHR3c4Rkp3Vk1WV25yR09CODBxS3NCR2hIWA?oc=5",
+            "published": "Thu, 17 Dec 2026 17:05:26 GMT",
             "source": "Reuters",
             "provider": "REUTERS",
             "categories": "",
             "image": ""
           },
           {
-            "title": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally",
-            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5",
-            "published": "Thu, 17 Dec 2026 10:19:00 GMT",
+            "title": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns",
+            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
+            "published": "Thu, 17 Dec 2026 12:49:58 GMT",
             "source": "Reuters",
             "provider": "REUTERS",
             "categories": "",
@@ -3837,27 +3826,18 @@
             "image": ""
           },
           {
+            "title": "EXCLUSIVE: India to allow private stock lending deals to aid short selling, sources say",
+            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa3YtZW9hSUVGckh4VlVLSG1nTjNjaEttMDJTV0Zya281MFBBSDlBVmR4QWRQZ0d1eXlnMmJQSVhKdDJzZ3BiR0hlQV9kNHpjQXJnZkNxS0VRcnBpMmExeHJzellMN1VEdjBFMHRwWUFpSVBrN213UEtlOHJ0WC1tYzlacC1JUlAtcTc0dG52Smgxd3dnOVVCWXVDbjZzOFBKdnBObG1Vc1JmYWQ5Q1VGRVhUeE5JVzlXcHhBRnUzaw?oc=5",
+            "published": "Wed, 16 Dec 2026 09:53:16 GMT",
+            "source": "Reuters",
+            "provider": "REUTERS",
+            "categories": "",
+            "image": ""
+          },
+          {
             "title": "Stocks fall with energy shares, US Treasury yields dip",
             "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5",
             "published": "Tue, 15 Dec 2026 23:05:06 GMT",
-            "source": "Reuters",
-            "provider": "REUTERS",
-            "categories": "",
-            "image": ""
-          },
-          {
-            "title": "Europe's market rally faces a 2027 stress test",
-            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSWVSekt2V1FqaDNBVlpSaWh4b08zbThDblpvNEpLQ1UzTl91OEw0SWE5cjhZMjg1cTNyU3dUeDQ1ZTZkcmVwcGtLTThMS1RyUW9kbTNlNTRPaXRJS3I5UEZfdlgtYTA0ZWZyMUl6azN0UHZjbjA5c1dhVERjdFhSblNzZnlRdHAwM1k3b1FGNFVmU2tNV1VFbDdmLVY?oc=5",
-            "published": "Tue, 15 Dec 2026 05:04:08 GMT",
-            "source": "Reuters",
-            "provider": "REUTERS",
-            "categories": "",
-            "image": ""
-          },
-          {
-            "title": "AI reality check shifts Asia 2027 IPO spotlight to safer bets",
-            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX1hNbTgxc1YyTkdDS0RCNzQ4eTgxUFBPTnJDRnVyaXd6MXh1Yy1qVG4xNV9KcjUzajh5YUpBbDc5VUdyZFJrRVNwU1doUnI4cldIZUstLW5aaWtpN0IwVHBqY2FXcGxiME1XZUxTS0RDRm9pYlVReTFITmxrRFNBYUdpS2RQcVl3YTlEUzlXeUNiVXVjZHZ2aHJDRm01Z2FKTVoyOVB3aVBrTGFlVDNEMg?oc=5",
-            "published": "Tue, 15 Dec 2026 02:11:00 GMT",
             "source": "Reuters",
             "provider": "REUTERS",
             "categories": "",
@@ -3989,5 +3969,5 @@
       }
     }
   },
-  "stocksUpdated": "2026-12-18T23:34:11.745Z"
+  "stocksUpdated": "2026-12-19T02:35:19.442Z"
 }
