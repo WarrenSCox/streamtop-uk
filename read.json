@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:59:55.898Z",
+  "updated": "2026-12-20T00:47:08.489Z",
   "charts": {
     "AUDIOBOOKS": [
       {
@@ -21,6 +21,18 @@
         "image": "https://covers.openlibrary.org/b/id/15143022-L.jpg"
       },
       {
+        "title": "Crime on the Fens",
+        "author": "Joy Ellis",
+        "narrator": "Henrietta Meire",
+        "image": "https://covers.openlibrary.org/b/id/10643406-L.jpg"
+      },
+      {
+        "title": "The Hellweathers",
+        "author": "Richard Armitage",
+        "narrator": "Richard Armitage , Jade Anouka , Indira Varma",
+        "image": "https://m.media-amazon.com/images/I/513uyrtIX2L._SL500_.jpg"
+      },
+      {
         "title": "Carl's Doomsday Scenario",
         "author": "Matt Dinniman",
         "narrator": "Jeff Hays",
@@ -30,37 +42,25 @@
         "title": "Exoplanet",
         "author": "Benjamin Percy",
         "narrator": "Anthony Mackie , Ariana DeBose , John Leguizamo , Ray Porter , Cherry Jones , Aida Osman , Charlie Plummer , Sufe Bradshaw , Full cast",
-        "image": "https://covers.openlibrary.org/b/id/15288868-L.jpg"
-      },
-      {
-        "title": "The Hellweathers",
-        "author": "Richard Armitage",
-        "narrator": "Richard Armitage , Jade Anouka , Indira Varma",
-        "image": "https://m.media-amazon.com/images/I/513uyrtIX2L._SL500_.jpg"
+        "image": "https://m.media-amazon.com/images/I/51QMmltt5IL._SL500_.jpg"
       },
       {
         "title": "The Dungeon Anarchist's Cookbook",
         "author": "Matt Dinniman",
         "narrator": "Jeff Hays , The Critical Drinker",
-        "image": "https://m.media-amazon.com/images/I/518nfG1FaYL._SL500_.jpg"
+        "image": "https://covers.openlibrary.org/b/id/15277856-L.jpg"
       },
       {
         "title": "The Gate of the Feral Gods",
         "author": "Matt Dinniman",
         "narrator": "Jeff Hays",
-        "image": "https://covers.openlibrary.org/b/id/15268853-L.jpg"
+        "image": "https://m.media-amazon.com/images/I/51rmyTTWPsL._SL500_.jpg"
       },
       {
         "title": "Sunrise on the Reaping (The Hunger Games)",
         "author": "Suzanne Collins",
         "narrator": "Jefferson White",
         "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f0/5c/b6/f05cb68a-da4c-f986-ebf3-14af7fbaf690/9781546171492.png/600x600bb.jpg"
-      },
-      {
-        "title": "The Primal Hunter 16: A LitRPG Adventure",
-        "author": "Zogarth",
-        "narrator": "Travis Baldree",
-        "image": "https://m.media-amazon.com/images/I/51Yphdj7lFL._SL500_.jpg"
       }
     ],
     "BOOKS": [
@@ -123,15 +123,15 @@
   "health": {
     "BOOKS": {
       "status": "healthy",
-      "checkedAt": "2026-12-19T21:59:55.898Z",
-      "lastSuccessfulRefresh": "2026-12-19T21:59:55.898Z",
+      "checkedAt": "2026-12-20T00:47:08.490Z",
+      "lastSuccessfulRefresh": "2026-12-20T00:47:08.490Z",
       "reason": ""
     },
     "AUDIOBOOKS": {
-      "status": "stale",
-      "checkedAt": "2026-12-19T22:00:07.431Z",
-      "lastSuccessfulRefresh": "2026-12-18T02:06:27.869Z",
-      "reason": "503 https://www.audible.co.uk/charts/best"
+      "status": "healthy",
+      "checkedAt": "2026-12-20T00:47:21.731Z",
+      "lastSuccessfulRefresh": "2026-12-20T00:47:21.731Z",
+      "reason": ""
     }
   }
 }
