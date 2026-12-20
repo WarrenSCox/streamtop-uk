@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T20:41:00.222Z",
+  "updated": "2026-12-20T21:45:26.279Z",
   "categories": {
     "UK": [
       {
@@ -113,6 +113,15 @@
         "image": "https://i.guim.co.uk/img/media/5eaf1544f02bd8ec45b5f4b2624afa6699f028c9/583_580_2043_1634/master/2043.jpg?width=140&quality=85&auto=format&fit=max&s=3837d168f9b5ffdc13fe246fb6a7c43f"
       },
       {
+        "title": "One dead and several injured as gunfire breaks out after pro-Hezbollah rally in Lebanon",
+        "link": "https://news.sky.com/story/one-dead-and-several-injured-as-gunfire-breaks-out-after-pro-hezbollah-rally-in-lebanon-13626239",
+        "published": "Sun, 20 Dec 2026 17:57:00 +0000",
+        "source": "Sky News",
+        "provider": "SKY",
+        "categories": "",
+        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-lebanon-beirut-hezbollah-protest_7438660.jpg?20261220174742"
+      },
+      {
         "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
         "link": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
         "published": "Sun, 20 Dec 2026 14:09:17 GMT",
@@ -147,15 +156,6 @@
         "provider": "SKY",
         "categories": "",
         "image": "https://e3.365dm.com/26/11/1920x1080/skynews-cyber-attack-hacking_7410430.jpg?20261119125423"
-      },
-      {
-        "title": "Dozens of protesters arrested and police injured in Israel clashes",
-        "link": "https://news.sky.com/story/dozens-of-protesters-arrested-and-police-officers-injured-in-violent-clashes-in-israel-13625972",
-        "published": "Sun, 20 Dec 2026 01:55:00 +0000",
-        "source": "Sky News",
-        "provider": "SKY",
-        "categories": "",
-        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-israel-protest-demonstration_7438016.jpg?20261220020643"
       },
       {
         "title": "Paranoid Putin fears his ‘life is in danger from own elite’ and retreats to bunker palace",
@@ -555,6 +555,15 @@
     ],
     "STOCKS": [
       {
+        "title": "Australian Stock Market Today: ASX Futures Gain On Wall Street Rally And Inflation Focus",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/australian-stock-market-today-asx-210801093.html?.tsrc=rss",
+        "published": "Sun, 20 Dec 2026 21:08:01 +0000",
+        "source": "Yahoo Finance",
+        "provider": "YAHOO",
+        "categories": "",
+        "image": ""
+      },
+      {
         "title": "Anthropic’s Nasdaq 100 Moment, Inflation Data, and More to Watch This Week",
         "link": "https://uk.finance.yahoo.com/m/fc88dff7-0d97-3b03-b58f-263b9961c0e4/anthropic%E2%80%99s-nasdaq-100.html?.tsrc=rss",
         "published": "Sun, 20 Dec 2026 19:00:00 +0000",
@@ -594,15 +603,6 @@
         "title": "5 Stocks Jim Cramer Changed His Mind About in 2026",
         "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-jim-cramer-changed-164353832.html?.tsrc=rss",
         "published": "Sun, 20 Dec 2026 16:43:53 +0000",
-        "source": "Yahoo Finance",
-        "provider": "YAHOO",
-        "categories": "",
-        "image": ""
-      },
-      {
-        "title": "3 Quality Large Cap Stocks to Watch After the Market Selloff",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/3-quality-large-cap-stocks-141012991.html?.tsrc=rss",
-        "published": "Sun, 20 Dec 2026 14:10:12 +0000",
         "source": "Yahoo Finance",
         "provider": "YAHOO",
         "categories": "",
@@ -851,6 +851,15 @@
         ],
         "WORLD": [
           {
+            "title": "One dead and several injured as gunfire breaks out after pro-Hezbollah rally in Lebanon",
+            "link": "https://news.sky.com/story/one-dead-and-several-injured-as-gunfire-breaks-out-after-pro-hezbollah-rally-in-lebanon-13626239",
+            "published": "Sun, 20 Dec 2026 17:57:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-lebanon-beirut-hezbollah-protest_7438660.jpg?20261220174742"
+          },
+          {
             "title": "Dozens of protesters arrested and police injured in Israel clashes",
             "link": "https://news.sky.com/story/dozens-of-protesters-arrested-and-police-officers-injured-in-violent-clashes-in-israel-13625972",
             "published": "Sun, 20 Dec 2026 01:55:00 +0000",
@@ -930,15 +939,6 @@
             "provider": "SKY",
             "categories": "",
             "image": "https://e3.365dm.com/26/12/1920x1080/skynews-tony-blair-vladimir-putin_7435167.jpg?20261217085419"
-          },
-          {
-            "title": "Bondi inquiry finds no intelligence failure before deadly attack on Jewish event",
-            "link": "https://news.sky.com/story/bondi-beach-shooting-inquiry-finds-no-intelligence-failure-before-attack-on-jewish-hanukkah-event-13625223",
-            "published": "Fri, 18 Dec 2026 08:56:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/25/12/1920x1080/skynews-bondi-beach-shooting_7109666.jpg?20261218101213"
           }
         ],
         "POLITICS": [
@@ -3475,6 +3475,15 @@
         "STOCK_MARKET": [],
         "STOCKS": [
           {
+            "title": "Australian Stock Market Today: ASX Futures Gain On Wall Street Rally And Inflation Focus",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/australian-stock-market-today-asx-210801093.html?.tsrc=rss",
+            "published": "Sun, 20 Dec 2026 21:08:01 +0000",
+            "source": "Yahoo Finance",
+            "provider": "YAHOO",
+            "categories": "",
+            "image": ""
+          },
+          {
             "title": "Anthropic’s Nasdaq 100 Moment, Inflation Data, and More to Watch This Week",
             "link": "https://uk.finance.yahoo.com/m/fc88dff7-0d97-3b03-b58f-263b9961c0e4/anthropic%E2%80%99s-nasdaq-100.html?.tsrc=rss",
             "published": "Sun, 20 Dec 2026 19:00:00 +0000",
@@ -3568,15 +3577,6 @@
             "title": "Stock Market Week Ahead: Challenges To A New Uptrend",
             "link": "https://uk.finance.yahoo.com/m/b381d33b-c85a-3dea-a96e-1580e281e520/stock-market-week-ahead%3A.html?.tsrc=rss",
             "published": "Sat, 19 Dec 2026 18:20:24 +0000",
-            "source": "Yahoo Finance",
-            "provider": "YAHOO",
-            "categories": "",
-            "image": ""
-          },
-          {
-            "title": "3 AI Chip Equipment Stocks To Watch As Big Tech Keeps Spending",
-            "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-equipment-stocks-160952804.html?.tsrc=rss",
-            "published": "Sat, 19 Dec 2026 16:09:52 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
@@ -3969,5 +3969,5 @@
       }
     }
   },
-  "stocksUpdated": "2026-12-20T20:41:10.505Z"
+  "stocksUpdated": "2026-12-20T21:45:34.726Z"
 }
