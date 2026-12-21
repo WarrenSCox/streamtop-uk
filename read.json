@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T00:20:50.449Z",
+  "updated": "2026-12-21T05:52:22.985Z",
   "charts": {
     "AUDIOBOOKS": [
       {
@@ -72,7 +72,7 @@
       {
         "title": "Michael",
         "author": "Bob Mortimer",
-        "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978139/9781398548091.jpg"
+        "image": "http://www.bibdsl.co.uk/bds-images/l/978139/9781398548138.jpg"
       },
       {
         "title": "Gruffalo Granny",
@@ -102,12 +102,12 @@
       {
         "title": "The Correspondent",
         "author": "Virginia Evans",
-        "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978024/9780241869895.jpg"
+        "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978140/9781405971553.jpg"
       },
       {
         "title": "London Falling",
         "author": "Patrick Radden Keefe",
-        "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978103/9781035056279.jpg"
+        "image": "http://www.bibdsl.co.uk/bds-images/l/978103/9781035056316.jpg"
       },
       {
         "title": "Fight or Flight",
@@ -123,15 +123,15 @@
   "health": {
     "BOOKS": {
       "status": "healthy",
-      "checkedAt": "2026-12-21T00:20:50.449Z",
-      "lastSuccessfulRefresh": "2026-12-21T00:20:50.449Z",
+      "checkedAt": "2026-12-21T05:52:22.985Z",
+      "lastSuccessfulRefresh": "2026-12-21T05:52:22.985Z",
       "reason": ""
     },
     "AUDIOBOOKS": {
       "status": "stale",
-      "checkedAt": "2026-12-21T00:21:00.714Z",
+      "checkedAt": "2026-12-21T05:52:36.591Z",
       "lastSuccessfulRefresh": "2026-12-20T20:41:22.497Z",
-      "reason": "503 https://www.audible.co.uk/charts/best"
+      "reason": "expected exactly 10 ranked titles, got 0"
     }
   }
 }
