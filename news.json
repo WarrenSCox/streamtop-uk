@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T15:42:40.674Z",
+  "updated": "2026-12-21T16:03:44.385Z",
   "categories": {
     "UK": [
       {
@@ -189,7 +189,7 @@
       {
         "title": "Burnham says he wants to ‘take action’ against those behind anti-Palace briefings – UK politics live",
         "link": "https://www.theguardian.com/politics/live/2026/dec/21/burnham-labour-homelessness-angela-rayner-kemi-badenoch-conservatives-house-of-lords-latest-news-updates",
-        "published": "Mon, 21 Dec 2026 15:19:59 GMT",
+        "published": "Mon, 21 Dec 2026 15:45:02 GMT",
         "source": "The Guardian",
         "provider": "GUARDIAN",
         "categories": "Politics UK news Andy Burnham Labour Homelessness Society House of Lords Housing Lords reform Constitutional reform Angela Rayner King Charles III Monarchy Opinion polls",
@@ -279,6 +279,15 @@
     ],
     "BUSINESS": [
       {
+        "title": "Chef ordered to pay more money than exists in the universe",
+        "link": "https://metro.co.uk/2026/12/21/chef-ordered-pay-money-exists-universe-29858542/",
+        "published": "Mon, 21 Dec 2026 15:42:58 +0000",
+        "source": "Metro",
+        "provider": "METRO",
+        "categories": "News UK Cornwall",
+        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_324884181-6d85-e1797867482436.jpg?quality=90&strip=all&w=646"
+      },
+      {
         "title": "Frozen pig’s head ‘unfit to eat’ and buckets of blood found at mini market",
         "link": "https://metro.co.uk/2026/12/21/frozen-pigs-head-unfit-eat-buckets-blood-found-mini-market-29857785/",
         "published": "Mon, 21 Dec 2026 14:44:48 +0000",
@@ -286,15 +295,6 @@
         "provider": "METRO",
         "categories": "News UK Health News Kent",
         "image": "https://metro.co.uk/wp-content/uploads/2026/12/coverimages56256612-dc69-e1797864250773.jpg?quality=90&strip=all&w=359"
-      },
-      {
-        "title": "The £3.45 supermarket ’emergency’ kit that could save your Christmas dinner disaster",
-        "link": "https://metro.co.uk/2026/12/21/3-45-supermarket-emergency-kit-save-christmas-dinner-disaster-29858128/",
-        "published": "Mon, 21 Dec 2026 12:16:45 +0000",
-        "source": "Metro",
-        "provider": "METRO",
-        "categories": "Food Lifestyle Christmas Foodie Hacks Recipes",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/12/PRI_101736713-26e1.jpg?quality=90&strip=all&w=646"
       },
       {
         "title": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
@@ -1707,7 +1707,7 @@
           {
             "title": "Burnham says he wants to ‘take action’ against those behind anti-Palace briefings – UK politics live",
             "link": "https://www.theguardian.com/politics/live/2026/dec/21/burnham-labour-homelessness-angela-rayner-kemi-badenoch-conservatives-house-of-lords-latest-news-updates",
-            "published": "Mon, 21 Dec 2026 15:19:59 GMT",
+            "published": "Mon, 21 Dec 2026 15:45:02 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
             "categories": "Politics UK news Andy Burnham Labour Homelessness Society House of Lords Housing Lords reform Constitutional reform Angela Rayner King Charles III Monarchy Opinion polls",
@@ -3118,6 +3118,15 @@
             "image": "https://metro.co.uk/wp-content/uploads/2026/07/coverimages55876646-8769.jpg?quality=90&strip=all&w=646"
           },
           {
+            "title": "Chef ordered to pay more money than exists in the universe",
+            "link": "https://metro.co.uk/2026/12/21/chef-ordered-pay-money-exists-universe-29858542/",
+            "published": "Mon, 21 Dec 2026 15:42:58 +0000",
+            "source": "Metro",
+            "provider": "METRO",
+            "categories": "News UK Cornwall",
+            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_324884181-6d85-e1797867482436.jpg?quality=90&strip=all&w=646"
+          },
+          {
             "title": "Frozen pig’s head ‘unfit to eat’ and buckets of blood found at mini market",
             "link": "https://metro.co.uk/2026/12/21/frozen-pigs-head-unfit-eat-buckets-blood-found-mini-market-29857785/",
             "published": "Mon, 21 Dec 2026 14:44:48 +0000",
@@ -3125,15 +3134,6 @@
             "provider": "METRO",
             "categories": "News UK Health News Kent",
             "image": "https://metro.co.uk/wp-content/uploads/2026/12/coverimages56256612-dc69-e1797864250773.jpg?quality=90&strip=all&w=359"
-          },
-          {
-            "title": "The £3.45 supermarket ’emergency’ kit that could save your Christmas dinner disaster",
-            "link": "https://metro.co.uk/2026/12/21/3-45-supermarket-emergency-kit-save-christmas-dinner-disaster-29858128/",
-            "published": "Mon, 21 Dec 2026 12:16:45 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "Food Lifestyle Christmas Foodie Hacks Recipes",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/12/PRI_101736713-26e1.jpg?quality=90&strip=all&w=646"
           }
         ],
         "TECH": [
@@ -3530,12 +3530,12 @@
           },
           {
             "title": "Cheniere to Ring Opening Bell at the New York Stock Exchange",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/cheniere-ring-opening-bell-york-133000535.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/cheniere-ring-opening-bell-york-133000535.html",
             "published": "Mon, 21 Dec 2026 13:30:00 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
-            "image": ""
+            "image": "https://s.yimg.com/lo/mysterio/api/1fb1d77e5e74cdbcbbb60c42206e34fe6699b934b03d9095752e373377d12a22/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbusiness-wire.com%2F88c8a053ae64e6d0821b139be22db1b8.jpg"
           },
           {
             "title": "Should Investors Add Bausch + Lomb Stock to Their Portfolios Now?",
@@ -3781,6 +3781,15 @@
             "image": ""
           },
           {
+            "title": "Indian shares log weekly losses as higher crude, AI stock bounce-back temper sentiment",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSGdjTGl6NDg3aG9qaGRzY0VRTkJnQkVpV3N6YkRocWFUT0MxM3I1LTBValBSSnJ2d1ppU05WdE9QcE4tckVTRi1vano3MWZTazN5NXZDS2RRS1Z6U20wRklLWTM5OGplNDNENmNkV3hyd0NyV1NSanZuYk02c2xQY3hOLVNIME95RWUtaDRpX0w4Rm45TUNTa25TZnZ6UXI5bGl1aVBzZklhX3Y5?oc=5",
+            "published": "Fri, 18 Dec 2026 15:19:10 GMT",
+            "source": "Reuters",
+            "provider": "REUTERS",
+            "categories": "",
+            "image": ""
+          },
+          {
             "title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike",
             "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSW1rQW01YVFydjN3WE9fZHBiNGhCSE5qbXRLbDEtU0trYjFNU0pFM2xmSWY2U2xPQ1Iwd2N0Uk5qNWdnaHdkNzlXcmxuU2JTYUpuM1JsdklEbC1UcUVwUWhocGp4Nmc5am1uUG1vbVhvQW5ER0x0UWRIbmw0ZENqNzI4RQ?oc=5",
             "published": "Fri, 18 Dec 2026 01:55:40 GMT",
@@ -3838,15 +3847,6 @@
             "title": "US stocks rally, powered by tech shares",
             "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
             "published": "Wed, 16 Dec 2026 11:03:00 GMT",
-            "source": "Reuters",
-            "provider": "REUTERS",
-            "categories": "",
-            "image": ""
-          },
-          {
-            "title": "Stocks fall with energy shares, US Treasury yields dip",
-            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5",
-            "published": "Tue, 15 Dec 2026 23:05:06 GMT",
             "source": "Reuters",
             "provider": "REUTERS",
             "categories": "",
@@ -3978,5 +3978,5 @@
       }
     }
   },
-  "stocksUpdated": "2026-12-21T15:42:46.311Z"
+  "stocksUpdated": "2026-12-21T16:03:51.553Z"
 }
