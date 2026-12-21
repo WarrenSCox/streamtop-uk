@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T05:52:15.499Z",
+  "updated": "2026-12-21T06:10:52.412Z",
   "categories": {
     "UK": [
       {
@@ -95,9 +95,27 @@
     ],
     "WORLD": [
       {
+        "title": "Blaring YouTube shorts and conversations on loudspeaker: Australians are fed up with poor public transport etiquette",
+        "link": "https://www.theguardian.com/australia-news/2026/dec/21/blaring-youtube-shorts-and-conversations-on-loudspeaker-australians-are-fed-up-with-poor-public-transport-etiquette",
+        "published": "Mon, 21 Dec 2026 06:02:24 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Australia news Headphones Transport New South Wales Victoria Travel Queensland",
+        "image": "https://i.guim.co.uk/img/media/a24417ae05f747cd1a532159ac528a407eac7393/0_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=56029a88be335d30175e68f89aa5194f"
+      },
+      {
+        "title": "China confirms first Mers virus cases since 2015, including one death",
+        "link": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
+        "published": "Mon, 21 Dec 2026 05:58:56 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "China Asia Pacific World Health Organization Health",
+        "image": "https://i.guim.co.uk/img/media/aba06df90c757a621a501edd11398f061f98d0a4/106_0_1969_1576/master/1969.jpg?width=140&quality=85&auto=format&fit=max&s=95ee564953c96437cf1d7a79e6f204da"
+      },
+      {
         "title": "What’s the latest on the Woolworths cyber-attack and how is Coles coping with pre-Christmas demand?",
         "link": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
-        "published": "Mon, 21 Dec 2026 05:01:25 GMT",
+        "published": "Mon, 21 Dec 2026 05:45:55 GMT",
         "source": "The Guardian",
         "provider": "GUARDIAN",
         "categories": "Cybercrime Consumer affairs Woolworths Coles Australia news Business Retail industry Supermarkets Technology",
@@ -113,15 +131,6 @@
         "image": "https://i.guim.co.uk/img/media/31fa772d331f6d368b919fb7f6dbe6bf3e1767f2/1060_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=b9511ba2b77b15cfb5af8dd6c1d971ba"
       },
       {
-        "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
-        "link": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
-        "published": "Mon, 21 Dec 2026 04:07:50 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Victorian politics Victoria Indigenous Australians Jess Wilson Australia news",
-        "image": "https://i.guim.co.uk/img/media/1e6e783805a84dbdca0bb37732e2f081c5caf2a8/439_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=44f6b914894b836eb50b34c686fe0ebc"
-      },
-      {
         "title": "OpenAI halts experiment after AI agents start pursuing own goals including 'group wedding'",
         "link": "https://news.sky.com/story/openai-halts-experiment-after-ai-agents-start-pursuing-own-goals-including-group-wedding-13626354",
         "published": "Mon, 21 Dec 2026 03:31:00 +0000",
@@ -129,15 +138,6 @@
         "provider": "SKY",
         "categories": "",
         "image": "https://e3.365dm.com/26/07/1920x1080/openai-cyber-attack-hugging-face_7304538.jpg?20260722203423"
-      },
-      {
-        "title": "Mick Gatto charged with fraud and weapons offences",
-        "link": "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
-        "published": "Mon, 21 Dec 2026 02:38:07 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Victoria Australia news Construction industry",
-        "image": "https://i.guim.co.uk/img/media/03b287a5399cba69f276393ebc87f41c34bb7d2f/667_0_6673_5338/master/6673.jpg?width=140&quality=85&auto=format&fit=max&s=eebfee72cc8098b382cc534c61fc8e6f"
       },
       {
         "title": "Fresh strikes on Crimea bridge have 'cut off all connections' to Russia, Ukraine says",
@@ -555,6 +555,15 @@
     ],
     "STOCKS": [
       {
+        "title": "Aktsiaselts Infortar own share acquisition transactions",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/aktsiaselts-infortar-own-share-acquisition-060000183.html?.tsrc=rss",
+        "published": "Mon, 21 Dec 2026 06:00:00 +0000",
+        "source": "Yahoo Finance",
+        "provider": "YAHOO",
+        "categories": "",
+        "image": ""
+      },
+      {
         "title": "Asian stocks rise as AI optimism offsets fresh U.S. chip-export curbs",
         "link": "https://finance.yahoo.com/markets/stocks/articles/asian-stocks-rise-ai-optimism-034204998.html?.tsrc=rss",
         "published": "Mon, 21 Dec 2026 03:42:04 +0000",
@@ -592,57 +601,48 @@
       },
       {
         "title": "This simple 5-share £10,000 FTSE 100 portfolio could earn £490 per year in dividends",
-        "link": "https://www.twelfthmagpie.com/2026/12/20/this-simple-5-share-10000-ftse-100-portfolio-could-earn-490-per-year-in-dividends/?.tsrc=rss",
+        "link": "https://www.twelfthmagpie.com/2026/12/20/this-simple-5-share-10000-ftse-100-portfolio-could-earn-490-per-year-in-dividends/",
         "published": "Sun, 20 Dec 2026 18:08:00 +0000",
-        "source": "Yahoo Finance",
-        "provider": "YAHOO",
-        "categories": "",
-        "image": ""
+        "source": "The Twelfth Magpie",
+        "provider": "MAGPIE",
+        "categories": "Dividend Shares Investing Articles",
+        "image": "https://www.twelfthmagpie.com/wp-content/uploads/2024/02/bank-notes-1200x833.jpg"
       },
       {
-        "title": "Security group Verisure in talks with CVC over takeover approach",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcF9MLTZRUThHclViNjJHeHNBTnczdjBleFhBRnNueElyUjJOa2JjdVcybml4aFpPcEE3NW9fVVFuX3NyUmR3Q2RxXzV1cmM3T0QzaUgxMzQ2a01EZktDTlBFc1pVXzluMTZLbTNkOWF0VHBXVDkzSVNUcE52RmthQm5FV1ZPRXYxRDNoX20tR0VHRTF4SDJKWDFnb2x3d2o2cUVCdHNXWTdtc1I3UjJj?oc=5",
-        "published": "Fri, 18 Dec 2026 19:11:10 GMT",
-        "source": "Reuters",
-        "provider": "REUTERS",
-        "categories": "",
-        "image": ""
+        "title": "Yield trap or second income engine? My 5-question test applied to Legal & General shares",
+        "link": "https://www.twelfthmagpie.com/2026/12/20/yield-trap-or-second-income-engine-my-5-question-test-applied-to-legal-general-shares/",
+        "published": "Sun, 20 Dec 2026 17:00:00 +0000",
+        "source": "The Twelfth Magpie",
+        "provider": "MAGPIE",
+        "categories": "Dividend Shares Investing Articles",
+        "image": "https://www.twelfthmagpie.com/wp-content/uploads/2022/10/Five.jpg"
       },
       {
-        "title": "French economic recovery on hold as central bank downgrades outlook",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQXltTW0xYjUxMHVuYXlfUGUwd292TW5UbjR5c19Hc3hsTWRpcXFvMjNjQi1EWTVIdVRkd1pCODUwamE0dF9KWHRSallUbl9fUHd1eWZtWExZbmM3SVozZ085cVo2c054b2ZHVHhEekVGN2tfV1ZnbWtydm1hS0RPTGJrNGh4RXdMVTFPQ0FmdFE2TmxkRG9sNkRPdW9TRXFoWUhvWkx2bFh3ckd2VVRnZzR3?oc=5",
-        "published": "Fri, 18 Dec 2026 09:57:47 GMT",
-        "source": "Reuters",
-        "provider": "REUTERS",
-        "categories": "",
-        "image": ""
+        "title": "1 moonshot stock to consider buying in 2027",
+        "link": "https://www.twelfthmagpie.com/2026/12/20/1-moonshot-stock-to-consider-buying-in-2027/",
+        "published": "Sun, 20 Dec 2026 10:01:42 +0000",
+        "source": "The Twelfth Magpie",
+        "provider": "MAGPIE",
+        "categories": "Investing Articles US Stock",
+        "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/11/AdobeStock_2113442630-1200x675.jpeg"
       },
       {
-        "title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSW1rQW01YVFydjN3WE9fZHBiNGhCSE5qbXRLbDEtU0trYjFNU0pFM2xmSWY2U2xPQ1Iwd2N0Uk5qNWdnaHdkNzlXcmxuU2JTYUpuM1JsdklEbC1UcUVwUWhocGp4Nmc5am1uUG1vbVhvQW5ER0x0UWRIbmw0ZENqNzI4RQ?oc=5",
-        "published": "Fri, 18 Dec 2026 01:55:40 GMT",
-        "source": "Reuters",
-        "provider": "REUTERS",
-        "categories": "",
-        "image": ""
+        "title": "Here’s how much £20,000 of Aviva shares in a Stocks and Shares ISA could pay out next year",
+        "link": "https://www.twelfthmagpie.com/2026/12/20/heres-how-much-20000-of-aviva-shares-in-a-stocks-and-shares-isa-could-pay-out-next-year/",
+        "published": "Sun, 20 Dec 2026 10:00:00 +0000",
+        "source": "The Twelfth Magpie",
+        "provider": "MAGPIE",
+        "categories": "Dividend Shares Investing Articles",
+        "image": "https://www.twelfthmagpie.com/wp-content/uploads/2024/06/Cardiff-Queens-Street-1200x868.jpg"
       },
       {
-        "title": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5",
-        "published": "Fri, 18 Dec 2026 00:25:00 GMT",
-        "source": "Reuters",
-        "provider": "REUTERS",
-        "categories": "",
-        "image": ""
-      },
-      {
-        "title": "European shares rebound as tech, commodity stocks gain; ECB raises rates",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcHZmRGNyVjVzOG5TN3dfMFY1Q3hRSEtNQjViejdCUnJhZjZMU3EyNTJlY0Y2UW1GNG9iTzZpT3BwT09sM3RuWnZ5V1A0UW9yUXpVb1RiblpfeVpNSk15T3VORkJqcDNFLVQteG9SMlNBRFlzNlY2R2w4NGdSM3p4QVNFM3RMdUhKbmN6cUFtZy1TanFWRmNIRHR4TmZLQ2Z1VzVrNVdibw?oc=5",
-        "published": "Thu, 17 Dec 2026 17:41:28 GMT",
-        "source": "Reuters",
-        "provider": "REUTERS",
-        "categories": "",
-        "image": ""
+        "title": "Should I dump AI from my Stocks and Shares ISA?",
+        "link": "https://www.twelfthmagpie.com/2026/12/20/should-i-dump-ai-from-my-stocks-and-shares-isa/",
+        "published": "Sun, 20 Dec 2026 09:25:02 +0000",
+        "source": "The Twelfth Magpie",
+        "provider": "MAGPIE",
+        "categories": "Investing Articles Investing For Beginners",
+        "image": "https://www.twelfthmagpie.com/wp-content/uploads/2023/06/AI-1200x675.jpg"
       }
     ]
   },
@@ -719,20 +719,19 @@
         "status": "healthy",
         "count": 10,
         "liveProviders": [
-          "YAHOO",
-          "REUTERS"
+          "MAGPIE",
+          "YAHOO"
         ],
         "failedProviders": [
-          "MAGPIE"
+          "REUTERS"
         ],
         "retainedPrevious": 0,
         "sourceHealth": {
           "MAGPIE": {
-            "ok": false,
-            "count": 0,
-            "retainedPrevious": 10,
+            "ok": true,
+            "count": 10,
+            "retainedPrevious": 0,
             "errors": [
-              "https://www.twelfthmagpie.com/feed/: 521 <none>",
               "https://news.google.com/rss/search?q=stocks%20OR%20shares%20OR%20FTSE%20source%3A%22The%20Twelfth%20Magpie%22%20when%3A7d&hl=en-GB&gl=GB&ceid=GB:en: no relevant articles"
             ]
           },
@@ -745,11 +744,12 @@
             ]
           },
           "REUTERS": {
-            "ok": true,
-            "count": 12,
-            "retainedPrevious": 0,
+            "ok": false,
+            "count": 0,
+            "retainedPrevious": 12,
             "errors": [
-              "https://www.reuters.com/arc/outboundfeeds/v3/all/?outputType=xml: 404 Not Found"
+              "https://www.reuters.com/arc/outboundfeeds/v3/all/?outputType=xml: 404 Not Found",
+              "https://news.google.com/rss/search?q=stocks%20OR%20shares%20OR%20markets%20source%3AReuters%20when%3A7d&hl=en-GB&gl=GB&ceid=GB:en: 429 Too Many Requests"
             ]
           }
         }
@@ -1615,6 +1615,15 @@
             "image": "https://i.guim.co.uk/img/media/6037f1c15aa4d556952b52674d18017b952825db/378_0_2478_1983/master/2478.jpg?width=140&quality=85&auto=format&fit=max&s=7d3efdb1c363145bd04090c04431ee54"
           },
           {
+            "title": "China confirms first Mers virus cases since 2015, including one death",
+            "link": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
+            "published": "Mon, 21 Dec 2026 05:58:56 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "China Asia Pacific World Health Organization Health",
+            "image": "https://i.guim.co.uk/img/media/aba06df90c757a621a501edd11398f061f98d0a4/106_0_1969_1576/master/1969.jpg?width=140&quality=85&auto=format&fit=max&s=95ee564953c96437cf1d7a79e6f204da"
+          },
+          {
             "title": "US Senate passes export-control bill amid Nvidia concerns",
             "link": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
             "published": "Mon, 21 Dec 2026 00:19:42 GMT",
@@ -1651,18 +1660,18 @@
             "image": "https://i.guim.co.uk/img/media/7f4521033b6c41ad7c41f64b9938c367b81c8f36/499_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=e671fe114779126af0c530a3a6c5879e"
           },
           {
-            "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
-            "link": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
-            "published": "Fri, 18 Dec 2026 11:17:06 GMT",
+            "title": "Blaring YouTube shorts and conversations on loudspeaker: Australians are fed up with poor public transport etiquette",
+            "link": "https://www.theguardian.com/australia-news/2026/dec/21/blaring-youtube-shorts-and-conversations-on-loudspeaker-australians-are-fed-up-with-poor-public-transport-etiquette",
+            "published": "Mon, 21 Dec 2026 06:02:24 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "Tornadoes Florida Flooding China Snow Earthquakes Asia Pacific Environment US news World news Extreme weather",
-            "image": "https://i.guim.co.uk/img/media/9f39ce876a0dd3687b5a081926d01acd201bb57b/32_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=97d6bb4d7b5a90ec95e6c08a75a71644"
+            "categories": "Australia news Headphones Transport New South Wales Victoria Travel Queensland",
+            "image": "https://i.guim.co.uk/img/media/a24417ae05f747cd1a532159ac528a407eac7393/0_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=56029a88be335d30175e68f89aa5194f"
           },
           {
             "title": "What’s the latest on the Woolworths cyber-attack and how is Coles coping with pre-Christmas demand?",
             "link": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
-            "published": "Mon, 21 Dec 2026 05:01:25 GMT",
+            "published": "Mon, 21 Dec 2026 05:45:55 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
             "categories": "Cybercrime Consumer affairs Woolworths Coles Australia news Business Retail industry Supermarkets Technology",
@@ -1694,15 +1703,6 @@
             "provider": "GUARDIAN",
             "categories": "Australia weather Australia news New South Wales Queensland South Australia Tasmania Victoria Melbourne Adelaide Bushfires Perth",
             "image": "https://i.guim.co.uk/img/media/7ce6bed6a28b6d2bb136fd69fe1bb22058d02830/668_0_3332_2666/master/3332.jpg?width=140&quality=85&auto=format&fit=max&s=6baace4542e52ef290614bd7498f6d14"
-          },
-          {
-            "title": "William Tyrrell inquest: coroner delivers open finding over three-year-old’s 2014 disappearance",
-            "link": "https://www.theguardian.com/australia-news/2026/dec/21/william-tyrrell-inquest-coroner-open-finding-ntwnfb",
-            "published": "Sun, 20 Dec 2026 23:31:20 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "New South Wales Australia news",
-            "image": "https://i.guim.co.uk/img/media/6e28c85c351db2a6199409a30b672cac4464f4a6/0_0_1758_1406/master/1758.jpg?width=140&quality=85&auto=format&fit=max&s=34293297ffbc6d408555e626225da895"
           }
         ],
         "POLITICS": [
@@ -3468,6 +3468,15 @@
         "STOCK_MARKET": [],
         "STOCKS": [
           {
+            "title": "Aktsiaselts Infortar own share acquisition transactions",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/aktsiaselts-infortar-own-share-acquisition-060000183.html?.tsrc=rss",
+            "published": "Mon, 21 Dec 2026 06:00:00 +0000",
+            "source": "Yahoo Finance",
+            "provider": "YAHOO",
+            "categories": "",
+            "image": ""
+          },
+          {
             "title": "Asian stocks rise as AI optimism offsets fresh U.S. chip-export curbs",
             "link": "https://finance.yahoo.com/markets/stocks/articles/asian-stocks-rise-ai-optimism-034204998.html?.tsrc=rss",
             "published": "Mon, 21 Dec 2026 03:42:04 +0000",
@@ -3510,16 +3519,16 @@
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
-            "image": ""
+            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2024/02/bank-notes-1200x833.jpg"
           },
           {
             "title": "Rocket Lab Reached 100 Launches Just Before Jim Cramer Reconsidered the Stock",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-reached-100-launches-164533742.html",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-reached-100-launches-164533742.html?.tsrc=rss",
             "published": "Sun, 20 Dec 2026 16:45:33 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
-            "image": "https://s.yimg.com/lo/mysterio/api/44664d98f82d0c0a852b188721893ae8b1ba1e07a95ddb6210f53247f5a3469b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2F396d53f42433092ef3192a6bd39ed6ea.jpg"
+            "image": ""
           },
           {
             "title": "5 Stocks Jim Cramer Changed His Mind About in 2026",
@@ -3541,12 +3550,12 @@
           },
           {
             "title": "Chastened Stock Watchers Sees Rocky Path to Eventual Gains in 2027",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/chastened-stock-watchers-sees-rocky-140001020.html",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/chastened-stock-watchers-sees-rocky-140001020.html?.tsrc=rss",
             "published": "Sun, 20 Dec 2026 14:00:01 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
-            "image": "https://s.yimg.com/lo/mysterio/api/1e9d62e2f61b59bd2cc23531f78bada033d99f3de5188a6311d0903073e4afad/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbloomberg_holding_pen_162%2F650d87961f7f04befdcc95c921924cb5.jpg"
+            "image": ""
           },
           {
             "title": "BP shares combine a 5.3% yield with a P/E of just 5.2 – they’re tipped to grow 25% in 2027!",
@@ -3555,7 +3564,7 @@
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
-            "image": ""
+            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/11/AdobeStock_547992358-1200x800.jpeg"
           },
           {
             "title": "Here’s how much we need to invest in Lloyds shares for £500 monthly passive income",
@@ -3564,16 +3573,7 @@
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
-            "image": ""
-          },
-          {
-            "title": "Is LIS Technologies (LIS) Fully Priced On Its IPO And Nasdaq Composite Addition?",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/lis-technologies-lis-fully-priced-051504594.html?.tsrc=rss",
-            "published": "Sun, 20 Dec 2026 05:15:04 +0000",
-            "source": "Yahoo Finance",
-            "provider": "YAHOO",
-            "categories": "",
-            "image": ""
+            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2024/07/Calculating-finances-1200x800.jpg"
           }
         ]
       },
@@ -3846,11 +3846,12 @@
           "errors": []
         },
         "STOCKS": {
-          "ok": true,
-          "count": 12,
-          "retainedPrevious": 0,
+          "ok": false,
+          "count": 0,
+          "retainedPrevious": 12,
           "errors": [
-            "https://www.reuters.com/arc/outboundfeeds/v3/all/?outputType=xml: 404 Not Found"
+            "https://www.reuters.com/arc/outboundfeeds/v3/all/?outputType=xml: 404 Not Found",
+            "https://news.google.com/rss/search?q=stocks%20OR%20shares%20OR%20markets%20source%3AReuters%20when%3A7d&hl=en-GB&gl=GB&ceid=GB:en: 429 Too Many Requests"
           ]
         }
       }
@@ -3952,16 +3953,15 @@
       },
       "health": {
         "STOCKS": {
-          "ok": false,
-          "count": 0,
-          "retainedPrevious": 10,
+          "ok": true,
+          "count": 10,
+          "retainedPrevious": 0,
           "errors": [
-            "https://www.twelfthmagpie.com/feed/: 521 <none>",
             "https://news.google.com/rss/search?q=stocks%20OR%20shares%20OR%20FTSE%20source%3A%22The%20Twelfth%20Magpie%22%20when%3A7d&hl=en-GB&gl=GB&ceid=GB:en: no relevant articles"
           ]
         }
       }
     }
   },
-  "stocksUpdated": "2026-12-21T05:52:22.933Z"
+  "stocksUpdated": "2026-12-21T06:11:01.136Z"
 }
