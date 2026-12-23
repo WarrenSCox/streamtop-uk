@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-22T23:29:49.484Z",
+  "updated": "2026-12-23T03:35:59.346Z",
   "categories": {
     "UK": [
+      {
+        "title": "What happens to your body when it’s struck by lightning?",
+        "link": "https://metro.co.uk/2026/12/23/happens-body-struck-lightning-29860059/",
+        "published": "Wed, 23 Dec 2026 00:01:00 +0000",
+        "source": "Metro",
+        "provider": "METRO",
+        "categories": "News UK Met Office NHS Storms UK weather Weather",
+        "image": "https://metro.co.uk/wp-content/uploads/2026/12/comp-1797957153.png?w=646"
+      },
       {
         "title": "Stalker wishes Andrew ‘Merry Christmas’ after conviction for chasing him with a balaclava",
         "link": "https://metro.co.uk/2026/12/22/stalker-wishes-andrew-merry-christmas-conviction-chasing-a-balaclava-29860488/",
@@ -48,15 +57,6 @@
         "image": "https://e3.365dm.com/26/12/1920x1080/skynews-joanne-young-winchester-crown-court_7439884.jpg?20261222122100"
       },
       {
-        "title": "London Tube strike announced for New Year’s Eve – which lines are affected?",
-        "link": "https://metro.co.uk/2026/12/22/london-tube-strike-announced-new-years-eve-lines-affected-29860055/",
-        "published": "Tue, 22 Dec 2026 15:57:48 +0000",
-        "source": "Metro",
-        "provider": "METRO",
-        "categories": "News UK London London Underground Strikes Travel News",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_324939088-11db.jpg?quality=90&strip=all&w=646"
-      },
-      {
         "title": "NHS proposes crackdown on patient records 'snooping' in new contract",
         "link": "https://news.sky.com/story/nhs-proposes-crackdown-on-patient-records-snooping-in-new-contract-13626832",
         "published": "Tue, 22 Dec 2026 14:20:00 +0000",
@@ -95,31 +95,40 @@
     ],
     "WORLD": [
       {
-        "title": "‘A win for patients’: pregnancy loss medication could soon be listed on PBS, helping thousands of women",
-        "link": "https://www.theguardian.com/australia-news/2026/dec/23/pregnancy-loss-miscarriage-drug-medication-ms2step-pbs-australia-health-subsidised",
-        "published": "Tue, 22 Dec 2026 23:00:15 GMT",
+        "title": "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces",
+        "link": "https://www.theguardian.com/australia-news/2026/dec/23/jess-wilson-protest-laws-invasion-day-rally-as-greens-labor-one-nation-join-forces-ntwnfb",
+        "published": "Wed, 23 Dec 2026 02:50:06 GMT",
         "source": "The Guardian",
         "provider": "GUARDIAN",
-        "categories": "Miscarriage Health Australia news Women Women's health Pregnancy",
-        "image": "https://i.guim.co.uk/img/media/31d1244ea3e5d79b36a00b7dfd8d83ce8d7dc481/0_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=f0d6be6ff48de02863302f208d5ab174"
+        "categories": "Victorian politics Victoria Australia news Jess Wilson Protest",
+        "image": "https://i.guim.co.uk/img/media/24bcfbab1ebb82232b28ccb598b13462af1b999a/994_0_5040_4032/master/5040.jpg?width=140&quality=85&auto=format&fit=max&s=be5fc5cc1786a4cf42043ad6ac3e8aec"
       },
       {
-        "title": "Cool change brings some relief as Australia’s Christmas Day weather forecast comes into focus",
-        "link": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
-        "published": "Tue, 22 Dec 2026 22:52:59 GMT",
+        "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
+        "link": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
+        "published": "Wed, 23 Dec 2026 02:12:44 GMT",
         "source": "The Guardian",
         "provider": "GUARDIAN",
-        "categories": "Australia weather New South Wales Victoria Queensland South Australia Western Australia El Niño southern oscillation Climate crisis Tasmania Australia news",
-        "image": "https://i.guim.co.uk/img/media/436f73db81401d53ad4e959171eea4c380a946fe/63_0_1890_1512/master/1890.jpg?width=140&quality=85&auto=format&fit=max&s=00040a1ed0d904add488057600daeec7"
+        "categories": "Cybercrime Asic Australia news Technology",
+        "image": "https://i.guim.co.uk/img/media/badd43f51554d6b02ded5aaba2db2817b75dd1d2/766_0_7660_6129/master/7660.jpg?width=140&quality=85&auto=format&fit=max&s=d62338462b070fb538816b4eeafe2bf8"
       },
       {
-        "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
-        "link": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
-        "published": "Tue, 22 Dec 2026 15:57:53 GMT",
+        "title": "US homeland security orders Somali refugees to leave country or be deported",
+        "link": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+        "published": "Wed, 23 Dec 2026 00:55:17 GMT",
         "source": "The Guardian",
         "provider": "GUARDIAN",
-        "categories": "Diego Maradona Argentina Americas World news Football Sport",
-        "image": "https://i.guim.co.uk/img/media/444c5b6bb8014584722854c473d6f80f2ae12862/972_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=7e7a906a83f4cd18bcb6605132a8aaff"
+        "categories": "Trump administration US immigration US politics US news Somalia Africa",
+        "image": "https://i.guim.co.uk/img/media/21262d0150b1ff49c98c4436a17c34bfbaa2b330/504_0_3724_2979/master/3724.jpg?width=140&quality=85&auto=format&fit=max&s=ae9f8fd558f221cba0ef01d83f6a65e7"
+      },
+      {
+        "title": "Chile charges Anglo American executives over copper mine river spill",
+        "link": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+        "published": "Wed, 23 Dec 2026 00:44:34 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Anglo American Chile Mining Environment Americas",
+        "image": "https://i.guim.co.uk/img/media/a47886cdcff8afc74780f6e12c5394ea7019ffb2/689_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=e17859165f4e28f2de4d992afd302b8f"
       },
       {
         "title": "The world’s biggest lottery is giving away nearly £3,000,000,000 today",
@@ -129,15 +138,6 @@
         "provider": "METRO",
         "categories": "News World Lottery Spain",
         "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_324933483-73ff.jpg?quality=90&strip=all&w=646"
-      },
-      {
-        "title": "Emergency bushfire warning near Ballarat as bushwalkers rescued from Tasman national park",
-        "link": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
-        "published": "Tue, 22 Dec 2026 15:19:34 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Australia weather Bushfires Climate crisis Environment Victoria South Australia Tasmania Australia news Extreme heat Extreme weather Melbourne Hobart Adelaide Wildfires",
-        "image": "https://i.guim.co.uk/img/media/ec000338207bd5f52b9ac48fce0d328f47e52aee/56_0_1300_1040/master/1300.jpg?width=140&quality=85&auto=format&fit=max&s=7be73218c394808b22b36b673c1b6560"
       },
       {
         "title": "Deadly virus emerges in China – and experts don’t know why",
@@ -158,13 +158,13 @@
         "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_324880797-7235.jpg?quality=90&strip=all&w=646"
       },
       {
-        "title": "Israeli PM to discuss joint action with US during crucial first Trump meeting",
-        "link": "https://news.sky.com/story/israeli-pm-to-discuss-joint-action-with-us-during-crucial-first-trump-meeting-13626693",
+        "title": "'No immediate plan' for new military action against Iran, Trump says after Eisenkot meeting",
+        "link": "https://news.sky.com/story/no-immediate-plan-to-take-new-military-action-against-iran-trump-says-alongside-eisenkot-13626693",
         "published": "Tue, 22 Dec 2026 08:13:00 +0000",
         "source": "Sky News",
         "provider": "SKY",
         "categories": "",
-        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-eisenkot-israel_7439460.jpg?20261221170319"
+        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-donald-trump-gadi-eisenkot_7440187.jpg?20261223000434"
       },
       {
         "title": "Greenland's PM says he feared Maduro-style US military capture",
@@ -187,6 +187,24 @@
     ],
     "POLITICS": [
       {
+        "title": "Inside the race to get rough sleepers a bed by Christmas – podcast",
+        "link": "https://www.theguardian.com/news/audio/2026/dec/23/race-get-rough-sleepers-bed-christmas-podcast",
+        "published": "Wed, 23 Dec 2026 03:00:20 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Homelessness Housing Society Sheffield Andy Burnham Politics",
+        "image": "https://i.guim.co.uk/img/media/935abcdcd30b58991412ccc820ef274fc234ac48/9_0_3787_3030/master/3787.jpg?width=140&quality=85&auto=format&fit=max&s=acb1a9803beaf47fda8e9d4dbae7250d"
+      },
+      {
+        "title": "PM may moderate plan to trim police forces in England and Wales, senior chiefs fear",
+        "link": "https://www.theguardian.com/uk-news/2026/dec/23/burnham-may-limit-cut-number-police-forces-england-and-wales-chiefs-fear",
+        "published": "Wed, 23 Dec 2026 00:14:09 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Police Andy Burnham Home Office Politics UK news England Wales",
+        "image": "https://i.guim.co.uk/img/media/e997967725beffa62bf3aca42f471c639d630c9f/589_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=b7721a0ffcc40bdf3ca62775e2818b51"
+      },
+      {
         "title": "Albanian PM accuses Farage of ‘lazy scapegoating’ after Reform suggests visa ban on some countries – as it happened",
         "link": "https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news",
         "published": "Tue, 22 Dec 2026 17:25:09 GMT",
@@ -203,24 +221,6 @@
         "provider": "GUARDIAN",
         "categories": "Reform UK Nigel Farage Peterborough Northamptonshire Anglicanism Christianity Religion Christmas ads Politics UK news",
         "image": "https://i.guim.co.uk/img/media/10f5369128e92e235fabcc29df44c1c00148ebc2/430_64_1513_1210/master/1513.jpg?width=140&quality=85&auto=format&fit=max&s=b1f497982d16906515e2f3adfa99980d"
-      },
-      {
-        "title": "As a former BBC boss, take it from me: a move from London won’t solve its problems | Roger Mosey",
-        "link": "https://www.theguardian.com/commentisfree/2026/dec/22/bbc-news-uk-move-london-broadcaster-director-general",
-        "published": "Tue, 22 Dec 2026 16:00:07 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "BBC Media Television industry Matt Brittin Andy Burnham Lisa Nandy Politics UK news",
-        "image": "https://i.guim.co.uk/img/media/6c6d1780e98f7327d00f2ba8f4c9adca20cb2c78/695_0_6275_5021/master/6275.jpg?width=140&quality=85&auto=format&fit=max&s=5a2df3a0f91afbc1dcc6ef86319ee847"
-      },
-      {
-        "title": "MPs call in Royal Mail bosses to address ‘national scandal’ of very late deliveries",
-        "link": "https://www.theguardian.com/business/2026/dec/22/mps-call-in-royal-mail-bosses-to-address-national-scandal-of-very-late-deliveries",
-        "published": "Tue, 22 Dec 2026 15:12:44 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Royal Mail Postal service Business Politics UK news",
-        "image": "https://i.guim.co.uk/img/media/e7e7ee5323c3a4209076317094cd197cf5653493/1621_697_6012_4814/master/6012.jpg?width=140&quality=85&auto=format&fit=max&s=124e50e89a264afe1b2e29cf87ddd232"
       },
       {
         "title": "Government borrowing costs rocket by 161% as household incomes flatline",
@@ -371,6 +371,15 @@
     ],
     "TECH": [
       {
+        "title": "Daily horoscope December 23, 2026: Today’s predictions for your star sign",
+        "link": "https://metro.co.uk/2026/12/23/daily-horoscope-december-23-2026-predictions-star-sign-29842562/",
+        "published": "Wed, 23 Dec 2026 00:01:00 +0000",
+        "source": "Metro",
+        "provider": "METRO",
+        "categories": "Horoscopes Lifestyle Aquarius Aries Astrology Cancer (star sign) Capricorn Gemini Leo Libra Pisces Sagittarius Scorpio Taurus Virgo",
+        "image": "https://metro.co.uk/wp-content/uploads/2023/04/new-horoscope-2023-02-a5db.gif?w=646"
+      },
+      {
         "title": "I gave my 10-year-old a CD player. It made her see music in a different light",
         "link": "https://www.theguardian.com/thefilter-us/2026/dec/22/retradisc-portable-cd-player",
         "published": "Tue, 22 Dec 2026 20:15:12 GMT",
@@ -396,24 +405,6 @@
         "provider": "GUARDIAN",
         "categories": "AI (artificial intelligence) US work & careers Computing Technology Job hunting US news World news",
         "image": "https://i.guim.co.uk/img/media/bba2c4f6d8e15ada71c47d1078c83a3c8de2904e/227_0_5445_4358/master/5445.jpg?width=140&quality=85&auto=format&fit=max&s=61c5630e828cf0698c9fcee0bf81e2b5"
-      },
-      {
-        "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
-        "link": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
-        "published": "Tue, 22 Dec 2026 14:55:11 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "House of Representatives US Congress US politics Donald Trump Trump administration US news Nvidia Technology AI (artificial intelligence) World news Computing China",
-        "image": "https://i.guim.co.uk/img/media/ace011b19c9fd6fad8465216fbd7977934b2405e/503_0_4899_3918/master/4899.jpg?width=140&quality=85&auto=format&fit=max&s=5ad08de680775bab77ba59423e90465a"
-      },
-      {
-        "title": "AI changed work in 2026 – just not how most predicted",
-        "link": "https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs",
-        "published": "Tue, 22 Dec 2026 14:33:22 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "AI (artificial intelligence) Technology Computing US work & careers",
-        "image": "https://i.guim.co.uk/img/media/cc5b8c0e7695f4ff8f85fabfe7e45245dba4b777/358_0_4853_3882/master/4853.jpg?width=140&quality=85&auto=format&fit=max&s=cf6dc86189307de803b36da2b29b44c4"
       },
       {
         "title": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil",
@@ -443,22 +434,31 @@
         "image": "https://e3.365dm.com/26/11/1920x1080/skynews-cyber-attack-hacking_7410430.jpg?20261119125423"
       },
       {
-        "title": "Elizabeth Holmes launches new bid for prison release",
-        "link": "https://news.sky.com/story/elizabeth-holmes-launches-new-bid-for-prison-release-13625289",
-        "published": "Fri, 18 Dec 2026 11:31:00 +0000",
-        "source": "Sky News",
-        "provider": "SKY",
-        "categories": "",
-        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-elizabeth-holmes-theranos_7436464.jpg?20261218115228"
+        "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+        "link": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+        "published": "Tue, 22 Dec 2026 14:55:11 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "House of Representatives US Congress US politics Donald Trump Trump administration US news Nvidia Technology AI (artificial intelligence) World news Computing China",
+        "image": "https://i.guim.co.uk/img/media/ace011b19c9fd6fad8465216fbd7977934b2405e/503_0_4899_3918/master/4899.jpg?width=140&quality=85&auto=format&fit=max&s=5ad08de680775bab77ba59423e90465a"
       },
       {
-        "title": "Bank-led coalition backs CMA plan to challenge Apple Pay dominance",
-        "link": "https://news.sky.com/story/bank-led-coalition-backs-cma-plan-to-challenge-apple-pay-dominance-13625232",
-        "published": "Fri, 18 Dec 2026 09:20:00 +0000",
-        "source": "Sky News",
-        "provider": "SKY",
-        "categories": "",
-        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-iphone-apple-pay_7436353.jpg?20261218093749"
+        "title": "AI changed work in 2026 – just not how most predicted",
+        "link": "https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs",
+        "published": "Tue, 22 Dec 2026 14:33:22 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "AI (artificial intelligence) Technology Computing US work & careers",
+        "image": "https://i.guim.co.uk/img/media/cc5b8c0e7695f4ff8f85fabfe7e45245dba4b777/358_0_4853_3882/master/4853.jpg?width=140&quality=85&auto=format&fit=max&s=cf6dc86189307de803b36da2b29b44c4"
+      },
+      {
+        "title": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death",
+        "link": "https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai",
+        "published": "Tue, 22 Dec 2026 14:00:07 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Chatbots Lebanon Technology AI (artificial intelligence) ChatGPT Mental health OpenAI",
+        "image": "https://i.guim.co.uk/img/media/dcbebad34fbcd0b2558f1e01038c7ad6a8a65d55/49_78_1368_1094/master/1368.jpg?width=140&quality=85&auto=format&fit=max&s=3ff462e456b2d166d4d4ebb30e32275b"
       }
     ],
     "ENTERTAINMENT": [
@@ -555,38 +555,47 @@
     ],
     "STOCKS": [
       {
-        "title": "BC-Select Stock Indices",
-        "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223015932.html?.tsrc=rss",
-        "published": "Tue, 22 Dec 2026 22:30:15 +0000",
+        "title": "U.S. stock futures steady after Wall St declines on AI chip export curbs",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-005801223.html?.tsrc=rss",
+        "published": "Wed, 23 Dec 2026 00:58:01 +0000",
         "source": "Yahoo Finance",
         "provider": "YAHOO",
         "categories": "",
         "image": ""
       },
       {
-        "title": "Shell (SHEL) Advances While Market Declines: Some Information for Investors",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/shell-shel-advances-while-market-221505998.html",
-        "published": "Tue, 22 Dec 2026 22:15:05 +0000",
+        "title": "Devon Energy (DVN) Is Doubling Its Buybacks. Can Oil Prices Cooperate?",
+        "link": "https://finance.yahoo.com/energy/articles/devon-energy-dvn-doubling-buybacks-005011469.html",
+        "published": "Wed, 23 Dec 2026 00:50:11 +0000",
         "source": "Yahoo Finance",
         "provider": "YAHOO",
         "categories": "",
-        "image": "https://s.yimg.com/lo/mysterio/api/3436d9f4157f148f03176ef19ff249c8553d0d27b8dd54d45f4342bd16e96704/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2Fa7cdcede0bb5a646be035f4a7e678781.jpg_up.jpg"
+        "image": "https://s.yimg.com/lo/mysterio/api/ce27ac46db85345e995924a28bcea95375c45f4a34f9d38f3e91b3586d17e729/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2Fce74cb4e24f6aeeae8f41ae50a33944c.jpg"
       },
       {
-        "title": "Hasbro (HAS) Advances While Market Declines: Some Information for Investors",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/hasbro-advances-while-market-declines-221504610.html?.tsrc=rss",
-        "published": "Tue, 22 Dec 2026 22:15:04 +0000",
+        "title": "CRH Just Launched a $6 Billion Buyback. Is the Stock a Bargain?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/crh-just-launched-6-billion-004916101.html",
+        "published": "Wed, 23 Dec 2026 00:49:16 +0000",
+        "source": "Yahoo Finance",
+        "provider": "YAHOO",
+        "categories": "",
+        "image": "https://s.yimg.com/lo/mysterio/api/5962b98b1a68faf8e82939ad43280fe74ac3553840c846caee50b759c2f4e343/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2Ff95c8438fecdbad92a4ffcf3c0ef338f.jpg"
+      },
+      {
+        "title": "Smurfit Westrock (SW) Is Fighting Unprecedented Cost Inflation. Can Price Hikes Save Margins?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/smurfit-westrock-sw-fighting-unprecedented-004817140.html?.tsrc=rss",
+        "published": "Wed, 23 Dec 2026 00:48:17 +0000",
         "source": "Yahoo Finance",
         "provider": "YAHOO",
         "categories": "",
         "image": ""
       },
       {
-        "title": "KLA (KLAC) Declines More Than Market: Some Information for Investors",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/kla-klac-declines-more-market-221504792.html?.tsrc=rss",
-        "published": "Tue, 22 Dec 2026 22:15:04 +0000",
-        "source": "Yahoo Finance",
-        "provider": "YAHOO",
+        "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
+        "published": "Wed, 23 Dec 2026 00:22:05 GMT",
+        "source": "Reuters",
+        "provider": "REUTERS",
         "categories": "",
         "image": ""
       },
@@ -600,18 +609,9 @@
         "image": ""
       },
       {
-        "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
-        "published": "Tue, 22 Dec 2026 21:27:42 GMT",
-        "source": "Reuters",
-        "provider": "REUTERS",
-        "categories": "",
-        "image": ""
-      },
-      {
-        "title": "Oil prices up more than 3% on escalating Middle East attacks",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
-        "published": "Tue, 22 Dec 2026 20:54:20 GMT",
+        "title": "European shares extend winning streak to four sessions as autos offset tech drag",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZktXeHZCSEpyT05XOFRRWjNJZm12OEktLTNOcFVXaVZMNmZWYzJHYVA3b3gwdzFtTEFDZ21WTFJuWHE3YjZZWTlWWWN5REVhR01famNYbWpENExUbVJCd3dXVnJOb0FTOFE4LWRrU0h1NF9GaFVTSFdTQk9vOXV6Z1dEUEYwYXNzQ21lWDFhQjg2RzRQb2ZEa1B2aTZOUzhQdmpucjc2eEFCQzlPNVZKa2dsRUw0aVhONEI4?oc=5",
+        "published": "Tue, 22 Dec 2026 17:56:58 GMT",
         "source": "Reuters",
         "provider": "REUTERS",
         "categories": "",
@@ -697,11 +697,10 @@
         "status": "healthy",
         "liveProviders": [
           "SKY",
-          "GUARDIAN"
-        ],
-        "failedProviders": [
+          "GUARDIAN",
           "METRO"
         ],
+        "failedProviders": [],
         "retainedPrevious": 0,
         "count": 10
       },
@@ -737,7 +736,7 @@
           },
           "YAHOO": {
             "ok": true,
-            "count": 4,
+            "count": 8,
             "retainedPrevious": 0,
             "errors": [
               "https://finance.yahoo.com/news/rssindex: 404 Not Found"
@@ -852,13 +851,13 @@
         ],
         "WORLD": [
           {
-            "title": "Israeli PM to discuss joint action with US during crucial first Trump meeting",
-            "link": "https://news.sky.com/story/israeli-pm-to-discuss-joint-action-with-us-during-crucial-first-trump-meeting-13626693",
+            "title": "'No immediate plan' for new military action against Iran, Trump says after Eisenkot meeting",
+            "link": "https://news.sky.com/story/no-immediate-plan-to-take-new-military-action-against-iran-trump-says-alongside-eisenkot-13626693",
             "published": "Tue, 22 Dec 2026 08:13:00 +0000",
             "source": "Sky News",
             "provider": "SKY",
             "categories": "",
-            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-eisenkot-israel_7439460.jpg?20261221170319"
+            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-donald-trump-gadi-eisenkot_7440187.jpg?20261223000434"
           },
           {
             "title": "Netanyahu says decision to cancel Iran strike has 'dire ramifications' for Israel",
@@ -1524,6 +1523,15 @@
         ],
         "WORLD": [
           {
+            "title": "US homeland security orders Somali refugees to leave country or be deported",
+            "link": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+            "published": "Wed, 23 Dec 2026 00:55:17 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Trump administration US immigration US politics US news Somalia Africa",
+            "image": "https://i.guim.co.uk/img/media/21262d0150b1ff49c98c4436a17c34bfbaa2b330/504_0_3724_2979/master/3724.jpg?width=140&quality=85&auto=format&fit=max&s=ae9f8fd558f221cba0ef01d83f6a65e7"
+          },
+          {
             "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
             "link": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
             "published": "Tue, 22 Dec 2026 05:00:56 GMT",
@@ -1560,13 +1568,13 @@
             "image": "https://i.guim.co.uk/img/media/d738a2016cf9aaa057e610d98a498e7b3320e3b3/61_0_1705_1365/master/1705.jpg?width=140&quality=85&auto=format&fit=max&s=b8547c02354636e5bf7d921a9f6c20da"
           },
           {
-            "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
-            "link": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
-            "published": "Fri, 18 Dec 2026 20:06:26 GMT",
+            "title": "Chile charges Anglo American executives over copper mine river spill",
+            "link": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+            "published": "Wed, 23 Dec 2026 00:44:34 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "Trump administration US immigration US news United Nations Equatorial Guinea Eritrea US politics Africa",
-            "image": "https://i.guim.co.uk/img/media/7ed364a2f3e83f4e855b77a14807ebc4f3a06742/336_0_3363_2691/master/3363.jpg?width=140&quality=85&auto=format&fit=max&s=d19c72aad785e1a8dea0d253c95520d3"
+            "categories": "Anglo American Chile Mining Environment Americas",
+            "image": "https://i.guim.co.uk/img/media/a47886cdcff8afc74780f6e12c5394ea7019ffb2/689_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=e17859165f4e28f2de4d992afd302b8f"
           },
           {
             "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
@@ -1603,15 +1611,6 @@
             "provider": "GUARDIAN",
             "categories": "Anglo American Chile Environment Mining Rivers Water Americas Pollution Business Mining World news",
             "image": "https://i.guim.co.uk/img/media/31fa772d331f6d368b919fb7f6dbe6bf3e1767f2/1060_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=b9511ba2b77b15cfb5af8dd6c1d971ba"
-          },
-          {
-            "title": "Escalating US threats against Cuba raise fears of surprise attack",
-            "link": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
-            "published": "Mon, 21 Dec 2026 10:00:31 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Cuba US foreign policy US military Trump administration US news Caribbean Americas World news",
-            "image": "https://i.guim.co.uk/img/media/94495649abcc9983e09e7f6fddfa52f1e4dc391e/834_0_4640_3712/master/4640.jpg?width=140&quality=85&auto=format&fit=max&s=1166a76047656f9c95374d7304e867c8"
           },
           {
             "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
@@ -1659,6 +1658,24 @@
             "image": "https://i.guim.co.uk/img/media/e0018e5b32435840e823cc01d5950dd5867598d9/229_0_3339_2672/master/3339.jpg?width=140&quality=85&auto=format&fit=max&s=3b36015f74147d91b08914053d50c828"
           },
           {
+            "title": "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces",
+            "link": "https://www.theguardian.com/australia-news/2026/dec/23/jess-wilson-protest-laws-invasion-day-rally-as-greens-labor-one-nation-join-forces-ntwnfb",
+            "published": "Wed, 23 Dec 2026 02:50:06 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Victorian politics Victoria Australia news Jess Wilson Protest",
+            "image": "https://i.guim.co.uk/img/media/24bcfbab1ebb82232b28ccb598b13462af1b999a/994_0_5040_4032/master/5040.jpg?width=140&quality=85&auto=format&fit=max&s=be5fc5cc1786a4cf42043ad6ac3e8aec"
+          },
+          {
+            "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
+            "link": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
+            "published": "Wed, 23 Dec 2026 02:12:44 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Cybercrime Asic Australia news Technology",
+            "image": "https://i.guim.co.uk/img/media/badd43f51554d6b02ded5aaba2db2817b75dd1d2/766_0_7660_6129/master/7660.jpg?width=140&quality=85&auto=format&fit=max&s=d62338462b070fb538816b4eeafe2bf8"
+          },
+          {
             "title": "‘A win for patients’: pregnancy loss medication could soon be listed on PBS, helping thousands of women",
             "link": "https://www.theguardian.com/australia-news/2026/dec/23/pregnancy-loss-miscarriage-drug-medication-ms2step-pbs-australia-health-subsidised",
             "published": "Tue, 22 Dec 2026 23:00:15 GMT",
@@ -1668,7 +1685,7 @@
             "image": "https://i.guim.co.uk/img/media/31d1244ea3e5d79b36a00b7dfd8d83ce8d7dc481/0_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=f0d6be6ff48de02863302f208d5ab174"
           },
           {
-            "title": "Cool change brings some relief as Australia’s Christmas Day weather forecast comes into focus",
+            "title": "Cool change brings relief to firefighters as Australia’s Christmas Day weather forecast comes into focus",
             "link": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
             "published": "Tue, 22 Dec 2026 22:52:59 GMT",
             "source": "The Guardian",
@@ -1684,27 +1701,27 @@
             "provider": "GUARDIAN",
             "categories": "Australia weather Bushfires Climate crisis Environment Victoria South Australia Tasmania Australia news Extreme heat Extreme weather Melbourne Hobart Adelaide Wildfires",
             "image": "https://i.guim.co.uk/img/media/ec000338207bd5f52b9ac48fce0d328f47e52aee/56_0_1300_1040/master/1300.jpg?width=140&quality=85&auto=format&fit=max&s=7be73218c394808b22b36b673c1b6560"
-          },
-          {
-            "title": "Mobile alarms, security upgrades and de-escalation training: life for MPs after Helen Haines’ alleged attack",
-            "link": "https://www.theguardian.com/australia-news/2026/dec/23/safety-for-politicians-parliament-helen-haines-alleged-attack-ntwnfb",
-            "published": "Tue, 22 Dec 2026 13:01:04 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Australian politics Helen Haines Australia news Canberra Australian security and counter-terrorism Labor party Coalition",
-            "image": "https://i.guim.co.uk/img/media/182f247508c4737d24cd571a676ef2f6476fd021/438_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=9520bef7695b5e4e4d945f79c61a5c7b"
-          },
-          {
-            "title": "Nearly one in 10 recently bought properties selling at a loss as Australia’s house price downturn hits",
-            "link": "https://www.theguardian.com/australia-news/2026/dec/23/one-in-10-recently-bought-properties-selling-at-a-loss-as-housing-downturn-squeezes-new-owners",
-            "published": "Tue, 22 Dec 2026 13:01:03 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Housing Australia news Business Interest rates Tax",
-            "image": "https://i.guim.co.uk/img/media/01a6ba8c63e4609b64e66b868d87a33d2ec037c1/681_0_6772_5418/master/6772.jpg?width=140&quality=85&auto=format&fit=max&s=67e76e842481d8e14170323573e77f68"
           }
         ],
         "POLITICS": [
+          {
+            "title": "Inside the race to get rough sleepers a bed by Christmas – podcast",
+            "link": "https://www.theguardian.com/news/audio/2026/dec/23/race-get-rough-sleepers-bed-christmas-podcast",
+            "published": "Wed, 23 Dec 2026 03:00:20 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Homelessness Housing Society Sheffield Andy Burnham Politics",
+            "image": "https://i.guim.co.uk/img/media/935abcdcd30b58991412ccc820ef274fc234ac48/9_0_3787_3030/master/3787.jpg?width=140&quality=85&auto=format&fit=max&s=acb1a9803beaf47fda8e9d4dbae7250d"
+          },
+          {
+            "title": "PM may moderate plan to trim police forces in England and Wales, senior chiefs fear",
+            "link": "https://www.theguardian.com/uk-news/2026/dec/23/burnham-may-limit-cut-number-police-forces-england-and-wales-chiefs-fear",
+            "published": "Wed, 23 Dec 2026 00:14:09 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Police Andy Burnham Home Office Politics UK news England Wales",
+            "image": "https://i.guim.co.uk/img/media/e997967725beffa62bf3aca42f471c639d630c9f/589_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=b7721a0ffcc40bdf3ca62775e2818b51"
+          },
           {
             "title": "Albanian PM accuses Farage of ‘lazy scapegoating’ after Reform suggests visa ban on some countries – as it happened",
             "link": "https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news",
@@ -1749,24 +1766,6 @@
             "provider": "GUARDIAN",
             "categories": "Green party Communities UK cost of living crisis Loneliness Food poverty Politics Society UK news",
             "image": "https://i.guim.co.uk/img/media/651013032236c0df1208d34d087ab75f51a1081a/719_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=9252c45f8505c7d25e1d9e6e9fff029a"
-          },
-          {
-            "title": "UK living standards stagnated in third quarter of year – ONS",
-            "link": "https://www.theguardian.com/uk-news/2026/dec/22/uk-living-standards-stagnated-in-third-quarter-of-year-ons",
-            "published": "Tue, 22 Dec 2026 12:26:31 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Office for National Statistics UK news Andy Burnham UK cost of living crisis Politics Business",
-            "image": "https://i.guim.co.uk/img/media/7f52554714e4793da4a794899973c6ef3e402046/1594_1436_5276_4221/master/5276.jpg?width=140&quality=85&auto=format&fit=max&s=27e12b82abd220eda82bdf34022e4ed0"
-          },
-          {
-            "title": "Burnham: letting children have mobile phones is like giving them cigarettes",
-            "link": "https://www.theguardian.com/politics/2026/dec/22/burnham-mobile-phones-cigarettes",
-            "published": "Tue, 22 Dec 2026 12:21:49 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Andy Burnham Children's health Mobile phones Society Politics Parents and parenting Smoking House of Lords Lords reform UK news Labour",
-            "image": "https://i.guim.co.uk/img/media/a150db315821f4ec181d8777618f541f0c452c1e/819_500_5775_4620/master/5775.jpg?width=140&quality=85&auto=format&fit=max&s=64c40536c7a80fa5e2f32de7bc8af7b2"
           },
           {
             "title": "As a former BBC boss, take it from me: a move from London won’t solve its problems | Roger Mosey",
@@ -2465,6 +2464,15 @@
       "categories": {
         "UK": [
           {
+            "title": "What happens to your body when it’s struck by lightning?",
+            "link": "https://metro.co.uk/2026/12/23/happens-body-struck-lightning-29860059/",
+            "published": "Wed, 23 Dec 2026 00:01:00 +0000",
+            "source": "Metro",
+            "provider": "METRO",
+            "categories": "News UK Met Office NHS Storms UK weather Weather",
+            "image": "https://metro.co.uk/wp-content/uploads/2026/12/comp-1797957153.png?w=646"
+          },
+          {
             "title": "Stalker wishes Andrew ‘Merry Christmas’ after conviction for chasing him with a balaclava",
             "link": "https://metro.co.uk/2026/12/22/stalker-wishes-andrew-merry-christmas-conviction-chasing-a-balaclava-29860488/",
             "published": "Tue, 22 Dec 2026 20:28:21 +0000",
@@ -2634,15 +2642,6 @@
             "provider": "METRO",
             "categories": "News UK Christmas Crime News London Metropolitan Police",
             "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_324879277-1785.jpg?quality=90&strip=all&w=646"
-          },
-          {
-            "title": "Two people dead after crash that closed M5 motorway for hours",
-            "link": "https://metro.co.uk/2026/12/21/serious-crash-multiple-casualties-closes-part-m5-29858356/",
-            "published": "Mon, 21 Dec 2026 13:14:35 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "News UK Crash National Highways",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_324917891-d1ae.jpg?quality=90&strip=all&w=624"
           }
         ],
         "WORLD": [
@@ -3148,9 +3147,9 @@
         ],
         "TECH": [
           {
-            "title": "Daily horoscope December 22, 2026: Today’s predictions for your star sign",
-            "link": "https://metro.co.uk/2026/12/22/daily-horoscope-december-22-2026-predictions-star-sign-29842561/",
-            "published": "Tue, 22 Dec 2026 00:01:00 +0000",
+            "title": "Daily horoscope December 23, 2026: Today’s predictions for your star sign",
+            "link": "https://metro.co.uk/2026/12/23/daily-horoscope-december-23-2026-predictions-star-sign-29842562/",
+            "published": "Wed, 23 Dec 2026 00:01:00 +0000",
             "source": "Metro",
             "provider": "METRO",
             "categories": "Horoscopes Lifestyle Aquarius Aries Astrology Cancer (star sign) Capricorn Gemini Leo Libra Pisces Sagittarius Scorpio Taurus Virgo",
@@ -3358,9 +3357,8 @@
           "count": 20
         },
         "TECH": {
-          "ok": false,
-          "count": 0,
-          "reason": "No correctly classified live stories"
+          "ok": true,
+          "count": 1
         },
         "ENTERTAINMENT": {
           "ok": true,
@@ -3477,6 +3475,60 @@
         "STOCK_MARKET": [],
         "STOCKS": [
           {
+            "title": "U.S. stock futures steady after Wall St declines on AI chip export curbs",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-005801223.html?.tsrc=rss",
+            "published": "Wed, 23 Dec 2026 00:58:01 +0000",
+            "source": "Yahoo Finance",
+            "provider": "YAHOO",
+            "categories": "",
+            "image": ""
+          },
+          {
+            "title": "Devon Energy (DVN) Is Doubling Its Buybacks. Can Oil Prices Cooperate?",
+            "link": "https://finance.yahoo.com/energy/articles/devon-energy-dvn-doubling-buybacks-005011469.html",
+            "published": "Wed, 23 Dec 2026 00:50:11 +0000",
+            "source": "Yahoo Finance",
+            "provider": "YAHOO",
+            "categories": "",
+            "image": "https://s.yimg.com/lo/mysterio/api/ce27ac46db85345e995924a28bcea95375c45f4a34f9d38f3e91b3586d17e729/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2Fce74cb4e24f6aeeae8f41ae50a33944c.jpg"
+          },
+          {
+            "title": "CRH Just Launched a $6 Billion Buyback. Is the Stock a Bargain?",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/crh-just-launched-6-billion-004916101.html",
+            "published": "Wed, 23 Dec 2026 00:49:16 +0000",
+            "source": "Yahoo Finance",
+            "provider": "YAHOO",
+            "categories": "",
+            "image": "https://s.yimg.com/lo/mysterio/api/5962b98b1a68faf8e82939ad43280fe74ac3553840c846caee50b759c2f4e343/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2Ff95c8438fecdbad92a4ffcf3c0ef338f.jpg"
+          },
+          {
+            "title": "Smurfit Westrock (SW) Is Fighting Unprecedented Cost Inflation. Can Price Hikes Save Margins?",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/smurfit-westrock-sw-fighting-unprecedented-004817140.html?.tsrc=rss",
+            "published": "Wed, 23 Dec 2026 00:48:17 +0000",
+            "source": "Yahoo Finance",
+            "provider": "YAHOO",
+            "categories": "",
+            "image": ""
+          },
+          {
+            "title": "Wall Street Expects 15% From the S&P 500 in 2027. Analysts See Double That in These 5 Stocks",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-expects-15-p-004724922.html?.tsrc=rss",
+            "published": "Wed, 23 Dec 2026 00:47:24 +0000",
+            "source": "Yahoo Finance",
+            "provider": "YAHOO",
+            "categories": "",
+            "image": ""
+          },
+          {
+            "title": "Boxlight Announces 1-for-12 Reverse Stock Split of Class A Common Stock",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/boxlight-announces-1-12-reverse-000000834.html?.tsrc=rss",
+            "published": "Wed, 23 Dec 2026 00:00:00 +0000",
+            "source": "Yahoo Finance",
+            "provider": "YAHOO",
+            "categories": "",
+            "image": ""
+          },
+          {
             "title": "BC-Select Stock Indices",
             "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223015932.html?.tsrc=rss",
             "published": "Tue, 22 Dec 2026 22:30:15 +0000",
@@ -3487,26 +3539,8 @@
           },
           {
             "title": "Shell (SHEL) Advances While Market Declines: Some Information for Investors",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/shell-shel-advances-while-market-221505998.html",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/shell-shel-advances-while-market-221505998.html?.tsrc=rss",
             "published": "Tue, 22 Dec 2026 22:15:05 +0000",
-            "source": "Yahoo Finance",
-            "provider": "YAHOO",
-            "categories": "",
-            "image": "https://s.yimg.com/lo/mysterio/api/3436d9f4157f148f03176ef19ff249c8553d0d27b8dd54d45f4342bd16e96704/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2Fa7cdcede0bb5a646be035f4a7e678781.jpg_up.jpg"
-          },
-          {
-            "title": "Hasbro (HAS) Advances While Market Declines: Some Information for Investors",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/hasbro-advances-while-market-declines-221504610.html?.tsrc=rss",
-            "published": "Tue, 22 Dec 2026 22:15:04 +0000",
-            "source": "Yahoo Finance",
-            "provider": "YAHOO",
-            "categories": "",
-            "image": ""
-          },
-          {
-            "title": "KLA (KLAC) Declines More Than Market: Some Information for Investors",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/kla-klac-declines-more-market-221504792.html?.tsrc=rss",
-            "published": "Tue, 22 Dec 2026 22:15:04 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
@@ -3526,7 +3560,7 @@
         },
         "STOCKS": {
           "ok": true,
-          "count": 4,
+          "count": 8,
           "retainedPrevious": 0,
           "errors": [
             "https://finance.yahoo.com/news/rssindex: 404 Not Found"
@@ -3666,36 +3700,18 @@
         ],
         "STOCKS": [
           {
+            "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
+            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
+            "published": "Wed, 23 Dec 2026 00:22:05 GMT",
+            "source": "Reuters",
+            "provider": "REUTERS",
+            "categories": "",
+            "image": ""
+          },
+          {
             "title": "Wall Street lower on AI worries, Middle East attacks push up oil prices",
             "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5",
             "published": "Tue, 22 Dec 2026 21:55:07 GMT",
-            "source": "Reuters",
-            "provider": "REUTERS",
-            "categories": "",
-            "image": ""
-          },
-          {
-            "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
-            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
-            "published": "Tue, 22 Dec 2026 21:27:42 GMT",
-            "source": "Reuters",
-            "provider": "REUTERS",
-            "categories": "",
-            "image": ""
-          },
-          {
-            "title": "Oil prices up more than 3% on escalating Middle East attacks",
-            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
-            "published": "Tue, 22 Dec 2026 20:54:20 GMT",
-            "source": "Reuters",
-            "provider": "REUTERS",
-            "categories": "",
-            "image": ""
-          },
-          {
-            "title": "Gold hits more than three-week low as energy-driven inflation fears lift yields",
-            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
-            "published": "Tue, 22 Dec 2026 19:42:37 GMT",
             "source": "Reuters",
             "provider": "REUTERS",
             "categories": "",
@@ -3720,6 +3736,15 @@
             "image": ""
           },
           {
+            "title": "Canadian dollar hits 11-day high as Middle East attacks boost oil prices",
+            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbGxZN0xkNHdKVGNjNlQ0cWE1MThsYXB2OUxrWm8tckZTVVRMUUZjRFF4Q2w1NmtxUlF0MGFMZFJwLXJpcmhZNTVhTk9oYkNpbmdPNEh4MDV5d0NCMnU2TVY0UDR1QkF2YllQaF8zNkt0WE9TWnNMbzlSX0JwMUU1WTBTTFZxNHRsbXV5YmtocS1PWTBvbmdKZGs0Q2FmY01xZENaN013VG1CRzViY2dmd25wYW83SEU?oc=5",
+            "published": "Tue, 22 Dec 2026 16:03:37 GMT",
+            "source": "Reuters",
+            "provider": "REUTERS",
+            "categories": "",
+            "image": ""
+          },
+          {
             "title": "Financials lead losses as Indian shares dip to 1-month lows; oil rises above $91",
             "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU0FCcVBtUGZZQzYtMWFuOVE5aExKRjhjeG1ZMmFuZXRyeG1PRElLTjhLZldRQUR5bVFPTkpObjB0VV9zUUFXOEtXbFowUHdoVHJNT0U2OU9BREx6UGo3Y3lRbnh1QnpOMUVDVkVoZTdMNGFfWUItNDFxV3VfTkxJZEYzYk9TX3ljYVVZWDlVSHFiLWxGQjVydXBLWVlOaWNmQzdZQUdHYk1oSmFWZk5FZw?oc=5",
             "published": "Tue, 22 Dec 2026 10:24:19 GMT",
@@ -3729,9 +3754,27 @@
             "image": ""
           },
           {
+            "title": "Oil prices up more than 3% on escalating Middle East attacks",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
+            "published": "Tue, 22 Dec 2026 01:27:00 GMT",
+            "source": "Reuters",
+            "provider": "REUTERS",
+            "categories": "",
+            "image": ""
+          },
+          {
+            "title": "Gold hits more than three-week low as energy-driven inflation fears lift yields",
+            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
+            "published": "Tue, 22 Dec 2026 00:49:00 GMT",
+            "source": "Reuters",
+            "provider": "REUTERS",
+            "categories": "",
+            "image": ""
+          },
+          {
             "title": "Musk, SpaceX begin distributing shares to millions of children in US",
             "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLW9sMUdXXzYwWm5ORFNJcUFUa0VpXzU1amNjUjM3OE9mM0s3VUR4VFRSVlFfR2RWYjhONEVCVnJGRVRjSl9CaXpzX1NibVgtT0ZDV3U1UU1udHZmYzZmRGRSY3pyRzlLWTI1bDJLRXBvOUMyek5UZ1owUXl5WDFGakphbGVfTGt0UUpVVFJVV0tiRjd4cEpnV1h3SHhWWldwTFo1VnZFbVR1LWpuZGJ2Mw?oc=5",
-            "published": "Tue, 22 Dec 2026 03:51:53 GMT",
+            "published": "Mon, 21 Dec 2026 21:30:00 GMT",
             "source": "Reuters",
             "provider": "REUTERS",
             "categories": "",
@@ -3759,15 +3802,6 @@
             "title": "Indian shares log weekly losses as higher crude, AI stock bounce-back temper sentiment",
             "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSGdjTGl6NDg3aG9qaGRzY0VRTkJnQkVpV3N6YkRocWFUT0MxM3I1LTBValBSSnJ2d1ppU05WdE9QcE4tckVTRi1vano3MWZTazN5NXZDS2RRS1Z6U20wRklLWTM5OGplNDNENmNkV3hyd0NyV1NSanZuYk02c2xQY3hOLVNIME95RWUtaDRpX0w4Rm45TUNTa25TZnZ6UXI5bGl1aVBzZklhX3Y5?oc=5",
             "published": "Fri, 18 Dec 2026 15:19:10 GMT",
-            "source": "Reuters",
-            "provider": "REUTERS",
-            "categories": "",
-            "image": ""
-          },
-          {
-            "title": "European shares rebound as tech, commodity stocks gain; ECB raises rates",
-            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcHZmRGNyVjVzOG5TN3dfMFY1Q3hRSEtNQjViejdCUnJhZjZMU3EyNTJlY0Y2UW1GNG9iTzZpT3BwT09sM3RuWnZ5V1A0UW9yUXpVb1RiblpfeVpNSk15T3VORkJqcDNFLVQteG9SMlNBRFlzNlY2R2w4NGdSM3p4QVNFM3RMdUhKbmN6cUFtZy1TanFWRmNIRHR4TmZLQ2Z1VzVrNVdibw?oc=5",
-            "published": "Thu, 17 Dec 2026 17:41:28 GMT",
             "source": "Reuters",
             "provider": "REUTERS",
             "categories": "",
@@ -3899,5 +3933,5 @@
       }
     }
   },
-  "stocksUpdated": "2026-12-22T23:29:54.149Z"
+  "stocksUpdated": "2026-12-23T03:36:04.530Z"
 }
