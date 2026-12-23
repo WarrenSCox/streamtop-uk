@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T22:49:03.389Z",
+  "updated": "2026-12-23T23:12:25.469Z",
   "categories": {
     "UK": [
       {
@@ -95,6 +95,15 @@
     ],
     "WORLD": [
       {
+        "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+        "link": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+        "published": "Wed, 23 Dec 2026 22:46:32 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "El Niño southern oscillation Bolivia Environment Americas World news Flooding Extreme weather Paraguay",
+        "image": "https://i.guim.co.uk/img/media/6ded44e40e528db3341a7e0d8758b8754b185509/67_261_1475_1180/master/1475.jpg?width=140&quality=85&auto=format&fit=max&s=95a32e631d66ccae8019bd0cc6b3d111"
+      },
+      {
         "title": "Sydney on track for coolest Christmas in more than a decade as heatwave gives way to severe storms",
         "link": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
         "published": "Wed, 23 Dec 2026 22:12:05 GMT",
@@ -120,15 +129,6 @@
         "provider": "GUARDIAN",
         "categories": "Panama Gun crime US news US crime Americas",
         "image": "https://i.guim.co.uk/img/media/38e76ea3f3602842143e366675fb7a32a80a54b2/0_0_1000_800/master/1000.jpg?width=140&quality=85&auto=format&fit=max&s=65405b9ce0969aba0000979226da2ae7"
-      },
-      {
-        "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-        "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-        "published": "Wed, 23 Dec 2026 17:14:53 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "China Critical minerals Technology AI (artificial intelligence) US foreign policy World news US news Computing Asia Pacific",
-        "image": "https://i.guim.co.uk/img/media/0e7915edfb633884bc7797b6b67eca895fe755c3/0_9_4821_3856/master/4821.jpg?width=140&quality=85&auto=format&fit=max&s=ab7cfd6030a667519f6b7d4907ab7f3b"
       },
       {
         "title": "Budget airline returns to the UK with £59 flights to ‘best city in Europe’",
@@ -1568,6 +1568,15 @@
             "image": "https://i.guim.co.uk/img/media/d51841fd2d0ffccd459446947177350269ee20e6/372_0_3320_2656/master/3320.jpg?width=140&quality=85&auto=format&fit=max&s=ebaec5744762efcdcc9021400887877e"
           },
           {
+            "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+            "link": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+            "published": "Wed, 23 Dec 2026 22:46:32 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "El Niño southern oscillation Bolivia Environment Americas World news Flooding Extreme weather Paraguay",
+            "image": "https://i.guim.co.uk/img/media/6ded44e40e528db3341a7e0d8758b8754b185509/67_261_1475_1180/master/1475.jpg?width=140&quality=85&auto=format&fit=max&s=95a32e631d66ccae8019bd0cc6b3d111"
+          },
+          {
             "title": "Six people arrested in Panama over deaths of two American women",
             "link": "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama",
             "published": "Wed, 23 Dec 2026 18:40:47 GMT",
@@ -1584,15 +1593,6 @@
             "provider": "GUARDIAN",
             "categories": "Chile Mining Environment Anglo American Americas Pollution Rivers Mining",
             "image": "https://i.guim.co.uk/img/media/a47886cdcff8afc74780f6e12c5394ea7019ffb2/689_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=e17859165f4e28f2de4d992afd302b8f"
-          },
-          {
-            "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-            "link": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-            "published": "Wed, 23 Dec 2026 14:57:51 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "El Niño southern oscillation Bolivia Environment Americas World news Flooding Extreme weather Paraguay",
-            "image": "https://i.guim.co.uk/img/media/6ded44e40e528db3341a7e0d8758b8754b185509/67_261_1475_1180/master/1475.jpg?width=140&quality=85&auto=format&fit=max&s=95a32e631d66ccae8019bd0cc6b3d111"
           },
           {
             "title": "US military kills two people in strike on alleged drug boat in Caribbean",
@@ -3960,5 +3960,5 @@
       }
     }
   },
-  "stocksUpdated": "2026-12-23T22:49:09.472Z"
+  "stocksUpdated": "2026-12-23T23:12:31.205Z"
 }
