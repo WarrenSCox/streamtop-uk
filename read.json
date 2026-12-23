@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-23T06:13:53.962Z",
+  "updated": "2026-12-23T10:50:55.479Z",
   "charts": {
     "AUDIOBOOKS": [
       {
         "title": "Michael",
         "author": "Bob Mortimer",
         "narrator": "Bob Mortimer , Matt Berry",
-        "image": "https://m.media-amazon.com/images/I/416cTSKa0GL._SL500_.jpg"
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/a8/5c/e4a85c40-36a7-ac29-d01b-b4e7d92e76b1/9781398548121.jpg/600x600bb.jpg"
       },
       {
         "title": "Dungeon Crawler Carl",
@@ -21,16 +21,22 @@
         "image": "https://m.media-amazon.com/images/I/51sHa2PFlvL._SL500_.jpg"
       },
       {
-        "title": "Dune",
-        "author": "Frank Herbert",
-        "narrator": "Scott Brick , Orlagh Cassidy , Euan Morton , Simon Vance , Ilyana Kadushin , Byron Jennings , David R. Gordon , Jason Culp , Kent Broadhurst , Oliver Wyman , Patricia Kilgarriff , Scott Sowers",
-        "image": "https://m.media-amazon.com/images/I/41rrXYM-wHL._SL500_.jpg"
-      },
-      {
         "title": "Carl's Doomsday Scenario",
         "author": "Matt Dinniman",
         "narrator": "Jeff Hays",
         "image": "https://covers.openlibrary.org/b/id/11702962-L.jpg"
+      },
+      {
+        "title": "Harry Potter and the Philosopher&rsquo;s Stone (Full-Cast Edition)",
+        "author": "J.K. Rowling",
+        "narrator": "Hugh Laurie , Matthew Macfadyen , Riz Ahmed , Michelle Gomez , Cush Jumbo , Frankie Treadaway , Max Lester , Arabella Stanton , Mark Addy , Indira Varma , Sacha Dhawan , Nina Wadia , Joel Fry , Adeel Akhtar , Tracy Ann Oberman",
+        "image": ""
+      },
+      {
+        "title": "Dune",
+        "author": "Frank Herbert",
+        "narrator": "Scott Brick , Orlagh Cassidy , Euan Morton , Simon Vance , Ilyana Kadushin , Byron Jennings , David R. Gordon , Jason Culp , Kent Broadhurst , Oliver Wyman , Patricia Kilgarriff , Scott Sowers",
+        "image": "https://m.media-amazon.com/images/I/41rrXYM-wHL._SL500_.jpg"
       },
       {
         "title": "A Court of Splintered Harmony [Dramatized Adaptation]",
@@ -42,25 +48,19 @@
         "title": "The Dungeon Anarchist's Cookbook",
         "author": "Matt Dinniman",
         "narrator": "Jeff Hays , The Critical Drinker",
-        "image": "https://m.media-amazon.com/images/I/518nfG1FaYL._SL500_.jpg"
-      },
-      {
-        "title": "The Hellweathers",
-        "author": "Richard Armitage",
-        "narrator": "Richard Armitage , Jade Anouka , Indira Varma",
-        "image": "https://m.media-amazon.com/images/I/513uyrtIX2L._SL500_.jpg"
-      },
-      {
-        "title": "A Christmas Carol",
-        "author": "Charles Dickens",
-        "narrator": "Hugh Grant",
-        "image": "https://m.media-amazon.com/images/I/61d+0BtzArL._SL500_.jpg"
+        "image": "https://covers.openlibrary.org/b/id/15277856-L.jpg"
       },
       {
         "title": "The Gate of the Feral Gods",
         "author": "Matt Dinniman",
         "narrator": "Jeff Hays",
         "image": "https://m.media-amazon.com/images/I/51rmyTTWPsL._SL500_.jpg"
+      },
+      {
+        "title": "A Christmas Carol",
+        "author": "Charles Dickens",
+        "narrator": "Hugh Grant",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/da/90/01/da900198-dcd5-b258-29ea-7184852ad3f2/9781669662228_cover.jpg/600x600bb.jpg"
       }
     ],
     "BOOKS": [
@@ -80,29 +80,14 @@
         "image": "https://storage.googleapis.com/lr-assets/main/covers/1780656267-9781035065516-324x400.jpg"
       },
       {
-        "title": "Is This a Plum?",
-        "author": "",
-        "image": "http://www.bibdsl.co.uk/bds-images/l/978024/9780241770535.jpg"
-      },
-      {
         "title": "Guinness World Records 2027",
         "author": "",
         "image": "http://www.bibdsl.co.uk/bds-images/l/978180/9781806500222.jpg"
       },
       {
-        "title": "The Killer Isn't Alice",
-        "author": "Iris Starling",
-        "image": "https://storage.googleapis.com/lr-assets/bds-images/m/978024/9780241799536.jpg"
-      },
-      {
-        "title": "Is It Too Late to Make a Run for It?",
-        "author": "Judi Dench and 1 more",
-        "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978024/9780241799536.jpg"
-      },
-      {
-        "title": "The Correspondent",
-        "author": "Virginia Evans",
-        "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978140/9781405971553.jpg"
+        "title": "Is This a Plum?",
+        "author": "",
+        "image": "http://www.bibdsl.co.uk/bds-images/l/978024/9780241770535.jpg"
       },
       {
         "title": "London Falling",
@@ -110,9 +95,24 @@
         "image": "http://www.bibdsl.co.uk/bds-images/l/978103/9781035056316.jpg"
       },
       {
-        "title": "Fight or Flight",
-        "author": "Suzanne Collins",
-        "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978024/9780241745212.jpg"
+        "title": "The Killer Isn't Alice",
+        "author": "Iris Starling",
+        "image": "https://storage.googleapis.com/lr-assets/bds-images/m/978140/9781405971553.jpg"
+      },
+      {
+        "title": "The Correspondent",
+        "author": "Virginia Evans",
+        "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978140/9781405971553.jpg"
+      },
+      {
+        "title": "Private Eye Annual 2026",
+        "author": "Ian Hislop",
+        "image": "http://www.bibdsl.co.uk/bds-images/l/978190/9781901784770.jpg"
+      },
+      {
+        "title": "Is It Too Late to Make a Run for It?",
+        "author": "Judi Dench and 1 more",
+        "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978024/9780241799536.jpg"
       }
     ]
   },
@@ -123,15 +123,15 @@
   "health": {
     "BOOKS": {
       "status": "healthy",
-      "checkedAt": "2026-12-23T06:13:53.962Z",
-      "lastSuccessfulRefresh": "2026-12-23T06:13:53.962Z",
+      "checkedAt": "2026-12-23T10:50:55.479Z",
+      "lastSuccessfulRefresh": "2026-12-23T10:50:55.479Z",
       "reason": ""
     },
     "AUDIOBOOKS": {
-      "status": "stale",
-      "checkedAt": "2026-12-23T06:14:04.942Z",
-      "lastSuccessfulRefresh": "2026-12-23T03:36:15.152Z",
-      "reason": "expected exactly 10 ranked titles, got 0"
+      "status": "healthy",
+      "checkedAt": "2026-12-23T10:51:06.533Z",
+      "lastSuccessfulRefresh": "2026-12-23T10:51:06.533Z",
+      "reason": ""
     }
   }
 }
