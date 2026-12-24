@@ -1,12 +1,18 @@
 {
-  "updated": "2026-12-24T18:55:01.130Z",
+  "updated": "2026-12-24T22:44:47.709Z",
   "charts": {
     "AUDIOBOOKS": [
+      {
+        "title": "All She Wants for Christmas",
+        "author": "Lisa Jewell",
+        "narrator": "Ruth Wilson , Matthew Rhys , Phoebe Dynevor , Harriet Walter",
+        "image": "https://m.media-amazon.com/images/I/51sHa2PFlvL._SL500_.jpg"
+      },
       {
         "title": "Michael",
         "author": "Bob Mortimer",
         "narrator": "Bob Mortimer , Matt Berry",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/a8/5c/e4a85c40-36a7-ac29-d01b-b4e7d92e76b1/9781398548121.jpg/600x600bb.jpg"
+        "image": "https://m.media-amazon.com/images/I/416cTSKa0GL._SL500_.jpg"
       },
       {
         "title": "Dungeon Crawler Carl",
@@ -15,52 +21,46 @@
         "image": "https://covers.openlibrary.org/b/id/15143022-L.jpg"
       },
       {
-        "title": "All She Wants for Christmas",
-        "author": "Lisa Jewell",
-        "narrator": "Ruth Wilson , Matthew Rhys , Phoebe Dynevor , Harriet Walter",
-        "image": "https://m.media-amazon.com/images/I/51sHa2PFlvL._SL500_.jpg"
-      },
-      {
-        "title": "Carl's Doomsday Scenario",
-        "author": "Matt Dinniman",
-        "narrator": "Jeff Hays",
-        "image": "https://covers.openlibrary.org/b/id/11702962-L.jpg"
-      },
-      {
-        "title": "Harry Potter and the Philosopher&rsquo;s Stone (Full-Cast Edition)",
-        "author": "J.K. Rowling",
-        "narrator": "Hugh Laurie , Matthew Macfadyen , Riz Ahmed , Michelle Gomez , Cush Jumbo , Frankie Treadaway , Max Lester , Arabella Stanton , Mark Addy , Indira Varma , Sacha Dhawan , Nina Wadia , Joel Fry , Adeel Akhtar , Tracy Ann Oberman",
-        "image": ""
-      },
-      {
-        "title": "Dune",
-        "author": "Frank Herbert",
-        "narrator": "Scott Brick , Orlagh Cassidy , Euan Morton , Simon Vance , Ilyana Kadushin , Byron Jennings , David R. Gordon , Jason Culp , Kent Broadhurst , Oliver Wyman , Patricia Kilgarriff , Scott Sowers",
-        "image": "https://m.media-amazon.com/images/I/41rrXYM-wHL._SL500_.jpg"
-      },
-      {
         "title": "A Court of Splintered Harmony [Dramatized Adaptation]",
         "author": "Sarah J. J. Maas",
         "narrator": "Full Cast , Colleen Delany , Melody Muze , Natalie Van Sistine , Anthony Palmini , Jon Vertullo , Shawn K. Jain , Karenna Foley , Amanda Forstrom , Nora Achrati , Gabriel Michael , Aure Nash , GM Hakim , Matthew Bassett , Jenna Sharpe",
         "image": "https://m.media-amazon.com/images/I/51o8SB9DQqL._SL500_.jpg"
       },
       {
-        "title": "The Dungeon Anarchist's Cookbook",
-        "author": "Matt Dinniman",
-        "narrator": "Jeff Hays , The Critical Drinker",
-        "image": "https://covers.openlibrary.org/b/id/15277856-L.jpg"
-      },
-      {
-        "title": "The Gate of the Feral Gods",
+        "title": "Carl's Doomsday Scenario",
         "author": "Matt Dinniman",
         "narrator": "Jeff Hays",
-        "image": "https://m.media-amazon.com/images/I/51rmyTTWPsL._SL500_.jpg"
+        "image": "https://m.media-amazon.com/images/I/51e1PKKdv8L._SL500_.jpg"
+      },
+      {
+        "title": "The Hellweathers",
+        "author": "Richard Armitage",
+        "narrator": "Richard Armitage , Jade Anouka , Indira Varma",
+        "image": ""
+      },
+      {
+        "title": "Dune",
+        "author": "Frank Herbert",
+        "narrator": "Scott Brick , Orlagh Cassidy , Euan Morton , Simon Vance , Ilyana Kadushin , Byron Jennings , David R. Gordon , Jason Culp , Kent Broadhurst , Oliver Wyman , Patricia Kilgarriff , Scott Sowers",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/6a/c7/3a/6ac73abf-9b1c-0869-b9f0-3cc93de3f805/9781427201447.jpg/600x600bb.jpg"
       },
       {
         "title": "A Christmas Carol",
         "author": "Charles Dickens",
         "narrator": "Hugh Grant",
         "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/da/90/01/da900198-dcd5-b258-29ea-7184852ad3f2/9781669662228_cover.jpg/600x600bb.jpg"
+      },
+      {
+        "title": "The Dungeon Anarchist's Cookbook",
+        "author": "Matt Dinniman",
+        "narrator": "Jeff Hays , The Critical Drinker",
+        "image": "https://m.media-amazon.com/images/I/518nfG1FaYL._SL500_.jpg"
+      },
+      {
+        "title": "Exoplanet",
+        "author": "Benjamin Percy",
+        "narrator": "Anthony Mackie , Ariana DeBose , John Leguizamo , Ray Porter , Cherry Jones , Aida Osman , Charlie Plummer , Sufe Bradshaw , Full cast",
+        "image": "https://m.media-amazon.com/images/I/51QMmltt5IL._SL500_.jpg"
       }
     ],
     "BOOKS": [
@@ -122,16 +122,16 @@
   },
   "health": {
     "BOOKS": {
-      "status": "stale",
-      "checkedAt": "2026-12-24T18:55:01.130Z",
-      "lastSuccessfulRefresh": "2026-12-24T17:38:57.156Z",
-      "reason": "expected exactly 10 ranked titles, got 0"
+      "status": "healthy",
+      "checkedAt": "2026-12-24T22:44:47.709Z",
+      "lastSuccessfulRefresh": "2026-12-24T22:44:47.709Z",
+      "reason": ""
     },
     "AUDIOBOOKS": {
-      "status": "stale",
-      "checkedAt": "2026-12-24T18:55:01.399Z",
-      "lastSuccessfulRefresh": "2026-12-23T10:51:06.533Z",
-      "reason": "expected exactly 10 ranked titles, got 0"
+      "status": "healthy",
+      "checkedAt": "2026-12-24T22:45:20.888Z",
+      "lastSuccessfulRefresh": "2026-12-24T22:45:20.888Z",
+      "reason": ""
     }
   }
 }
