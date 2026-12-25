@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T06:23:40.618Z",
+  "updated": "2026-12-25T10:15:03.179Z",
   "charts": {
     "AUDIOBOOKS": [
       {
@@ -123,13 +123,13 @@
   "health": {
     "BOOKS": {
       "status": "healthy",
-      "checkedAt": "2026-12-25T06:23:40.618Z",
-      "lastSuccessfulRefresh": "2026-12-25T06:23:40.618Z",
+      "checkedAt": "2026-12-25T10:15:03.179Z",
+      "lastSuccessfulRefresh": "2026-12-25T10:15:03.179Z",
       "reason": ""
     },
     "AUDIOBOOKS": {
       "status": "stale",
-      "checkedAt": "2026-12-25T06:23:53.789Z",
+      "checkedAt": "2026-12-25T10:15:43.856Z",
       "lastSuccessfulRefresh": "2026-12-24T22:45:20.888Z",
       "reason": "expected exactly 10 ranked titles, got 0"
     }
