@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T17:21:56.609Z",
+  "updated": "2026-12-25T18:48:49.397Z",
   "charts": {
     "AUDIOBOOKS": [
       {
@@ -18,19 +18,13 @@
         "title": "Dungeon Crawler Carl",
         "author": "Matt Dinniman",
         "narrator": "Jeff Hays",
-        "image": "https://covers.openlibrary.org/b/id/15143022-L.jpg"
+        "image": "https://m.media-amazon.com/images/I/51HIZdnqASL._SL500_.jpg"
       },
       {
-        "title": "A Court of Splintered Harmony [Dramatized Adaptation]",
-        "author": "Sarah J. J. Maas",
-        "narrator": "Full Cast , Colleen Delany , Melody Muze , Natalie Van Sistine , Anthony Palmini , Jon Vertullo , Shawn K. Jain , Karenna Foley , Amanda Forstrom , Nora Achrati , Gabriel Michael , Aure Nash , GM Hakim , Matthew Bassett , Jenna Sharpe",
-        "image": "https://m.media-amazon.com/images/I/51o8SB9DQqL._SL500_.jpg"
-      },
-      {
-        "title": "Carl's Doomsday Scenario",
-        "author": "Matt Dinniman",
-        "narrator": "Jeff Hays",
-        "image": "https://m.media-amazon.com/images/I/51e1PKKdv8L._SL500_.jpg"
+        "title": "A Christmas Carol",
+        "author": "Charles Dickens",
+        "narrator": "Hugh Grant",
+        "image": "https://m.media-amazon.com/images/I/61d+0BtzArL._SL500_.jpg"
       },
       {
         "title": "The Hellweathers",
@@ -39,28 +33,34 @@
         "image": ""
       },
       {
+        "title": "Carl's Doomsday Scenario",
+        "author": "Matt Dinniman",
+        "narrator": "Jeff Hays",
+        "image": "https://covers.openlibrary.org/b/id/11702962-L.jpg"
+      },
+      {
         "title": "Dune",
         "author": "Frank Herbert",
         "narrator": "Scott Brick , Orlagh Cassidy , Euan Morton , Simon Vance , Ilyana Kadushin , Byron Jennings , David R. Gordon , Jason Culp , Kent Broadhurst , Oliver Wyman , Patricia Kilgarriff , Scott Sowers",
         "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/6a/c7/3a/6ac73abf-9b1c-0869-b9f0-3cc93de3f805/9781427201447.jpg/600x600bb.jpg"
       },
       {
-        "title": "A Christmas Carol",
-        "author": "Charles Dickens",
-        "narrator": "Hugh Grant",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/da/90/01/da900198-dcd5-b258-29ea-7184852ad3f2/9781669662228_cover.jpg/600x600bb.jpg"
-      },
-      {
-        "title": "The Dungeon Anarchist's Cookbook",
-        "author": "Matt Dinniman",
-        "narrator": "Jeff Hays , The Critical Drinker",
-        "image": "https://m.media-amazon.com/images/I/518nfG1FaYL._SL500_.jpg"
+        "title": "A Court of Splintered Harmony [Dramatized Adaptation]",
+        "author": "Sarah J. J. Maas",
+        "narrator": "Full Cast , Colleen Delany , Melody Muze , Natalie Van Sistine , Anthony Palmini , Jon Vertullo , Shawn K. Jain , Karenna Foley , Amanda Forstrom , Nora Achrati , Gabriel Michael , Aure Nash , GM Hakim , Matthew Bassett , Jenna Sharpe",
+        "image": "https://m.media-amazon.com/images/I/51o8SB9DQqL._SL500_.jpg"
       },
       {
         "title": "Exoplanet",
         "author": "Benjamin Percy",
         "narrator": "Anthony Mackie , Ariana DeBose , John Leguizamo , Ray Porter , Cherry Jones , Aida Osman , Charlie Plummer , Sufe Bradshaw , Full cast",
         "image": "https://m.media-amazon.com/images/I/51QMmltt5IL._SL500_.jpg"
+      },
+      {
+        "title": "The Dungeon Anarchist's Cookbook",
+        "author": "Matt Dinniman",
+        "narrator": "Jeff Hays , The Critical Drinker",
+        "image": "https://m.media-amazon.com/images/I/518nfG1FaYL._SL500_.jpg"
       }
     ],
     "BOOKS": [
@@ -123,15 +123,15 @@
   "health": {
     "BOOKS": {
       "status": "healthy",
-      "checkedAt": "2026-12-25T17:21:56.609Z",
-      "lastSuccessfulRefresh": "2026-12-25T17:21:56.609Z",
+      "checkedAt": "2026-12-25T18:48:49.397Z",
+      "lastSuccessfulRefresh": "2026-12-25T18:48:49.397Z",
       "reason": ""
     },
     "AUDIOBOOKS": {
-      "status": "stale",
-      "checkedAt": "2026-12-25T17:22:13.024Z",
-      "lastSuccessfulRefresh": "2026-12-24T22:45:20.888Z",
-      "reason": "503 https://www.audible.co.uk/charts/best"
+      "status": "healthy",
+      "checkedAt": "2026-12-25T18:49:03.867Z",
+      "lastSuccessfulRefresh": "2026-12-25T18:49:03.867Z",
+      "reason": ""
     }
   }
 }
