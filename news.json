@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T22:00:54.409Z",
+  "updated": "2026-12-26T23:34:31.636Z",
   "categories": {
     "UK": [
       {
@@ -66,15 +66,6 @@
         "image": "https://e3.365dm.com/26/12/1920x1080/skynews-argos-shop-front-sign_7441519.jpg?20261226083832"
       },
       {
-        "title": "Heavy rain and possible flooding on way after very mild Christmas Day",
-        "link": "https://news.sky.com/story/very-mild-christmas-day-gives-way-to-heavy-rain-and-possible-flooding-13627433",
-        "published": "Sat, 26 Dec 2026 03:22:00 +0000",
-        "source": "Sky News",
-        "provider": "SKY",
-        "categories": "",
-        "image": "https://e3.365dm.com/26/08/1920x1080/skynews-tynemouth-uk-weather_7313532.jpg?20260804111117"
-      },
-      {
         "title": "'Huge uptick' in scams to come as cyber attacks could get worse, experts say",
         "link": "https://news.sky.com/story/huge-uptick-in-scam-emails-to-come-as-wave-of-cyberattacks-could-get-worse-experts-say-13626377",
         "published": "Sat, 26 Dec 2026 00:01:00 +0000",
@@ -91,6 +82,15 @@
         "provider": "METRO",
         "categories": "News UK EuroMillions Lottery",
         "image": "https://metro.co.uk/wp-content/uploads/2025/05/SEI_253673933-082e.jpg?quality=90&strip=all&w=646"
+      },
+      {
+        "title": "Man stabbed to death on Christmas Eve",
+        "link": "https://news.sky.com/story/murder-investigation-launched-after-two-men-attacked-on-christmas-eve-in-birmingham-13627381",
+        "published": "Fri, 25 Dec 2026 13:12:00 +0000",
+        "source": "Sky News",
+        "provider": "SKY",
+        "categories": "",
+        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-birmingham-greswolde-road_7441328.jpg?20261225125710"
       }
     ],
     "WORLD": [
@@ -158,15 +158,6 @@
         "image": "https://e3.365dm.com/26/12/1920x1080/skynews-paraguay-flood-el-nino_7441484.jpg?20261226074957"
       },
       {
-        "title": "Ross taken to task as accusation is made in new Coronation Street spoiler videos for next week",
-        "link": "https://metro.co.uk/2026/12/25/ross-taken-task-shock-accusation-made-new-coronation-street-spoiler-videos-29861955/",
-        "published": "Fri, 25 Dec 2026 23:59:00 +0000",
-        "source": "Metro",
-        "provider": "METRO",
-        "categories": "Coronation Street Soaps Alison King Carla Connor-Swain Debbie Webster Fiz Dobbs Ian Burfield Jennie McAlpine Ross Wilkes",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_325019061-97e5.jpg?quality=90&strip=all&w=646"
-      },
-      {
         "title": "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations",
         "link": "https://news.sky.com/story/putin-says-ceasefire-between-russia-and-ukraine-generally-being-observed-13627326",
         "published": "Thu, 24 Dec 2026 18:25:00 +0000",
@@ -183,6 +174,15 @@
         "provider": "METRO",
         "categories": "News World Donald Trump Russia Russia-Ukraine war Sylvester Stallone Ukraine Vladimir Putin Volodymyr Zelensky",
         "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_325032728-a5fb.jpg?quality=90&strip=all&w=646"
+      },
+      {
+        "title": "Human ‘jawbone’ found yards away from airport popular with British tourists",
+        "link": "https://metro.co.uk/2026/12/23/human-jawbone-found-yards-away-airport-popular-british-tourists-29860719/",
+        "published": "Wed, 23 Dec 2026 09:45:39 +0000",
+        "source": "Metro",
+        "provider": "METRO",
+        "categories": "News World Crime News Spain",
+        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_290677470-d4f5.jpg?quality=90&strip=all&w=646"
       }
     ],
     "POLITICS": [
@@ -731,12 +731,12 @@
             "count": 10,
             "retainedPrevious": 0,
             "errors": [
-              "https://news.google.com/rss/search?q=stocks%20OR%20shares%20OR%20FTSE%20source%3A%22The%20Twelfth%20Magpie%22%20when%3A7d&hl=en-GB&gl=GB&ceid=GB:en: 429 Too Many Requests"
+              "https://news.google.com/rss/search?q=stocks%20OR%20shares%20OR%20FTSE%20source%3A%22The%20Twelfth%20Magpie%22%20when%3A7d&hl=en-GB&gl=GB&ceid=GB:en: no relevant articles"
             ]
           },
           "YAHOO": {
             "ok": true,
-            "count": 12,
+            "count": 11,
             "retainedPrevious": 0,
             "errors": [
               "https://finance.yahoo.com/news/rssindex: 404 Not Found"
@@ -759,6 +759,15 @@
       "categories": {
         "UK": [
           {
+            "title": "Two men die in house fire on Christmas Day",
+            "link": "https://news.sky.com/story/two-men-die-in-house-fire-on-christmas-day-in-lincolnshire-13627479",
+            "published": "Sat, 26 Dec 2026 12:30:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-gainsborough-cordon_7441746.png?20261226141944"
+          },
+          {
             "title": "Flood warnings and heavy rain follow mild Christmas Day temperatures",
             "link": "https://news.sky.com/story/flood-warnings-and-heavy-rain-follow-mild-christmas-day-temperatures-13627539",
             "published": "Sat, 26 Dec 2026 16:07:00 +0000",
@@ -777,15 +786,6 @@
             "image": "https://e3.365dm.com/26/12/1920x1080/skynews-argos-shop-front-sign_7441519.jpg?20261226083832"
           },
           {
-            "title": "Two men die in house fire on Christmas Day",
-            "link": "https://news.sky.com/story/two-men-die-in-house-fire-on-christmas-day-in-lincolnshire-13627479",
-            "published": "Sat, 26 Dec 2026 12:30:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-gainsborough-cordon_7441746.png?20261226141944"
-          },
-          {
             "title": "'Huge uptick' in scams to come as cyber attacks could get worse, experts say",
             "link": "https://news.sky.com/story/huge-uptick-in-scam-emails-to-come-as-wave-of-cyberattacks-could-get-worse-experts-say-13626377",
             "published": "Sat, 26 Dec 2026 00:01:00 +0000",
@@ -793,15 +793,6 @@
             "provider": "SKY",
             "categories": "",
             "image": "https://e3.365dm.com/26/12/1920x1080/skynews-cybersecurity-warning_7439721.png?20261222072158"
-          },
-          {
-            "title": "Heavy rain and possible flooding on way after very mild Christmas Day",
-            "link": "https://news.sky.com/story/very-mild-christmas-day-gives-way-to-heavy-rain-and-possible-flooding-13627433",
-            "published": "Sat, 26 Dec 2026 03:22:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/26/08/1920x1080/skynews-tynemouth-uk-weather_7313532.jpg?20260804111117"
           },
           {
             "title": "Sir Ranulph Fiennes's stepson says visiting him for first time in two years is 'best Christmas present'",
@@ -847,6 +838,15 @@
             "provider": "SKY",
             "categories": "",
             "image": "https://e3.365dm.com/26/09/1920x1080/skynews-baby-newsborn-newborn_7344329.jpg?20260907150840"
+          },
+          {
+            "title": "Murder arrest after boy, 17, found stabbed",
+            "link": "https://news.sky.com/story/murder-arrest-after-boy-17-found-stabbed-in-south-east-london-13627314",
+            "published": "Thu, 24 Dec 2026 16:44:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-police-london_7441078.jpg?20261224165731"
           }
         ],
         "WORLD": [
@@ -2797,15 +2797,6 @@
             "provider": "METRO",
             "categories": "News World Nuclear Power Russia Vladimir Putin",
             "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_323003343-476f.jpg?quality=90&strip=all&w=646"
-          },
-          {
-            "title": "Ross taken to task as accusation is made in new Coronation Street spoiler videos for next week",
-            "link": "https://metro.co.uk/2026/12/25/ross-taken-task-shock-accusation-made-new-coronation-street-spoiler-videos-29861955/",
-            "published": "Fri, 25 Dec 2026 23:59:00 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "Coronation Street Soaps Alison King Carla Connor-Swain Debbie Webster Fiz Dobbs Ian Burfield Jennie McAlpine Ross Wilkes",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_325019061-97e5.jpg?quality=90&strip=all&w=646"
           }
         ],
         "POLITICS": [
@@ -3355,7 +3346,7 @@
         },
         "WORLD": {
           "ok": true,
-          "count": 19
+          "count": 18
         },
         "POLITICS": {
           "ok": true,
@@ -3538,15 +3529,6 @@
             "image": ""
           },
           {
-            "title": "AGNC Investment (AGNC) Has Investors Looking Closer, What Is Behind The Attention?",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/agnc-investment-agnc-investors-looking-200902696.html?.tsrc=rss",
-            "published": "Fri, 25 Dec 2026 20:09:02 +0000",
-            "source": "Yahoo Finance",
-            "provider": "YAHOO",
-            "categories": "",
-            "image": ""
-          },
-          {
             "title": "Deere (DE) Up 0% Since Last Earnings Report: Can It Continue?",
             "link": "https://finance.yahoo.com/markets/stocks/articles/deere-0-since-last-earnings-153002508.html?.tsrc=rss",
             "published": "Fri, 25 Dec 2026 15:30:02 +0000",
@@ -3605,7 +3587,7 @@
         },
         "STOCKS": {
           "ok": true,
-          "count": 12,
+          "count": 11,
           "retainedPrevious": 0,
           "errors": [
             "https://finance.yahoo.com/news/rssindex: 404 Not Found"
@@ -3972,11 +3954,11 @@
           "count": 10,
           "retainedPrevious": 0,
           "errors": [
-            "https://news.google.com/rss/search?q=stocks%20OR%20shares%20OR%20FTSE%20source%3A%22The%20Twelfth%20Magpie%22%20when%3A7d&hl=en-GB&gl=GB&ceid=GB:en: 429 Too Many Requests"
+            "https://news.google.com/rss/search?q=stocks%20OR%20shares%20OR%20FTSE%20source%3A%22The%20Twelfth%20Magpie%22%20when%3A7d&hl=en-GB&gl=GB&ceid=GB:en: no relevant articles"
           ]
         }
       }
     }
   },
-  "stocksUpdated": "2026-12-26T22:01:04.004Z"
+  "stocksUpdated": "2026-12-26T23:34:39.124Z"
 }
