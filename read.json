@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T21:22:26.906Z",
+  "updated": "2026-12-27T22:27:00.199Z",
   "charts": {
     "AUDIOBOOKS": [
       {
@@ -12,25 +12,13 @@
         "title": "Michael",
         "author": "Bob Mortimer",
         "narrator": "Bob Mortimer , Matt Berry",
-        "image": "https://m.media-amazon.com/images/I/416cTSKa0GL._SL500_.jpg"
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/a8/5c/e4a85c40-36a7-ac29-d01b-b4e7d92e76b1/9781398548121.jpg/600x600bb.jpg"
       },
       {
         "title": "Dungeon Crawler Carl",
         "author": "Matt Dinniman",
         "narrator": "Jeff Hays",
         "image": "https://covers.openlibrary.org/b/id/15143022-L.jpg"
-      },
-      {
-        "title": "The Santa Killer",
-        "author": "Ross Greenwood",
-        "narrator": "David Thorpe",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/68/78/b6/6878b6bb-1e24-5b33-33c2-dca1e0f56577/9781804156834.jpg/600x600bb.jpg"
-      },
-      {
-        "title": "The Hellweathers",
-        "author": "Richard Armitage",
-        "narrator": "Richard Armitage , Jade Anouka , Indira Varma",
-        "image": "https://m.media-amazon.com/images/I/513uyrtIX2L._SL500_.jpg"
       },
       {
         "title": "Carl's Doomsday Scenario",
@@ -45,22 +33,34 @@
         "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/6a/c7/3a/6ac73abf-9b1c-0869-b9f0-3cc93de3f805/9781427201447.jpg/600x600bb.jpg"
       },
       {
-        "title": "A Christmas Carol",
-        "author": "Charles Dickens",
-        "narrator": "Hugh Grant",
-        "image": "https://m.media-amazon.com/images/I/61d+0BtzArL._SL500_.jpg"
+        "title": "The Hellweathers",
+        "author": "Richard Armitage",
+        "narrator": "Richard Armitage , Jade Anouka , Indira Varma",
+        "image": "https://m.media-amazon.com/images/I/513uyrtIX2L._SL500_.jpg"
       },
       {
-        "title": "Exoplanet",
-        "author": "Benjamin Percy",
-        "narrator": "Anthony Mackie , Ariana DeBose , John Leguizamo , Ray Porter , Cherry Jones , Aida Osman , Charlie Plummer , Sufe Bradshaw , Full cast",
-        "image": "https://covers.openlibrary.org/b/id/15288868-L.jpg"
+        "title": "The Santa Killer",
+        "author": "Ross Greenwood",
+        "narrator": "David Thorpe",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/68/78/b6/6878b6bb-1e24-5b33-33c2-dca1e0f56577/9781804156834.jpg/600x600bb.jpg"
+      },
+      {
+        "title": "Project Hail Mary",
+        "author": "Andy Weir",
+        "narrator": "Ray Porter",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2a/1a/fc/2a1afcc9-6179-5fdf-3bea-aec376486895/rm_image.jpg/600x600bb.jpg"
       },
       {
         "title": "The Dungeon Anarchist's Cookbook",
         "author": "Matt Dinniman",
         "narrator": "Jeff Hays , The Critical Drinker",
-        "image": "https://covers.openlibrary.org/b/id/15277856-L.jpg"
+        "image": "https://covers.openlibrary.org/b/id/15777595-L.jpg"
+      },
+      {
+        "title": "A Court of Splintered Harmony [Dramatized Adaptation]",
+        "author": "Sarah J. J. Maas",
+        "narrator": "Full Cast , Colleen Delany , Melody Muze , Natalie Van Sistine , Anthony Palmini , Jon Vertullo , Shawn K. Jain , Karenna Foley , Amanda Forstrom , Nora Achrati , Gabriel Michael , Aure Nash , GM Hakim , Matthew Bassett , Jenna Sharpe",
+        "image": ""
       }
     ],
     "BOOKS": [
@@ -123,15 +123,15 @@
   "health": {
     "BOOKS": {
       "status": "healthy",
-      "checkedAt": "2026-12-27T21:22:26.906Z",
-      "lastSuccessfulRefresh": "2026-12-27T21:22:26.906Z",
+      "checkedAt": "2026-12-27T22:27:00.200Z",
+      "lastSuccessfulRefresh": "2026-12-27T22:27:00.200Z",
       "reason": ""
     },
     "AUDIOBOOKS": {
-      "status": "stale",
-      "checkedAt": "2026-12-27T21:22:38.515Z",
-      "lastSuccessfulRefresh": "2026-12-26T23:34:49.626Z",
-      "reason": "503 https://www.audible.co.uk/charts/best"
+      "status": "healthy",
+      "checkedAt": "2026-12-27T22:27:11.993Z",
+      "lastSuccessfulRefresh": "2026-12-27T22:27:11.993Z",
+      "reason": ""
     }
   }
 }
