@@ -1,13 +1,7 @@
 {
-  "updated": "2026-12-28T01:35:57.512Z",
+  "updated": "2026-12-28T06:54:39.707Z",
   "charts": {
     "AUDIOBOOKS": [
-      {
-        "title": "All She Wants for Christmas",
-        "author": "Lisa Jewell",
-        "narrator": "Ruth Wilson , Matthew Rhys , Phoebe Dynevor , Harriet Walter",
-        "image": "https://m.media-amazon.com/images/I/51sHa2PFlvL._SL500_.jpg"
-      },
       {
         "title": "Michael",
         "author": "Bob Mortimer",
@@ -19,6 +13,12 @@
         "author": "Matt Dinniman",
         "narrator": "Jeff Hays",
         "image": "https://covers.openlibrary.org/b/id/15143022-L.jpg"
+      },
+      {
+        "title": "All She Wants for Christmas",
+        "author": "Lisa Jewell",
+        "narrator": "Ruth Wilson , Matthew Rhys , Phoebe Dynevor , Harriet Walter",
+        "image": "https://m.media-amazon.com/images/I/51sHa2PFlvL._SL500_.jpg"
       },
       {
         "title": "Carl's Doomsday Scenario",
@@ -33,18 +33,6 @@
         "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/6a/c7/3a/6ac73abf-9b1c-0869-b9f0-3cc93de3f805/9781427201447.jpg/600x600bb.jpg"
       },
       {
-        "title": "The Hellweathers",
-        "author": "Richard Armitage",
-        "narrator": "Richard Armitage , Jade Anouka , Indira Varma",
-        "image": "https://m.media-amazon.com/images/I/513uyrtIX2L._SL500_.jpg"
-      },
-      {
-        "title": "The Santa Killer",
-        "author": "Ross Greenwood",
-        "narrator": "David Thorpe",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/68/78/b6/6878b6bb-1e24-5b33-33c2-dca1e0f56577/9781804156834.jpg/600x600bb.jpg"
-      },
-      {
         "title": "Project Hail Mary",
         "author": "Andy Weir",
         "narrator": "Ray Porter",
@@ -55,6 +43,18 @@
         "author": "Matt Dinniman",
         "narrator": "Jeff Hays , The Critical Drinker",
         "image": "https://covers.openlibrary.org/b/id/15777595-L.jpg"
+      },
+      {
+        "title": "The Gate of the Feral Gods",
+        "author": "Matt Dinniman",
+        "narrator": "Jeff Hays",
+        "image": "https://covers.openlibrary.org/b/id/14840835-L.jpg"
+      },
+      {
+        "title": "The Let Them Theory",
+        "author": "Mel Robbins",
+        "narrator": "Mel Robbins",
+        "image": "https://covers.openlibrary.org/b/id/15165806-L.jpg"
       },
       {
         "title": "A Court of Splintered Harmony [Dramatized Adaptation]",
@@ -123,15 +123,15 @@
   "health": {
     "BOOKS": {
       "status": "healthy",
-      "checkedAt": "2026-12-28T01:35:57.512Z",
-      "lastSuccessfulRefresh": "2026-12-28T01:35:57.512Z",
+      "checkedAt": "2026-12-28T06:54:39.707Z",
+      "lastSuccessfulRefresh": "2026-12-28T06:54:39.707Z",
       "reason": ""
     },
     "AUDIOBOOKS": {
-      "status": "stale",
-      "checkedAt": "2026-12-28T01:36:07.894Z",
-      "lastSuccessfulRefresh": "2026-12-27T22:27:11.993Z",
-      "reason": "503 https://www.audible.co.uk/charts/best"
+      "status": "healthy",
+      "checkedAt": "2026-12-28T06:54:51.023Z",
+      "lastSuccessfulRefresh": "2026-12-28T06:54:51.023Z",
+      "reason": ""
     }
   }
 }
