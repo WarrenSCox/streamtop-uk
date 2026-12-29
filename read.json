@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T18:43:25.678Z",
+  "updated": "2026-12-29T20:08:14.020Z",
   "charts": {
     "AUDIOBOOKS": [
       {
@@ -82,7 +82,7 @@
       {
         "title": "Guinness World Records 2027",
         "author": "",
-        "image": "https://storage.googleapis.com/lr-assets/bds-images/m/978024/9780241770511.jpg"
+        "image": "http://www.bibdsl.co.uk/bds-images/l/978180/9781806500222.jpg"
       },
       {
         "title": "Is This a Plum?",
@@ -123,15 +123,15 @@
   "health": {
     "BOOKS": {
       "status": "healthy",
-      "checkedAt": "2026-12-29T18:43:25.678Z",
-      "lastSuccessfulRefresh": "2026-12-29T18:43:25.678Z",
+      "checkedAt": "2026-12-29T20:08:14.020Z",
+      "lastSuccessfulRefresh": "2026-12-29T20:08:14.020Z",
       "reason": ""
     },
     "AUDIOBOOKS": {
-      "status": "healthy",
-      "checkedAt": "2026-12-29T18:43:58.527Z",
+      "status": "stale",
+      "checkedAt": "2026-12-29T20:08:26.489Z",
       "lastSuccessfulRefresh": "2026-12-29T18:43:58.527Z",
-      "reason": ""
+      "reason": "503 https://www.audible.co.uk/charts/best"
     }
   }
 }

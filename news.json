@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-29T18:43:18.042Z",
+  "updated": "2026-12-29T20:08:06.218Z",
   "categories": {
     "UK": [
+      {
+        "title": "Britain’s worst learner driver wasted £4,000 failing the theory test 176 times",
+        "link": "https://metro.co.uk/2026/12/29/britains-worst-learner-driver-failed-theory-test-a-record-176-times-29866303/",
+        "published": "Tue, 29 Dec 2026 19:54:43 +0000",
+        "source": "Metro",
+        "provider": "METRO",
+        "categories": "News UK Driver and Vehicle Standards Agency",
+        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_278859321-ab11.jpg?quality=90&strip=all&w=646"
+      },
       {
         "title": "‘Beautiful’ mum, 41, ‘murdered by friend’s on-off partner’ on Christmas Day pictured",
         "link": "https://metro.co.uk/2026/12/29/beautiful-mum-41-murdered-friends-partner-christmas-day-pictured-29866242/",
@@ -48,15 +57,6 @@
         "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_325288079-b8a4.jpg?quality=90&strip=all&w=601"
       },
       {
-        "title": "Ferris wheel spins out-of-control with people inside after cable snaps",
-        "link": "https://metro.co.uk/2026/12/29/ferris-wheel-spins-out-of-control-people-inside-cable-snaps-29865944/",
-        "published": "Tue, 29 Dec 2026 13:50:17 +0000",
-        "source": "Metro",
-        "provider": "METRO",
-        "categories": "News Weird Brazil",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_325294384-7eb2.jpg?quality=90&strip=all&w=646"
-      },
-      {
         "title": "Government drafts in advisers as outsourcer Capita readies cash call",
         "link": "https://news.sky.com/story/government-drafts-in-advisors-as-outsourcer-capita-readies-cash-call-13628276",
         "published": "Tue, 29 Dec 2026 09:38:00 +0000",
@@ -66,7 +66,7 @@
         "image": "https://e3.365dm.com/26/12/1920x1080/skynews-whitehall-london-file_7443504.jpg?20261229091731"
       },
       {
-        "title": "Woman found dead at home named - as man arrested on suspicion of murder",
+        "title": "Woman found dead at home was 'lovely' and 'cheerful' tennis club chair, say locals",
         "link": "https://news.sky.com/story/man-arrested-over-murder-of-woman-in-south-londons-dulwich-13628269",
         "published": "Tue, 29 Dec 2026 09:15:00 +0000",
         "source": "Sky News",
@@ -95,6 +95,24 @@
     ],
     "WORLD": [
       {
+        "title": "US isolated as UN security council members condemn attack on Cuba",
+        "link": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+        "published": "Tue, 29 Dec 2026 19:06:27 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Cuba International law United Nations World news Americas Caribbean Donald Trump US news",
+        "image": "https://i.guim.co.uk/img/media/00975ea721dd2abb05630c01148a683f76d5c8c3/237_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=eb557a00144c20ed8ec1886c79a8361b"
+      },
+      {
+        "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
+        "link": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+        "published": "Tue, 29 Dec 2026 18:57:39 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Foreign policy Andy Burnham Cuba Ed Miliband Labour International law US news Trump administration US foreign policy Caribbean World news Politics UK news US military Americas",
+        "image": "https://i.guim.co.uk/img/media/60c8dc500c0cec892cd0b10d4ce7eea517d8ee1a/314_0_4007_3205/master/4007.jpg?width=140&quality=85&auto=format&fit=max&s=448bdb703b023f0f2c61d8d30aa608e9"
+      },
+      {
         "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
         "link": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
         "published": "Tue, 29 Dec 2026 17:22:00 GMT",
@@ -104,15 +122,6 @@
         "image": "https://i.guim.co.uk/img/media/ce270d27341cd4286aaad1c26af16e1b99eaf892/307_0_3154_2524/master/3154.jpg?width=140&quality=85&auto=format&fit=max&s=62de77bf146d00a5e3689d1f13f6b2ba"
       },
       {
-        "title": "Burnham stops short of saying US breached international law with strikes on Cuba",
-        "link": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
-        "published": "Tue, 29 Dec 2026 14:57:07 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Foreign policy Ed Miliband Labour Cuba International law US news Trump administration US foreign policy Caribbean World news Politics UK news US military Americas",
-        "image": "https://i.guim.co.uk/img/media/60c8dc500c0cec892cd0b10d4ce7eea517d8ee1a/314_0_4007_3205/master/4007.jpg?width=140&quality=85&auto=format&fit=max&s=448bdb703b023f0f2c61d8d30aa608e9"
-      },
-      {
         "title": "Divided and evasive: US allies’ response to Cuba attack fails credibility test again",
         "link": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
         "published": "Tue, 29 Dec 2026 13:28:39 GMT",
@@ -120,15 +129,6 @@
         "provider": "GUARDIAN",
         "categories": "Cuba International law Americas US news Caribbean World news United Nations Law Europe Foreign policy US foreign policy Trump administration Politics",
         "image": "https://i.guim.co.uk/img/media/04fe48d42fe6b5dde78c0d7b13158bd7569f3963/596_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=48586c130dbda3fe1ede2f83e5c30328"
-      },
-      {
-        "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
-        "link": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
-        "published": "Tue, 29 Dec 2026 13:00:54 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Cuba Americas Caribbean Social media Donald Trump US news AI (artificial intelligence)",
-        "image": "https://i.guim.co.uk/img/media/7ee09812e595f1ac5433d011bacb8ece6bd51b3f/171_0_2358_1887/master/2358.jpg?width=140&quality=85&auto=format&fit=max&s=e39a524d19995414936472219774247c"
       },
       {
         "title": "The three reasons Arsenal could decide against signing Antonio Nusa in January",
@@ -187,22 +187,22 @@
     ],
     "POLITICS": [
       {
+        "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
+        "link": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+        "published": "Tue, 29 Dec 2026 18:57:39 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Foreign policy Andy Burnham Cuba Ed Miliband Labour International law US news Trump administration US foreign policy Caribbean World news Politics UK news US military Americas",
+        "image": "https://i.guim.co.uk/img/media/60c8dc500c0cec892cd0b10d4ce7eea517d8ee1a/314_0_4007_3205/master/4007.jpg?width=140&quality=85&auto=format&fit=max&s=448bdb703b023f0f2c61d8d30aa608e9"
+      },
+      {
         "title": "‘Those jobs and services are never coming back’: fury in Nottingham over city bankruptcy that never happened",
         "link": "https://www.theguardian.com/uk-news/2026/dec/29/nottingham-council-city-bankruptcy-cuts",
         "published": "Tue, 29 Dec 2026 16:00:02 GMT",
         "source": "The Guardian",
         "provider": "GUARDIAN",
         "categories": "Nottingham Local government Politics Society UK news Local politics Public sector cuts Public finance Public services policy Nottinghamshire",
-        "image": "https://i.guim.co.uk/img/media/aac694b53a356c8d8c3e2c4f577dfa0a4cfbc1f4/809_1190_5050_4042/master/5050.jpg?width=140&quality=85&auto=format&fit=max&s=e8d16177c2ad6699ff839ac60cbe985f"
-      },
-      {
-        "title": "Burnham stops short of saying US breached international law with strikes on Cuba",
-        "link": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
-        "published": "Tue, 29 Dec 2026 14:57:07 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Foreign policy Ed Miliband Labour Cuba International law US news Trump administration US foreign policy Caribbean World news Politics UK news US military Americas",
-        "image": "https://i.guim.co.uk/img/media/60c8dc500c0cec892cd0b10d4ce7eea517d8ee1a/314_0_4007_3205/master/4007.jpg?width=140&quality=85&auto=format&fit=max&s=448bdb703b023f0f2c61d8d30aa608e9"
+        "image": "https://i.guim.co.uk/img/media/8808fe7cb2b7185eb253c5f19d7b164d2aad4cb9/53_0_6830_5464/master/6830.jpg?width=140&quality=85&auto=format&fit=max&s=2ac6fa318843d5a232c685ab004a1603"
       },
       {
         "title": "Divided and evasive: US allies’ response to Cuba attack fails credibility test again",
@@ -416,15 +416,6 @@
         "image": "https://i.guim.co.uk/img/media/7ee09812e595f1ac5433d011bacb8ece6bd51b3f/171_0_2358_1887/master/2358.jpg?width=140&quality=85&auto=format&fit=max&s=e39a524d19995414936472219774247c"
       },
       {
-        "title": "London home with bedside swimming pool goes on sale for £10,000,000 — and divides the internet",
-        "link": "https://metro.co.uk/2026/12/29/london-home-bedside-swimming-pool-goes-sale-10-000-000-divides-internet-29865486/",
-        "published": "Tue, 29 Dec 2026 10:37:44 +0000",
-        "source": "Metro",
-        "provider": "METRO",
-        "categories": "Lifestyle Property London Property Prices",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_325286565-467f.jpg?quality=90&strip=all&w=646"
-      },
-      {
         "title": "Trump refuses to sign AI chip export bill - as he calls Taiwan part of China",
         "link": "https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980",
         "published": "Mon, 28 Dec 2026 00:24:00 +0000",
@@ -459,9 +450,27 @@
         "provider": "GUARDIAN",
         "categories": "Grand Theft Auto Grand Theft Auto VI Games Culture Wildlife Birds Animals",
         "image": "https://i.guim.co.uk/img/media/c2ad8d5fb0c91e49c413f810342acb6b95debee6/570_0_2700_2160/master/2700.jpg?width=140&quality=85&auto=format&fit=max&s=b06328bbdbad065c2e9a2755223d1f06"
+      },
+      {
+        "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+        "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+        "published": "Tue, 29 Dec 2026 10:09:46 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "AI (artificial intelligence) Technology sector Business UK news UK unemployment and employment statistics Technology Graduate careers PwC Economics Work & careers Computing",
+        "image": "https://i.guim.co.uk/img/media/a9f49274d84d14dbeca179446e01cb60aba8e97a/318_9_6869_5495/master/6869.jpg?width=140&quality=85&auto=format&fit=max&s=5146ad8fcc0936ce7b0e5a493ee17901"
       }
     ],
     "ENTERTAINMENT": [
+      {
+        "title": "Claudia Winkleman: ‘This series of The Traitors feels very different’",
+        "link": "https://metro.co.uk/2026/12/29/claudia-winkleman-this-series-traitors-feels-different-29865641/",
+        "published": "Tue, 29 Dec 2026 20:01:00 +0000",
+        "source": "Metro",
+        "provider": "METRO",
+        "categories": "Entertainment TV BBC Claudia Winkleman Ed Gamble The Traitors",
+        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_325294572-09b8.jpg?quality=90&strip=all&w=646"
+      },
       {
         "title": "Pierce Brosnan, 73, ‘set for X-rated sex scenes’ in new series of MobLand",
         "link": "https://metro.co.uk/2026/12/29/pierce-brosnan-73-set-x-rated-sex-scenes-new-series-mobland-29866094/",
@@ -488,15 +497,6 @@
         "provider": "METRO",
         "categories": "Entertainment Showbiz Tess Daly Vernon Kay",
         "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_323850394-63d2.jpg?quality=90&strip=all&w=646"
-      },
-      {
-        "title": "James Bond frontrunner insists he has no ‘animosity’ for Robert Pattinson after winning role",
-        "link": "https://metro.co.uk/2026/12/29/james-bond-frontrunner-insists-no-animosity-robert-pattinson-winning-role-29865767/",
-        "published": "Tue, 29 Dec 2026 13:03:39 +0000",
-        "source": "Metro",
-        "provider": "METRO",
-        "categories": "Entertainment Film Aaron Taylor-Johnson James Bond Robert Pattinson",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_323715683-641e.jpg?quality=90&strip=all&w=646"
       },
       {
         "title": "Werwulf review – Robert Eggers’ muddy, bloody folk-horror rampages through medieval England",
@@ -618,6 +618,15 @@
         "image": "https://www.twelfthmagpie.com/wp-content/uploads/2023/04/Dancing-1200x675.jpg"
       },
       {
+        "title": "Oil prices steady, though Hormuz tanker attacks revive supply concerns",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
+        "published": "Tue, 29 Dec 2026 13:54:37 GMT",
+        "source": "Reuters",
+        "provider": "REUTERS",
+        "categories": "",
+        "image": ""
+      },
+      {
         "title": "£20k in these 2 passive income stocks will generate £1,340 of dividends in 2027",
         "link": "https://www.twelfthmagpie.com/2026/12/29/20k-in-these-2-passive-income-stocks-will-generate-1340-of-dividends-in-2027/",
         "published": "Tue, 29 Dec 2026 12:13:40 +0000",
@@ -630,15 +639,6 @@
         "title": "Banks lead losses in Indian shares; elevated oil prices dent sentiment",
         "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZFlhZEdTYTNhRTlxc1VoajRrb2JnZk9Uc1F4TmRTZzVoVzlzbVJfWS1PVzNEZmpkcFI5YXVzTUp5dGdOWUZEaEdvZkZ1UHdFZjNxbzRycF9UMVU3X3pFVjY5V21VRmQ2Qzd6RTVkeFE5Zm5nSnRCNl9UWENkRmNqUUs5UlhOcXRha0FBZi05SFpaZ2pSeGRTM01yQVJtOFZyd3l1U09OY3hRcWhPdF9QelV0eW4tOTA?oc=5",
         "published": "Tue, 29 Dec 2026 10:18:34 GMT",
-        "source": "Reuters",
-        "provider": "REUTERS",
-        "categories": "",
-        "image": ""
-      },
-      {
-        "title": "European shares climb as Cuba does not retaliate to US strikes",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObVZ4dmdsblpiZ1V0enRxNWpJWHAwb2FzSk9LeUVnWWQwUGZ5SUtURmFkQ0VPdnM5OEdZOER5U3p6bTJ5R1l4ZUxxYlZycDVKRDRlSmxtMmlXTjdhVms5ejk5NFBDUVNtWkRQeFU2TzJ2ZGRPVzlnQjBJdE9OMEYxVGU0UWdxTTFRSVFhQmRJMUxQb2g2eHVyd2JPZmV5ZFNBV2hVTUQwUmZhelk?oc=5",
-        "published": "Tue, 29 Dec 2026 10:11:03 GMT",
         "source": "Reuters",
         "provider": "REUTERS",
         "categories": "",
@@ -786,7 +786,7 @@
             "image": "https://e3.365dm.com/26/12/1920x1080/skynews-whitehall-london-file_7443504.jpg?20261229091731"
           },
           {
-            "title": "Woman found dead at home named - as man arrested on suspicion of murder",
+            "title": "Woman found dead at home was 'lovely' and 'cheerful' tennis club chair, say locals",
             "link": "https://news.sky.com/story/man-arrested-over-murder-of-woman-in-south-londons-dulwich-13628269",
             "published": "Tue, 29 Dec 2026 09:15:00 +0000",
             "source": "Sky News",
@@ -1568,6 +1568,24 @@
             "image": "https://i.guim.co.uk/img/media/83eebe0ed26c5f0d4cca21d7ed9ab0b3824326c2/864_0_4320_3456/master/4320.jpg?width=140&quality=85&auto=format&fit=max&s=0fb2ad7d0a50aaf72d82fbee5a52ef81"
           },
           {
+            "title": "US isolated as UN security council members condemn attack on Cuba",
+            "link": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+            "published": "Tue, 29 Dec 2026 19:06:27 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Cuba International law United Nations World news Americas Caribbean Donald Trump US news",
+            "image": "https://i.guim.co.uk/img/media/00975ea721dd2abb05630c01148a683f76d5c8c3/237_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=eb557a00144c20ed8ec1886c79a8361b"
+          },
+          {
+            "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
+            "link": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+            "published": "Tue, 29 Dec 2026 18:57:39 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Foreign policy Andy Burnham Cuba Ed Miliband Labour International law US news Trump administration US foreign policy Caribbean World news Politics UK news US military Americas",
+            "image": "https://i.guim.co.uk/img/media/60c8dc500c0cec892cd0b10d4ce7eea517d8ee1a/314_0_4007_3205/master/4007.jpg?width=140&quality=85&auto=format&fit=max&s=448bdb703b023f0f2c61d8d30aa608e9"
+          },
+          {
             "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
             "link": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
             "published": "Tue, 29 Dec 2026 17:22:00 GMT",
@@ -1575,15 +1593,6 @@
             "provider": "GUARDIAN",
             "categories": "Polymarket Cuba Gambling Prediction markets US news Caribbean Americas World news",
             "image": "https://i.guim.co.uk/img/media/ce270d27341cd4286aaad1c26af16e1b99eaf892/307_0_3154_2524/master/3154.jpg?width=140&quality=85&auto=format&fit=max&s=62de77bf146d00a5e3689d1f13f6b2ba"
-          },
-          {
-            "title": "Burnham stops short of saying US breached international law with strikes on Cuba",
-            "link": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
-            "published": "Tue, 29 Dec 2026 14:57:07 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Foreign policy Ed Miliband Labour Cuba International law US news Trump administration US foreign policy Caribbean World news Politics UK news US military Americas",
-            "image": "https://i.guim.co.uk/img/media/60c8dc500c0cec892cd0b10d4ce7eea517d8ee1a/314_0_4007_3205/master/4007.jpg?width=140&quality=85&auto=format&fit=max&s=448bdb703b023f0f2c61d8d30aa608e9"
           },
           {
             "title": "Divided and evasive: US allies’ response to Cuba attack fails credibility test again",
@@ -1602,15 +1611,6 @@
             "provider": "GUARDIAN",
             "categories": "Cuba Americas Caribbean Social media Donald Trump US news AI (artificial intelligence)",
             "image": "https://i.guim.co.uk/img/media/7ee09812e595f1ac5433d011bacb8ece6bd51b3f/171_0_2358_1887/master/2358.jpg?width=140&quality=85&auto=format&fit=max&s=e39a524d19995414936472219774247c"
-          },
-          {
-            "title": "Experts and officials question what’s next after Trump’s strikes on Cuba",
-            "link": "https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba",
-            "published": "Tue, 29 Dec 2026 13:00:54 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Cuba Marco Rubio Donald Trump Trump administration Americas Caribbean US news US politics US foreign policy US military",
-            "image": "https://i.guim.co.uk/img/media/3925fb4fe450b022925f3c50bbfa65ed4c213d08/803_400_4180_3344/master/4180.jpg?width=140&quality=85&auto=format&fit=max&s=0083997e75925666acbcbdd0556d6289"
           },
           {
             "title": "Extreme snowfall kills at least nine in Kashmir region",
@@ -1705,12 +1705,12 @@
         ],
         "POLITICS": [
           {
-            "title": "Burnham stops short of saying US breached international law with strikes on Cuba",
+            "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
             "link": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
-            "published": "Tue, 29 Dec 2026 14:57:07 GMT",
+            "published": "Tue, 29 Dec 2026 18:57:39 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "Foreign policy Ed Miliband Labour Cuba International law US news Trump administration US foreign policy Caribbean World news Politics UK news US military Americas",
+            "categories": "Foreign policy Andy Burnham Cuba Ed Miliband Labour International law US news Trump administration US foreign policy Caribbean World news Politics UK news US military Americas",
             "image": "https://i.guim.co.uk/img/media/60c8dc500c0cec892cd0b10d4ce7eea517d8ee1a/314_0_4007_3205/master/4007.jpg?width=140&quality=85&auto=format&fit=max&s=448bdb703b023f0f2c61d8d30aa608e9"
           },
           {
@@ -1837,7 +1837,7 @@
             "source": "The Guardian",
             "provider": "GUARDIAN",
             "categories": "Nottingham Local government Politics Society UK news Local politics Public sector cuts Public finance Public services policy Nottinghamshire",
-            "image": "https://i.guim.co.uk/img/media/aac694b53a356c8d8c3e2c4f577dfa0a4cfbc1f4/809_1190_5050_4042/master/5050.jpg?width=140&quality=85&auto=format&fit=max&s=e8d16177c2ad6699ff839ac60cbe985f"
+            "image": "https://i.guim.co.uk/img/media/8808fe7cb2b7185eb253c5f19d7b164d2aad4cb9/53_0_6830_5464/master/6830.jpg?width=140&quality=85&auto=format&fit=max&s=2ac6fa318843d5a232c685ab004a1603"
           },
           {
             "title": "Divided and evasive: US allies’ response to Cuba attack fails credibility test again",
@@ -2455,6 +2455,15 @@
       "categories": {
         "UK": [
           {
+            "title": "Britain’s worst learner driver wasted £4,000 failing the theory test 176 times",
+            "link": "https://metro.co.uk/2026/12/29/britains-worst-learner-driver-failed-theory-test-a-record-176-times-29866303/",
+            "published": "Tue, 29 Dec 2026 19:54:43 +0000",
+            "source": "Metro",
+            "provider": "METRO",
+            "categories": "News UK Driver and Vehicle Standards Agency",
+            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_278859321-ab11.jpg?quality=90&strip=all&w=646"
+          },
+          {
             "title": "‘Beautiful’ mum, 41, ‘murdered by friend’s on-off partner’ on Christmas Day pictured",
             "link": "https://metro.co.uk/2026/12/29/beautiful-mum-41-murdered-friends-partner-christmas-day-pictured-29866242/",
             "published": "Tue, 29 Dec 2026 17:09:19 +0000",
@@ -2624,15 +2633,6 @@
             "provider": "METRO",
             "categories": "News UK Fire Lincolnshire",
             "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_325101714-e065.jpg?quality=90&strip=all&w=646"
-          },
-          {
-            "title": "Nato to boost defences after suspected Russian missile shot down in Finland",
-            "link": "https://metro.co.uk/2026/12/26/nato-boost-defences-suspected-russian-missile-shot-finland-29863454/",
-            "published": "Sat, 26 Dec 2026 12:14:18 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "News World Finland NATO Russia Russia-Ukraine war Vladimir Putin",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_325066325-191d.jpg?quality=90&strip=all&w=646"
           }
         ],
         "WORLD": [
@@ -3118,18 +3118,18 @@
             "provider": "METRO",
             "categories": "Lifestyle Instagram Interiors Social Media Trends Women",
             "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_325294278-8191.jpg?quality=90&strip=all&w=646"
-          },
-          {
-            "title": "London home with bedside swimming pool goes on sale for £10,000,000 — and divides the internet",
-            "link": "https://metro.co.uk/2026/12/29/london-home-bedside-swimming-pool-goes-sale-10-000-000-divides-internet-29865486/",
-            "published": "Tue, 29 Dec 2026 10:37:44 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "Lifestyle Property London Property Prices",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_325286565-467f.jpg?quality=90&strip=all&w=646"
           }
         ],
         "ENTERTAINMENT": [
+          {
+            "title": "Claudia Winkleman: ‘This series of The Traitors feels very different’",
+            "link": "https://metro.co.uk/2026/12/29/claudia-winkleman-this-series-traitors-feels-different-29865641/",
+            "published": "Tue, 29 Dec 2026 20:01:00 +0000",
+            "source": "Metro",
+            "provider": "METRO",
+            "categories": "Entertainment TV BBC Claudia Winkleman Ed Gamble The Traitors",
+            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_325294572-09b8.jpg?quality=90&strip=all&w=646"
+          },
           {
             "title": "Pierce Brosnan, 73, ‘set for X-rated sex scenes’ in new series of MobLand",
             "link": "https://metro.co.uk/2026/12/29/pierce-brosnan-73-set-x-rated-sex-scenes-new-series-mobland-29866094/",
@@ -3300,15 +3300,6 @@
             "provider": "METRO",
             "categories": "Entertainment TV Angela Rippon Ashley Roberts BBC Columnists Danny Mac Emma Willis Johannes Radebe Kimberley Walsh Lewis Cope Strictly Come Dancing",
             "image": "https://metro.co.uk/wp-content/uploads/2026/12/589583-2073-e1798029700650.jpg?quality=90&strip=all&w=646"
-          },
-          {
-            "title": "Who is CMAT and why do fans give her butter?",
-            "link": "https://metro.co.uk/2026/12/25/cmat-fans-give-butter-29858792/",
-            "published": "Fri, 25 Dec 2026 16:00:00 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "Entertainment Music Christmas Elton John",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/11/SEI319501984-b87f-e1798033217446.jpg?quality=90&strip=all&w=646"
           }
         ]
       },
@@ -3331,7 +3322,7 @@
         },
         "TECH": {
           "ok": true,
-          "count": 2
+          "count": 1
         },
         "ENTERTAINMENT": {
           "ok": true,
@@ -3494,12 +3485,12 @@
           },
           {
             "title": "Buying the dip could be a dangerous stock market habit in 2027",
-            "link": "https://finance.yahoo.com/markets/article/buying-the-dip-could-be-a-dangerous-stock-market-habit-in-2027-165614039.html",
+            "link": "https://finance.yahoo.com/markets/article/buying-the-dip-could-be-a-dangerous-stock-market-habit-in-2027-165614039.html?.tsrc=rss",
             "published": "Tue, 29 Dec 2026 16:56:14 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
-            "image": "https://s.yimg.com/lo/mysterio/api/8171c4c6bc2f7b8b278e48200a5298a2d67a131a3f4ebfa733a1350132cccdd1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Ff3e683ec-9a99-4372-9e4f-465480ad9b83"
+            "image": ""
           },
           {
             "title": "British Shares Subdued After Long Weekend; Anglo American Falls",
@@ -3521,12 +3512,12 @@
           },
           {
             "title": "Investors who panicked in November may be kicking themselves in 2027",
-            "link": "https://finance.yahoo.com/markets/article/investors-who-panicked-in-november-may-be-kicking-themselves-in-2027-154341241.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/markets/article/investors-who-panicked-in-november-may-be-kicking-themselves-in-2027-154341241.html",
             "published": "Tue, 29 Dec 2026 15:43:41 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
-            "image": ""
+            "image": "https://s.yimg.com/lo/mysterio/api/3bcf8947d23c801f9850647bfcd867dd3612318c0f92efffbff4b65ae2380d16/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-04%2F0fcbbec1-953a-42cc-809d-e0454d3b11f1"
           },
           {
             "title": "Cardinal Health Stock Climbs 36.6% YTD: What's Driving the Rally?",
@@ -3718,18 +3709,18 @@
             "image": ""
           },
           {
-            "title": "Banks lead losses in Indian shares; elevated oil prices dent sentiment",
-            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZFlhZEdTYTNhRTlxc1VoajRrb2JnZk9Uc1F4TmRTZzVoVzlzbVJfWS1PVzNEZmpkcFI5YXVzTUp5dGdOWUZEaEdvZkZ1UHdFZjNxbzRycF9UMVU3X3pFVjY5V21VRmQ2Qzd6RTVkeFE5Zm5nSnRCNl9UWENkRmNqUUs5UlhOcXRha0FBZi05SFpaZ2pSeGRTM01yQVJtOFZyd3l1U09OY3hRcWhPdF9QelV0eW4tOTA?oc=5",
-            "published": "Tue, 29 Dec 2026 10:18:34 GMT",
+            "title": "Oil prices steady, though Hormuz tanker attacks revive supply concerns",
+            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
+            "published": "Tue, 29 Dec 2026 13:54:37 GMT",
             "source": "Reuters",
             "provider": "REUTERS",
             "categories": "",
             "image": ""
           },
           {
-            "title": "European shares climb as Cuba does not retaliate to US strikes",
-            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObVZ4dmdsblpiZ1V0enRxNWpJWHAwb2FzSk9LeUVnWWQwUGZ5SUtURmFkQ0VPdnM5OEdZOER5U3p6bTJ5R1l4ZUxxYlZycDVKRDRlSmxtMmlXTjdhVms5ejk5NFBDUVNtWkRQeFU2TzJ2ZGRPVzlnQjBJdE9OMEYxVGU0UWdxTTFRSVFhQmRJMUxQb2g2eHVyd2JPZmV5ZFNBV2hVTUQwUmZhelk?oc=5",
-            "published": "Tue, 29 Dec 2026 10:11:03 GMT",
+            "title": "Banks lead losses in Indian shares; elevated oil prices dent sentiment",
+            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZFlhZEdTYTNhRTlxc1VoajRrb2JnZk9Uc1F4TmRTZzVoVzlzbVJfWS1PVzNEZmpkcFI5YXVzTUp5dGdOWUZEaEdvZkZ1UHdFZjNxbzRycF9UMVU3X3pFVjY5V21VRmQ2Qzd6RTVkeFE5Zm5nSnRCNl9UWENkRmNqUUs5UlhOcXRha0FBZi05SFpaZ2pSeGRTM01yQVJtOFZyd3l1U09OY3hRcWhPdF9QelV0eW4tOTA?oc=5",
+            "published": "Tue, 29 Dec 2026 10:18:34 GMT",
             "source": "Reuters",
             "provider": "REUTERS",
             "categories": "",
@@ -3756,7 +3747,7 @@
           {
             "title": "Musk says SpaceX will transfer two shares to claimed US child accounts",
             "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVGZjZzRNbkh2QlVtQTVEX0NlNHBRUGk0VENmRlFnNGxkX3ZHMndVSnNudnFPME9hRzBrNF9vUnBKOXFleGVtMm1jSEJZUWJydHFTX3lfdDRKa2VaM0paY2Nhc01EQUNQTDVIUEl0cWlxUDJlM0wzRjhiR0lXeFYydDQ2bmFHUE5uZHNlRGNBMHJQb1FtR0xYT0ZLY3lIQ2w5STVSbDFZTkd3SUtKd3VQTlRSQklkTjlhb1FqTWNQLXV3cUxz?oc=5",
-            "published": "Sun, 27 Dec 2026 02:34:15 GMT",
+            "published": "Sun, 27 Dec 2026 02:29:00 GMT",
             "source": "Reuters",
             "provider": "REUTERS",
             "categories": "",
@@ -3924,5 +3915,5 @@
       }
     }
   },
-  "stocksUpdated": "2026-12-29T18:43:25.539Z"
+  "stocksUpdated": "2026-12-29T20:08:13.968Z"
 }
