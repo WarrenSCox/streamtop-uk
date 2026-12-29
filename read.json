@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T22:39:50.501Z",
+  "updated": "2026-12-29T02:53:35.269Z",
   "charts": {
     "AUDIOBOOKS": [
       {
@@ -102,7 +102,7 @@
       {
         "title": "The Correspondent",
         "author": "Virginia Evans",
-        "image": "https://storage.googleapis.com/lr-assets/bds-images/l/978024/9780241869895.jpg"
+        "image": "http://www.bibdsl.co.uk/bds-images/m/978190/9781901784770.jpg"
       },
       {
         "title": "Private Eye Annual 2026",
@@ -123,13 +123,13 @@
   "health": {
     "BOOKS": {
       "status": "healthy",
-      "checkedAt": "2026-12-28T22:39:50.501Z",
-      "lastSuccessfulRefresh": "2026-12-28T22:39:50.501Z",
+      "checkedAt": "2026-12-29T02:53:35.270Z",
+      "lastSuccessfulRefresh": "2026-12-29T02:53:35.270Z",
       "reason": ""
     },
     "AUDIOBOOKS": {
       "status": "stale",
-      "checkedAt": "2026-12-28T22:40:00.776Z",
+      "checkedAt": "2026-12-29T02:54:21.256Z",
       "lastSuccessfulRefresh": "2026-12-28T19:57:27.013Z",
       "reason": "503 https://www.audible.co.uk/charts/best"
     }
