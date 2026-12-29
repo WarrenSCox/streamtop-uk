@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T10:45:04.438Z",
+  "updated": "2026-12-29T18:43:25.678Z",
   "charts": {
     "AUDIOBOOKS": [
       {
@@ -12,25 +12,25 @@
         "title": "Michael",
         "author": "Bob Mortimer",
         "narrator": "Bob Mortimer , Matt Berry",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/a8/5c/e4a85c40-36a7-ac29-d01b-b4e7d92e76b1/9781398548121.jpg/600x600bb.jpg"
+        "image": "https://m.media-amazon.com/images/I/416cTSKa0GL._SL500_.jpg"
       },
       {
         "title": "Dungeon Crawler Carl",
         "author": "Matt Dinniman",
         "narrator": "Jeff Hays",
-        "image": "https://m.media-amazon.com/images/I/51HIZdnqASL._SL500_.jpg"
-      },
-      {
-        "title": "Carl's Doomsday Scenario",
-        "author": "Matt Dinniman",
-        "narrator": "Jeff Hays",
-        "image": "https://covers.openlibrary.org/b/id/11702962-L.jpg"
+        "image": "https://covers.openlibrary.org/b/id/15143022-L.jpg"
       },
       {
         "title": "Dune",
         "author": "Frank Herbert",
         "narrator": "Scott Brick , Orlagh Cassidy , Euan Morton , Simon Vance , Ilyana Kadushin , Byron Jennings , David R. Gordon , Jason Culp , Kent Broadhurst , Oliver Wyman , Patricia Kilgarriff , Scott Sowers",
-        "image": "https://m.media-amazon.com/images/I/41rrXYM-wHL._SL500_.jpg"
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/6a/c7/3a/6ac73abf-9b1c-0869-b9f0-3cc93de3f805/9781427201447.jpg/600x600bb.jpg"
+      },
+      {
+        "title": "Carl's Doomsday Scenario",
+        "author": "Matt Dinniman",
+        "narrator": "Jeff Hays",
+        "image": "https://m.media-amazon.com/images/I/51e1PKKdv8L._SL500_.jpg"
       },
       {
         "title": "The Hellweathers",
@@ -45,6 +45,12 @@
         "image": "https://covers.openlibrary.org/b/id/15777595-L.jpg"
       },
       {
+        "title": "The Let Them Theory",
+        "author": "Mel Robbins",
+        "narrator": "Mel Robbins",
+        "image": "https://covers.openlibrary.org/b/id/15165806-L.jpg"
+      },
+      {
         "title": "Project Hail Mary",
         "author": "Andy Weir",
         "narrator": "Ray Porter",
@@ -55,12 +61,6 @@
         "author": "Matt Dinniman",
         "narrator": "Jeff Hays",
         "image": "https://m.media-amazon.com/images/I/51rmyTTWPsL._SL500_.jpg"
-      },
-      {
-        "title": "The Let Them Theory",
-        "author": "Mel Robbins",
-        "narrator": "Mel Robbins",
-        "image": "https://covers.openlibrary.org/b/id/15165806-L.jpg"
       }
     ],
     "BOOKS": [
@@ -82,7 +82,7 @@
       {
         "title": "Guinness World Records 2027",
         "author": "",
-        "image": "http://www.bibdsl.co.uk/bds-images/l/978180/9781806500222.jpg"
+        "image": "https://storage.googleapis.com/lr-assets/bds-images/m/978024/9780241770511.jpg"
       },
       {
         "title": "Is This a Plum?",
@@ -122,16 +122,16 @@
   },
   "health": {
     "BOOKS": {
-      "status": "stale",
-      "checkedAt": "2026-12-29T10:45:04.438Z",
-      "lastSuccessfulRefresh": "2026-12-29T07:21:41.522Z",
-      "reason": "expected exactly 10 ranked titles, got 0"
+      "status": "healthy",
+      "checkedAt": "2026-12-29T18:43:25.678Z",
+      "lastSuccessfulRefresh": "2026-12-29T18:43:25.678Z",
+      "reason": ""
     },
     "AUDIOBOOKS": {
-      "status": "stale",
-      "checkedAt": "2026-12-29T10:45:05.010Z",
-      "lastSuccessfulRefresh": "2026-12-28T19:57:27.013Z",
-      "reason": "expected exactly 10 ranked titles, got 0"
+      "status": "healthy",
+      "checkedAt": "2026-12-29T18:43:58.527Z",
+      "lastSuccessfulRefresh": "2026-12-29T18:43:58.527Z",
+      "reason": ""
     }
   }
 }
