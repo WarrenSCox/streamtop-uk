@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T07:07:53.227Z",
+  "updated": "2026-12-30T15:30:46.593Z",
   "charts": {
     "AUDIOBOOKS": [
       {
@@ -9,16 +9,22 @@
         "image": "https://m.media-amazon.com/images/I/51sHa2PFlvL._SL500_.jpg"
       },
       {
-        "title": "Michael",
-        "author": "Bob Mortimer",
-        "narrator": "Bob Mortimer , Matt Berry",
-        "image": "https://m.media-amazon.com/images/I/416cTSKa0GL._SL500_.jpg"
-      },
-      {
         "title": "Dungeon Crawler Carl",
         "author": "Matt Dinniman",
         "narrator": "Jeff Hays",
         "image": "https://covers.openlibrary.org/b/id/15143022-L.jpg"
+      },
+      {
+        "title": "Michael",
+        "author": "Bob Mortimer",
+        "narrator": "Bob Mortimer , Matt Berry",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/a8/5c/e4a85c40-36a7-ac29-d01b-b4e7d92e76b1/9781398548121.jpg/600x600bb.jpg"
+      },
+      {
+        "title": "Carl's Doomsday Scenario",
+        "author": "Matt Dinniman",
+        "narrator": "Jeff Hays",
+        "image": "https://covers.openlibrary.org/b/id/11702962-L.jpg"
       },
       {
         "title": "Dune",
@@ -27,16 +33,10 @@
         "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/6a/c7/3a/6ac73abf-9b1c-0869-b9f0-3cc93de3f805/9781427201447.jpg/600x600bb.jpg"
       },
       {
-        "title": "Carl's Doomsday Scenario",
-        "author": "Matt Dinniman",
-        "narrator": "Jeff Hays",
-        "image": "https://m.media-amazon.com/images/I/51e1PKKdv8L._SL500_.jpg"
-      },
-      {
         "title": "The Hellweathers",
         "author": "Richard Armitage",
         "narrator": "Richard Armitage , Jade Anouka , Indira Varma",
-        "image": ""
+        "image": "https://m.media-amazon.com/images/I/513uyrtIX2L._SL500_.jpg"
       },
       {
         "title": "The Dungeon Anarchist's Cookbook",
@@ -54,13 +54,13 @@
         "title": "Project Hail Mary",
         "author": "Andy Weir",
         "narrator": "Ray Porter",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2a/1a/fc/2a1afcc9-6179-5fdf-3bea-aec376486895/rm_image.jpg/600x600bb.jpg"
+        "image": "https://m.media-amazon.com/images/I/51POf8gOyLL._SL500_.jpg"
       },
       {
         "title": "The Gate of the Feral Gods",
         "author": "Matt Dinniman",
         "narrator": "Jeff Hays",
-        "image": "https://m.media-amazon.com/images/I/51rmyTTWPsL._SL500_.jpg"
+        "image": "https://covers.openlibrary.org/b/id/15778190-L.jpg"
       }
     ],
     "BOOKS": [
@@ -123,15 +123,15 @@
   "health": {
     "BOOKS": {
       "status": "healthy",
-      "checkedAt": "2026-12-30T07:07:53.227Z",
-      "lastSuccessfulRefresh": "2026-12-30T07:07:53.227Z",
+      "checkedAt": "2026-12-30T15:30:46.593Z",
+      "lastSuccessfulRefresh": "2026-12-30T15:30:46.593Z",
       "reason": ""
     },
     "AUDIOBOOKS": {
-      "status": "stale",
-      "checkedAt": "2026-12-30T07:08:05.546Z",
-      "lastSuccessfulRefresh": "2026-12-29T18:43:58.527Z",
-      "reason": "503 https://www.audible.co.uk/charts/best"
+      "status": "healthy",
+      "checkedAt": "2026-12-30T15:30:58.847Z",
+      "lastSuccessfulRefresh": "2026-12-30T15:30:58.847Z",
+      "reason": ""
     }
   }
 }
