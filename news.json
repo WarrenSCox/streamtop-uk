@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T06:45:41.597Z",
+  "updated": "2026-12-30T07:07:46.895Z",
   "categories": {
     "UK": [
       {
@@ -555,6 +555,33 @@
     ],
     "STOCKS": [
       {
+        "title": "I asked ChatGPT for 5 top stocks to buy for my ISA for 2027 for big returns. Here’s what it gave me",
+        "link": "https://www.twelfthmagpie.com/2026/12/30/i-asked-chatgpt-for-5-top-stocks-to-buy-for-my-isa-for-2027-for-big-returns-heres-what-it-gave-me/",
+        "published": "Wed, 30 Dec 2026 07:05:00 +0000",
+        "source": "The Twelfth Magpie",
+        "provider": "MAGPIE",
+        "categories": "Growth Shares Investing Articles",
+        "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/11/AdobeStock_2113442630-1200x675.jpeg"
+      },
+      {
+        "title": "Latest forecasts: Rolls-Royce shares can jump 19% by December 2027",
+        "link": "https://www.twelfthmagpie.com/?p=1760280",
+        "published": "Wed, 30 Dec 2026 07:01:00 +0000",
+        "source": "The Twelfth Magpie",
+        "provider": "MAGPIE",
+        "categories": "Investing Articles Investing For Beginners",
+        "image": "https://www.twelfthmagpie.com/wp-content/uploads/2023/04/Celebration-1200x675.jpg"
+      },
+      {
+        "title": "MARKETS LIVE: FTSE eyes eighth straight gain as Santa rally continues ahead of Fed minutes",
+        "link": "https://www.proactiveinvestors.com/companies/news/1104137/markets-live-ftse-eyes-eighth-straight-gain-as-santa-rally-continues-ahead-of-fed-minutes-1104137.html?.tsrc=rss",
+        "published": "Wed, 30 Dec 2026 06:29:00 +0000",
+        "source": "Yahoo Finance",
+        "provider": "YAHOO",
+        "categories": "",
+        "image": "https://cdn.proactiveinvestors.com/eyJidWNrZXQiOiJwYS1jZG4iLCJrZXkiOiJ1cGxvYWRcL05ld3NcL0ltYWdlXC8yMDI2XzEyXC9zaHV0dGVyc3RvY2stMjQzNDEwMzA1XzZiMzRhNjM2ZDc1ZTkuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwLCJoZWlnaHQiOjYzMCwiZml0IjoiY292ZXIifX19"
+      },
+      {
         "title": "London Stock Exchange suffers joint worst year for listings in three decades",
         "link": "https://uk.finance.yahoo.com/news/london-stock-exchange-suffers-joint-060549153.html?.tsrc=rss",
         "published": "Wed, 30 Dec 2026 06:05:49 +0000",
@@ -578,24 +605,6 @@
         "published": "Wed, 30 Dec 2026 00:36:15 GMT",
         "source": "Reuters",
         "provider": "REUTERS",
-        "categories": "",
-        "image": ""
-      },
-      {
-        "title": "U.S. stock futures tick higher ahead of Fed minutes",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-muted-wall-003500305.html?.tsrc=rss",
-        "published": "Wed, 30 Dec 2026 00:35:00 +0000",
-        "source": "Yahoo Finance",
-        "provider": "YAHOO",
-        "categories": "",
-        "image": ""
-      },
-      {
-        "title": "BC-Select Stock Indices",
-        "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223013352.html?.tsrc=rss",
-        "published": "Tue, 29 Dec 2026 22:30:13 +0000",
-        "source": "Yahoo Finance",
-        "provider": "YAHOO",
         "categories": "",
         "image": ""
       },
@@ -625,15 +634,6 @@
         "provider": "MAGPIE",
         "categories": "Growth Shares Investing Articles",
         "image": "https://www.twelfthmagpie.com/wp-content/uploads/2024/07/British-fans-1200x800.jpg"
-      },
-      {
-        "title": "2 UK stocks tipped to rise 37% and 104% by December 2027",
-        "link": "https://www.twelfthmagpie.com/2026/12/29/for-tuesday-2-uk-stocks-tipped-to-rise-37-and-104-by-december-2027/",
-        "published": "Tue, 29 Dec 2026 16:04:07 +0000",
-        "source": "The Twelfth Magpie",
-        "provider": "MAGPIE",
-        "categories": "Investing Articles Investing For Beginners",
-        "image": "https://www.twelfthmagpie.com/wp-content/uploads/2023/04/Dancing-1200x675.jpg"
       },
       {
         "title": "Banks lead losses in Indian shares; elevated oil prices dent sentiment",
@@ -728,7 +728,7 @@
         "sourceHealth": {
           "MAGPIE": {
             "ok": true,
-            "count": 8,
+            "count": 9,
             "retainedPrevious": 0,
             "errors": [
               "https://news.google.com/rss/search?q=stocks%20OR%20shares%20OR%20FTSE%20source%3A%22The%20Twelfth%20Magpie%22%20when%3A7d&hl=en-GB&gl=GB&ceid=GB:en: no relevant articles"
@@ -758,6 +758,24 @@
     "SKY": {
       "categories": {
         "UK": [
+          {
+            "title": "Temperatures to drop as New Year approaches - with snow warnings for some",
+            "link": "https://news.sky.com/story/uk-weather-whats-the-forecast-leading-up-to-new-years-eve-13628041",
+            "published": "Mon, 28 Dec 2026 10:20:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/26/11/1920x1080/skynews-cold-millennium-bridge_7414298.jpg?20261123110038"
+          },
+          {
+            "title": "Woman found dead at home was 'lovely' and 'cheerful' tennis club chair",
+            "link": "https://news.sky.com/story/man-arrested-over-murder-of-woman-in-south-londons-dulwich-13628269",
+            "published": "Tue, 29 Dec 2026 09:15:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-melanie-carew-south-london_7443785.jpg?20261229184139"
+          },
           {
             "title": "Woman allegedly murdered on Christmas Day named - as family pays tribute",
             "link": "https://news.sky.com/story/woman-allegedly-murdered-on-christmas-day-named-as-family-pays-tribute-13628365",
@@ -795,15 +813,6 @@
             "image": "https://e3.365dm.com/26/12/1920x1080/skynews-beau-greaves-world-darts-championship_7444041.jpg?20261229221216"
           },
           {
-            "title": "Woman found dead at home was 'lovely' and 'cheerful' tennis club chair",
-            "link": "https://news.sky.com/story/man-arrested-over-murder-of-woman-in-south-londons-dulwich-13628269",
-            "published": "Tue, 29 Dec 2026 09:15:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-melanie-carew-south-london_7443785.jpg?20261229184139"
-          },
-          {
             "title": "Thousands of high street jobs at risk as Poundstretcher nears collapse",
             "link": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056",
             "published": "Mon, 28 Dec 2026 12:05:00 +0000",
@@ -811,15 +820,6 @@
             "provider": "SKY",
             "categories": "",
             "image": "https://e3.365dm.com/26/12/1920x1080/skynews-poudstretcher-shop_7443010.jpg?20261228121358"
-          },
-          {
-            "title": "Temperatures to drop as New Year approaches - with snow warnings for some",
-            "link": "https://news.sky.com/story/uk-weather-whats-the-forecast-leading-up-to-new-years-eve-13628041",
-            "published": "Mon, 28 Dec 2026 10:20:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/26/11/1920x1080/skynews-cold-millennium-bridge_7414298.jpg?20261123110038"
           },
           {
             "title": "Three arrested after Christmas Day house fire killed two men",
@@ -3439,6 +3439,15 @@
         "STOCK_MARKET": [],
         "STOCKS": [
           {
+            "title": "MARKETS LIVE: FTSE eyes eighth straight gain as Santa rally continues ahead of Fed minutes",
+            "link": "https://www.proactiveinvestors.com/companies/news/1104137/markets-live-ftse-eyes-eighth-straight-gain-as-santa-rally-continues-ahead-of-fed-minutes-1104137.html?.tsrc=rss",
+            "published": "Wed, 30 Dec 2026 06:29:00 +0000",
+            "source": "Yahoo Finance",
+            "provider": "YAHOO",
+            "categories": "",
+            "image": "https://cdn.proactiveinvestors.com/eyJidWNrZXQiOiJwYS1jZG4iLCJrZXkiOiJ1cGxvYWRcL05ld3NcL0ltYWdlXC8yMDI2XzEyXC9zaHV0dGVyc3RvY2stMjQzNDEwMzA1XzZiMzRhNjM2ZDc1ZTkuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwLCJoZWlnaHQiOjYzMCwiZml0IjoiY292ZXIifX19"
+          },
+          {
             "title": "London Stock Exchange suffers joint worst year for listings in three decades",
             "link": "https://uk.finance.yahoo.com/news/london-stock-exchange-suffers-joint-060549153.html?.tsrc=rss",
             "published": "Wed, 30 Dec 2026 06:05:49 +0000",
@@ -3467,26 +3476,17 @@
           },
           {
             "title": "BC-Select Stock Indices",
-            "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223013352.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223013352.html",
             "published": "Tue, 29 Dec 2026 22:30:13 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
-            "image": ""
+            "image": "https://s.yimg.com/lo/mysterio/api/150afeec82b96c8edfb05d7e98a23e7e5f1e6917dc328e2c1a7c8ecc4d4736fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png"
           },
           {
             "title": "Pan American Silver (PAAS) Declines More Than Market: Some Information for Investors",
             "link": "https://finance.yahoo.com/markets/stocks/articles/pan-american-silver-paas-declines-221504433.html?.tsrc=rss",
             "published": "Tue, 29 Dec 2026 22:15:04 +0000",
-            "source": "Yahoo Finance",
-            "provider": "YAHOO",
-            "categories": "",
-            "image": ""
-          },
-          {
-            "title": "Upstart Holdings, Inc. (UPST) Declines More Than Market: Some Information for Investors",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/upstart-holdings-inc-upst-declines-220006556.html?.tsrc=rss",
-            "published": "Tue, 29 Dec 2026 22:00:06 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
@@ -3776,6 +3776,24 @@
       "categories": {
         "STOCKS": [
           {
+            "title": "I asked ChatGPT for 5 top stocks to buy for my ISA for 2027 for big returns. Here’s what it gave me",
+            "link": "https://www.twelfthmagpie.com/2026/12/30/i-asked-chatgpt-for-5-top-stocks-to-buy-for-my-isa-for-2027-for-big-returns-heres-what-it-gave-me/",
+            "published": "Wed, 30 Dec 2026 07:05:00 +0000",
+            "source": "The Twelfth Magpie",
+            "provider": "MAGPIE",
+            "categories": "Growth Shares Investing Articles",
+            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/11/AdobeStock_2113442630-1200x675.jpeg"
+          },
+          {
+            "title": "Latest forecasts: Rolls-Royce shares can jump 19% by December 2027",
+            "link": "https://www.twelfthmagpie.com/?p=1760280",
+            "published": "Wed, 30 Dec 2026 07:01:00 +0000",
+            "source": "The Twelfth Magpie",
+            "provider": "MAGPIE",
+            "categories": "Investing Articles Investing For Beginners",
+            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2023/04/Celebration-1200x675.jpg"
+          },
+          {
             "title": "Could £20,000 in this REIT unlock a £1,960-a-year passive income in 2027?",
             "link": "https://www.twelfthmagpie.com/2026/12/29/could-20000-unlock-a-1960-a-year-passive-income-in-2027/",
             "published": "Tue, 29 Dec 2026 21:33:48 +0000",
@@ -3837,22 +3855,13 @@
             "provider": "MAGPIE",
             "categories": "Dividend Shares Investing Articles",
             "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/10/Stock_CashWallet.jpeg"
-          },
-          {
-            "title": "Here’s how I think investors should use £2,000 to start building a second income in 2027",
-            "link": "https://www.twelfthmagpie.com/2026/12/29/heres-how-i-think-investors-should-use-2000-to-start-building-a-second-income-in-2027/",
-            "published": "Tue, 29 Dec 2026 08:50:00 +0000",
-            "source": "The Twelfth Magpie",
-            "provider": "MAGPIE",
-            "categories": "Dividend Shares Investing Articles",
-            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/06/AdobeStock_349905801-1200x800.jpeg"
           }
         ]
       },
       "health": {
         "STOCKS": {
           "ok": true,
-          "count": 8,
+          "count": 9,
           "retainedPrevious": 0,
           "errors": [
             "https://news.google.com/rss/search?q=stocks%20OR%20shares%20OR%20FTSE%20source%3A%22The%20Twelfth%20Magpie%22%20when%3A7d&hl=en-GB&gl=GB&ceid=GB:en: no relevant articles"
@@ -3861,5 +3870,5 @@
       }
     }
   },
-  "stocksUpdated": "2026-12-30T06:45:47.670Z"
+  "stocksUpdated": "2026-12-30T07:07:53.172Z"
 }
