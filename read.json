@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T17:48:50.568Z",
+  "updated": "2026-12-31T19:58:45.060Z",
   "charts": {
     "AUDIOBOOKS": [
       {
@@ -123,13 +123,13 @@
   "health": {
     "BOOKS": {
       "status": "healthy",
-      "checkedAt": "2026-12-31T17:48:50.569Z",
-      "lastSuccessfulRefresh": "2026-12-31T17:48:50.569Z",
+      "checkedAt": "2026-12-31T19:58:45.061Z",
+      "lastSuccessfulRefresh": "2026-12-31T19:58:45.061Z",
       "reason": ""
     },
     "AUDIOBOOKS": {
       "status": "stale",
-      "checkedAt": "2026-12-31T17:49:02.346Z",
+      "checkedAt": "2026-12-31T19:58:57.250Z",
       "lastSuccessfulRefresh": "2026-12-31T09:48:32.387Z",
       "reason": "503 https://www.audible.co.uk/charts/best"
     }
