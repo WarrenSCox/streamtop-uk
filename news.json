@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-31T02:27:16.850Z",
+  "updated": "2026-12-31T06:44:02.724Z",
   "categories": {
     "UK": [
+      {
+        "title": "Weather warnings in force as Storm Eric heads to the UK",
+        "link": "https://news.sky.com/story/uk-weather-yellow-warnings-in-force-as-storm-eric-heads-to-the-uk-13628816",
+        "published": "Thu, 31 Dec 2026 03:43:00 +0000",
+        "source": "Sky News",
+        "provider": "SKY",
+        "categories": "",
+        "image": "https://e3.365dm.com/26/11/1920x1080/skynews-weather-uk-winter-durham_7408433.jpg?20261117093816"
+      },
       {
         "title": "Psychic ‘who predicted Covid’ foresees major royal bombshell",
         "link": "https://metro.co.uk/2026/12/31/psychic-who-predicted-covid-foresees-major-royal-bombshell-29867495/",
@@ -82,53 +91,71 @@
         "provider": "SKY",
         "categories": "",
         "image": "https://e3.365dm.com/26/12/1920x1080/skynews-everton-premier-league_7444428.jpg?20261230142124"
-      },
-      {
-        "title": "Murder investigation launched after man stabbed to death",
-        "link": "https://news.sky.com/story/murder-investigation-after-man-stabbed-to-death-in-london-13628604",
-        "published": "Wed, 30 Dec 2026 10:20:00 +0000",
-        "source": "Sky News",
-        "provider": "SKY",
-        "categories": "",
-        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-battersea-stabbing_7444305.jpg?20261230114810"
       }
     ],
     "WORLD": [
       {
-        "title": "Woolworths announces $1bn in lost sales from cyber-attacks",
+        "title": "Turning Point USA cuts ties with Australian offshoot, saying it has ‘zero interest’ in the country",
+        "link": "https://www.theguardian.com/us-news/2026/dec/31/turning-point-usa-australia-offshoot-ntwnfb",
+        "published": "Thu, 31 Dec 2026 06:18:30 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Turning Point USA Australian politics Australia news",
+        "image": "https://i.guim.co.uk/img/media/e719972ee3d4582a20a07b099b71fdcc422b1325/361_0_4814_3851/master/4814.jpg?width=140&quality=85&auto=format&fit=max&s=f855385d2b9447e03492a957212e8d37"
+      },
+      {
+        "title": "After 30 years, is the ANC’s domination of South African politics fading?",
+        "link": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
+        "published": "Thu, 31 Dec 2026 06:00:44 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "ANC (African National Congress) South Africa Africa World news",
+        "image": "https://i.guim.co.uk/img/media/6ea2200376ed723e28dea84c6f6dbf96e5c9c015/463_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=0a3a398f743118718363a10f34ab3d8e"
+      },
+      {
+        "title": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards",
         "link": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
-        "published": "Thu, 31 Dec 2026 02:08:58 GMT",
+        "published": "Thu, 31 Dec 2026 05:37:00 GMT",
         "source": "The Guardian",
         "provider": "GUARDIAN",
         "categories": "Cybercrime Consumer affairs Woolworths David Jones Business Supermarkets Australia news Technology",
         "image": "https://i.guim.co.uk/img/media/7feb6a68604e7250d7959a890a9b280ad394cddd/429_0_6463_5173/master/6463.jpg?width=140&quality=85&auto=format&fit=max&s=810da9bf5075c2b39fcb82d45fd6dadf"
       },
       {
-        "title": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
-        "link": "https://www.theguardian.com/australia-news/2026/dec/31/ute-driver-charged-murder-alleged-hit-and-run-killed-motorcyclist-greta-nsw-ntwnfb",
-        "published": "Thu, 31 Dec 2026 01:31:06 GMT",
+        "title": "Chinese engines are powering new wave of Russian drones, experts say",
+        "link": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
+        "published": "Thu, 31 Dec 2026 05:00:43 GMT",
         "source": "The Guardian",
         "provider": "GUARDIAN",
-        "categories": "New South Wales Australia news",
-        "image": "https://i.guim.co.uk/img/media/0dd8d500bb82d23f4f62b813daf1d506d5751ec9/335_0_2155_1724/master/2155.jpg?width=140&quality=85&auto=format&fit=max&s=452e397a0373765b1205cbc7311b9277"
+        "categories": "Russia Ukraine China Drones (military) Europe Asia Pacific World news",
+        "image": "https://i.guim.co.uk/img/media/3a3ca0a6e8e047c963d9ec4f00441a38d8a4029b/330_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=045ed3fa2f8fe0633b2c2de5b2fa8a30"
       },
       {
-        "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
-        "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-        "published": "Wed, 30 Dec 2026 22:27:55 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Cuba US news Donald Trump Trump administration United Nations US foreign policy Americas World news Marco Rubio",
-        "image": "https://i.guim.co.uk/img/media/e10b4fb3f333a8b7f0fe711e6f1740ce154de381/230_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=a20e8b6c8d522b82daf84adf895b1b29"
+        "title": "Iran media broadcasts video that depicts Trump's assassination",
+        "link": "https://news.sky.com/story/iran-media-broadcasts-video-that-depicts-trumps-assassination-13628818",
+        "published": "Thu, 31 Dec 2026 04:41:00 +0000",
+        "source": "Sky News",
+        "provider": "SKY",
+        "categories": "",
+        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-president-donald-trump_7431809.jpg?20261213043851"
       },
       {
-        "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
-        "link": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
-        "published": "Wed, 30 Dec 2026 19:58:33 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Cuba Fidel Castro Raúl Castro Americas World news US foreign policy Marco Rubio Caribbean US news",
-        "image": "https://i.guim.co.uk/img/media/142025f436ec741a4e09edb4450a777416f31a29/263_0_2714_2172/master/2714.jpg?width=140&quality=85&auto=format&fit=max&s=3c590e5eb664b3a0de22336f949abdcb"
+        "title": "Microsoft boss reveals his 15 AI predictions for next year",
+        "link": "https://news.sky.com/story/critical-infrastructure-will-be-attacked-in-2027-microsoft-ai-exec-warns-13628808",
+        "published": "Thu, 31 Dec 2026 03:14:00 +0000",
+        "source": "Sky News",
+        "provider": "SKY",
+        "categories": "",
+        "image": "https://e3.365dm.com/24/01/1920x1080/skynews-hacker-cyberattack_6439404.jpg?20240131153309"
+      },
+      {
+        "title": "New Year ceasefire between Russia and Ukraine takes effect",
+        "link": "https://news.sky.com/story/new-year-ceasefire-between-russia-and-ukraine-takes-effect-after-two-sides-exchange-prisoners-of-war-13628815",
+        "published": "Thu, 31 Dec 2026 02:02:00 +0000",
+        "source": "Sky News",
+        "provider": "SKY",
+        "categories": "",
+        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ukraine-russia_7444896.jpg?20261231033743"
       },
       {
         "title": "RB Leipzig set new conditions for Arsenal to sign Antonio Nusa in January transfer window",
@@ -138,33 +165,6 @@
         "provider": "METRO",
         "categories": "Football Sport Arsenal Arsenal transfer news Transfer News and Rumours",
         "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_321923550-e787.jpg?quality=90&strip=all&w=646"
-      },
-      {
-        "title": "Russia and Ukraine exchange prisoners ahead of New Year ceasefires",
-        "link": "https://news.sky.com/story/russia-and-ukraine-exchange-prisoners-ahead-of-new-year-ceasefires-13628635",
-        "published": "Wed, 30 Dec 2026 13:33:00 +0000",
-        "source": "Sky News",
-        "provider": "SKY",
-        "categories": "",
-        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ukraine-russia-ukrainian_7444434.jpg?20261230143141"
-      },
-      {
-        "title": "Philomena Lee, whose search for son inspired Oscar-nominated film, dies",
-        "link": "https://news.sky.com/story/philomena-lee-whose-search-for-son-inspired-oscar-nominated-film-dies-aged-93-13628620",
-        "published": "Wed, 30 Dec 2026 11:45:00 +0000",
-        "source": "Sky News",
-        "provider": "SKY",
-        "categories": "",
-        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-philomena-lee-philomena-project_7444344.jpg?20261230122601"
-      },
-      {
-        "title": "Goalkeeper, baby son, mum and nanny die in fatal speedboat accident",
-        "link": "https://news.sky.com/story/santos-goalkeeper-diogenes-vinicius-da-silva-missing-after-fatal-boating-accident-13628615",
-        "published": "Wed, 30 Dec 2026 11:19:00 +0000",
-        "source": "Sky News",
-        "provider": "SKY",
-        "categories": "",
-        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-diogenes-satos-football_7444289.jpg?20261230112359"
       },
       {
         "title": "Putin forced into a rare apology over nuclear-capable missile blunder in Nato territory",
@@ -279,6 +279,24 @@
     ],
     "BUSINESS": [
       {
+        "title": "There’s a sneaky reason UK supermarkets sell Easter eggs straight after Christmas",
+        "link": "https://metro.co.uk/2026/12/31/theres-a-sneaky-reason-uk-supermarkets-sell-easter-eggs-straight-after-christmas-29866904/",
+        "published": "Thu, 31 Dec 2026 06:00:00 +0000",
+        "source": "Metro",
+        "provider": "METRO",
+        "categories": "Food Lifestyle Asda B&M Chocolate Christmas Co-op Easter Foodie Marks & Spencer Supermarkets",
+        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_291546809-47e9.jpg?quality=90&strip=all&w=646"
+      },
+      {
+        "title": "Microsoft boss reveals his 15 AI predictions for next year",
+        "link": "https://news.sky.com/story/critical-infrastructure-will-be-attacked-in-2027-microsoft-ai-exec-warns-13628808",
+        "published": "Thu, 31 Dec 2026 03:14:00 +0000",
+        "source": "Sky News",
+        "provider": "SKY",
+        "categories": "",
+        "image": "https://e3.365dm.com/24/01/1920x1080/skynews-hacker-cyberattack_6439404.jpg?20240131153309"
+      },
+      {
         "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
         "link": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
         "published": "Wed, 30 Dec 2026 21:20:02 GMT",
@@ -315,15 +333,6 @@
         "image": "https://i.guim.co.uk/img/media/aa2ba0c411ad8d6d118e029e037c74981b4ca8f1/724_0_7212_5773/master/7212.jpg?width=140&quality=85&auto=format&fit=max&s=222ef7ee413b042266b07ead1e285b52"
       },
       {
-        "title": "Trump probably violating constitution with Truth Social posts fed to Wall Street, judge finds",
-        "link": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
-        "published": "Tue, 29 Dec 2026 21:59:52 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Donald Trump Business US news World news",
-        "image": "https://i.guim.co.uk/img/media/ed8a0d9daef6517e50fe6da388de7a74c021f57e/578_0_3993_3194/master/3993.jpg?width=140&quality=85&auto=format&fit=max&s=f537411eec50c166b794e423a1e60329"
-      },
-      {
         "title": "Government drafts in advisers as outsourcer Capita readies cash call",
         "link": "https://news.sky.com/story/government-drafts-in-advisors-as-outsourcer-capita-readies-cash-call-13628276",
         "published": "Tue, 29 Dec 2026 09:38:00 +0000",
@@ -331,15 +340,6 @@
         "provider": "SKY",
         "categories": "",
         "image": "https://e3.365dm.com/26/12/1920x1080/skynews-whitehall-london-file_7443504.jpg?20261229091731"
-      },
-      {
-        "title": "Thousands of high street jobs at risk as Poundstretcher nears collapse",
-        "link": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056",
-        "published": "Mon, 28 Dec 2026 12:05:00 +0000",
-        "source": "Sky News",
-        "provider": "SKY",
-        "categories": "",
-        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-poudstretcher-shop_7443010.jpg?20261228121358"
       },
       {
         "title": "Tinie Tempah backs £1,000,000 initiative to support Britain’s high streets",
@@ -371,6 +371,42 @@
     ],
     "TECH": [
       {
+        "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
+        "link": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
+        "published": "Thu, 31 Dec 2026 05:00:44 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Biopics Andrew Garfield Luca Guadagnino Film Sam Altman Dario Amodei Technology ChatGPT OpenAI AI (artificial intelligence) Computing Culture Drama films Elon Musk",
+        "image": "https://i.guim.co.uk/img/media/9697c208d5408b1d6cde8fc9ec8eb97b13013dce/3979_809_2711_2168/master/2711.jpg?width=140&quality=85&auto=format&fit=max&s=96cb6e84e7341de7864c3b03a964dcc5"
+      },
+      {
+        "title": "Your New Year tarot horoscope reveals each star sign’s defining moment of 2027",
+        "link": "https://metro.co.uk/2026/12/31/2027-horoscope-tarot-card-defines-star-signs-year-29845443/",
+        "published": "Thu, 31 Dec 2026 04:00:00 +0000",
+        "source": "Metro",
+        "provider": "METRO",
+        "categories": "Horoscopes Lifestyle Aquarius Aries Astrology Cancer (star sign) Capricorn Gemini Leo Libra New Year Pisces Sagittarius Scorpio Tarot Taurus Virgo",
+        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEC_324302841-d76e.jpg?quality=90&strip=all&w=646"
+      },
+      {
+        "title": "Microsoft boss reveals his 15 AI predictions for next year",
+        "link": "https://news.sky.com/story/critical-infrastructure-will-be-attacked-in-2027-microsoft-ai-exec-warns-13628808",
+        "published": "Thu, 31 Dec 2026 03:14:00 +0000",
+        "source": "Sky News",
+        "provider": "SKY",
+        "categories": "",
+        "image": "https://e3.365dm.com/24/01/1920x1080/skynews-hacker-cyberattack_6439404.jpg?20240131153309"
+      },
+      {
+        "title": "Monkey see, monkey tee: how internet memes become merch ‘within minutes’",
+        "link": "https://www.theguardian.com/fashion/2026/dec/31/how-internet-memes-become-merch-within-minutes-punch-the-monkey-neil-the-seal",
+        "published": "Thu, 31 Dec 2026 02:25:54 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Fashion Internet Technology E-commerce Life and style",
+        "image": "https://i.guim.co.uk/img/media/6339eb1839724bd640c3f80f362ef70c52d3e81a/0_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=9f1e3e7405caeb87e2016e896b476c9c"
+      },
+      {
         "title": "Daily horoscope December 31, 2026: Today’s predictions for your star sign",
         "link": "https://metro.co.uk/2026/12/31/daily-horoscope-december-31-2026-predictions-star-sign-29842591/",
         "published": "Thu, 31 Dec 2026 00:01:00 +0000",
@@ -398,15 +434,6 @@
         "image": "https://i.guim.co.uk/img/media/d68d6f7e891bfc8c93e25ed762ab8d5b7c04c0a8/381_0_4563_3651/master/4563.jpg?width=140&quality=85&auto=format&fit=max&s=9a8292fee2c3116520bbf2cbc0d9bea6"
       },
       {
-        "title": "From GTA to gamer brain to retro C64s: our most popular gaming articles of the year",
-        "link": "https://www.theguardian.com/games/2026/dec/29/from-gta-to-gamer-brain-to-retro-c64s-our-most-popular-gaming-articles-of-the-year",
-        "published": "Wed, 30 Dec 2026 15:00:24 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Games Culture",
-        "image": "https://i.guim.co.uk/img/media/f0808be0d4f0562f0319900ccd5cd93f6e50401f/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=bfa5dc6017c2716a22fc792ac14e71bb"
-      },
-      {
         "title": "Snapchat owners to pay up to $500m over claims platform harmed teens",
         "link": "https://news.sky.com/story/snapchat-owners-settle-lawsuit-over-claims-platform-harmed-teens-mental-health-13625976",
         "published": "Wed, 30 Dec 2026 14:14:00 +0000",
@@ -425,40 +452,13 @@
         "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ai-gemini-google_7444169.jpg?20261230012052"
       },
       {
-        "title": "Trump refuses to sign AI chip export bill - as he calls Taiwan part of China",
-        "link": "https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980",
-        "published": "Mon, 28 Dec 2026 00:24:00 +0000",
-        "source": "Sky News",
-        "provider": "SKY",
-        "categories": "",
-        "image": "https://e3.365dm.com/26/11/1920x1080/skynews-donald-trump-jensen-huang_7414351.jpg?20261123115038"
-      },
-      {
-        "title": "Everything everywhere not all at once: why scientists are working to redefine the second",
-        "link": "https://www.theguardian.com/science/2026/dec/31/everything-everywhere-not-all-at-once-why-scientists-are-working-to-redefine-the-second",
-        "published": "Wed, 30 Dec 2026 14:00:26 GMT",
+        "title": "From GTA to gamer brain to retro C64s: our most popular gaming articles of the year",
+        "link": "https://www.theguardian.com/games/2026/dec/29/from-gta-to-gamer-brain-to-retro-c64s-our-most-popular-gaming-articles-of-the-year",
+        "published": "Wed, 30 Dec 2026 15:00:24 GMT",
         "source": "The Guardian",
         "provider": "GUARDIAN",
-        "categories": "Science Research and development Australia news Technology",
-        "image": "https://i.guim.co.uk/img/media/4194f0eb4347d73c038560ce032ae4deac25e919/372_0_2880_2304/master/2880.jpg?width=140&quality=85&auto=format&fit=max&s=ce9d1ef9d3c50c6dd0976925dd6e63c5"
-      },
-      {
-        "title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
-        "link": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
-        "published": "Wed, 30 Dec 2026 14:00:25 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Australian politics Australia news AI (artificial intelligence) Labor party",
-        "image": "https://i.guim.co.uk/img/media/9c66d51d4817d14be86a4c2fbd2f88d86853da12/397_0_3968_3174/master/3968.jpg?width=140&quality=85&auto=format&fit=max&s=c6ffffd90ea8ba9566ec56f14c4d5c96"
-      },
-      {
-        "title": "Gigs, AI and the hellish job hunt in today’s San Francisco",
-        "link": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
-        "published": "Wed, 30 Dec 2026 12:00:20 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "AI (artificial intelligence) Robots Technology Computing",
-        "image": "https://i.guim.co.uk/img/media/a9641aba2ed15e0290c9720355dbca3ca6d31361/455_0_4696_3757/master/4696.jpg?width=140&quality=85&auto=format&fit=max&s=2f6c02d2c546fc96117b01fda16cadf4"
+        "categories": "Games Culture",
+        "image": "https://i.guim.co.uk/img/media/f0808be0d4f0562f0319900ccd5cd93f6e50401f/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=bfa5dc6017c2716a22fc792ac14e71bb"
       }
     ],
     "ENTERTAINMENT": [
@@ -555,11 +555,65 @@
     ],
     "STOCKS": [
       {
-        "title": "U.S. stock futures steady after Wall Street’s third straight decline",
+        "title": "These dividend share ETFs could generate a £1,640 passive income from a £20k ISA in 2027!",
+        "link": "https://www.twelfthmagpie.com/2026/12/31/these-dividend-share-etfs-could-generate-a-1640-passive-income-from-a-20k-isa-in-2027/",
+        "published": "Thu, 31 Dec 2026 06:23:00 +0000",
+        "source": "The Twelfth Magpie",
+        "provider": "MAGPIE",
+        "categories": "Dividend Shares Investing Articles",
+        "image": "https://www.twelfthmagpie.com/wp-content/uploads/2023/04/ETFs-1200x675.jpg"
+      },
+      {
+        "title": "Growth AND dividends? Aviva and BAE Systems are FTSE 100 shares to consider in 2027",
+        "link": "https://www.twelfthmagpie.com/2026/12/31/growth-and-dividends-2-ftse-100-shares-to-consider-in-2027/",
+        "published": "Thu, 31 Dec 2026 06:01:00 +0000",
+        "source": "The Twelfth Magpie",
+        "provider": "MAGPIE",
+        "categories": "Growth Shares Investing Articles",
+        "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/11/AdobeStock_2246297408-1200x600.jpeg"
+      },
+      {
+        "title": "£20k in an ISA? Here’s how you could target a £1,420 passive income in 2027",
+        "link": "https://www.twelfthmagpie.com/2026/12/31/20k-in-an-isa-heres-how-you-could-target-a-1420-passive-income-in-2027/",
+        "published": "Thu, 31 Dec 2026 05:31:00 +0000",
+        "source": "The Twelfth Magpie",
+        "provider": "MAGPIE",
+        "categories": "Dividend Shares Investing Articles",
+        "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/06/AdobeStock_426978614-1200x800.jpeg"
+      },
+      {
+        "title": "Stocks drift, dollar stands tall as AI worries loom over 2027",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
+        "published": "Thu, 31 Dec 2026 05:11:01 GMT",
+        "source": "Reuters",
+        "provider": "REUTERS",
+        "categories": "",
+        "image": ""
+      },
+      {
+        "title": "EigenQ Holdings (EIGQ) Joins The Nasdaq Composite, Is The Valuation Gap Too Wide?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/eigenq-holdings-eigq-joins-nasdaq-051055813.html?.tsrc=rss",
+        "published": "Thu, 31 Dec 2026 05:10:55 +0000",
+        "source": "Yahoo Finance",
+        "provider": "YAHOO",
+        "categories": "",
+        "image": ""
+      },
+      {
+        "title": "U.S. stock futures tick down after Wall Street’s third straight decline",
         "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-010219634.html?.tsrc=rss",
         "published": "Thu, 31 Dec 2026 01:02:19 +0000",
         "source": "Yahoo Finance",
         "provider": "YAHOO",
+        "categories": "",
+        "image": ""
+      },
+      {
+        "title": "Stocks drop as AI uncertainty mounts",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
+        "published": "Thu, 31 Dec 2026 00:03:00 GMT",
+        "source": "Reuters",
+        "provider": "REUTERS",
         "categories": "",
         "image": ""
       },
@@ -573,29 +627,11 @@
         "image": ""
       },
       {
-        "title": "PPL (PPL) Falls More Steeply Than Broader Market: What Investors Need to Know",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/ppl-ppl-falls-more-steeply-221505585.html?.tsrc=rss",
-        "published": "Wed, 30 Dec 2026 22:15:05 +0000",
-        "source": "Yahoo Finance",
-        "provider": "YAHOO",
-        "categories": "",
-        "image": ""
-      },
-      {
-        "title": "Waste Management (WM) Declines More Than Market: Some Information for Investors",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/waste-management-wm-declines-more-221505079.html?.tsrc=rss",
-        "published": "Wed, 30 Dec 2026 22:15:05 +0000",
-        "source": "Yahoo Finance",
-        "provider": "YAHOO",
-        "categories": "",
-        "image": ""
-      },
-      {
-        "title": "HP (HPQ) Falls More Steeply Than Broader Market: What Investors Need to Know",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/hp-hpq-falls-more-steeply-221504315.html?.tsrc=rss",
-        "published": "Wed, 30 Dec 2026 22:15:04 +0000",
-        "source": "Yahoo Finance",
-        "provider": "YAHOO",
+        "title": "European shares poised for strongest monthly gain since April; Fed minutes in focus",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdnR5VHRzZEx1VVZKU2lsakhoRDluMVN0bEpHaC1seGJhS2ZhVXVySVZIb2dTWGVyQnpEdThUT1hJZkE1R2gtLVRhYlhtWHRORWxnU1FtQjY5alJFOXBMcHVVTWlpemYzdEJQbGp4a1FBYnZKSi1DY2J5Z194eFlzSnJPdkl4UUNaODNWOWlZLU8xUHBnOHUyWTllUk5LcHhKQi14R25vVjhHeFFMZnl3?oc=5",
+        "published": "Wed, 30 Dec 2026 17:42:28 GMT",
+        "source": "Reuters",
+        "provider": "REUTERS",
         "categories": "",
         "image": ""
       },
@@ -607,42 +643,6 @@
         "provider": "MAGPIE",
         "categories": "Dividend Shares Investing Articles",
         "image": "https://www.twelfthmagpie.com/wp-content/uploads/2024/08/Manchester-tram-1200x803.jpg"
-      },
-      {
-        "title": "Growth AND dividends? Softcat and IG Group are FTSE 250 shares to consider in 2027",
-        "link": "https://www.twelfthmagpie.com/2026/12/30/growth-and-dividends-softcat-and-ig-group-are-ftse-250-shares-to-consider-in-2027/",
-        "published": "Wed, 30 Dec 2026 16:51:00 +0000",
-        "source": "The Twelfth Magpie",
-        "provider": "MAGPIE",
-        "categories": "Growth Shares Investing Articles",
-        "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/11/AdobeStock_2113442630-1200x675.jpeg"
-      },
-      {
-        "title": "I asked ChatGPT for a growth stock that could double in 2027 and it said…",
-        "link": "https://www.twelfthmagpie.com/2026/12/30/i-asked-chatgpt-for-a-growth-stock-that-could-double-in-2027-and-it-said-this/",
-        "published": "Wed, 30 Dec 2026 16:07:30 +0000",
-        "source": "The Twelfth Magpie",
-        "provider": "MAGPIE",
-        "categories": "Investing Articles US Stock",
-        "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/11/AdobeStock_2215135273-1200x666.jpeg"
-      },
-      {
-        "title": "Here are 9 FTSE 100 stocks that doubled in the last 2 years",
-        "link": "https://www.twelfthmagpie.com/2026/12/30/here-are-9-ftse-100-stocks-that-doubled-in-the-last-2-years/",
-        "published": "Wed, 30 Dec 2026 15:07:05 +0000",
-        "source": "The Twelfth Magpie",
-        "provider": "MAGPIE",
-        "categories": "Growth Shares Investing Articles",
-        "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/11/AdobeStock_1117922054-1200x800.jpeg"
-      },
-      {
-        "title": "2 high-quality S&P 500 stocks to consider buying in January",
-        "link": "https://www.twelfthmagpie.com/2026/12/30/for-wednesday-2-high-quality-sp-500-stocks-to-consider-buying-in-january/",
-        "published": "Wed, 30 Dec 2026 15:05:49 +0000",
-        "source": "The Twelfth Magpie",
-        "provider": "MAGPIE",
-        "categories": "Investing Articles US Stock",
-        "image": "https://www.twelfthmagpie.com/wp-content/uploads/2024/07/Searching-1200x675.jpg"
       }
     ]
   },
@@ -720,11 +720,10 @@
         "count": 10,
         "liveProviders": [
           "MAGPIE",
-          "YAHOO"
-        ],
-        "failedProviders": [
+          "YAHOO",
           "REUTERS"
         ],
+        "failedProviders": [],
         "retainedPrevious": 0,
         "sourceHealth": {
           "MAGPIE": {
@@ -737,19 +736,18 @@
           },
           "YAHOO": {
             "ok": true,
-            "count": 9,
+            "count": 11,
             "retainedPrevious": 0,
             "errors": [
               "https://finance.yahoo.com/news/rssindex: 404 Not Found"
             ]
           },
           "REUTERS": {
-            "ok": false,
-            "count": 0,
-            "retainedPrevious": 12,
+            "ok": true,
+            "count": 12,
+            "retainedPrevious": 0,
             "errors": [
-              "https://www.reuters.com/arc/outboundfeeds/v3/all/?outputType=xml: 404 Not Found",
-              "https://news.google.com/rss/search?q=stocks%20OR%20shares%20OR%20markets%20source%3AReuters%20when%3A7d&hl=en-GB&gl=GB&ceid=GB:en: 429 Too Many Requests"
+              "https://www.reuters.com/arc/outboundfeeds/v3/all/?outputType=xml: 404 Not Found"
             ]
           }
         }
@@ -768,6 +766,15 @@
             "provider": "SKY",
             "categories": "",
             "image": "https://e3.365dm.com/26/12/1920x1080/skynews-new-year-honours_7444846.jpg?20261230230923"
+          },
+          {
+            "title": "Weather warnings in force as Storm Eric heads to the UK",
+            "link": "https://news.sky.com/story/uk-weather-yellow-warnings-in-force-as-storm-eric-heads-to-the-uk-13628816",
+            "published": "Thu, 31 Dec 2026 03:43:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/26/11/1920x1080/skynews-weather-uk-winter-durham_7408433.jpg?20261117093816"
           },
           {
             "title": "Fifteen in hospital after London tower block fire",
@@ -840,35 +847,35 @@
             "provider": "SKY",
             "categories": "",
             "image": "https://e3.365dm.com/26/12/1920x1080/skynews-whitehall-london-file_7443504.jpg?20261229091731"
-          },
-          {
-            "title": "First woman to reach fourth round of World Darts Championship knocked out",
-            "link": "https://news.sky.com/story/first-woman-to-reach-fourth-round-of-world-darts-championship-knocked-out-13628488",
-            "published": "Tue, 29 Dec 2026 21:48:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-beau-greaves-world-darts-championship_7444041.jpg?20261229221216"
           }
         ],
         "WORLD": [
           {
-            "title": "Russia and Ukraine exchange prisoners ahead of New Year ceasefires",
-            "link": "https://news.sky.com/story/russia-and-ukraine-exchange-prisoners-ahead-of-new-year-ceasefires-13628635",
-            "published": "Wed, 30 Dec 2026 13:33:00 +0000",
+            "title": "New Year ceasefire between Russia and Ukraine takes effect",
+            "link": "https://news.sky.com/story/new-year-ceasefire-between-russia-and-ukraine-takes-effect-after-two-sides-exchange-prisoners-of-war-13628815",
+            "published": "Thu, 31 Dec 2026 02:02:00 +0000",
             "source": "Sky News",
             "provider": "SKY",
             "categories": "",
-            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ukraine-russia-ukrainian_7444434.jpg?20261230143141"
+            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ukraine-russia_7444896.jpg?20261231033743"
           },
           {
-            "title": "Homes evacuated on Hawaii as fast-moving fire threatens neighbourhoods",
-            "link": "https://news.sky.com/story/homes-evacuated-on-hawaiis-big-island-as-fast-moving-brush-fire-threatens-neighbourhoods-13628563",
-            "published": "Wed, 30 Dec 2026 03:35:00 +0000",
+            "title": "Iran media broadcasts video that depicts Trump's assassination",
+            "link": "https://news.sky.com/story/iran-media-broadcasts-video-that-depicts-trumps-assassination-13628818",
+            "published": "Thu, 31 Dec 2026 04:41:00 +0000",
             "source": "Sky News",
             "provider": "SKY",
             "categories": "",
-            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-fire-hawaii_7444175.jpg?20261230031559"
+            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-president-donald-trump_7431809.jpg?20261213043851"
+          },
+          {
+            "title": "Microsoft boss reveals his 15 AI predictions for next year",
+            "link": "https://news.sky.com/story/critical-infrastructure-will-be-attacked-in-2027-microsoft-ai-exec-warns-13628808",
+            "published": "Thu, 31 Dec 2026 03:14:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/24/01/1920x1080/skynews-hacker-cyberattack_6439404.jpg?20240131153309"
           },
           {
             "title": "Goalkeeper, baby son, mum and nanny die in fatal speedboat accident",
@@ -878,6 +885,15 @@
             "provider": "SKY",
             "categories": "",
             "image": "https://e3.365dm.com/26/12/1920x1080/skynews-diogenes-satos-football_7444289.jpg?20261230112359"
+          },
+          {
+            "title": "Homes evacuated on Hawaii as fast-moving fire threatens neighbourhoods",
+            "link": "https://news.sky.com/story/homes-evacuated-on-hawaiis-big-island-as-fast-moving-brush-fire-threatens-neighbourhoods-13628563",
+            "published": "Wed, 30 Dec 2026 03:35:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-fire-hawaii_7444175.jpg?20261230031559"
           },
           {
             "title": "Resident suspected of causing deliberate blast in fatal building collapse",
@@ -923,24 +939,6 @@
             "provider": "SKY",
             "categories": "",
             "image": "https://e3.365dm.com/26/12/1920x1080/skynews-sheikh-hasina-bangladesh_7442847.jpg?20261228073206"
-          },
-          {
-            "title": "Trump refuses to sign AI chip export bill - as he calls Taiwan part of China",
-            "link": "https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980",
-            "published": "Mon, 28 Dec 2026 00:24:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/26/11/1920x1080/skynews-donald-trump-jensen-huang_7414351.jpg?20261123115038"
-          },
-          {
-            "title": "Israel warns it will strike 'without mercy' after killing Hezbollah commander in Lebanon",
-            "link": "https://news.sky.com/story/israel-warns-it-will-strike-without-mercy-after-killing-hezbollah-commander-in-lebanon-13627948",
-            "published": "Sun, 27 Dec 2026 21:11:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-lebanon-hezbollah_7442713.jpg?20261227214749"
           }
         ],
         "POLITICS": [
@@ -1037,6 +1035,15 @@
         ],
         "BUSINESS": [
           {
+            "title": "Microsoft boss reveals his 15 AI predictions for next year",
+            "link": "https://news.sky.com/story/critical-infrastructure-will-be-attacked-in-2027-microsoft-ai-exec-warns-13628808",
+            "published": "Thu, 31 Dec 2026 03:14:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/24/01/1920x1080/skynews-hacker-cyberattack_6439404.jpg?20240131153309"
+          },
+          {
             "title": "Premier League to hold clubs summit amid fresh hope of EFL deal",
             "link": "https://news.sky.com/story/premier-league-to-hold-clubs-summit-amid-fresh-hope-of-efl-deal-13628642",
             "published": "Wed, 30 Dec 2026 14:15:00 +0000",
@@ -1116,18 +1123,18 @@
             "provider": "SKY",
             "categories": "",
             "image": "https://e3.365dm.com/25/09/1920x1080/skynews-money-pounds_7028980.jpg?20250923031653"
-          },
-          {
-            "title": "Channel 4 eyes sale of start-up stakes to Lexham Partners",
-            "link": "https://news.sky.com/story/channel-4-eyes-sale-of-start-up-stakes-to-lexham-partners-13626837",
-            "published": "Tue, 22 Dec 2026 14:47:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-channel-4-4_7424732.jpg?20261205073441"
           }
         ],
         "TECH": [
+          {
+            "title": "Microsoft boss reveals his 15 AI predictions for next year",
+            "link": "https://news.sky.com/story/critical-infrastructure-will-be-attacked-in-2027-microsoft-ai-exec-warns-13628808",
+            "published": "Thu, 31 Dec 2026 03:14:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/24/01/1920x1080/skynews-hacker-cyberattack_6439404.jpg?20240131153309"
+          },
           {
             "title": "Snapchat owners to pay up to $500m over claims platform harmed teens",
             "link": "https://news.sky.com/story/snapchat-owners-settle-lawsuit-over-claims-platform-harmed-teens-mental-health-13625976",
@@ -1208,15 +1215,6 @@
             "provider": "SKY",
             "categories": "",
             "image": "https://e3.365dm.com/26/03/1920x1080/skynews-social-media-meta-facebook_7202675.jpg?20261218091827"
-          },
-          {
-            "title": "Elizabeth Holmes launches new bid for prison release",
-            "link": "https://news.sky.com/story/elizabeth-holmes-launches-new-bid-for-prison-release-13625289",
-            "published": "Fri, 18 Dec 2026 11:31:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-elizabeth-holmes-theranos_7436464.jpg?20261218115228"
           }
         ],
         "ENTERTAINMENT": [
@@ -1525,6 +1523,24 @@
         ],
         "WORLD": [
           {
+            "title": "After 30 years, is the ANC’s domination of South African politics fading?",
+            "link": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
+            "published": "Thu, 31 Dec 2026 06:00:44 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "ANC (African National Congress) South Africa Africa World news",
+            "image": "https://i.guim.co.uk/img/media/6ea2200376ed723e28dea84c6f6dbf96e5c9c015/463_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=0a3a398f743118718363a10f34ab3d8e"
+          },
+          {
+            "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
+            "link": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
+            "published": "Thu, 31 Dec 2026 05:00:42 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Niger Nigeria Chad Africa Sudan World news Sahel Refugees Migration Middle East and north Africa",
+            "image": "https://i.guim.co.uk/img/media/e5a02bbd981efb3341f5118a2a28c6c0ebc7fe54/531_0_4000_3200/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=ddec56efea9053165e814176b1e55e29"
+          },
+          {
             "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
             "link": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
             "published": "Mon, 28 Dec 2026 13:00:20 GMT",
@@ -1552,22 +1568,13 @@
             "image": "https://i.guim.co.uk/img/media/a1a0ef587e5d6c37e99eb525b123a41093768d8f/158_0_1737_1390/master/1737.jpg?width=140&quality=85&auto=format&fit=max&s=49b2c939720415c1cbf4187efc2e7d96"
           },
           {
-            "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
-            "link": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-            "published": "Sun, 27 Dec 2026 11:27:19 GMT",
+            "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
+            "link": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+            "published": "Thu, 31 Dec 2026 04:49:39 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "Nigeria Africa World news",
-            "image": "https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=52e4c83fd22e4c4d2f7c216a7e1c1855"
-          },
-          {
-            "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-            "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-            "published": "Sat, 26 Dec 2026 07:15:27 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Boko Haram Chad Islamic State Africa",
-            "image": "https://i.guim.co.uk/img/media/83eebe0ed26c5f0d4cca21d7ed9ab0b3824326c2/864_0_4320_3456/master/4320.jpg?width=140&quality=85&auto=format&fit=max&s=0fb2ad7d0a50aaf72d82fbee5a52ef81"
+            "categories": "Cuba Donald Trump US foreign policy World news US news Caribbean Americas Trump administration International law United Nations",
+            "image": "https://i.guim.co.uk/img/media/be63be9ac9958aa91fffdf76fff90b396aa7f42d/0_0_6319_5055/master/6319.jpg?width=140&quality=85&auto=format&fit=max&s=a1f4a24412c20f3f67910c74273a4346"
           },
           {
             "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
@@ -1597,15 +1604,6 @@
             "image": "https://i.guim.co.uk/img/media/920baa04f4ed1b51d2e060403ed85429e53a7a7f/252_0_7560_6048/master/7560.jpg?width=140&quality=85&auto=format&fit=max&s=34ed64d0d7c1e9945967a7b8850f562d"
           },
           {
-            "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
-            "link": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
-            "published": "Wed, 30 Dec 2026 19:22:49 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Cuba Donald Trump US foreign policy World news US news Caribbean Americas Trump administration International law United Nations",
-            "image": "https://i.guim.co.uk/img/media/be63be9ac9958aa91fffdf76fff90b396aa7f42d/0_0_6319_5055/master/6319.jpg?width=140&quality=85&auto=format&fit=max&s=a1f4a24412c20f3f67910c74273a4346"
-          },
-          {
             "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
             "link": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks",
             "published": "Wed, 30 Dec 2026 16:48:18 GMT",
@@ -1613,6 +1611,15 @@
             "provider": "GUARDIAN",
             "categories": "Donald Trump Marco Rubio Cuba US military US foreign policy US politics US news Caribbean Americas Trump administration World news",
             "image": "https://i.guim.co.uk/img/media/b173c3f558147f7d7babcf9a84717a024e0ac3f4/142_0_3427_2742/master/3427.jpg?width=140&quality=85&auto=format&fit=max&s=07d3e6823f6b5c0bd2a7dbefe035f37d"
+          },
+          {
+            "title": "Chinese engines are powering new wave of Russian drones, experts say",
+            "link": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
+            "published": "Thu, 31 Dec 2026 05:00:43 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Russia Ukraine China Drones (military) Europe Asia Pacific World news",
+            "image": "https://i.guim.co.uk/img/media/3a3ca0a6e8e047c963d9ec4f00441a38d8a4029b/330_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=045ed3fa2f8fe0633b2c2de5b2fa8a30"
           },
           {
             "title": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
@@ -1651,18 +1658,18 @@
             "image": "https://i.guim.co.uk/img/media/09cab49fdf5b95c2531dc7d2c2e664d54e248a54/126_0_3780_3024/master/3780.jpg?width=140&quality=85&auto=format&fit=max&s=779522d704e7c3cd46008fbb1811f40c"
           },
           {
-            "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
-            "link": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
-            "published": "Fri, 25 Dec 2026 05:00:46 GMT",
+            "title": "Turning Point USA cuts ties with Australian offshoot, saying it has ‘zero interest’ in the country",
+            "link": "https://www.theguardian.com/us-news/2026/dec/31/turning-point-usa-australia-offshoot-ntwnfb",
+            "published": "Thu, 31 Dec 2026 06:18:30 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "Giant pandas Wildlife Mammals Environment Conservation China Asia Pacific World news",
-            "image": "https://i.guim.co.uk/img/media/8b15fe4d377fee1bb27a2f5c4b24e6622900db81/1117_746_2698_2158/master/2698.jpg?width=140&quality=85&auto=format&fit=max&s=161b9826169fe7a99a54c9f81e629863"
+            "categories": "Turning Point USA Australian politics Australia news",
+            "image": "https://i.guim.co.uk/img/media/e719972ee3d4582a20a07b099b71fdcc422b1325/361_0_4814_3851/master/4814.jpg?width=140&quality=85&auto=format&fit=max&s=f855385d2b9447e03492a957212e8d37"
           },
           {
-            "title": "Woolworths announces $1bn in lost sales from cyber-attacks",
+            "title": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards",
             "link": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
-            "published": "Thu, 31 Dec 2026 02:08:58 GMT",
+            "published": "Thu, 31 Dec 2026 05:37:00 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
             "categories": "Cybercrime Consumer affairs Woolworths David Jones Business Supermarkets Australia news Technology",
@@ -1671,7 +1678,7 @@
           {
             "title": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
             "link": "https://www.theguardian.com/australia-news/2026/dec/31/ute-driver-charged-murder-alleged-hit-and-run-killed-motorcyclist-greta-nsw-ntwnfb",
-            "published": "Thu, 31 Dec 2026 01:31:06 GMT",
+            "published": "Thu, 31 Dec 2026 03:56:28 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
             "categories": "New South Wales Australia news",
@@ -1694,15 +1701,6 @@
             "provider": "GUARDIAN",
             "categories": "Queensland Australian police and policing Australia news Indigenous Australians",
             "image": "https://i.guim.co.uk/img/media/f8a36cffd22961208de5f3549b5585dbcba8c6b0/193_0_2391_1912/master/2391.jpg?width=140&quality=85&auto=format&fit=max&s=3c8efd7bf03eed4774eda68a8ddc7ad7"
-          },
-          {
-            "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
-            "link": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
-            "published": "Wed, 30 Dec 2026 07:41:27 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Australia weather New South Wales Australia news Queensland Environment",
-            "image": "https://i.guim.co.uk/img/media/2e6e8ec43f680ea34f7c568f231db5c5cd8844e3/175_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=968fbcb410edca7b324be0ed99e7c34b"
           }
         ],
         "POLITICS": [
@@ -2161,6 +2159,24 @@
             "image": "https://i.guim.co.uk/img/media/5a0726c71af19332d1a3095553ff3acc6e341a62/1043_0_5270_4216/master/5270.jpg?width=140&quality=85&auto=format&fit=max&s=2b419687828b47c2c71fe56585a333c1"
           },
           {
+            "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
+            "link": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
+            "published": "Thu, 31 Dec 2026 05:00:44 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Biopics Andrew Garfield Luca Guadagnino Film Sam Altman Dario Amodei Technology ChatGPT OpenAI AI (artificial intelligence) Computing Culture Drama films Elon Musk",
+            "image": "https://i.guim.co.uk/img/media/9697c208d5408b1d6cde8fc9ec8eb97b13013dce/3979_809_2711_2168/master/2711.jpg?width=140&quality=85&auto=format&fit=max&s=96cb6e84e7341de7864c3b03a964dcc5"
+          },
+          {
+            "title": "Monkey see, monkey tee: how internet memes become merch ‘within minutes’",
+            "link": "https://www.theguardian.com/fashion/2026/dec/31/how-internet-memes-become-merch-within-minutes-punch-the-monkey-neil-the-seal",
+            "published": "Thu, 31 Dec 2026 02:25:54 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Fashion Internet Technology E-commerce Life and style",
+            "image": "https://i.guim.co.uk/img/media/6339eb1839724bd640c3f80f362ef70c52d3e81a/0_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=9f1e3e7405caeb87e2016e896b476c9c"
+          },
+          {
             "title": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
             "link": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026",
             "published": "Wed, 30 Dec 2026 16:00:26 GMT",
@@ -2177,24 +2193,6 @@
             "provider": "GUARDIAN",
             "categories": "Science Research and development Australia news Technology",
             "image": "https://i.guim.co.uk/img/media/4194f0eb4347d73c038560ce032ae4deac25e919/372_0_2880_2304/master/2880.jpg?width=140&quality=85&auto=format&fit=max&s=ce9d1ef9d3c50c6dd0976925dd6e63c5"
-          },
-          {
-            "title": "How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories",
-            "link": "https://www.theguardian.com/media/2026/dec/30/nostalgia-networks-hook-uk-social-media-users-disinformation-conspiracy-theories",
-            "published": "Wed, 30 Dec 2026 08:00:16 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Social media Cyberwar Internet Digital media Media Technology Deepfake Facebook X Far right Social networking Politics Meta UK news AI (artificial intelligence)",
-            "image": "https://i.guim.co.uk/img/media/4543fc83eaf9cfcb2507aa1bd861ddf7edad6656/1_0_4998_4000/master/4998.jpg?width=140&quality=85&auto=format&fit=max&s=ced4719ec99144b3b435dd42c406c61f"
-          },
-          {
-            "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
-            "link": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
-            "published": "Wed, 30 Dec 2026 06:00:13 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Economics Technology sector Interest rates Inflation Business AI (artificial intelligence) UK cost of living crisis Technology Politics UK news European Union Europe Tax and spending John Healey World news Bank of England",
-            "image": "https://i.guim.co.uk/img/media/ec63cb16f445d0edfab5627224295056e3e39a62/170_0_6501_5203/master/6501.jpg?width=140&quality=85&auto=format&fit=max&s=bf8038a45a3f3fd3341488dbf4a26cd0"
           },
           {
             "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
@@ -3109,9 +3107,27 @@
             "provider": "METRO",
             "categories": "News UK Business Crime News Kent Police",
             "image": "https://metro.co.uk/wp-content/uploads/2026/07/coverimages55876646-8769.jpg?quality=90&strip=all&w=646"
+          },
+          {
+            "title": "There’s a sneaky reason UK supermarkets sell Easter eggs straight after Christmas",
+            "link": "https://metro.co.uk/2026/12/31/theres-a-sneaky-reason-uk-supermarkets-sell-easter-eggs-straight-after-christmas-29866904/",
+            "published": "Thu, 31 Dec 2026 06:00:00 +0000",
+            "source": "Metro",
+            "provider": "METRO",
+            "categories": "Food Lifestyle Asda B&M Chocolate Christmas Co-op Easter Foodie Marks & Spencer Supermarkets",
+            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_291546809-47e9.jpg?quality=90&strip=all&w=646"
           }
         ],
         "TECH": [
+          {
+            "title": "Your New Year tarot horoscope reveals each star sign’s defining moment of 2027",
+            "link": "https://metro.co.uk/2026/12/31/2027-horoscope-tarot-card-defines-star-signs-year-29845443/",
+            "published": "Thu, 31 Dec 2026 04:00:00 +0000",
+            "source": "Metro",
+            "provider": "METRO",
+            "categories": "Horoscopes Lifestyle Aquarius Aries Astrology Cancer (star sign) Capricorn Gemini Leo Libra New Year Pisces Sagittarius Scorpio Tarot Taurus Virgo",
+            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEC_324302841-d76e.jpg?quality=90&strip=all&w=646"
+          },
           {
             "title": "Daily horoscope December 31, 2026: Today’s predictions for your star sign",
             "link": "https://metro.co.uk/2026/12/31/daily-horoscope-december-31-2026-predictions-star-sign-29842591/",
@@ -3320,11 +3336,11 @@
         },
         "BUSINESS": {
           "ok": true,
-          "count": 18
+          "count": 19
         },
         "TECH": {
           "ok": true,
-          "count": 1
+          "count": 2
         },
         "ENTERTAINMENT": {
           "ok": true,
@@ -3441,7 +3457,25 @@
         "STOCK_MARKET": [],
         "STOCKS": [
           {
-            "title": "U.S. stock futures steady after Wall Street’s third straight decline",
+            "title": "Growth AND dividends? Aviva and BAE Systems are FTSE 100 shares to consider in 2027",
+            "link": "https://www.twelfthmagpie.com/2026/12/31/growth-and-dividends-2-ftse-100-shares-to-consider-in-2027/?.tsrc=rss",
+            "published": "Thu, 31 Dec 2026 06:01:00 +0000",
+            "source": "Yahoo Finance",
+            "provider": "YAHOO",
+            "categories": "",
+            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/11/AdobeStock_2246297408-1200x600.jpeg"
+          },
+          {
+            "title": "EigenQ Holdings (EIGQ) Joins The Nasdaq Composite, Is The Valuation Gap Too Wide?",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/eigenq-holdings-eigq-joins-nasdaq-051055813.html?.tsrc=rss",
+            "published": "Thu, 31 Dec 2026 05:10:55 +0000",
+            "source": "Yahoo Finance",
+            "provider": "YAHOO",
+            "categories": "",
+            "image": ""
+          },
+          {
+            "title": "U.S. stock futures tick down after Wall Street’s third straight decline",
             "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-010219634.html?.tsrc=rss",
             "published": "Thu, 31 Dec 2026 01:02:19 +0000",
             "source": "Yahoo Finance",
@@ -3460,12 +3494,12 @@
           },
           {
             "title": "PPL (PPL) Falls More Steeply Than Broader Market: What Investors Need to Know",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/ppl-ppl-falls-more-steeply-221505585.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/ppl-ppl-falls-more-steeply-221505585.html",
             "published": "Wed, 30 Dec 2026 22:15:05 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
-            "image": ""
+            "image": "https://s.yimg.com/lo/mysterio/api/addaf92e66ce907ce475b1e3e68f21542155e90cb3ab1cccc5feaac49ef70ebf/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2F39dfb058875b6e691de9136bc97a47b4.jpg_up.jpg"
           },
           {
             "title": "Waste Management (WM) Declines More Than Market: Some Information for Investors",
@@ -3478,12 +3512,12 @@
           },
           {
             "title": "HP (HPQ) Falls More Steeply Than Broader Market: What Investors Need to Know",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/hp-hpq-falls-more-steeply-221504315.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/hp-hpq-falls-more-steeply-221504315.html",
             "published": "Wed, 30 Dec 2026 22:15:04 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
-            "image": ""
+            "image": "https://s.yimg.com/lo/mysterio/api/a50472522e549c21654f29bae0c73c0ac10526dceb7d2cfb0092a1ca2e349d94/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2Ff889276f4a638f3c7a79c0e3e6b768c1.jpg_up.jpg"
           },
           {
             "title": "Hercules Capital (HTGC) Declines More Than Market: Some Information for Investors",
@@ -3514,12 +3548,12 @@
           },
           {
             "title": "Cipher Digital Inc. (CIFR) Declines More Than Market: Some Information for Investors",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/cipher-digital-inc-cifr-declines-221503420.html",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/cipher-digital-inc-cifr-declines-221503420.html?.tsrc=rss",
             "published": "Wed, 30 Dec 2026 22:15:03 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
-            "image": "https://s.yimg.com/lo/mysterio/api/d6984df5e027b75304a5ee7449323a34c900f97711ea58d5b315dd924c655db0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2F7853de8d69faeccb7d1ad6ebba40b8a2.jpg_up.jpg"
+            "image": ""
           }
         ]
       },
@@ -3535,7 +3569,7 @@
         },
         "STOCKS": {
           "ok": true,
-          "count": 9,
+          "count": 11,
           "retainedPrevious": 0,
           "errors": [
             "https://finance.yahoo.com/news/rssindex: 404 Not Found"
@@ -3675,18 +3709,18 @@
         ],
         "STOCKS": [
           {
-            "title": "Stocks drop as AI uncertainty mounts",
-            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
-            "published": "Wed, 30 Dec 2026 21:01:41 GMT",
+            "title": "Stocks drift, dollar stands tall as AI worries loom over 2027",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
+            "published": "Thu, 31 Dec 2026 05:11:01 GMT",
             "source": "Reuters",
             "provider": "REUTERS",
             "categories": "",
             "image": ""
           },
           {
-            "title": "World shares stay down after Fed minutes, oil drops as US inventories rise",
-            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
-            "published": "Wed, 30 Dec 2026 19:43:16 GMT",
+            "title": "Stocks drop as AI uncertainty mounts",
+            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
+            "published": "Thu, 31 Dec 2026 00:03:00 GMT",
             "source": "Reuters",
             "provider": "REUTERS",
             "categories": "",
@@ -3702,9 +3736,18 @@
             "image": ""
           },
           {
-            "title": "Equities end lower as AI worries, rising yields stir caution",
-            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5",
-            "published": "Wed, 30 Dec 2026 00:36:15 GMT",
+            "title": "Emerging market investor mood at 2-year low as Fed, AI fears mount, HSBC survey shows",
+            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRGJhdGY1NlZXMFpDb2Y1M2R4aG04TmxmRExPeENMUGVGcGZaSWVrZ1U1aU1CblRNWktfUzBYSEJVS2pMdUphazhybjdNUHg1anZ3NURzUXNxbnh5SjhBMXdMRHdVWXRzQmxVS1dpU2NkTWlxeWRrWVJZR0lqU1RHQ0lnRGN4ZUJJMWY0Z0xqNDZsb1NFaDBQTDVEd3V2SlRsUUlVSGg1ODM3bUpnb3pxQ3hzSVVqTEJUUkRRZnRWMHEzenhzcFFr?oc=5",
+            "published": "Wed, 30 Dec 2026 16:45:46 GMT",
+            "source": "Reuters",
+            "provider": "REUTERS",
+            "categories": "",
+            "image": ""
+          },
+          {
+            "title": "World shares stay down after hawkish Fed minutes, oil drops",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
+            "published": "Wed, 30 Dec 2026 01:30:00 GMT",
             "source": "Reuters",
             "provider": "REUTERS",
             "categories": "",
@@ -3720,9 +3763,18 @@
             "image": ""
           },
           {
+            "title": "Equities end lower as AI worries, rising yields stir caution",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5",
+            "published": "Tue, 29 Dec 2026 11:25:00 GMT",
+            "source": "Reuters",
+            "provider": "REUTERS",
+            "categories": "",
+            "image": ""
+          },
+          {
             "title": "Banks lead losses in Indian shares; elevated oil prices dent sentiment",
             "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZFlhZEdTYTNhRTlxc1VoajRrb2JnZk9Uc1F4TmRTZzVoVzlzbVJfWS1PVzNEZmpkcFI5YXVzTUp5dGdOWUZEaEdvZkZ1UHdFZjNxbzRycF9UMVU3X3pFVjY5V21VRmQ2Qzd6RTVkeFE5Zm5nSnRCNl9UWENkRmNqUUs5UlhOcXRha0FBZi05SFpaZ2pSeGRTM01yQVJtOFZyd3l1U09OY3hRcWhPdF9QelV0eW4tOTA?oc=5",
-            "published": "Tue, 29 Dec 2026 10:18:34 GMT",
+            "published": "Tue, 29 Dec 2026 10:29:36 GMT",
             "source": "Reuters",
             "provider": "REUTERS",
             "categories": "",
@@ -3747,15 +3799,6 @@
             "image": ""
           },
           {
-            "title": "Investor risk aversion flares after US attacks on Cuba",
-            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU3ZzNUluV0ZBOTg0S1d3d1hDWTMyLWFyN3NLTS11Q1FZbEFaOHI0bV9CZVJ5RlByYWlwYWtZcUlrRm9hVUVBOW5GNEpUUXhfcWk4NS1WM1VVUXlKWEhwajd3VG0wSGM0YWxXWWlXWUR4emVnRDFtQ3YwLUI1TnotV2toTGlYNVJxdGFwT2M4MEdrUTFEUkRmOG03WEd3bkxnakp6Xw?oc=5",
-            "published": "Mon, 28 Dec 2026 14:33:30 GMT",
-            "source": "Reuters",
-            "provider": "REUTERS",
-            "categories": "",
-            "image": ""
-          },
-          {
             "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
             "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaEVOMlNKclRQcGxOSU1fTkhrQmRvc2FiQ2FiQ2c1TTNUUy1JcUR5QndOMHZhSFFjQ2JUNXFJMUhRQjdSVG50WjJySFVQcy1sUzZXRTU1NUJqQ0ZXazhSN0p1NXRTLV9VS2ZiLXBEMTdUbF90cTlXWEFfc0RXaXFBdGJIX2FqZ3BUcFc1emlKd0E1MEtVbnpaVTZpTEJqR1d1clZWaXBIUmZhNGJDS2N3QUJxMFg4SmNlWnBTSnpkOHY?oc=5",
             "published": "Mon, 28 Dec 2026 01:28:00 GMT",
@@ -3772,15 +3815,6 @@
             "provider": "REUTERS",
             "categories": "",
             "image": ""
-          },
-          {
-            "title": "FTSE 100 ends two-week losing streak on financials boost",
-            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLVdlRk44clVfZWY5ejhEUDUwSDdoT1JybG1ISkNxS1FqamFQRDgyNktmS1RQOG9MNmM5Nmh5WUJrQ01LRWxfcjdDdnk2SHdqVDMwSlluRjg1bzJ0N0xoa1Y5alhxUHNOMEdocFFoQXp2M3VrOERoOHBnZW9DbTRualVCUE5sbEZ2c2pvTWVMM3NBTVpmd1dDdEVCUU5hWWJqS2RfTg?oc=5",
-            "published": "Thu, 24 Dec 2026 13:26:21 GMT",
-            "source": "Reuters",
-            "provider": "REUTERS",
-            "categories": "",
-            "image": ""
           }
         ]
       },
@@ -3792,12 +3826,11 @@
           "errors": []
         },
         "STOCKS": {
-          "ok": false,
-          "count": 0,
-          "retainedPrevious": 12,
+          "ok": true,
+          "count": 12,
+          "retainedPrevious": 0,
           "errors": [
-            "https://www.reuters.com/arc/outboundfeeds/v3/all/?outputType=xml: 404 Not Found",
-            "https://news.google.com/rss/search?q=stocks%20OR%20shares%20OR%20markets%20source%3AReuters%20when%3A7d&hl=en-GB&gl=GB&ceid=GB:en: 429 Too Many Requests"
+            "https://www.reuters.com/arc/outboundfeeds/v3/all/?outputType=xml: 404 Not Found"
           ]
         }
       }
@@ -3805,6 +3838,33 @@
     "MAGPIE": {
       "categories": {
         "STOCKS": [
+          {
+            "title": "These dividend share ETFs could generate a £1,640 passive income from a £20k ISA in 2027!",
+            "link": "https://www.twelfthmagpie.com/2026/12/31/these-dividend-share-etfs-could-generate-a-1640-passive-income-from-a-20k-isa-in-2027/",
+            "published": "Thu, 31 Dec 2026 06:23:00 +0000",
+            "source": "The Twelfth Magpie",
+            "provider": "MAGPIE",
+            "categories": "Dividend Shares Investing Articles",
+            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2023/04/ETFs-1200x675.jpg"
+          },
+          {
+            "title": "Growth AND dividends? Aviva and BAE Systems are FTSE 100 shares to consider in 2027",
+            "link": "https://www.twelfthmagpie.com/2026/12/31/growth-and-dividends-2-ftse-100-shares-to-consider-in-2027/",
+            "published": "Thu, 31 Dec 2026 06:01:00 +0000",
+            "source": "The Twelfth Magpie",
+            "provider": "MAGPIE",
+            "categories": "Growth Shares Investing Articles",
+            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/11/AdobeStock_2246297408-1200x600.jpeg"
+          },
+          {
+            "title": "£20k in an ISA? Here’s how you could target a £1,420 passive income in 2027",
+            "link": "https://www.twelfthmagpie.com/2026/12/31/20k-in-an-isa-heres-how-you-could-target-a-1420-passive-income-in-2027/",
+            "published": "Thu, 31 Dec 2026 05:31:00 +0000",
+            "source": "The Twelfth Magpie",
+            "provider": "MAGPIE",
+            "categories": "Dividend Shares Investing Articles",
+            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/06/AdobeStock_426978614-1200x800.jpeg"
+          },
           {
             "title": "£3,000 invested in Greggs shares at the start of 2026 is now worth…",
             "link": "https://www.twelfthmagpie.com/2026/12/30/3000-invested-in-gregg-shares-at-the-start-of-2026-is-now-worth/",
@@ -3867,33 +3927,6 @@
             "provider": "MAGPIE",
             "categories": "Growth Shares Investing Articles",
             "image": "https://www.twelfthmagpie.com/wp-content/uploads/2024/06/Spaceship-1200x764.jpg"
-          },
-          {
-            "title": "Up 90%, this high-yield dividend share still sells for pennies. Could it soar again in 2027?",
-            "link": "https://www.twelfthmagpie.com/2026/12/30/up-90-this-high-yield-dividend-share-still-sells-for-pennies-could-it-soar-in-2027/",
-            "published": "Wed, 30 Dec 2026 13:44:00 +0000",
-            "source": "The Twelfth Magpie",
-            "provider": "MAGPIE",
-            "categories": "Dividend Shares Investing Articles",
-            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/11/AdobeStock_2223073894-1200x675.jpeg"
-          },
-          {
-            "title": "3 pieces of Warren Buffett’s investing wisdom for 2027",
-            "link": "https://www.twelfthmagpie.com/2026/12/30/3-pieces-of-warren-buffetts-investing-wisdom-for-2027/",
-            "published": "Wed, 30 Dec 2026 13:43:00 +0000",
-            "source": "The Twelfth Magpie",
-            "provider": "MAGPIE",
-            "categories": "Investing Articles Value Shares",
-            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2021/11/Buffett.jpg"
-          },
-          {
-            "title": "Are Trainline shares potentially a brilliant bargain? I think so!",
-            "link": "https://www.twelfthmagpie.com/2026/12/30/are-trainline-shares-potentially-a-brilliant-bargain-i-think-so/",
-            "published": "Wed, 30 Dec 2026 13:20:00 +0000",
-            "source": "The Twelfth Magpie",
-            "provider": "MAGPIE",
-            "categories": "Investing Articles Value Shares",
-            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2024/07/Station-platform-1200x798.jpg"
           }
         ]
       },
@@ -3909,5 +3942,5 @@
       }
     }
   },
-  "stocksUpdated": "2026-12-31T02:27:21.413Z"
+  "stocksUpdated": "2026-12-31T06:44:10.318Z"
 }
