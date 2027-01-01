@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T07:11:21.556Z",
+  "updated": "2027-01-01T12:35:47.773Z",
   "charts": {
     "AUDIOBOOKS": [
       {
@@ -9,34 +9,40 @@
         "image": "https://m.media-amazon.com/images/I/51HIZdnqASL._SL500_.jpg"
       },
       {
-        "title": "Michael",
-        "author": "Bob Mortimer",
-        "narrator": "Bob Mortimer , Matt Berry",
-        "image": "https://m.media-amazon.com/images/I/416cTSKa0GL._SL500_.jpg"
-      },
-      {
         "title": "All She Wants for Christmas",
         "author": "Lisa Jewell",
         "narrator": "Ruth Wilson , Matthew Rhys , Phoebe Dynevor , Harriet Walter",
         "image": "https://m.media-amazon.com/images/I/51sHa2PFlvL._SL500_.jpg"
       },
       {
+        "title": "Michael",
+        "author": "Bob Mortimer",
+        "narrator": "Bob Mortimer , Matt Berry",
+        "image": "https://m.media-amazon.com/images/I/416cTSKa0GL._SL500_.jpg"
+      },
+      {
         "title": "Carl's Doomsday Scenario",
         "author": "Matt Dinniman",
         "narrator": "Jeff Hays",
-        "image": "https://m.media-amazon.com/images/I/51e1PKKdv8L._SL500_.jpg"
+        "image": "https://covers.openlibrary.org/b/id/11702962-L.jpg"
+      },
+      {
+        "title": "The Hellweathers",
+        "author": "Richard Armitage",
+        "narrator": "Richard Armitage , Jade Anouka , Indira Varma",
+        "image": "https://m.media-amazon.com/images/I/513uyrtIX2L._SL500_.jpg"
       },
       {
         "title": "The Dungeon Anarchist's Cookbook",
         "author": "Matt Dinniman",
         "narrator": "Jeff Hays , The Critical Drinker",
-        "image": "https://m.media-amazon.com/images/I/518nfG1FaYL._SL500_.jpg"
+        "image": "https://covers.openlibrary.org/b/id/15777595-L.jpg"
       },
       {
         "title": "Dune",
         "author": "Frank Herbert",
         "narrator": "Scott Brick , Orlagh Cassidy , Euan Morton , Simon Vance , Ilyana Kadushin , Byron Jennings , David R. Gordon , Jason Culp , Kent Broadhurst , Oliver Wyman , Patricia Kilgarriff , Scott Sowers",
-        "image": "https://m.media-amazon.com/images/I/41rrXYM-wHL._SL500_.jpg"
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/6a/c7/3a/6ac73abf-9b1c-0869-b9f0-3cc93de3f805/9781427201447.jpg/600x600bb.jpg"
       },
       {
         "title": "The Let Them Theory",
@@ -48,19 +54,13 @@
         "title": "The Gate of the Feral Gods",
         "author": "Matt Dinniman",
         "narrator": "Jeff Hays",
-        "image": "https://covers.openlibrary.org/b/id/15778190-L.jpg"
+        "image": "https://m.media-amazon.com/images/I/51rmyTTWPsL._SL500_.jpg"
       },
       {
         "title": "A Court of Splintered Harmony [Dramatized Adaptation]",
         "author": "Sarah J. J. Maas",
         "narrator": "Full Cast , Colleen Delany , Melody Muze , Natalie Van Sistine , Anthony Palmini , Jon Vertullo , Shawn K. Jain , Karenna Foley , Amanda Forstrom , Nora Achrati , Gabriel Michael , Aure Nash , GM Hakim , Matthew Bassett , Jenna Sharpe",
         "image": "https://m.media-amazon.com/images/I/51o8SB9DQqL._SL500_.jpg"
-      },
-      {
-        "title": "The Hellweathers",
-        "author": "Richard Armitage",
-        "narrator": "Richard Armitage , Jade Anouka , Indira Varma",
-        "image": ""
       }
     ],
     "BOOKS": [
@@ -123,15 +123,15 @@
   "health": {
     "BOOKS": {
       "status": "healthy",
-      "checkedAt": "2027-01-01T07:11:21.556Z",
-      "lastSuccessfulRefresh": "2027-01-01T07:11:21.556Z",
+      "checkedAt": "2027-01-01T12:35:47.773Z",
+      "lastSuccessfulRefresh": "2027-01-01T12:35:47.773Z",
       "reason": ""
     },
     "AUDIOBOOKS": {
-      "status": "stale",
-      "checkedAt": "2027-01-01T07:11:32.480Z",
-      "lastSuccessfulRefresh": "2027-01-01T03:58:35.573Z",
-      "reason": "503 https://www.audible.co.uk/charts/best"
+      "status": "healthy",
+      "checkedAt": "2027-01-01T12:35:59.718Z",
+      "lastSuccessfulRefresh": "2027-01-01T12:35:59.718Z",
+      "reason": ""
     }
   }
 }

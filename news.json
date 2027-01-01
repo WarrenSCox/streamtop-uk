@@ -1,15 +1,51 @@
 {
-  "updated": "2027-01-01T07:11:16.621Z",
+  "updated": "2027-01-01T12:35:40.867Z",
   "categories": {
     "UK": [
       {
-        "title": "Murder investigation launched after triple stabbing in Slough",
-        "link": "https://news.sky.com/story/murder-investigation-launched-after-triple-stabbing-in-slough-13629016",
-        "published": "Fri, 01 Jan 2027 05:34:00 +0000",
+        "title": "Awkward moment hundreds turn up for New Year’s Eve fireworks that don’t exist",
+        "link": "https://metro.co.uk/2027/01/01/hundreds-gather-birmingham-new-years-eve-fireworks-dont-exist-third-year-a-row-29868784/",
+        "published": "Fri, 01 Jan 2027 11:29:03 +0000",
+        "source": "Metro",
+        "provider": "METRO",
+        "categories": "News UK Birmingham New Year's Eve",
+        "image": "https://metro.co.uk/wp-content/uploads/2027/01/SEI_325493396-0ff5.jpg?quality=90&strip=all&w=646"
+      },
+      {
+        "title": "How to drive safely in snow as Storm Eric brings cold weather to UK",
+        "link": "https://metro.co.uk/2027/01/01/drive-safely-snow-storm-eric-brings-cold-weather-uk-29868788/",
+        "published": "Fri, 01 Jan 2027 11:18:06 +0000",
+        "source": "Metro",
+        "provider": "METRO",
+        "categories": "News UK New Year's Day Snow Storms UK weather Weather",
+        "image": "https://metro.co.uk/wp-content/uploads/2027/01/SEI_274914748-9640.jpg?quality=90&strip=all&w=646"
+      },
+      {
+        "title": "Lee Rigby killer in court over alleged attack on prison officer",
+        "link": "https://news.sky.com/story/lee-rigby-killer-michael-adebolajo-in-court-over-alleged-attack-on-prison-officer-13629057",
+        "published": "Fri, 01 Jan 2027 10:11:00 +0000",
         "source": "Sky News",
         "provider": "SKY",
         "categories": "",
-        "image": "https://e3.365dm.com/27/01/1920x1080/skynews-slough-stabbing_7445478.jpg?20270101060349"
+        "image": "https://e3.365dm.com/27/01/1920x1080/skynews-michael-adebolajo-lee-rigby_7445562.jpg?20270101100947"
+      },
+      {
+        "title": "Full list of all 32 Post Offices closing in 2027",
+        "link": "https://metro.co.uk/2027/01/01/full-list-32-post-offices-closing-2027-29868249/",
+        "published": "Fri, 01 Jan 2027 09:00:00 +0000",
+        "source": "Metro",
+        "provider": "METRO",
+        "categories": "News UK High Street Morrisons Post Office Store Closures",
+        "image": "https://metro.co.uk/wp-content/uploads/2026/11/SEI_277627194-794a.jpg?quality=90&strip=all&w=646"
+      },
+      {
+        "title": "Man dead after New Year’s Day triple stabbing in Slough",
+        "link": "https://metro.co.uk/2027/01/01/man-dead-new-years-day-triple-stabbing-slough-29868604/",
+        "published": "Fri, 01 Jan 2027 08:43:52 +0000",
+        "source": "Metro",
+        "provider": "METRO",
+        "categories": "News UK Crime News New Year's Day Slough",
+        "image": "https://metro.co.uk/wp-content/uploads/2027/01/SEI_325487297-a87c.jpg?quality=90&strip=all&w=646"
       },
       {
         "title": "UK mobile and landline calls will now be free in BT phone boxes",
@@ -55,45 +91,36 @@
         "provider": "METRO",
         "categories": "News UK Crime News Myra Hindley",
         "image": "https://metro.co.uk/wp-content/uploads/2026/12/comp-1798753100.png?w=646"
-      },
-      {
-        "title": "Widow awarded £10,000 over bosses’ ‘humiliating’ toilet break rule",
-        "link": "https://metro.co.uk/2026/12/31/widow-awarded-10-000-bosses-humiliating-toilet-break-rule-29868513/",
-        "published": "Thu, 31 Dec 2026 19:09:26 +0000",
-        "source": "Metro",
-        "provider": "METRO",
-        "categories": "News UK Work",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/12/PRI_83154656-9865.jpg?quality=90&strip=all&w=646"
-      },
-      {
-        "title": "Neighbours describe ‘traumatising’ scene after teenager dies in crash with bus",
-        "link": "https://metro.co.uk/2026/12/31/neighbours-describe-traumatising-scene-teenager-dies-crash-bus-29868492/",
-        "published": "Thu, 31 Dec 2026 18:10:14 +0000",
-        "source": "Metro",
-        "provider": "METRO",
-        "categories": "News UK Crime News West Midlands Police",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_325437152-a55e.jpg?quality=90&strip=all&w=646"
-      },
-      {
-        "title": "‘Beautiful’ mum dies after suffering head injuries with man, 47, charged",
-        "link": "https://metro.co.uk/2026/12/31/beautiful-mum-dies-suffering-head-injuries-man-47-charged-29868409/",
-        "published": "Thu, 31 Dec 2026 17:30:47 +0000",
-        "source": "Metro",
-        "provider": "METRO",
-        "categories": "News UK Crime News Death Merseyside Police",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_325437334-6fc1.jpg?quality=90&strip=all&w=646"
-      },
-      {
-        "title": "Where are Londoners banned from watching the fireworks?",
-        "link": "https://metro.co.uk/2026/12/31/londoners-banned-watching-fireworks-29868066/",
-        "published": "Thu, 31 Dec 2026 15:18:19 +0000",
-        "source": "Metro",
-        "provider": "METRO",
-        "categories": "News UK London New Year's Day New Year's Eve Tower Bridge Westminster Bridge",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_325445369-acc0.jpg?quality=90&strip=all&w=646"
       }
     ],
     "WORLD": [
+      {
+        "title": "Manhunt under way in WA after woman dies and another hospitalised following alleged attack",
+        "link": "https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb",
+        "published": "Fri, 01 Jan 2027 10:56:01 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Western Australia Australian police and policing Australia news",
+        "image": "https://i.guim.co.uk/img/media/8b6daa46d8e37d5233b03f8087f131537ff640e0/92_0_765_612/master/765.jpg?width=140&quality=85&auto=format&fit=max&s=7afd0df5b68e03bb33f2dc224e221252"
+      },
+      {
+        "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+        "link": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+        "published": "Fri, 01 Jan 2027 10:45:20 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Democratic Republic of the Congo Ebola Africa World news",
+        "image": "https://i.guim.co.uk/img/media/7a94a6270b556d68fcf4c99dccf5fc99a3b48456/325_0_3555_2844/master/3555.jpg?width=140&quality=85&auto=format&fit=max&s=cb997de5574eaee7f32d2310432c6492"
+      },
+      {
+        "title": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
+        "link": "https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038",
+        "published": "Fri, 01 Jan 2027 07:28:00 +0000",
+        "source": "Sky News",
+        "provider": "SKY",
+        "categories": "",
+        "image": "https://e3.365dm.com/27/01/1920x1080/skynews-trump-donald-trump_7445511.jpg?20270101074535"
+      },
       {
         "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
         "link": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
@@ -113,24 +140,6 @@
         "image": "https://i.guim.co.uk/img/media/f590f3c62ecd6683a4ff050c0fe1fe42a1756a11/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=d895235f4cbc615cf36d3f219d48c193"
       },
       {
-        "title": "NSW woman accused of siphoning $1.1m from elderly friend’s bank accounts",
-        "link": "https://www.theguardian.com/australia-news/2027/jan/01/nsw-woman-accused-of-siphoning-11m-from-elderly-friends-bank-accounts",
-        "published": "Fri, 01 Jan 2027 04:55:18 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "New South Wales Australia news Rural and regional Australia",
-        "image": "https://i.guim.co.uk/img/media/e191199772cbebbae6991c4024aa2ed3987e0020/242_0_2480_1984/master/2480.jpg?width=140&quality=85&auto=format&fit=max&s=15ef5948faf91cecc50ac895b554fa3a"
-      },
-      {
-        "title": "One Nation’s NSW leader is opposing datacentres. That could put him at odds with Gina Rinehart",
-        "link": "https://www.theguardian.com/australia-news/2027/jan/01/one-nation-leader-nsw-opposing-datacentres-at-odds-gina-rinehart-ntwnfb",
-        "published": "Fri, 01 Jan 2027 04:49:47 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "One Nation Gina Rinehart Datacentres - Australia NSW election 2027 New South Wales New South Wales politics Australian politics Australia news",
-        "image": "https://i.guim.co.uk/img/media/1948b761e60b765ed1518f17dd168ebe964fbb55/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=b925674c5a69929dbb3e10d70bf40d88"
-      },
-      {
         "title": "Trump 'briefed that Cuban drones could target his Florida estate'",
         "link": "https://news.sky.com/story/trump-claims-he-was-briefed-that-cuban-drones-could-target-his-florida-estate-13628984",
         "published": "Thu, 31 Dec 2026 21:22:00 +0000",
@@ -147,15 +156,6 @@
         "provider": "SKY",
         "categories": "",
         "image": "https://e3.365dm.com/26/12/1920x1080/skynews-president-donald-trump_7431809.jpg?20261213043851"
-      },
-      {
-        "title": "Microsoft boss reveals his 15 AI predictions for next year",
-        "link": "https://news.sky.com/story/critical-infrastructure-will-be-attacked-in-2027-microsoft-ai-exec-warns-13628808",
-        "published": "Thu, 31 Dec 2026 03:14:00 +0000",
-        "source": "Sky News",
-        "provider": "SKY",
-        "categories": "",
-        "image": "https://e3.365dm.com/24/01/1920x1080/skynews-hacker-cyberattack_6439404.jpg?20240131153309"
       },
       {
         "title": "Putin forced into a rare apology over nuclear-capable missile blunder in Nato territory",
@@ -187,6 +187,42 @@
     ],
     "POLITICS": [
       {
+        "title": "The linguistic finesse of a sentence that changed Irish and UK history for ever",
+        "link": "https://www.theguardian.com/uk-news/2027/jan/01/linguistic-finesse-sentence-that-changed-irish-uk-history-for-ever",
+        "published": "Fri, 01 Jan 2027 10:00:15 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Northern Ireland Good Friday agreement John Major Northern Irish politics IRA Ireland Politics UK news Europe Gerry Adams",
+        "image": "https://i.guim.co.uk/img/media/e734e41a58212862ea1b7fa275e2ec34ac8818ce/53_0_2100_1679/master/2100.jpg?width=140&quality=85&auto=format&fit=max&s=b1cbb443d950db0b333f53084959d370"
+      },
+      {
+        "title": "New Coronation Street factory era confirmed as Carla enters very complex Idris union",
+        "link": "https://metro.co.uk/2027/01/01/new-coronation-street-factory-era-confirmed-carla-enters-idris-union-29863383/",
+        "published": "Fri, 01 Jan 2027 10:00:00 +0000",
+        "source": "Metro",
+        "provider": "METRO",
+        "categories": "Coronation Street Soaps Alison King Carla Connor-Swain Idris Nazir Junade Khan",
+        "image": "https://metro.co.uk/wp-content/uploads/2026/10/SEC_316841646-007e.jpg?quality=90&strip=all&w=646"
+      },
+      {
+        "title": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
+        "link": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports",
+        "published": "Fri, 01 Jan 2027 08:00:13 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Greenhouse gas emissions Environment Carbon tax Climate crisis Trade policy Politics European Union Trade and development UK news",
+        "image": "https://i.guim.co.uk/img/media/990c6efcbd756384530aa2d46fdff72bd1edc1b7/960_0_4566_3656/master/4566.jpg?width=140&quality=85&auto=format&fit=max&s=67544d45da4d09bf2b736b95b7c69be9"
+      },
+      {
+        "title": "Britain’s pubs and churches could thrum with life again – if only the government let them | Simon Jenkins",
+        "link": "https://www.theguardian.com/commentisfree/2027/jan/01/britain-pub-churches-government-communities",
+        "published": "Fri, 01 Jan 2027 08:00:13 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Pubs Anglicanism UK news Labour Politics Planning policy Hospitality industry Christianity",
+        "image": "https://i.guim.co.uk/img/media/d2b4416f509cfc072feee212485a5bcb360a5f39/527_0_5600_4480/master/5600.jpg?width=140&quality=85&auto=format&fit=max&s=e75bddbb0cd7e3a52d7e2b7dbf918416"
+      },
+      {
         "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
         "link": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
         "published": "Fri, 01 Jan 2027 06:00:11 GMT",
@@ -194,51 +230,6 @@
         "provider": "GUARDIAN",
         "categories": "Datacentres - UK Planning policy Labour Politics England UK news National Grid Business Datacentres AI (artificial intelligence) Energy industry Energy Energy efficiency Energy",
         "image": "https://i.guim.co.uk/img/media/b06cb76a8d1930cd7908c77e28a524a5ece8ed02/1342_0_6726_5381/master/6726.jpg?width=140&quality=85&auto=format&fit=max&s=3bcde5132664a15b3c944df2bda83dec"
-      },
-      {
-        "title": "UK bans sale of cigarettes and other tobacco products to anyone born after 2008",
-        "link": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
-        "published": "Fri, 01 Jan 2027 05:00:10 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Smoking Health Society Tobacco industry NHS UK news Politics Law Young people",
-        "image": "https://i.guim.co.uk/img/media/c03d132e8ab9b1ec9f0165ccbcbc49fb9858ccf8/695_0_3542_2832/master/3542.jpg?width=140&quality=85&auto=format&fit=max&s=f46fab0e61f1d18b29667c8578675fbb"
-      },
-      {
-        "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
-        "link": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message",
-        "published": "Thu, 31 Dec 2026 23:30:03 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Andy Burnham Politics UK cost of living crisis Economic policy Rail fares Energy bills UK news Household bills Transport policy Transport",
-        "image": "https://i.guim.co.uk/img/media/94c2c64f8450bdd4d19bd704f1864a165b279cc4/401_0_4007_3205/master/4007.jpg?width=140&quality=85&auto=format&fit=max&s=d252852bfae1bd6848ce73a4e8fd56c5"
-      },
-      {
-        "title": "The Guardian view on social care: the cruel lottery of growing old | Editorial",
-        "link": "https://www.theguardian.com/commentisfree/2026/dec/31/the-guardian-view-on-social-care-the-cruel-lottery-of-growing-old",
-        "published": "Thu, 31 Dec 2026 17:30:02 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Social care Society Louise Casey Politics Long-term care Paying for long-term care NHS England Andy Burnham Health Carers Tax and spending Labour Health policy",
-        "image": "https://i.guim.co.uk/img/media/c902e0485fa44d0f037839673dcdf59abfb22771/60_0_1710_1369/master/1710.jpg?width=140&quality=85&auto=format&fit=max&s=b93f688fdcc9a93ada1c70ce9e7ef666"
-      },
-      {
-        "title": "The UK’s 20p recycling refund scheme has already been branded ‘a complete racket’",
-        "link": "https://metro.co.uk/2026/12/31/uks-20p-recycling-refund-scheme-already-branded-a-complete-racket-29866679/",
-        "published": "Thu, 31 Dec 2026 11:48:33 +0000",
-        "source": "Metro",
-        "provider": "METRO",
-        "categories": "Lifestyle Money British Government Drinks Environment Instagram Money Tips Recycling Supermarkets X (Twitter)",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/05/GettyImages-2247282675.jpg?quality=90&strip=all&w=646"
-      },
-      {
-        "title": "The sinister history of mogging, as ‘humorous’ teen craze sweeps Britain",
-        "link": "https://metro.co.uk/2026/12/31/sinister-history-mogging-humorous-teen-craze-sweeps-britain-29867895/",
-        "published": "Thu, 31 Dec 2026 10:18:29 +0000",
-        "source": "Metro",
-        "provider": "METRO",
-        "categories": "Lifestyle Body Image Gen Z Parenting Sexism Teenager Trends",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/12/GettyImages-2184814535-18d4.jpg?quality=90&strip=all&w=646"
       },
       {
         "title": "Labour minister's birth rate comments 'worrying', academic says",
@@ -275,9 +266,27 @@
         "provider": "METRO",
         "categories": "News Politics Andy Burnham House of Lords Kemi Badenoch King Charles III",
         "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_323036490-7457.jpg?quality=90&strip=all&w=646"
+      },
+      {
+        "title": "What do the ‘biggest changes to stalking laws in a decade’ mean?",
+        "link": "https://metro.co.uk/2026/11/26/biggest-changes-stalking-laws-a-decade-mean-29821082/",
+        "published": "Thu, 26 Nov 2026 15:32:34 +0000",
+        "source": "Metro",
+        "provider": "METRO",
+        "categories": "News Politics British Government Crime News Home Office Labour Party This is Not Right",
+        "image": "https://metro.co.uk/wp-content/uploads/2026/11/PRI_37699678-78d7.jpg?quality=90&strip=all&w=646"
       }
     ],
     "BUSINESS": [
+      {
+        "title": "Bridgepoint eyes take-private of London-listed EKF Diagnostics",
+        "link": "https://news.sky.com/story/bridgepoint-eyes-take-private-of-london-listed-ekf-diagnostics-13629063",
+        "published": "Fri, 01 Jan 2027 11:19:00 +0000",
+        "source": "Sky News",
+        "provider": "SKY",
+        "categories": "",
+        "image": "https://e3.365dm.com/27/01/1920x1080/skynews-london-stock-exchange_7445579.jpg?20270101112237"
+      },
       {
         "title": "Supermarket opening hours for New Year’s Day 2027, including Tesco and more",
         "link": "https://metro.co.uk/2027/01/01/supermarket-opening-hours-new-years-day-2027-including-tesco-29865390/",
@@ -333,15 +342,6 @@
         "image": "https://e3.365dm.com/25/07/1920x1080/skynews-trump-money-dollars_6965913.png?20250716092207"
       },
       {
-        "title": "Iceland worker sacked for telling boss to ‘keep his d*** in his pants’",
-        "link": "https://metro.co.uk/2026/12/31/iceland-worker-sacked-telling-boss-keep-d-pants-29868138/",
-        "published": "Thu, 31 Dec 2026 13:18:44 +0000",
-        "source": "Metro",
-        "provider": "METRO",
-        "categories": "News UK Iceland (supermarket)",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/11/SEI_320310039-afac.jpg?quality=90&strip=all&w=646"
-      },
-      {
         "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
         "link": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
         "published": "Thu, 31 Dec 2026 12:00:50 GMT",
@@ -371,6 +371,24 @@
     ],
     "TECH": [
       {
+        "title": "Secondhand electronics marketplaces boomed in 2026 as device prices soared",
+        "link": "https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics",
+        "published": "Fri, 01 Jan 2027 11:00:17 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Technology AI (artificial intelligence) Computing Gadgets",
+        "image": "https://i.guim.co.uk/img/media/d06021569192df3c36a1d8ed15dd9e072eab9ab8/375_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=ee26a8381b8000f03148eb059655946a"
+      },
+      {
+        "title": "The iPhone is turning 20: share your memories",
+        "link": "https://www.theguardian.com/technology/2027/jan/01/the-iphone-is-turning-20-share-your-memories",
+        "published": "Fri, 01 Jan 2027 09:00:16 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "iPhone Apple Computing Mobile phones Smartphones Technology",
+        "image": "https://i.guim.co.uk/img/media/243e765fc53ca24bde92ada41eb13bd48f580ca4/43_0_2005_1604/master/2005.jpg?width=140&quality=85&auto=format&fit=max&s=c57c70be21536994b0d04eb6f280498e"
+      },
+      {
         "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
         "link": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
         "published": "Fri, 01 Jan 2027 06:00:11 GMT",
@@ -398,42 +416,6 @@
         "image": "https://metro.co.uk/wp-content/uploads/2023/04/new-horoscope-2023-02-a5db.gif?w=646"
       },
       {
-        "title": "This unassuming men’s clothing item is leaving women ‘mesmerised’",
-        "link": "https://metro.co.uk/2026/12/31/this-unassuming-mens-clothing-item-leaving-women-mesmerised-29866753/",
-        "published": "Thu, 31 Dec 2026 16:00:00 +0000",
-        "source": "Metro",
-        "provider": "METRO",
-        "categories": "Lifestyle Dating Fashion Metro trends Relationships Social Media TikTok Trends",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_325379576-ba2e.jpg?quality=90&strip=all&w=646"
-      },
-      {
-        "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
-        "link": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
-        "published": "Thu, 31 Dec 2026 15:45:21 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "FTSE Shares UK news Business AI (artificial intelligence) Interest rates Sterling Gold Nvidia Bitcoin Commodities Cryptocurrencies Currencies Money Stock markets Investments",
-        "image": "https://i.guim.co.uk/img/media/deabcd3436ca73f150a390e385458cff1d5c2bfa/992_0_4432_3547/master/4432.jpg?width=140&quality=85&auto=format&fit=max&s=9836e3c3f5ce2c5a6a47d7dcd5b1442f"
-      },
-      {
-        "title": "UK streets are being plagued by The Great British Neighbour Wait",
-        "link": "https://metro.co.uk/2026/12/31/uk-streets-plagued-great-british-neighbour-wait-29867771/",
-        "published": "Thu, 31 Dec 2026 13:24:26 +0000",
-        "source": "Metro",
-        "provider": "METRO",
-        "categories": "Lifestyle Mental health Metro trends TikTok",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_325446175-5b9e.jpg?quality=90&strip=all&w=646"
-      },
-      {
-        "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
-        "link": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
-        "published": "Thu, 31 Dec 2026 12:00:50 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Rewilding Argentina Chile AI (artificial intelligence) Conservation Computing Global development Datacenters – US Technology Americas US news World news National parks Peter Thiel Environment",
-        "image": "https://i.guim.co.uk/img/media/f6dec4787947d4385daa6a4091624d5bcbd86e6c/14_188_1606_1285/master/1606.jpg?width=140&quality=85&auto=format&fit=max&s=aff86f60db889796211083ff6500f58c"
-      },
-      {
         "title": "Microsoft boss reveals his 15 AI predictions for next year",
         "link": "https://news.sky.com/story/critical-infrastructure-will-be-attacked-in-2027-microsoft-ai-exec-warns-13628808",
         "published": "Thu, 31 Dec 2026 03:14:00 +0000",
@@ -459,44 +441,62 @@
         "provider": "SKY",
         "categories": "",
         "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ai-gemini-google_7444169.jpg?20261230012052"
+      },
+      {
+        "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
+        "link": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
+        "published": "Thu, 31 Dec 2026 18:09:38 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "BT Telecoms Technology Telecommunications industry UK news",
+        "image": "https://i.guim.co.uk/img/media/cdb043105dca7a58d2798dd2d6c24afd49278d39/417_0_4168_3334/master/4168.jpg?width=140&quality=85&auto=format&fit=max&s=9f641e247f46868162dff62752d578e6"
+      },
+      {
+        "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
+        "link": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
+        "published": "Thu, 31 Dec 2026 15:45:21 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "FTSE Shares UK news Business AI (artificial intelligence) Interest rates Sterling Gold Nvidia Bitcoin Commodities Cryptocurrencies Currencies Money Stock markets Investments",
+        "image": "https://i.guim.co.uk/img/media/deabcd3436ca73f150a390e385458cff1d5c2bfa/992_0_4432_3547/master/4432.jpg?width=140&quality=85&auto=format&fit=max&s=9836e3c3f5ce2c5a6a47d7dcd5b1442f"
       }
     ],
     "ENTERTAINMENT": [
       {
-        "title": "Who’s in The Traitors season 5 cast? 2027 line-up confirmed including undercover political assistant",
-        "link": "https://metro.co.uk/2027/01/01/traitors-season-5-cast-2027-line-up-confirmed-including-undercover-political-assistant-29868120/",
-        "published": "Fri, 01 Jan 2027 00:01:00 +0000",
+        "title": "Gregg Wallace reveals why he doesn’t wear underpants after accidental penis flash",
+        "link": "https://metro.co.uk/2027/01/01/gregg-wallace-reveals-doesnt-wear-underpants-accidental-penis-flash-29868605/",
+        "published": "Fri, 01 Jan 2027 10:21:16 +0000",
         "source": "Metro",
         "provider": "METRO",
-        "categories": "Entertainment TV BBC Claudia Winkleman The Traitors",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_325449852-5bb8.jpg?quality=90&strip=all&w=646"
+        "categories": "Entertainment Showbiz Gregg Wallace",
+        "image": "https://metro.co.uk/wp-content/uploads/2027/01/SEI_258603143-ecfb.jpg?quality=90&strip=all&w=646"
       },
       {
-        "title": "Comedian claims ‘very famous’ producer offered her $1,000,000 to have sex with him",
-        "link": "https://metro.co.uk/2026/12/31/comedian-claims-very-famous-producer-offered-1-000-000-sex-29867821/",
-        "published": "Thu, 31 Dec 2026 16:00:00 +0000",
+        "title": "Russell Brand dealt fresh blow as prison guards raid cell and seize illicit items",
+        "link": "https://metro.co.uk/2027/01/01/russell-brand-dealt-fresh-blow-prison-guards-raid-cell-seize-illicit-items-29868589/",
+        "published": "Fri, 01 Jan 2027 09:31:30 +0000",
         "source": "Metro",
         "provider": "METRO",
-        "categories": "Entertainment Showbiz",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_280100526-bac7-e1798714164765.jpg?quality=90&strip=all&w=646"
+        "categories": "Entertainment Showbiz Russell Brand",
+        "image": "https://metro.co.uk/wp-content/uploads/2026/10/SEI_318472584-105c.jpg?quality=90&strip=all&w=646"
       },
       {
-        "title": "Ricky Gervais slates New Year Honours list after Sarah Millican receives MBE",
-        "link": "https://metro.co.uk/2026/12/31/ricky-gervais-slates-new-year-honours-list-sarah-millican-receives-mbe-29868096/",
-        "published": "Thu, 31 Dec 2026 15:07:40 +0000",
+        "title": "Kiefer Sutherland facing assault charges after ‘threatening to kill Uber driver’",
+        "link": "https://metro.co.uk/2027/01/01/kiefer-sutherland-facing-assault-charges-threatening-kill-uber-driver-29868601/",
+        "published": "Fri, 01 Jan 2027 09:24:18 +0000",
         "source": "Metro",
         "provider": "METRO",
-        "categories": "Entertainment Showbiz Ricky Gervais Sarah Millican",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_136680130-d52f.jpg?quality=90&strip=all&w=646"
+        "categories": "Entertainment Showbiz Kiefer Sutherland Uber",
+        "image": "https://metro.co.uk/wp-content/uploads/2027/01/SEI_324867840-09c0.jpg?quality=90&strip=all&w=646"
       },
       {
-        "title": "Comedian claims David Walliams chatted his wife up right beside him",
-        "link": "https://metro.co.uk/2026/12/31/comedian-claims-david-walliams-chatted-up-wife-right-beside-29867880/",
-        "published": "Thu, 31 Dec 2026 10:59:12 +0000",
+        "title": "Sir Michael Caine makes surprise ‘emotional’ appearance in London’s New Year’s fireworks",
+        "link": "https://metro.co.uk/2027/01/01/sir-michael-caines-voice-caps-off-londons-emotional-new-year-fireworks-display-29868610/",
+        "published": "Fri, 01 Jan 2027 09:17:11 +0000",
         "source": "Metro",
         "provider": "METRO",
-        "categories": "Entertainment Showbiz David Walliams",
-        "image": "https://metro.co.uk/wp-content/uploads/2026/12/PRI_147466504-f69c-e1796202984517.jpg?quality=90&strip=all&w=646"
+        "categories": "Entertainment TV London Michael Caine New Year",
+        "image": "https://metro.co.uk/wp-content/uploads/2027/01/SEI_325494664-4731.jpg?quality=90&strip=all&w=646"
       },
       {
         "title": "The musicians you need to know in 2027: D’Leesa, the ‘soft sapphic soul’ star breaking out of her bedroom",
@@ -555,6 +555,60 @@
     ],
     "STOCKS": [
       {
+        "title": "Barclays just made a big UK banking move. Are its shares an ISA buy in 2027?",
+        "link": "https://www.twelfthmagpie.com/2027/01/01/barclays-just-made-a-big-uk-banking-move-are-its-shares-an-isa-buy-in-2027/",
+        "published": "Fri, 01 Jan 2027 12:07:00 +0000",
+        "source": "The Twelfth Magpie",
+        "provider": "MAGPIE",
+        "categories": "Growth Shares Investing Articles",
+        "image": "https://www.twelfthmagpie.com/wp-content/uploads/2024/03/ISA-coins-1200x800.jpg"
+      },
+      {
+        "title": "This newly promoted FTSE 100 stock could be set to surge this year",
+        "link": "https://www.twelfthmagpie.com/2027/01/01/this-newly-promoted-ftse-100-stock-could-be-set-to-surge-this-year/",
+        "published": "Fri, 01 Jan 2027 11:26:00 +0000",
+        "source": "The Twelfth Magpie",
+        "provider": "MAGPIE",
+        "categories": "Growth Shares Investing Articles",
+        "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/11/AdobeStock_2113442630-1200x675.jpeg"
+      },
+      {
+        "title": "How much is needed in a Stocks and Shares ISA for £2,027 monthly passive income?",
+        "link": "https://www.twelfthmagpie.com/2027/01/01/how-much-is-needed-in-a-stocks-and-shares-isa-for-2027-monthly-passive-income/",
+        "published": "Fri, 01 Jan 2027 10:07:58 +0000",
+        "source": "The Twelfth Magpie",
+        "provider": "MAGPIE",
+        "categories": "Investing Articles Investing For Beginners",
+        "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/11/AdobeStock_2246297408-1200x600.jpeg"
+      },
+      {
+        "title": "Lloyds shares: could a Bank of England interest rate rise send the share price soaring in 2027?",
+        "link": "https://www.twelfthmagpie.com/2027/01/01/lloyds-shares-could-a-bank-of-england-interest-rate-rise-send-the-share-price-soaring-in-2027/",
+        "published": "Fri, 01 Jan 2027 09:27:00 +0000",
+        "source": "The Twelfth Magpie",
+        "provider": "MAGPIE",
+        "categories": "Growth Shares Investing Articles",
+        "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/11/AdobeStock_2223073894-1200x675.jpeg"
+      },
+      {
+        "title": "Will Rolls-Royce shares rise 28.5% in 2027?",
+        "link": "https://www.twelfthmagpie.com/2027/01/01/will-rolls-royce-shares-rise-21-3-in-2027/?.tsrc=rss",
+        "published": "Fri, 01 Jan 2027 09:07:54 +0000",
+        "source": "Yahoo Finance",
+        "provider": "YAHOO",
+        "categories": "",
+        "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/11/AdobeStock_2215135273-1200x666.jpeg"
+      },
+      {
+        "title": "Is BP finally becoming a stock worth getting excited about again?",
+        "link": "https://www.twelfthmagpie.com/2027/01/01/is-bp-finally-becoming-a-stock-worth-getting-excited-about-again/?.tsrc=rss",
+        "published": "Fri, 01 Jan 2027 09:07:00 +0000",
+        "source": "Yahoo Finance",
+        "provider": "YAHOO",
+        "categories": "",
+        "image": "https://www.twelfthmagpie.com/wp-content/uploads/2024/07/Balancing-act-1200x800.jpg"
+      },
+      {
         "title": "Our five-step guide to smart investing in 2027",
         "link": "https://uk.finance.yahoo.com/news/five-step-guide-smart-investing-060000352.html?.tsrc=rss",
         "published": "Fri, 01 Jan 2027 06:00:00 +0000",
@@ -562,60 +616,6 @@
         "provider": "YAHOO",
         "categories": "",
         "image": ""
-      },
-      {
-        "title": "BC-Select Stock Indices",
-        "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223015423.html?.tsrc=rss",
-        "published": "Thu, 31 Dec 2026 22:30:15 +0000",
-        "source": "Yahoo Finance",
-        "provider": "YAHOO",
-        "categories": "",
-        "image": ""
-      },
-      {
-        "title": "Equinix (EQIX) Falls More Steeply Than Broader Market: What Investors Need to Know",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/equinix-eqix-falls-more-steeply-221503013.html?.tsrc=rss",
-        "published": "Thu, 31 Dec 2026 22:15:03 +0000",
-        "source": "Yahoo Finance",
-        "provider": "YAHOO",
-        "categories": "",
-        "image": ""
-      },
-      {
-        "title": "Griffon (GFF) Declines More Than Market: Some Information for Investors",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/griffon-gff-declines-more-market-221503033.html?.tsrc=rss",
-        "published": "Thu, 31 Dec 2026 22:15:03 +0000",
-        "source": "Yahoo Finance",
-        "provider": "YAHOO",
-        "categories": "",
-        "image": ""
-      },
-      {
-        "title": "3 reasons why Rolls-Royce shares could rise 16.4% and beat the FTSE 100 in 2027",
-        "link": "https://www.twelfthmagpie.com/2026/12/31/3-reasons-why-rolls-royce-shares-could-rise-16-4-and-beat-the-ftse-100-in-2027/",
-        "published": "Thu, 31 Dec 2026 18:33:42 +0000",
-        "source": "The Twelfth Magpie",
-        "provider": "MAGPIE",
-        "categories": "Growth Shares Investing Articles",
-        "image": "https://www.twelfthmagpie.com/wp-content/uploads/2023/10/Rolls-Royce-Cologne-1200x675.jpg"
-      },
-      {
-        "title": "Here’s what’s happened to £800 put into Tesla stock a year ago",
-        "link": "https://www.twelfthmagpie.com/2026/12/31/heres-whats-happened-to-800-put-into-tesla-stock-a-year-ago/",
-        "published": "Thu, 31 Dec 2026 17:37:00 +0000",
-        "source": "The Twelfth Magpie",
-        "provider": "MAGPIE",
-        "categories": "Investing Articles US Stock",
-        "image": "https://www.twelfthmagpie.com/wp-content/uploads/2025/03/Tesla-Building-1200x675.jpg"
-      },
-      {
-        "title": "After falling 17%, this cheap FTSE 100 share is tipped to rebound 23% in 2027!",
-        "link": "https://www.twelfthmagpie.com/2026/12/31/after-falling-17-this-cheap-ftse-100-share-is-tipped-to-rebound-23-in-2027/",
-        "published": "Thu, 31 Dec 2026 15:12:14 +0000",
-        "source": "The Twelfth Magpie",
-        "provider": "MAGPIE",
-        "categories": "Growth Shares Investing Articles",
-        "image": "https://www.twelfthmagpie.com/wp-content/uploads/2024/07/Airport-terminal-1200x800.jpg"
       },
       {
         "title": "European shares end 2026 with fourth straight annual gain",
@@ -636,9 +636,9 @@
         "image": ""
       },
       {
-        "title": "Stocks drop as AI uncertainty mounts",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
-        "published": "Thu, 31 Dec 2026 00:03:00 GMT",
+        "title": "World shares stay down after hawkish Fed minutes, oil drops",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
+        "published": "Wed, 30 Dec 2026 22:04:56 GMT",
         "source": "Reuters",
         "provider": "REUTERS",
         "categories": "",
@@ -736,7 +736,7 @@
           },
           "YAHOO": {
             "ok": true,
-            "count": 5,
+            "count": 6,
             "retainedPrevious": 0,
             "errors": [
               "https://finance.yahoo.com/news/rssindex: 404 Not Found"
@@ -759,15 +759,6 @@
       "categories": {
         "UK": [
           {
-            "title": "Murder investigation launched after triple stabbing in Slough",
-            "link": "https://news.sky.com/story/murder-investigation-launched-after-triple-stabbing-in-slough-13629016",
-            "published": "Fri, 01 Jan 2027 05:34:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/27/01/1920x1080/skynews-slough-stabbing_7445478.jpg?20270101060349"
-          },
-          {
             "title": "Millions of Britons banned from ever buying tobacco from today",
             "link": "https://news.sky.com/story/born-in-2009-youll-never-be-able-to-buy-tobacco-in-the-uk-13628967",
             "published": "Fri, 01 Jan 2027 02:01:00 +0000",
@@ -784,6 +775,15 @@
             "provider": "SKY",
             "categories": "",
             "image": "https://e3.365dm.com/25/01/1920x1080/skynews-cost-of-living-energy-price-cap_6789796.png?20250102121246"
+          },
+          {
+            "title": "Lee Rigby killer in court over alleged attack on prison officer",
+            "link": "https://news.sky.com/story/lee-rigby-killer-michael-adebolajo-in-court-over-alleged-attack-on-prison-officer-13629057",
+            "published": "Fri, 01 Jan 2027 10:11:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/27/01/1920x1080/skynews-michael-adebolajo-lee-rigby_7445562.jpg?20270101100947"
           },
           {
             "title": "Obese toddlers getting hospital care at highest level this decade",
@@ -840,13 +840,13 @@
             "image": "https://e3.365dm.com/26/12/1920x1080/skynews-hms-glasgow-royal-navy_7445155.jpg?20261231153101"
           },
           {
-            "title": "Longest winning streak for FTSE 100 since 1989 - but can it last?",
-            "link": "https://news.sky.com/story/longest-winning-streak-for-ftse-100-since-1989-but-can-it-last-13628935",
-            "published": "Thu, 31 Dec 2026 14:17:00 +0000",
+            "title": "Murder arrest after man stabbed to death - as victim named",
+            "link": "https://news.sky.com/story/murder-investigation-after-man-stabbed-to-death-in-london-13628604",
+            "published": "Wed, 30 Dec 2026 10:20:00 +0000",
             "source": "Sky News",
             "provider": "SKY",
             "categories": "",
-            "image": "https://e3.365dm.com/25/07/1920x1080/skynews-trump-money-dollars_6965913.png?20250716092207"
+            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-battersea-stabbing_7444305.jpg?20261230114810"
           }
         ],
         "WORLD": [
@@ -858,6 +858,15 @@
             "provider": "SKY",
             "categories": "",
             "image": "https://e3.365dm.com/26/12/1920x1080/skynews-cuba-trumo-trump_7444164.jpg?20261231225638"
+          },
+          {
+            "title": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
+            "link": "https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038",
+            "published": "Fri, 01 Jan 2027 07:28:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/27/01/1920x1080/skynews-trump-donald-trump_7445511.jpg?20270101074535"
           },
           {
             "title": "New Year ceasefire between Russia and Ukraine takes effect - but violations reported",
@@ -930,15 +939,6 @@
             "provider": "SKY",
             "categories": "",
             "image": "https://e3.365dm.com/26/12/1920x1080/skynews-philomena-lee-philomena-project_7444344.jpg?20261230122601"
-          },
-          {
-            "title": "Putin admits Russian missile crossed into Finland",
-            "link": "https://news.sky.com/story/putin-admits-russian-missile-crossed-into-finland-following-technical-malfunction-13628188",
-            "published": "Mon, 28 Dec 2026 18:39:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-drone-finland-havukkamaki_7440630.jpg?20261223153735"
           }
         ],
         "POLITICS": [
@@ -1044,6 +1044,15 @@
             "image": "https://e3.365dm.com/25/01/1920x1080/skynews-cost-of-living-energy-price-cap_6789796.png?20250102121246"
           },
           {
+            "title": "Bridgepoint eyes take-private of London-listed EKF Diagnostics",
+            "link": "https://news.sky.com/story/bridgepoint-eyes-take-private-of-london-listed-ekf-diagnostics-13629063",
+            "published": "Fri, 01 Jan 2027 11:19:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/27/01/1920x1080/skynews-london-stock-exchange_7445579.jpg?20270101112237"
+          },
+          {
             "title": "UK mobile and landline calls will now be free in BT phone boxes",
             "link": "https://news.sky.com/story/uk-mobile-and-landline-calls-will-now-be-free-in-bt-phone-boxes-13629012",
             "published": "Fri, 01 Jan 2027 04:34:00 +0000",
@@ -1114,15 +1123,6 @@
             "provider": "SKY",
             "categories": "",
             "image": "https://e3.365dm.com/26/12/1920x1080/skynews-cybersecurity-warning_7439721.png?20261222072158"
-          },
-          {
-            "title": "Messi ad agency VCCP to land Goldman as investor",
-            "link": "https://news.sky.com/story/messi-ad-agency-vccp-to-land-goldman-as-investor-13627206",
-            "published": "Thu, 24 Dec 2026 09:08:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-lionel-messi_7440958.jpg?20261224110459"
           }
         ],
         "TECH": [
@@ -1523,6 +1523,15 @@
         ],
         "WORLD": [
           {
+            "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+            "link": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+            "published": "Fri, 01 Jan 2027 10:45:20 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Democratic Republic of the Congo Ebola Africa World news",
+            "image": "https://i.guim.co.uk/img/media/7a94a6270b556d68fcf4c99dccf5fc99a3b48456/325_0_3555_2844/master/3555.jpg?width=140&quality=85&auto=format&fit=max&s=cb997de5574eaee7f32d2310432c6492"
+          },
+          {
             "title": "After 30 years, is the ANC’s domination of South African politics fading?",
             "link": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
             "published": "Thu, 31 Dec 2026 06:00:44 GMT",
@@ -1557,15 +1566,6 @@
             "provider": "GUARDIAN",
             "categories": "South Africa Africa World news Motor sport Sport BMW",
             "image": "https://i.guim.co.uk/img/media/77538be6b57198049f7d6b4533d4291302188a12/312_0_3220_2577/master/3220.jpg?width=140&quality=85&auto=format&fit=max&s=631f043b2f55a9e764b421a9f6acccae"
-          },
-          {
-            "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
-            "link": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
-            "published": "Sun, 27 Dec 2026 16:48:23 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Cameroon Africa World news Music Culture",
-            "image": "https://i.guim.co.uk/img/media/a1a0ef587e5d6c37e99eb525b123a41093768d8f/158_0_1737_1390/master/1737.jpg?width=140&quality=85&auto=format&fit=max&s=49b2c939720415c1cbf4187efc2e7d96"
           },
           {
             "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
@@ -1658,6 +1658,15 @@
             "image": "https://i.guim.co.uk/img/media/c074a8d72827feb5482c5602a2db954809d6054a/678_0_6781_5425/master/6781.jpg?width=140&quality=85&auto=format&fit=max&s=a163ba0b8263ef8cd61920c392145ad6"
           },
           {
+            "title": "Manhunt under way in WA after woman dies and another hospitalised following alleged attack",
+            "link": "https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb",
+            "published": "Fri, 01 Jan 2027 10:56:01 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Western Australia Australian police and policing Australia news",
+            "image": "https://i.guim.co.uk/img/media/8b6daa46d8e37d5233b03f8087f131537ff640e0/92_0_765_612/master/765.jpg?width=140&quality=85&auto=format&fit=max&s=7afd0df5b68e03bb33f2dc224e221252"
+          },
+          {
             "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
             "link": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
             "published": "Fri, 01 Jan 2027 06:58:16 GMT",
@@ -1692,18 +1701,18 @@
             "provider": "GUARDIAN",
             "categories": "One Nation Gina Rinehart Datacentres - Australia NSW election 2027 New South Wales New South Wales politics Australian politics Australia news",
             "image": "https://i.guim.co.uk/img/media/1948b761e60b765ed1518f17dd168ebe964fbb55/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=b925674c5a69929dbb3e10d70bf40d88"
-          },
-          {
-            "title": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit",
-            "link": "https://www.theguardian.com/sport/2027/jan/01/jarman-impey-speedboat-death-examined-victoria-police-marine-investigation-unit-ntwnfb",
-            "published": "Fri, 01 Jan 2027 02:26:31 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "AFL Hawthorn Sport Australia news",
-            "image": "https://i.guim.co.uk/img/media/0321b3f44d951e27eb37d1247ae96eab4fe52e3f/731_0_4192_3353/master/4192.jpg?width=140&quality=85&auto=format&fit=max&s=707052d74e109b61b504d501c486940b"
           }
         ],
         "POLITICS": [
+          {
+            "title": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
+            "link": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports",
+            "published": "Fri, 01 Jan 2027 08:00:13 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Greenhouse gas emissions Environment Carbon tax Climate crisis Trade policy Politics European Union Trade and development UK news",
+            "image": "https://i.guim.co.uk/img/media/990c6efcbd756384530aa2d46fdff72bd1edc1b7/960_0_4566_3656/master/4566.jpg?width=140&quality=85&auto=format&fit=max&s=67544d45da4d09bf2b736b95b7c69be9"
+          },
           {
             "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
             "link": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
@@ -1759,13 +1768,13 @@
             "image": "https://i.guim.co.uk/img/media/35ad656208256e83d1fab79ed4575184173aa5b4/516_0_5160_4128/master/5160.jpg?width=140&quality=85&auto=format&fit=max&s=7e6710ea4314e0986660a4fb364d3cc2"
           },
           {
-            "title": "Millions of workers to gain stronger unfair dismissal rights from Friday",
-            "link": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday",
-            "published": "Thu, 31 Dec 2026 00:01:34 GMT",
+            "title": "Britain’s pubs and churches could thrum with life again – if only the government let them | Simon Jenkins",
+            "link": "https://www.theguardian.com/commentisfree/2027/jan/01/britain-pub-churches-government-communities",
+            "published": "Fri, 01 Jan 2027 08:00:13 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "Employment law Employment tribunals Economics Work & careers TUC Business Politics Trade unions UK news Law Money",
-            "image": "https://i.guim.co.uk/img/media/d70bd652d69fd7948ba84b902ad63cdf8fc9c80c/909_0_2881_2305/master/2881.jpg?width=140&quality=85&auto=format&fit=max&s=5be19f0fdd231552767b72701f9fa80a"
+            "categories": "Pubs Anglicanism UK news Labour Politics Planning policy Hospitality industry Christianity",
+            "image": "https://i.guim.co.uk/img/media/d2b4416f509cfc072feee212485a5bcb360a5f39/527_0_5600_4480/master/5600.jpg?width=140&quality=85&auto=format&fit=max&s=e75bddbb0cd7e3a52d7e2b7dbf918416"
           },
           {
             "title": "The Guardian view on social care: the cruel lottery of growing old | Editorial",
@@ -1822,13 +1831,13 @@
             "image": "https://i.guim.co.uk/img/media/25ead1d38529a6b39cf27833dfd38c5148502507/495_0_4893_3915/master/4893.jpg?width=140&quality=85&auto=format&fit=max&s=009747ff765f969973b425383649f016"
           },
           {
-            "title": "Drugs are a drain on Britain’s economy. Politicians must tackle the issue head on",
-            "link": "https://www.theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan",
-            "published": "Sat, 26 Dec 2026 16:00:26 GMT",
+            "title": "The linguistic finesse of a sentence that changed Irish and UK history for ever",
+            "link": "https://www.theguardian.com/uk-news/2027/jan/01/linguistic-finesse-sentence-that-changed-irish-uk-history-for-ever",
+            "published": "Fri, 01 Jan 2027 10:00:15 GMT",
             "source": "The Guardian",
             "provider": "GUARDIAN",
-            "categories": "Drugs policy Drugs Business Labour Politics Society Health Crime",
-            "image": "https://i.guim.co.uk/img/media/1c4d1d39f0a0a88b7d0c48be4665a02ed756c18e/334_0_4297_3437/master/4297.jpg?width=140&quality=85&auto=format&fit=max&s=60db0dfcb23afa6452e4a6a035377ad4"
+            "categories": "Northern Ireland Good Friday agreement John Major Northern Irish politics IRA Ireland Politics UK news Europe Gerry Adams",
+            "image": "https://i.guim.co.uk/img/media/e734e41a58212862ea1b7fa275e2ec34ac8818ce/53_0_2100_1679/master/2100.jpg?width=140&quality=85&auto=format&fit=max&s=b1cbb443d950db0b333f53084959d370"
           },
           {
             "title": "‘I take it personally’: safeguarding minister on weight of tackling violence against women",
@@ -1856,15 +1865,6 @@
             "provider": "GUARDIAN",
             "categories": "Social media Cyberwar Internet Digital media Media Technology Deepfake Facebook X Far right Social networking Politics Meta UK news AI (artificial intelligence)",
             "image": "https://i.guim.co.uk/img/media/4543fc83eaf9cfcb2507aa1bd861ddf7edad6656/1_0_4998_4000/master/4998.jpg?width=140&quality=85&auto=format&fit=max&s=ced4719ec99144b3b435dd42c406c61f"
-          },
-          {
-            "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
-            "link": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
-            "published": "Wed, 30 Dec 2026 06:00:13 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Economics Technology sector Interest rates Inflation Business AI (artificial intelligence) UK cost of living crisis Technology Politics UK news European Union Europe Tax and spending John Healey World news Bank of England",
-            "image": "https://i.guim.co.uk/img/media/ec63cb16f445d0edfab5627224295056e3e39a62/170_0_6501_5203/master/6501.jpg?width=140&quality=85&auto=format&fit=max&s=bf8038a45a3f3fd3341488dbf4a26cd0"
           },
           {
             "title": "Pete Songi on England’s political party leaders at Christmas – cartoon",
@@ -2069,6 +2069,33 @@
         ],
         "TECH": [
           {
+            "title": "Secondhand electronics marketplaces boomed in 2026 as device prices soared",
+            "link": "https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics",
+            "published": "Fri, 01 Jan 2027 11:00:17 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Technology AI (artificial intelligence) Computing Gadgets",
+            "image": "https://i.guim.co.uk/img/media/d06021569192df3c36a1d8ed15dd9e072eab9ab8/375_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=ee26a8381b8000f03148eb059655946a"
+          },
+          {
+            "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
+            "link": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
+            "published": "Thu, 31 Dec 2026 18:09:38 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "BT Telecoms Technology Telecommunications industry UK news",
+            "image": "https://i.guim.co.uk/img/media/cdb043105dca7a58d2798dd2d6c24afd49278d39/417_0_4168_3334/master/4168.jpg?width=140&quality=85&auto=format&fit=max&s=9f641e247f46868162dff62752d578e6"
+          },
+          {
+            "title": "The iPhone is turning 20: share your memories",
+            "link": "https://www.theguardian.com/technology/2027/jan/01/the-iphone-is-turning-20-share-your-memories",
+            "published": "Fri, 01 Jan 2027 09:00:16 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "iPhone Apple Computing Mobile phones Smartphones Technology",
+            "image": "https://i.guim.co.uk/img/media/243e765fc53ca24bde92ada41eb13bd48f580ca4/43_0_2005_1604/master/2005.jpg?width=140&quality=85&auto=format&fit=max&s=c57c70be21536994b0d04eb6f280498e"
+          },
+          {
             "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
             "link": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
             "published": "Wed, 30 Dec 2026 11:46:55 GMT",
@@ -2103,33 +2130,6 @@
             "provider": "GUARDIAN",
             "categories": "AI (artificial intelligence) Robots Technology Computing",
             "image": "https://i.guim.co.uk/img/media/a9641aba2ed15e0290c9720355dbca3ca6d31361/455_0_4696_3757/master/4696.jpg?width=140&quality=85&auto=format&fit=max&s=2f6c02d2c546fc96117b01fda16cadf4"
-          },
-          {
-            "title": "Millions of UK televisions may stop working in 2038 owing to Y2K-style bug",
-            "link": "https://www.theguardian.com/technology/2026/dec/29/millions-of-uk-televisions-may-stop-working-in-2038-owing-to-y2k-style-bug",
-            "published": "Tue, 29 Dec 2026 05:00:40 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Television Technology BBC Media UK news",
-            "image": "https://i.guim.co.uk/img/media/0e5926504d31752536ec302df0c3446a872f808c/0_0_3817_3055/master/3817.jpg?width=140&quality=85&auto=format&fit=max&s=738d952dd58fb4cfe2036b93eea97198"
-          },
-          {
-            "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
-            "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
-            "published": "Tue, 29 Dec 2026 10:09:46 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "AI (artificial intelligence) Technology sector Business UK news UK unemployment and employment statistics Technology Graduate careers PwC Economics Work & careers Computing",
-            "image": "https://i.guim.co.uk/img/media/a9f49274d84d14dbeca179446e01cb60aba8e97a/318_9_6869_5495/master/6869.jpg?width=140&quality=85&auto=format&fit=max&s=5146ad8fcc0936ce7b0e5a493ee17901"
-          },
-          {
-            "title": "MacBook Neo and Oura Ring 5: standout gadgets of 2026, as tested by our consumer tech editor",
-            "link": "https://www.theguardian.com/technology/2026/dec/27/best-gadgets-2026-apple-macbook-neo-oura-ring-5",
-            "published": "Sun, 27 Dec 2026 07:00:45 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Gadgets Technology Consumer affairs Money",
-            "image": "https://i.guim.co.uk/img/media/719ca342effafe90bb3c31d424feca14797ddb55/0_169_6615_5295/master/6615.jpg?width=140&quality=85&auto=format&fit=max&s=98d6dcf26f44d0b435400fc0744458ad"
           },
           {
             "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
@@ -2464,6 +2464,42 @@
       "categories": {
         "UK": [
           {
+            "title": "Awkward moment hundreds turn up for New Year’s Eve fireworks that don’t exist",
+            "link": "https://metro.co.uk/2027/01/01/hundreds-gather-birmingham-new-years-eve-fireworks-dont-exist-third-year-a-row-29868784/",
+            "published": "Fri, 01 Jan 2027 11:29:03 +0000",
+            "source": "Metro",
+            "provider": "METRO",
+            "categories": "News UK Birmingham New Year's Eve",
+            "image": "https://metro.co.uk/wp-content/uploads/2027/01/SEI_325493396-0ff5.jpg?quality=90&strip=all&w=646"
+          },
+          {
+            "title": "How to drive safely in snow as Storm Eric brings cold weather to UK",
+            "link": "https://metro.co.uk/2027/01/01/drive-safely-snow-storm-eric-brings-cold-weather-uk-29868788/",
+            "published": "Fri, 01 Jan 2027 11:18:06 +0000",
+            "source": "Metro",
+            "provider": "METRO",
+            "categories": "News UK New Year's Day Snow Storms UK weather Weather",
+            "image": "https://metro.co.uk/wp-content/uploads/2027/01/SEI_274914748-9640.jpg?quality=90&strip=all&w=646"
+          },
+          {
+            "title": "Full list of all 32 Post Offices closing in 2027",
+            "link": "https://metro.co.uk/2027/01/01/full-list-32-post-offices-closing-2027-29868249/",
+            "published": "Fri, 01 Jan 2027 09:00:00 +0000",
+            "source": "Metro",
+            "provider": "METRO",
+            "categories": "News UK High Street Morrisons Post Office Store Closures",
+            "image": "https://metro.co.uk/wp-content/uploads/2026/11/SEI_277627194-794a.jpg?quality=90&strip=all&w=646"
+          },
+          {
+            "title": "Man dead after New Year’s Day triple stabbing in Slough",
+            "link": "https://metro.co.uk/2027/01/01/man-dead-new-years-day-triple-stabbing-slough-29868604/",
+            "published": "Fri, 01 Jan 2027 08:43:52 +0000",
+            "source": "Metro",
+            "provider": "METRO",
+            "categories": "News UK Crime News New Year's Day Slough",
+            "image": "https://metro.co.uk/wp-content/uploads/2027/01/SEI_325487297-a87c.jpg?quality=90&strip=all&w=646"
+          },
+          {
             "title": "Britain’s youngest female killer Mary Bell, who strangled first victim when she was just 10, has died",
             "link": "https://metro.co.uk/2026/12/31/child-killer-mary-bell-strangled-first-victim-aged-just-10-dead-29868538/",
             "published": "Thu, 31 Dec 2026 21:52:36 +0000",
@@ -2606,42 +2642,6 @@
             "provider": "METRO",
             "categories": "News UK Morrisons Post Office Store Closures",
             "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_325365320-ea92.jpg?quality=90&strip=all&w=646"
-          },
-          {
-            "title": "Mum of Henry Nowak’s killer will make bid to stay in UK days before deportation",
-            "link": "https://metro.co.uk/2026/12/30/mum-henry-nowaks-killer-will-make-bid-stay-uk-days-deportation-29866712/",
-            "published": "Wed, 30 Dec 2026 12:22:44 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "News UK Crime News",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_323506938-2250.jpg?quality=90&strip=all&w=646"
-          },
-          {
-            "title": "Search for man after ‘sex assault’ at Butlin’s in Skegness",
-            "link": "https://metro.co.uk/2026/12/30/search-man-sex-assault-butlins-skegness-29866423/",
-            "published": "Wed, 30 Dec 2026 10:00:32 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "News UK Crime News Lincolnshire",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_325365586-94db.jpg?quality=90&strip=all&w=646"
-          },
-          {
-            "title": "First picture of son accused of murdering mum in wealthy London neighbourhood",
-            "link": "https://metro.co.uk/2026/12/30/man-charged-murder-lovely-tennis-club-chairman-found-dead-wealthy-london-neighbourhood-29866488/",
-            "published": "Wed, 30 Dec 2026 09:38:11 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "News UK Crime News Death London",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_325369227-a7c3-e1798648118520.jpg?quality=90&strip=all&w=646"
-          },
-          {
-            "title": "Storm Eric to smash into UK and bring snow to the south on New Year’s Day",
-            "link": "https://metro.co.uk/2026/12/30/will-snow-today-will-hit-london-29866404/",
-            "published": "Wed, 30 Dec 2026 08:21:34 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "News UK London Met Office New Year's Day Scotland Snow Storms Weather",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_325363840-3533.jpg?quality=90&strip=all&w=646"
           }
         ],
         "WORLD": [
@@ -2936,22 +2936,13 @@
             "image": "https://metro.co.uk/wp-content/uploads/2026/11/SEI_320166045-edb7.jpg?quality=90&strip=all&w=646"
           },
           {
-            "title": "The UK’s 20p recycling refund scheme has already been branded ‘a complete racket’",
-            "link": "https://metro.co.uk/2026/12/31/uks-20p-recycling-refund-scheme-already-branded-a-complete-racket-29866679/",
-            "published": "Thu, 31 Dec 2026 11:48:33 +0000",
+            "title": "New Coronation Street factory era confirmed as Carla enters very complex Idris union",
+            "link": "https://metro.co.uk/2027/01/01/new-coronation-street-factory-era-confirmed-carla-enters-idris-union-29863383/",
+            "published": "Fri, 01 Jan 2027 10:00:00 +0000",
             "source": "Metro",
             "provider": "METRO",
-            "categories": "Lifestyle Money British Government Drinks Environment Instagram Money Tips Recycling Supermarkets X (Twitter)",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/05/GettyImages-2247282675.jpg?quality=90&strip=all&w=646"
-          },
-          {
-            "title": "The sinister history of mogging, as ‘humorous’ teen craze sweeps Britain",
-            "link": "https://metro.co.uk/2026/12/31/sinister-history-mogging-humorous-teen-craze-sweeps-britain-29867895/",
-            "published": "Thu, 31 Dec 2026 10:18:29 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "Lifestyle Body Image Gen Z Parenting Sexism Teenager Trends",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/12/GettyImages-2184814535-18d4.jpg?quality=90&strip=all&w=646"
+            "categories": "Coronation Street Soaps Alison King Carla Connor-Swain Idris Nazir Junade Khan",
+            "image": "https://metro.co.uk/wp-content/uploads/2026/10/SEC_316841646-007e.jpg?quality=90&strip=all&w=646"
           }
         ],
         "BUSINESS": [
@@ -3125,15 +3116,6 @@
             "provider": "METRO",
             "categories": "News UK Aldi Asda Co-op Lidl Marks & Spencer Morrisons New Year New Year's Day Opening times Sainsbury's Supermarkets Tesco Waitrose",
             "image": "https://metro.co.uk/wp-content/uploads/2026/12/GettyImages-2237702633-b777.jpg?quality=90&strip=all&w=646"
-          },
-          {
-            "title": "Iceland worker sacked for telling boss to ‘keep his d*** in his pants’",
-            "link": "https://metro.co.uk/2026/12/31/iceland-worker-sacked-telling-boss-keep-d-pants-29868138/",
-            "published": "Thu, 31 Dec 2026 13:18:44 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "News UK Iceland (supermarket)",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/11/SEI_320310039-afac.jpg?quality=90&strip=all&w=646"
           }
         ],
         "TECH": [
@@ -3145,36 +3127,54 @@
             "provider": "METRO",
             "categories": "Horoscopes Lifestyle Aquarius Aries Astrology Cancer (star sign) Capricorn Gemini Leo Libra Pisces Sagittarius Scorpio Taurus Virgo",
             "image": "https://metro.co.uk/wp-content/uploads/2023/04/new-horoscope-2023-02-a5db.gif?w=646"
-          },
-          {
-            "title": "This unassuming men’s clothing item is leaving women ‘mesmerised’",
-            "link": "https://metro.co.uk/2026/12/31/this-unassuming-mens-clothing-item-leaving-women-mesmerised-29866753/",
-            "published": "Thu, 31 Dec 2026 16:00:00 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "Lifestyle Dating Fashion Metro trends Relationships Social Media TikTok Trends",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_325379576-ba2e.jpg?quality=90&strip=all&w=646"
-          },
-          {
-            "title": "UK streets are being plagued by The Great British Neighbour Wait",
-            "link": "https://metro.co.uk/2026/12/31/uk-streets-plagued-great-british-neighbour-wait-29867771/",
-            "published": "Thu, 31 Dec 2026 13:24:26 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "Lifestyle Mental health Metro trends TikTok",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_325446175-5b9e.jpg?quality=90&strip=all&w=646"
-          },
-          {
-            "title": "The UK’s 20p recycling refund scheme has already been branded ‘a complete racket’",
-            "link": "https://metro.co.uk/2026/12/31/uks-20p-recycling-refund-scheme-already-branded-a-complete-racket-29866679/",
-            "published": "Thu, 31 Dec 2026 11:48:33 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "Lifestyle Money British Government Drinks Environment Instagram Money Tips Recycling Supermarkets X (Twitter)",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/05/GettyImages-2247282675.jpg?quality=90&strip=all&w=646"
           }
         ],
         "ENTERTAINMENT": [
+          {
+            "title": "Gregg Wallace reveals why he doesn’t wear underpants after accidental penis flash",
+            "link": "https://metro.co.uk/2027/01/01/gregg-wallace-reveals-doesnt-wear-underpants-accidental-penis-flash-29868605/",
+            "published": "Fri, 01 Jan 2027 10:21:16 +0000",
+            "source": "Metro",
+            "provider": "METRO",
+            "categories": "Entertainment Showbiz Gregg Wallace",
+            "image": "https://metro.co.uk/wp-content/uploads/2027/01/SEI_258603143-ecfb.jpg?quality=90&strip=all&w=646"
+          },
+          {
+            "title": "Russell Brand dealt fresh blow as prison guards raid cell and seize illicit items",
+            "link": "https://metro.co.uk/2027/01/01/russell-brand-dealt-fresh-blow-prison-guards-raid-cell-seize-illicit-items-29868589/",
+            "published": "Fri, 01 Jan 2027 09:31:30 +0000",
+            "source": "Metro",
+            "provider": "METRO",
+            "categories": "Entertainment Showbiz Russell Brand",
+            "image": "https://metro.co.uk/wp-content/uploads/2026/10/SEI_318472584-105c.jpg?quality=90&strip=all&w=646"
+          },
+          {
+            "title": "Kiefer Sutherland facing assault charges after ‘threatening to kill Uber driver’",
+            "link": "https://metro.co.uk/2027/01/01/kiefer-sutherland-facing-assault-charges-threatening-kill-uber-driver-29868601/",
+            "published": "Fri, 01 Jan 2027 09:24:18 +0000",
+            "source": "Metro",
+            "provider": "METRO",
+            "categories": "Entertainment Showbiz Kiefer Sutherland Uber",
+            "image": "https://metro.co.uk/wp-content/uploads/2027/01/SEI_324867840-09c0.jpg?quality=90&strip=all&w=646"
+          },
+          {
+            "title": "Sir Michael Caine makes surprise ‘emotional’ appearance in London’s New Year’s fireworks",
+            "link": "https://metro.co.uk/2027/01/01/sir-michael-caines-voice-caps-off-londons-emotional-new-year-fireworks-display-29868610/",
+            "published": "Fri, 01 Jan 2027 09:17:11 +0000",
+            "source": "Metro",
+            "provider": "METRO",
+            "categories": "Entertainment TV London Michael Caine New Year",
+            "image": "https://metro.co.uk/wp-content/uploads/2027/01/SEI_325494664-4731.jpg?quality=90&strip=all&w=646"
+          },
+          {
+            "title": "The Twin is a welcome end to Netflix’s dreadful New Year’s Day tradition",
+            "link": "https://metro.co.uk/2027/01/01/twin-a-welcome-end-netflixs-dreadful-new-years-day-tradition-29867255/",
+            "published": "Fri, 01 Jan 2027 08:00:00 +0000",
+            "source": "Metro",
+            "provider": "METRO",
+            "categories": "Entertainment TV Jamie Dornan Netflix New Year's Day",
+            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_323277753-4e79.jpg?quality=90&strip=all&w=646"
+          },
           {
             "title": "Who’s in The Traitors season 5 cast? 2027 line-up confirmed including undercover political assistant",
             "link": "https://metro.co.uk/2027/01/01/traitors-season-5-cast-2027-line-up-confirmed-including-undercover-political-assistant-29868120/",
@@ -3309,51 +3309,6 @@
             "provider": "METRO",
             "categories": "Entertainment Showbiz Mark Wright Michelle Keegan",
             "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_246405261-fe4e-e1798640538751.jpg?quality=90&strip=all&w=646"
-          },
-          {
-            "title": "Blue Peter star splits from co-host husband of 22 years after secret heartache",
-            "link": "https://metro.co.uk/2026/12/30/blue-peter-star-splits-co-star-husband-22-years-secret-heartache-29866652/",
-            "published": "Wed, 30 Dec 2026 11:23:35 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "Entertainment TV Blue Peter",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_325366960-904b-e1798628442572.jpg?quality=90&strip=all&w=646"
-          },
-          {
-            "title": "Mr Tumble star’s girlfriend, 34, says couple are ‘very happy’ in first joint post",
-            "link": "https://metro.co.uk/2026/12/30/mr-tumble-stars-girlfriend-34-says-couple-very-happy-first-joint-post-29866653/",
-            "published": "Wed, 30 Dec 2026 11:22:10 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "Entertainment TV Children's TV Dating",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_325372351-280e-e1798629246211.jpg?quality=90&strip=all&w=646"
-          },
-          {
-            "title": "Seinfeld star Barry Cutler dies from sepsis aged 79",
-            "link": "https://metro.co.uk/2026/12/30/seinfeld-star-barry-cutler-dies-sepsis-aged-79-29866462/",
-            "published": "Wed, 30 Dec 2026 10:03:20 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "Entertainment TV Celebrity Deaths US TV news",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_325368922-9719.jpg?quality=90&strip=all&w=646"
-          },
-          {
-            "title": "Seth Rogen’s mum defends son from author who branded star ‘thoroughly unattractive’",
-            "link": "https://metro.co.uk/2026/12/30/seth-rogens-mum-defends-son-author-branded-star-thoroughly-unattractive-29866479/",
-            "published": "Wed, 30 Dec 2026 09:49:51 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "Entertainment Film Seth Rogen US Showbiz news",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_325365495-8c80.jpg?quality=90&strip=all&w=646"
-          },
-          {
-            "title": "‘Utterly heartbreaking’ BBC drama saves Christmas TV and leaves viewers weeping",
-            "link": "https://metro.co.uk/2026/12/30/utterly-heartbreaking-bbc-drama-saves-christmas-tv-leaves-viewers-weeping-29866434/",
-            "published": "Wed, 30 Dec 2026 09:12:51 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "Entertainment Film BBC Laura Linney",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/12/575963-efda.jpg?quality=90&strip=all&w=646"
           }
         ]
       },
@@ -3368,15 +3323,15 @@
         },
         "POLITICS": {
           "ok": true,
-          "count": 20
+          "count": 19
         },
         "BUSINESS": {
           "ok": true,
-          "count": 20
+          "count": 19
         },
         "TECH": {
           "ok": true,
-          "count": 4
+          "count": 1
         },
         "ENTERTAINMENT": {
           "ok": true,
@@ -3493,6 +3448,33 @@
         "STOCK_MARKET": [],
         "STOCKS": [
           {
+            "title": "This newly promoted FTSE 100 stock could be set to surge this year",
+            "link": "https://www.twelfthmagpie.com/2027/01/01/this-newly-promoted-ftse-100-stock-could-be-set-to-surge-this-year/?.tsrc=rss",
+            "published": "Fri, 01 Jan 2027 11:26:00 +0000",
+            "source": "Yahoo Finance",
+            "provider": "YAHOO",
+            "categories": "",
+            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/11/AdobeStock_2113442630-1200x675.jpeg"
+          },
+          {
+            "title": "Will Rolls-Royce shares rise 28.5% in 2027?",
+            "link": "https://www.twelfthmagpie.com/2027/01/01/will-rolls-royce-shares-rise-21-3-in-2027/?.tsrc=rss",
+            "published": "Fri, 01 Jan 2027 09:07:54 +0000",
+            "source": "Yahoo Finance",
+            "provider": "YAHOO",
+            "categories": "",
+            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/11/AdobeStock_2215135273-1200x666.jpeg"
+          },
+          {
+            "title": "Is BP finally becoming a stock worth getting excited about again?",
+            "link": "https://www.twelfthmagpie.com/2027/01/01/is-bp-finally-becoming-a-stock-worth-getting-excited-about-again/?.tsrc=rss",
+            "published": "Fri, 01 Jan 2027 09:07:00 +0000",
+            "source": "Yahoo Finance",
+            "provider": "YAHOO",
+            "categories": "",
+            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2024/07/Balancing-act-1200x800.jpg"
+          },
+          {
             "title": "Our five-step guide to smart investing in 2027",
             "link": "https://uk.finance.yahoo.com/news/five-step-guide-smart-investing-060000352.html?.tsrc=rss",
             "published": "Fri, 01 Jan 2027 06:00:00 +0000",
@@ -3518,24 +3500,6 @@
             "provider": "YAHOO",
             "categories": "",
             "image": ""
-          },
-          {
-            "title": "Griffon (GFF) Declines More Than Market: Some Information for Investors",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/griffon-gff-declines-more-market-221503033.html?.tsrc=rss",
-            "published": "Thu, 31 Dec 2026 22:15:03 +0000",
-            "source": "Yahoo Finance",
-            "provider": "YAHOO",
-            "categories": "",
-            "image": ""
-          },
-          {
-            "title": "Akamai Technologies (AKAM) Declines More Than Market: Some Information for Investors",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/akamai-technologies-akam-declines-more-221502440.html?.tsrc=rss",
-            "published": "Thu, 31 Dec 2026 22:15:02 +0000",
-            "source": "Yahoo Finance",
-            "provider": "YAHOO",
-            "categories": "",
-            "image": ""
           }
         ]
       },
@@ -3551,7 +3515,7 @@
         },
         "STOCKS": {
           "ok": true,
-          "count": 5,
+          "count": 6,
           "retainedPrevious": 0,
           "errors": [
             "https://finance.yahoo.com/news/rssindex: 404 Not Found"
@@ -3709,15 +3673,6 @@
             "image": ""
           },
           {
-            "title": "Stocks drop as AI uncertainty mounts",
-            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
-            "published": "Thu, 31 Dec 2026 00:03:00 GMT",
-            "source": "Reuters",
-            "provider": "REUTERS",
-            "categories": "",
-            "image": ""
-          },
-          {
             "title": "World shares stay down after hawkish Fed minutes, oil drops",
             "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
             "published": "Wed, 30 Dec 2026 22:04:56 GMT",
@@ -3739,6 +3694,15 @@
             "title": "Emerging market investor mood at 2-year low as Fed, AI fears mount, HSBC survey shows",
             "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRGJhdGY1NlZXMFpDb2Y1M2R4aG04TmxmRExPeENMUGVGcGZaSWVrZ1U1aU1CblRNWktfUzBYSEJVS2pMdUphazhybjdNUHg1anZ3NURzUXNxbnh5SjhBMXdMRHdVWXRzQmxVS1dpU2NkTWlxeWRrWVJZR0lqU1RHQ0lnRGN4ZUJJMWY0Z0xqNDZsb1NFaDBQTDVEd3V2SlRsUUlVSGg1ODM3bUpnb3pxQ3hzSVVqTEJUUkRRZnRWMHEzenhzcFFr?oc=5",
             "published": "Wed, 30 Dec 2026 16:45:46 GMT",
+            "source": "Reuters",
+            "provider": "REUTERS",
+            "categories": "",
+            "image": ""
+          },
+          {
+            "title": "Stocks drop as AI uncertainty mounts",
+            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
+            "published": "Wed, 30 Dec 2026 11:14:00 GMT",
             "source": "Reuters",
             "provider": "REUTERS",
             "categories": "",
@@ -3821,6 +3785,87 @@
       "categories": {
         "STOCKS": [
           {
+            "title": "Barclays just made a big UK banking move. Are its shares an ISA buy in 2027?",
+            "link": "https://www.twelfthmagpie.com/2027/01/01/barclays-just-made-a-big-uk-banking-move-are-its-shares-an-isa-buy-in-2027/",
+            "published": "Fri, 01 Jan 2027 12:07:00 +0000",
+            "source": "The Twelfth Magpie",
+            "provider": "MAGPIE",
+            "categories": "Growth Shares Investing Articles",
+            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2024/03/ISA-coins-1200x800.jpg"
+          },
+          {
+            "title": "This newly promoted FTSE 100 stock could be set to surge this year",
+            "link": "https://www.twelfthmagpie.com/2027/01/01/this-newly-promoted-ftse-100-stock-could-be-set-to-surge-this-year/",
+            "published": "Fri, 01 Jan 2027 11:26:00 +0000",
+            "source": "The Twelfth Magpie",
+            "provider": "MAGPIE",
+            "categories": "Growth Shares Investing Articles",
+            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/11/AdobeStock_2113442630-1200x675.jpeg"
+          },
+          {
+            "title": "How much is needed in a Stocks and Shares ISA for £2,027 monthly passive income?",
+            "link": "https://www.twelfthmagpie.com/2027/01/01/how-much-is-needed-in-a-stocks-and-shares-isa-for-2027-monthly-passive-income/",
+            "published": "Fri, 01 Jan 2027 10:07:58 +0000",
+            "source": "The Twelfth Magpie",
+            "provider": "MAGPIE",
+            "categories": "Investing Articles Investing For Beginners",
+            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/11/AdobeStock_2246297408-1200x600.jpeg"
+          },
+          {
+            "title": "Lloyds shares: could a Bank of England interest rate rise send the share price soaring in 2027?",
+            "link": "https://www.twelfthmagpie.com/2027/01/01/lloyds-shares-could-a-bank-of-england-interest-rate-rise-send-the-share-price-soaring-in-2027/",
+            "published": "Fri, 01 Jan 2027 09:27:00 +0000",
+            "source": "The Twelfth Magpie",
+            "provider": "MAGPIE",
+            "categories": "Growth Shares Investing Articles",
+            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/11/AdobeStock_2223073894-1200x675.jpeg"
+          },
+          {
+            "title": "This top dividend stock yields twice as much as the best Cash ISA rate!",
+            "link": "https://www.twelfthmagpie.com/2027/01/01/this-top-dividend-stock-yields-twice-as-much-as-the-best-cash-isa-rate/",
+            "published": "Fri, 01 Jan 2027 09:19:16 +0000",
+            "source": "The Twelfth Magpie",
+            "provider": "MAGPIE",
+            "categories": "Dividend Shares Investing Articles",
+            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/11/AdobeStock_2215135273-1200x666.jpeg"
+          },
+          {
+            "title": "Will Rolls-Royce shares rise 28.5% in 2027?",
+            "link": "https://www.twelfthmagpie.com/2027/01/01/will-rolls-royce-shares-rise-21-3-in-2027/",
+            "published": "Fri, 01 Jan 2027 09:07:54 +0000",
+            "source": "The Twelfth Magpie",
+            "provider": "MAGPIE",
+            "categories": "Growth Shares Investing Articles",
+            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/11/AdobeStock_2215135273-1200x666.jpeg"
+          },
+          {
+            "title": "Is BP finally becoming a stock worth getting excited about again?",
+            "link": "https://www.twelfthmagpie.com/2027/01/01/is-bp-finally-becoming-a-stock-worth-getting-excited-about-again/",
+            "published": "Fri, 01 Jan 2027 09:07:00 +0000",
+            "source": "The Twelfth Magpie",
+            "provider": "MAGPIE",
+            "categories": "Growth Shares Investing Articles",
+            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2024/07/Balancing-act-1200x800.jpg"
+          },
+          {
+            "title": "What are the best shares to buy for an ISA or SIPP as we start 2027?",
+            "link": "https://www.twelfthmagpie.com/2027/01/01/what-are-the-best-shares-to-buy-for-an-isa-or-sipp-as-we-start-2027/",
+            "published": "Fri, 01 Jan 2027 08:33:00 +0000",
+            "source": "The Twelfth Magpie",
+            "provider": "MAGPIE",
+            "categories": "Investing Articles US Stock",
+            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2024/07/Portfolio-refresh-1200x800.jpg"
+          },
+          {
+            "title": "How to try and turn a small ISA into £200k, starting in 2027",
+            "link": "https://www.twelfthmagpie.com/2027/01/01/how-to-try-and-turn-a-small-isa-into-200k-starting-in-2027/",
+            "published": "Fri, 01 Jan 2027 08:11:00 +0000",
+            "source": "The Twelfth Magpie",
+            "provider": "MAGPIE",
+            "categories": "Investing Articles US Stock",
+            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/06/AdobeStock_559686390-1200x800.jpeg"
+          },
+          {
             "title": "3 reasons why Rolls-Royce shares could rise 16.4% and beat the FTSE 100 in 2027",
             "link": "https://www.twelfthmagpie.com/2026/12/31/3-reasons-why-rolls-royce-shares-could-rise-16-4-and-beat-the-ftse-100-in-2027/",
             "published": "Thu, 31 Dec 2026 18:33:42 +0000",
@@ -3828,87 +3873,6 @@
             "provider": "MAGPIE",
             "categories": "Growth Shares Investing Articles",
             "image": "https://www.twelfthmagpie.com/wp-content/uploads/2023/10/Rolls-Royce-Cologne-1200x675.jpg"
-          },
-          {
-            "title": "Here’s what’s happened to £800 put into Tesla stock a year ago",
-            "link": "https://www.twelfthmagpie.com/2026/12/31/heres-whats-happened-to-800-put-into-tesla-stock-a-year-ago/",
-            "published": "Thu, 31 Dec 2026 17:37:00 +0000",
-            "source": "The Twelfth Magpie",
-            "provider": "MAGPIE",
-            "categories": "Investing Articles US Stock",
-            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2025/03/Tesla-Building-1200x675.jpg"
-          },
-          {
-            "title": "After falling 17%, this cheap FTSE 100 share is tipped to rebound 23% in 2027!",
-            "link": "https://www.twelfthmagpie.com/2026/12/31/after-falling-17-this-cheap-ftse-100-share-is-tipped-to-rebound-23-in-2027/",
-            "published": "Thu, 31 Dec 2026 15:12:14 +0000",
-            "source": "The Twelfth Magpie",
-            "provider": "MAGPIE",
-            "categories": "Growth Shares Investing Articles",
-            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2024/07/Airport-terminal-1200x800.jpg"
-          },
-          {
-            "title": "Empty ISA? Here’s how to start creating passive income in 2027",
-            "link": "https://www.twelfthmagpie.com/2026/12/31/empty-isa-heres-how-to-start-creating-passive-income-in-2027/",
-            "published": "Thu, 31 Dec 2026 13:15:21 +0000",
-            "source": "The Twelfth Magpie",
-            "provider": "MAGPIE",
-            "categories": "Investing Articles Investing For Beginners",
-            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2024/03/ISA-coins-1200x800.jpg"
-          },
-          {
-            "title": "7% dividend yield! A 9-stock FTSE 100 portfolio for 2027 passive income",
-            "link": "https://www.twelfthmagpie.com/2026/12/31/7-dividend-yield-a-ftse-100-10-stock-portfolio-for-2027-passive-income/",
-            "published": "Thu, 31 Dec 2026 12:13:24 +0000",
-            "source": "The Twelfth Magpie",
-            "provider": "MAGPIE",
-            "categories": "Dividend Shares Investing Articles",
-            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2024/07/Shambles-1200x800.jpg"
-          },
-          {
-            "title": "5 reasons to buy BT shares in January and 5 reasons to be wary",
-            "link": "https://www.twelfthmagpie.com/2026/12/31/5-reasons-to-buy-bt-shares-in-january-and-5-reasons-to-be-wary/",
-            "published": "Thu, 31 Dec 2026 12:08:57 +0000",
-            "source": "The Twelfth Magpie",
-            "provider": "MAGPIE",
-            "categories": "Growth Shares Investing Articles",
-            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/11/AdobeStock_2246297408-1200x600.jpeg"
-          },
-          {
-            "title": "Some Warren Buffett wisdom that could make you richer in 2027",
-            "link": "https://www.twelfthmagpie.com/2026/12/31/some-warren-buffett-wisdom-that-could-make-you-richer-in-2027/",
-            "published": "Thu, 31 Dec 2026 10:45:04 +0000",
-            "source": "The Twelfth Magpie",
-            "provider": "MAGPIE",
-            "categories": "Investing Articles US Stock",
-            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2024/07/Commuter-1200x800.jpg"
-          },
-          {
-            "title": "By January 2028, £1,000 invested in Diageo shares could be worth…",
-            "link": "https://www.twelfthmagpie.com/2026/12/31/by-january-2028-1000-invested-in-diageo-shares-could-be-worth/",
-            "published": "Thu, 31 Dec 2026 10:07:41 +0000",
-            "source": "The Twelfth Magpie",
-            "provider": "MAGPIE",
-            "categories": "Growth Shares Investing Articles",
-            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2022/03/Passive-retirement-income.jpg"
-          },
-          {
-            "title": "Are we staring at a once-in-a-decade entry point into these 3 beaten-down UK stocks?",
-            "link": "https://www.twelfthmagpie.com/2026/12/31/are-we-staring-at-a-once-in-a-decade-entry-point-into-these-3-beaten-down-uk-stocks/",
-            "published": "Thu, 31 Dec 2026 10:04:13 +0000",
-            "source": "The Twelfth Magpie",
-            "provider": "MAGPIE",
-            "categories": "Growth Shares Investing Articles",
-            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/06/AdobeStock_999408056-1200x633.jpeg"
-          },
-          {
-            "title": "If we get a stock market crash in January, I’m buying this brilliant FTSE 100 stock",
-            "link": "https://www.twelfthmagpie.com/2026/12/31/if-we-get-a-stock-market-crash-in-january-im-buying-this-brilliant-ftse-100-stock/",
-            "published": "Thu, 31 Dec 2026 09:26:11 +0000",
-            "source": "The Twelfth Magpie",
-            "provider": "MAGPIE",
-            "categories": "Investing Articles Value Shares",
-            "image": "https://www.twelfthmagpie.com/wp-content/uploads/2026/11/AdobeStock_2215135273-1200x666.jpeg"
           }
         ]
       },
@@ -3924,5 +3888,5 @@
       }
     }
   },
-  "stocksUpdated": "2027-01-01T07:11:21.512Z"
+  "stocksUpdated": "2027-01-01T12:35:47.727Z"
 }
