@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T20:00:24.957Z",
+  "updated": "2027-01-01T20:27:05.832Z",
   "charts": {
     "AUDIOBOOKS": [
       {
@@ -24,7 +24,7 @@
         "title": "Carl's Doomsday Scenario",
         "author": "Matt Dinniman",
         "narrator": "Jeff Hays",
-        "image": "https://covers.openlibrary.org/b/id/11702962-L.jpg"
+        "image": "https://m.media-amazon.com/images/I/51e1PKKdv8L._SL500_.jpg"
       },
       {
         "title": "The Hellweathers",
@@ -36,19 +36,19 @@
         "title": "The Dungeon Anarchist's Cookbook",
         "author": "Matt Dinniman",
         "narrator": "Jeff Hays , The Critical Drinker",
-        "image": "https://covers.openlibrary.org/b/id/15777595-L.jpg"
+        "image": "https://m.media-amazon.com/images/I/518nfG1FaYL._SL500_.jpg"
       },
       {
         "title": "Dune",
         "author": "Frank Herbert",
         "narrator": "Scott Brick , Orlagh Cassidy , Euan Morton , Simon Vance , Ilyana Kadushin , Byron Jennings , David R. Gordon , Jason Culp , Kent Broadhurst , Oliver Wyman , Patricia Kilgarriff , Scott Sowers",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/6a/c7/3a/6ac73abf-9b1c-0869-b9f0-3cc93de3f805/9781427201447.jpg/600x600bb.jpg"
+        "image": "https://m.media-amazon.com/images/I/41rrXYM-wHL._SL500_.jpg"
       },
       {
         "title": "The Let Them Theory",
         "author": "Mel Robbins",
         "narrator": "Mel Robbins",
-        "image": "https://covers.openlibrary.org/b/id/15165806-L.jpg"
+        "image": "https://m.media-amazon.com/images/I/51YOr6ua-PL._SL500_.jpg"
       },
       {
         "title": "The Gate of the Feral Gods",
@@ -123,15 +123,15 @@
   "health": {
     "BOOKS": {
       "status": "healthy",
-      "checkedAt": "2027-01-01T20:00:24.957Z",
-      "lastSuccessfulRefresh": "2027-01-01T20:00:24.957Z",
+      "checkedAt": "2027-01-01T20:27:05.832Z",
+      "lastSuccessfulRefresh": "2027-01-01T20:27:05.832Z",
       "reason": ""
     },
     "AUDIOBOOKS": {
-      "status": "stale",
-      "checkedAt": "2027-01-01T20:00:38.265Z",
-      "lastSuccessfulRefresh": "2027-01-01T12:35:59.718Z",
-      "reason": "503 https://www.audible.co.uk/charts/best"
+      "status": "healthy",
+      "checkedAt": "2027-01-01T20:27:18.108Z",
+      "lastSuccessfulRefresh": "2027-01-01T20:27:18.108Z",
+      "reason": ""
     }
   }
 }
