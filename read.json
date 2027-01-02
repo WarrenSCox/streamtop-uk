@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T01:32:41.337Z",
+  "updated": "2027-01-02T06:42:26.770Z",
   "charts": {
     "AUDIOBOOKS": [
       {
@@ -9,16 +9,22 @@
         "image": "https://m.media-amazon.com/images/I/51HIZdnqASL._SL500_.jpg"
       },
       {
-        "title": "All She Wants for Christmas",
-        "author": "Lisa Jewell",
-        "narrator": "Ruth Wilson , Matthew Rhys , Phoebe Dynevor , Harriet Walter",
-        "image": "https://m.media-amazon.com/images/I/51sHa2PFlvL._SL500_.jpg"
-      },
-      {
         "title": "Michael",
         "author": "Bob Mortimer",
         "narrator": "Bob Mortimer , Matt Berry",
         "image": "https://m.media-amazon.com/images/I/416cTSKa0GL._SL500_.jpg"
+      },
+      {
+        "title": "Murder on the Rocks",
+        "author": "T E Kinsey",
+        "narrator": "Elizabeth Knowelden",
+        "image": "https://m.media-amazon.com/images/I/519abd-padL._SL500_.jpg"
+      },
+      {
+        "title": "All She Wants for Christmas",
+        "author": "Lisa Jewell",
+        "narrator": "Ruth Wilson , Matthew Rhys , Phoebe Dynevor , Harriet Walter",
+        "image": "https://m.media-amazon.com/images/I/51sHa2PFlvL._SL500_.jpg"
       },
       {
         "title": "Carl's Doomsday Scenario",
@@ -27,16 +33,10 @@
         "image": "https://m.media-amazon.com/images/I/51e1PKKdv8L._SL500_.jpg"
       },
       {
-        "title": "The Hellweathers",
-        "author": "Richard Armitage",
-        "narrator": "Richard Armitage , Jade Anouka , Indira Varma",
-        "image": "https://m.media-amazon.com/images/I/513uyrtIX2L._SL500_.jpg"
-      },
-      {
-        "title": "The Dungeon Anarchist's Cookbook",
-        "author": "Matt Dinniman",
-        "narrator": "Jeff Hays , The Critical Drinker",
-        "image": "https://m.media-amazon.com/images/I/518nfG1FaYL._SL500_.jpg"
+        "title": "The Let Them Theory",
+        "author": "Mel Robbins",
+        "narrator": "Mel Robbins",
+        "image": "https://m.media-amazon.com/images/I/51YOr6ua-PL._SL500_.jpg"
       },
       {
         "title": "Dune",
@@ -45,10 +45,10 @@
         "image": "https://m.media-amazon.com/images/I/41rrXYM-wHL._SL500_.jpg"
       },
       {
-        "title": "The Let Them Theory",
-        "author": "Mel Robbins",
-        "narrator": "Mel Robbins",
-        "image": "https://m.media-amazon.com/images/I/51YOr6ua-PL._SL500_.jpg"
+        "title": "The Dungeon Anarchist's Cookbook",
+        "author": "Matt Dinniman",
+        "narrator": "Jeff Hays , The Critical Drinker",
+        "image": "https://m.media-amazon.com/images/I/518nfG1FaYL._SL500_.jpg"
       },
       {
         "title": "The Gate of the Feral Gods",
@@ -57,10 +57,10 @@
         "image": "https://m.media-amazon.com/images/I/51rmyTTWPsL._SL500_.jpg"
       },
       {
-        "title": "A Court of Splintered Harmony [Dramatized Adaptation]",
-        "author": "Sarah J. J. Maas",
-        "narrator": "Full Cast , Colleen Delany , Melody Muze , Natalie Van Sistine , Anthony Palmini , Jon Vertullo , Shawn K. Jain , Karenna Foley , Amanda Forstrom , Nora Achrati , Gabriel Michael , Aure Nash , GM Hakim , Matthew Bassett , Jenna Sharpe",
-        "image": "https://m.media-amazon.com/images/I/51o8SB9DQqL._SL500_.jpg"
+        "title": "Project Hail Mary",
+        "author": "Andy Weir",
+        "narrator": "Ray Porter",
+        "image": "https://m.media-amazon.com/images/I/51POf8gOyLL._SL500_.jpg"
       }
     ],
     "BOOKS": [
@@ -123,15 +123,15 @@
   "health": {
     "BOOKS": {
       "status": "healthy",
-      "checkedAt": "2027-01-02T01:32:41.338Z",
-      "lastSuccessfulRefresh": "2027-01-02T01:32:41.338Z",
+      "checkedAt": "2027-01-02T06:42:26.771Z",
+      "lastSuccessfulRefresh": "2027-01-02T06:42:26.771Z",
       "reason": ""
     },
     "AUDIOBOOKS": {
-      "status": "stale",
-      "checkedAt": "2027-01-02T01:32:52.196Z",
-      "lastSuccessfulRefresh": "2027-01-01T20:27:18.108Z",
-      "reason": "expected exactly 10 ranked titles, got 0"
+      "status": "healthy",
+      "checkedAt": "2027-01-02T06:42:38.834Z",
+      "lastSuccessfulRefresh": "2027-01-02T06:42:38.834Z",
+      "reason": ""
     }
   }
 }

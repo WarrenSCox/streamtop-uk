@@ -1,7 +1,34 @@
 {
-  "updated": "2027-01-02T01:32:36.535Z",
+  "updated": "2027-01-02T06:42:21.303Z",
   "categories": {
     "UK": [
+      {
+        "title": "Busy London Tube station with ‘failing escalators’ undergoes major change from today",
+        "link": "https://metro.co.uk/2027/01/02/busy-london-tube-station-failing-escalators-undergoes-major-change-today-29865646/",
+        "published": "Sat, 02 Jan 2027 06:00:00 +0000",
+        "source": "Metro",
+        "provider": "METRO",
+        "categories": "News UK London London Underground Transport for London",
+        "image": "https://metro.co.uk/wp-content/uploads/2026/11/SEI_322093421-ae75.jpg?quality=90&strip=all&w=646"
+      },
+      {
+        "title": "Man jailed over arson attack on Starmer's home deported",
+        "link": "https://news.sky.com/story/man-jailed-over-arson-attack-on-starmers-home-deported-then-freed-13629267",
+        "published": "Sat, 02 Jan 2027 03:32:00 +0000",
+        "source": "Sky News",
+        "provider": "SKY",
+        "categories": "",
+        "image": "https://e3.365dm.com/26/06/1920x1080/skynews-stanislav-carpiuc-roman-lavrynovych_7274141.jpg?20260615133148"
+      },
+      {
+        "title": "Weather warnings for ice - and temperatures could fall to -10C",
+        "link": "https://news.sky.com/story/uk-weather-warnings-for-ice-in-force-and-temperatures-could-fall-to-10c-13629266",
+        "published": "Sat, 02 Jan 2027 02:45:00 +0000",
+        "source": "Sky News",
+        "provider": "SKY",
+        "categories": "",
+        "image": "https://e3.365dm.com/27/01/1920x1080/skynews-snow-weather-warning_7446040.png?20270102025732"
+      },
       {
         "title": "‘Witches’ in battle with developers who want to turn their ‘magic’ HQ into houses",
         "link": "https://metro.co.uk/2027/01/01/witches-battle-developers-want-turn-magic-hq-houses-29869176/",
@@ -64,36 +91,36 @@
         "provider": "SKY",
         "categories": "",
         "image": "https://e3.365dm.com/27/01/1920x1080/skynews-migrants-migrant-crossings_7445604.jpg?20270101123350"
-      },
-      {
-        "title": "Awkward moment hundreds turn up for New Year’s Eve fireworks that don’t exist",
-        "link": "https://metro.co.uk/2027/01/01/hundreds-gather-birmingham-new-years-eve-fireworks-dont-exist-third-year-a-row-29868784/",
-        "published": "Fri, 01 Jan 2027 11:29:03 +0000",
-        "source": "Metro",
-        "provider": "METRO",
-        "categories": "News UK Birmingham New Year's Eve",
-        "image": "https://metro.co.uk/wp-content/uploads/2027/01/SEI_325493396-0ff5.jpg?quality=90&strip=all&w=646"
-      },
-      {
-        "title": "Lee Rigby killer in court over alleged attack on prison officer",
-        "link": "https://news.sky.com/story/lee-rigby-killer-michael-adebolajo-in-court-over-alleged-attack-on-prison-officer-13629057",
-        "published": "Fri, 01 Jan 2027 10:11:00 +0000",
-        "source": "Sky News",
-        "provider": "SKY",
-        "categories": "",
-        "image": "https://e3.365dm.com/27/01/1920x1080/skynews-michael-adebolajo-lee-rigby_7445562.jpg?20270101100947"
-      },
-      {
-        "title": "UK mobile and landline calls will now be free in BT phone boxes",
-        "link": "https://news.sky.com/story/uk-mobile-and-landline-calls-will-now-be-free-in-bt-phone-boxes-13629012",
-        "published": "Fri, 01 Jan 2027 04:34:00 +0000",
-        "source": "Sky News",
-        "provider": "SKY",
-        "categories": "",
-        "image": "https://e3.365dm.com/27/01/1920x1080/skynews-phone-red-phone_7445456.jpg?20270101044111"
       }
     ],
     "WORLD": [
+      {
+        "title": "Perth temperature exceeds 44C as extreme heatwave grips WA and northern Australia",
+        "link": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
+        "published": "Sat, 02 Jan 2027 04:42:53 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Australia weather Australia news Western Australia Queensland",
+        "image": "https://i.guim.co.uk/img/media/2825869abbda329a5d4a17e4c2b32bbbfea7fcb8/78_66_514_411/master/514.jpg?width=140&quality=85&auto=format&fit=max&s=c2b8890fca68b6f21af437683a4ae07c"
+      },
+      {
+        "title": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks",
+        "link": "https://www.theguardian.com/australia-news/2027/jan/02/albanese-says-resumption-of-middle-east-conflict-deeply-concerning-while-calling-on-iran-to-halt-attacks-ntwnfb",
+        "published": "Sat, 02 Jan 2027 03:52:06 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Australian politics Australia news Middle East and north Africa Iran US-Israel war on Iran",
+        "image": "https://i.guim.co.uk/img/media/e34d24719437665f3190d0a9c2e77dda6aec3ec2/1033_214_3038_2432/master/3038.jpg?width=140&quality=85&auto=format&fit=max&s=01c2e78ff0d37158495cd3704f15f9cf"
+      },
+      {
+        "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+        "link": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+        "published": "Sat, 02 Jan 2027 02:24:40 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Donald Trump US-Israel war on Iran Iran Israel JD Vance Trump administration US military US foreign policy US politics US news Middle East and north Africa Cuba Caribbean Americas World news",
+        "image": "https://i.guim.co.uk/img/media/44c5414c59f6461d93b7f62747ff8a2580811ce9/633_0_6325_5060/master/6325.jpg?width=140&quality=85&auto=format&fit=max&s=66e899c8b9bd8fd2c5b68c7182e26d06"
+      },
       {
         "title": "Man in custody after woman dies and another hospitalised following alleged attack in WA",
         "link": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb",
@@ -102,15 +129,6 @@
         "provider": "GUARDIAN",
         "categories": "Western Australia Australia news Australian police and policing",
         "image": "https://i.guim.co.uk/img/media/cee938625cc5da861328cc84900f73d0b6c0b170/0_86_762_610/master/762.jpg?width=140&quality=85&auto=format&fit=max&s=b9e8139fd5d6fa75e25b84380aea635f"
-      },
-      {
-        "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
-        "link": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
-        "published": "Fri, 01 Jan 2027 15:49:49 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Democratic Republic of the Congo Ebola Africa World news",
-        "image": "https://i.guim.co.uk/img/media/7a94a6270b556d68fcf4c99dccf5fc99a3b48456/325_0_3555_2844/master/3555.jpg?width=140&quality=85&auto=format&fit=max&s=cb997de5574eaee7f32d2310432c6492"
       },
       {
         "title": "Ukraine and Russia accuse each other of thousands of New Year truce violations",
@@ -122,15 +140,6 @@
         "image": "https://e3.365dm.com/27/01/1920x1080/skynews-ukraine-russia-drone_7445679.jpg?20270101154117"
       },
       {
-        "title": "London offers ‘message of togetherness’ as world welcomes in new year",
-        "link": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
-        "published": "Fri, 01 Jan 2027 14:59:01 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "New year London Sadiq Khan France Italy United Arab Emirates US news Brazil Australia news Japan China Americas Asia Pacific Europe Life and style Middle East and north Africa UK news World news",
-        "image": "https://i.guim.co.uk/img/media/8dd726bb2bdd8b4d5a36d3d618396637a17d4bd5/1008_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=c448df430cdc9ff9bad77ceae9be55cc"
-      },
-      {
         "title": "US intelligence did not believe there was imminent threat from Cuban drones before airstrike",
         "link": "https://news.sky.com/story/us-intelligence-did-not-believe-there-was-imminent-threat-from-cuban-drones-before-havana-airstrike-13629086",
         "published": "Fri, 01 Jan 2027 14:15:00 +0000",
@@ -138,15 +147,6 @@
         "provider": "SKY",
         "categories": "",
         "image": "https://e3.365dm.com/26/12/1920x1080/skynews-havana-cuba-us-strike_7443058.jpg?20261228133141"
-      },
-      {
-        "title": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
-        "link": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
-        "published": "Fri, 01 Jan 2027 13:24:26 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "Cuba Raúl Castro US foreign policy Donald Trump Caribbean US news Americas World news",
-        "image": "https://i.guim.co.uk/img/media/cd69c862568671ee1e53ce0ae8b5dcce6266fa5d/390_0_5133_4108/master/5133.jpg?width=140&quality=85&auto=format&fit=max&s=ab953589da231235acde167737ad2604"
       },
       {
         "title": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
@@ -186,6 +186,15 @@
       }
     ],
     "POLITICS": [
+      {
+        "title": "The world is watching to see if Burnham can punch his weight on the global stage in 2027. He can, and here’s how | David Lammy",
+        "link": "https://www.theguardian.com/commentisfree/2027/jan/02/andy-burnham-world-stage-wars-ai-superpowers-foreign-secretary",
+        "published": "Sat, 02 Jan 2027 05:00:39 GMT",
+        "source": "The Guardian",
+        "provider": "GUARDIAN",
+        "categories": "Foreign policy Andy Burnham Emmanuel Macron G20 Ukraine AI (artificial intelligence) Friedrich Merz China Politics UK news",
+        "image": "https://i.guim.co.uk/img/media/fe9d0f677b17936af8c52e3656e9b75eb5dfa5ba/21_0_3156_2525/master/3156.jpg?width=140&quality=85&auto=format&fit=max&s=969d7d50274a29660c376808e6eb1d7a"
+      },
       {
         "title": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
         "link": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
@@ -230,15 +239,6 @@
         "provider": "METRO",
         "categories": "Lifestyle Artificial Intelligence British Government",
         "image": "https://metro.co.uk/wp-content/uploads/2027/01/SEI_325509393-a916.jpg?quality=90&strip=all&w=646"
-      },
-      {
-        "title": "Martin Rowson on new year 2027 – cartoon",
-        "link": "https://www.theguardian.com/commentisfree/picture/2027/jan/01/martin-rowson-on-new-year-2027-geopolitical-shocks-domestic-crises-cartoon",
-        "published": "Fri, 01 Jan 2027 14:18:39 GMT",
-        "source": "The Guardian",
-        "provider": "GUARDIAN",
-        "categories": "New year Politics UK news US politics US news UK cost of living crisis World news AI (artificial intelligence)",
-        "image": "https://i.guim.co.uk/img/media/af6818a9a5378f5ef7e466f0074ae00ee446bd2b/0_0_4227_3380/master/4227.jpg?width=140&quality=85&auto=format&fit=max&s=cde464a98460a9a02bb54d2c54b5fe73"
       },
       {
         "title": "Number of migrants arriving in UK after crossing Channel lowest in six years",
@@ -627,18 +627,18 @@
         "image": ""
       },
       {
-        "title": "Oil prices seen easing in 2027 as supply set to grow",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQanJmdWdaYkN0eWdpN3duRG1hSUZkSGl5QzRpNkZ2OTJkQmVFOWdFTzI0WUhlLXBZNGRPOFhGSW42bWV3al9jZzJMYXdwQWttSjhhVkM5ZVgwemlOVFIwN0xFR3l0cHlwTUpqTm8wM2tXQm9vQzFSaFYtRWwwdUxLZ0VLdzVzaTVLc2lxR2pNLVR3SE9kb2t2eS0tVQ?oc=5",
-        "published": "Thu, 31 Dec 2026 11:31:00 GMT",
+        "title": "World shares stay down after hawkish Fed minutes, oil drops",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
+        "published": "Wed, 30 Dec 2026 22:30:20 GMT",
         "source": "Reuters",
         "provider": "REUTERS",
         "categories": "",
         "image": ""
       },
       {
-        "title": "World shares stay down after hawkish Fed minutes, oil drops",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
-        "published": "Wed, 30 Dec 2026 22:30:20 GMT",
+        "title": "European shares poised for strongest monthly gain since April; Fed minutes in focus",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdnR5VHRzZEx1VVZKU2lsakhoRDluMVN0bEpHaC1seGJhS2ZhVXVySVZIb2dTWGVyQnpEdThUT1hJZkE1R2gtLVRhYlhtWHRORWxnU1FtQjY5alJFOXBMcHVVTWlpemYzdEJQbGp4a1FBYnZKSi1DY2J5Z194eFlzSnJPdkl4UUNaODNWOWlZLU8xUHBnOHUyWTllUk5LcHhKQi14R25vVjhHeFFMZnl3?oc=5",
+        "published": "Wed, 30 Dec 2026 17:42:28 GMT",
         "source": "Reuters",
         "provider": "REUTERS",
         "categories": "",
@@ -759,6 +759,24 @@
       "categories": {
         "UK": [
           {
+            "title": "Weather warnings for ice - and temperatures could fall to -10C",
+            "link": "https://news.sky.com/story/uk-weather-warnings-for-ice-in-force-and-temperatures-could-fall-to-10c-13629266",
+            "published": "Sat, 02 Jan 2027 02:45:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/27/01/1920x1080/skynews-snow-weather-warning_7446040.png?20270102025732"
+          },
+          {
+            "title": "Man jailed over arson attack on Starmer's home deported",
+            "link": "https://news.sky.com/story/man-jailed-over-arson-attack-on-starmers-home-deported-then-freed-13629267",
+            "published": "Sat, 02 Jan 2027 03:32:00 +0000",
+            "source": "Sky News",
+            "provider": "SKY",
+            "categories": "",
+            "image": "https://e3.365dm.com/26/06/1920x1080/skynews-stanislav-carpiuc-roman-lavrynovych_7274141.jpg?20260615133148"
+          },
+          {
             "title": "Murder investigation after man dies in Leeds",
             "link": "https://news.sky.com/story/murder-investigation-after-man-dies-in-leeds-as-five-arrested-13629196",
             "published": "Fri, 01 Jan 2027 18:07:00 +0000",
@@ -829,24 +847,6 @@
             "provider": "SKY",
             "categories": "",
             "image": "https://e3.365dm.com/24/09/1920x1080/skynews-mary-bell-murder_6696236.jpg?20261231200651"
-          },
-          {
-            "title": "Lawyer allegedly murdered by her son 'helped countless women flee the violence of men'",
-            "link": "https://news.sky.com/story/family-of-tennis-club-chair-found-dead-in-her-home-say-she-helped-countless-women-flee-the-violence-of-men-13628574",
-            "published": "Wed, 30 Dec 2026 06:37:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-melanie-carew-murder-victim_7444295.png?20261230111049"
-          },
-          {
-            "title": "Teenage driver dead and eight people in hospital after car and bus crash",
-            "link": "https://news.sky.com/story/teenage-driver-dead-and-eight-people-in-hospital-after-car-and-bus-crash-in-dudley-13628924",
-            "published": "Thu, 31 Dec 2026 13:19:00 +0000",
-            "source": "Sky News",
-            "provider": "SKY",
-            "categories": "",
-            "image": "https://e3.365dm.com/26/12/1920x1080/skynews-sedgley-road-dudley_7445089.jpg?20261231133350"
           }
         ],
         "WORLD": [
@@ -1568,6 +1568,15 @@
             "image": "https://i.guim.co.uk/img/media/77538be6b57198049f7d6b4533d4291302188a12/312_0_3220_2577/master/3220.jpg?width=140&quality=85&auto=format&fit=max&s=631f043b2f55a9e764b421a9f6acccae"
           },
           {
+            "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+            "link": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+            "published": "Sat, 02 Jan 2027 02:24:40 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Donald Trump US-Israel war on Iran Iran Israel JD Vance Trump administration US military US foreign policy US politics US news Middle East and north Africa Cuba Caribbean Americas World news",
+            "image": "https://i.guim.co.uk/img/media/44c5414c59f6461d93b7f62747ff8a2580811ce9/633_0_6325_5060/master/6325.jpg?width=140&quality=85&auto=format&fit=max&s=66e899c8b9bd8fd2c5b68c7182e26d06"
+          },
+          {
             "title": "London offers ‘message of togetherness’ as world welcomes in new year",
             "link": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
             "published": "Fri, 01 Jan 2027 14:59:01 GMT",
@@ -1602,15 +1611,6 @@
             "provider": "GUARDIAN",
             "categories": "Canada Trump tariffs Automotive industry Donald Trump Trump administration Tariffs Business International trade US news Americas World news",
             "image": "https://i.guim.co.uk/img/media/a6ecba203572ebce6e2030f69514f14ce96a012a/333_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=9c42dd8760cb314f28d8371ab1c78977"
-          },
-          {
-            "title": "Trump says US working to get stranded Americans out of Cuba",
-            "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
-            "published": "Thu, 31 Dec 2026 20:27:00 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Donald Trump Cuba Trump administration US foreign policy US politics US news Caribbean Americas World news",
-            "image": "https://i.guim.co.uk/img/media/5b9cb8f878d0cba7931958ccc5a581141fe8136d/539_0_6357_5086/master/6357.jpg?width=140&quality=85&auto=format&fit=max&s=1a519218999c9f5c6a3d7ed81f6c8d6d"
           },
           {
             "title": "China accused of crackdown on unofficial Christian groups in 2026",
@@ -1658,6 +1658,24 @@
             "image": "https://i.guim.co.uk/img/media/920baa04f4ed1b51d2e060403ed85429e53a7a7f/252_0_7560_6048/master/7560.jpg?width=140&quality=85&auto=format&fit=max&s=34ed64d0d7c1e9945967a7b8850f562d"
           },
           {
+            "title": "Perth temperature exceeds 44C as extreme heatwave grips WA and northern Australia",
+            "link": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
+            "published": "Sat, 02 Jan 2027 04:42:53 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Australia weather Australia news Western Australia Queensland",
+            "image": "https://i.guim.co.uk/img/media/2825869abbda329a5d4a17e4c2b32bbbfea7fcb8/78_66_514_411/master/514.jpg?width=140&quality=85&auto=format&fit=max&s=c2b8890fca68b6f21af437683a4ae07c"
+          },
+          {
+            "title": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks",
+            "link": "https://www.theguardian.com/australia-news/2027/jan/02/albanese-says-resumption-of-middle-east-conflict-deeply-concerning-while-calling-on-iran-to-halt-attacks-ntwnfb",
+            "published": "Sat, 02 Jan 2027 03:52:06 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Australian politics Australia news Middle East and north Africa Iran US-Israel war on Iran",
+            "image": "https://i.guim.co.uk/img/media/e34d24719437665f3190d0a9c2e77dda6aec3ec2/1033_214_3038_2432/master/3038.jpg?width=140&quality=85&auto=format&fit=max&s=01c2e78ff0d37158495cd3704f15f9cf"
+          },
+          {
             "title": "Man in custody after woman dies and another hospitalised following alleged attack in WA",
             "link": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb",
             "published": "Fri, 01 Jan 2027 21:59:00 GMT",
@@ -1683,24 +1701,6 @@
             "provider": "GUARDIAN",
             "categories": "Cybercrime Consumer affairs Business Technology Australia news Retail industry",
             "image": "https://i.guim.co.uk/img/media/402a281b9a37a20ffc623b9dc95ed4b71858ee93/489_0_4893_3914/master/4893.jpg?width=140&quality=85&auto=format&fit=max&s=05b9bcbbee83ad6ed3c71929f1012efc"
-          },
-          {
-            "title": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
-            "link": "https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb",
-            "published": "Fri, 01 Jan 2027 05:27:42 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Australia news Melbourne Victoria Swimming Beach holidays",
-            "image": "https://i.guim.co.uk/img/media/f590f3c62ecd6683a4ff050c0fe1fe42a1756a11/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=d895235f4cbc615cf36d3f219d48c193"
-          },
-          {
-            "title": "NSW woman accused of siphoning $1.1m from elderly friend’s bank accounts",
-            "link": "https://www.theguardian.com/australia-news/2027/jan/01/nsw-woman-accused-of-siphoning-11m-from-elderly-friends-bank-accounts",
-            "published": "Fri, 01 Jan 2027 04:55:18 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "New South Wales Australia news Rural and regional Australia",
-            "image": "https://i.guim.co.uk/img/media/e191199772cbebbae6991c4024aa2ed3987e0020/242_0_2480_1984/master/2480.jpg?width=140&quality=85&auto=format&fit=max&s=15ef5948faf91cecc50ac895b554fa3a"
           }
         ],
         "POLITICS": [
@@ -1768,6 +1768,15 @@
             "image": "https://i.guim.co.uk/img/media/94c2c64f8450bdd4d19bd704f1864a165b279cc4/401_0_4007_3205/master/4007.jpg?width=140&quality=85&auto=format&fit=max&s=d252852bfae1bd6848ce73a4e8fd56c5"
           },
           {
+            "title": "The world is watching to see if Burnham can punch his weight on the global stage in 2027. He can, and here’s how | David Lammy",
+            "link": "https://www.theguardian.com/commentisfree/2027/jan/02/andy-burnham-world-stage-wars-ai-superpowers-foreign-secretary",
+            "published": "Sat, 02 Jan 2027 05:00:39 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Foreign policy Andy Burnham Emmanuel Macron G20 Ukraine AI (artificial intelligence) Friedrich Merz China Politics UK news",
+            "image": "https://i.guim.co.uk/img/media/fe9d0f677b17936af8c52e3656e9b75eb5dfa5ba/21_0_3156_2525/master/3156.jpg?width=140&quality=85&auto=format&fit=max&s=969d7d50274a29660c376808e6eb1d7a"
+          },
+          {
             "title": "Britain’s pubs and churches could thrum with life again – if only the government let them | Simon Jenkins",
             "link": "https://www.theguardian.com/commentisfree/2027/jan/01/britain-pub-churches-government-communities",
             "published": "Fri, 01 Jan 2027 08:00:13 GMT",
@@ -1820,15 +1829,6 @@
             "provider": "GUARDIAN",
             "categories": "Older people Society Young people UK news Politics Housing NHS Health",
             "image": "https://i.guim.co.uk/img/media/2d9a0e926f96b86333e86749552fac5ef842ea6b/0_450_4566_3653/master/4566.jpg?width=140&quality=85&auto=format&fit=max&s=efe0ab7802c0c6fb132683f56ea2b6ef"
-          },
-          {
-            "title": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
-            "link": "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists",
-            "published": "Sun, 27 Dec 2026 12:00:52 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Economics Economic growth (GDP) Economic policy Business UK news Energy bills Household bills Politics Trade unions",
-            "image": "https://i.guim.co.uk/img/media/25ead1d38529a6b39cf27833dfd38c5148502507/495_0_4893_3915/master/4893.jpg?width=140&quality=85&auto=format&fit=max&s=009747ff765f969973b425383649f016"
           },
           {
             "title": "How £72m from crypto billionaires is transforming Reform UK’s gameplan",
@@ -2123,6 +2123,15 @@
             "image": "https://i.guim.co.uk/img/media/243e765fc53ca24bde92ada41eb13bd48f580ca4/43_0_2005_1604/master/2005.jpg?width=140&quality=85&auto=format&fit=max&s=c57c70be21536994b0d04eb6f280498e"
           },
           {
+            "title": "US school group that educates children using AI prepares to open London branch",
+            "link": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+            "published": "Fri, 01 Jan 2027 12:00:19 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "Schools Private schools AI (artificial intelligence) London Teaching Technology Education UK news US news",
+            "image": "https://i.guim.co.uk/img/media/457439fd3342fac20dc0b800cae82ff0a0733388/1397_0_5397_4320/master/5397.jpg?width=140&quality=85&auto=format&fit=max&s=d6f71364ce65e46efa9e7ae7bf86d0a3"
+          },
+          {
             "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
             "link": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
             "published": "Fri, 01 Jan 2027 06:00:11 GMT",
@@ -2150,15 +2159,6 @@
             "image": "https://i.guim.co.uk/img/media/deabcd3436ca73f150a390e385458cff1d5c2bfa/992_0_4432_3547/master/4432.jpg?width=140&quality=85&auto=format&fit=max&s=9836e3c3f5ce2c5a6a47d7dcd5b1442f"
           },
           {
-            "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
-            "link": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
-            "published": "Wed, 30 Dec 2026 19:53:28 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "AI (artificial intelligence) Meta Mark Zuckerberg Technology US news",
-            "image": "https://i.guim.co.uk/img/media/6c87a0eb83c3faa99eb0131a84931d0e79984580/503_0_5028_4023/master/5028.jpg?width=140&quality=85&auto=format&fit=max&s=de2fb723cd667afc4e4bbe0ebecd92e3"
-          },
-          {
             "title": "Ballet without barriers: how smart fashion is evolving for dancers in wheelchairs",
             "link": "https://www.theguardian.com/stage/2027/jan/01/ballet-without-barriers-smart-fashion-evolving-wheelchair-dancers",
             "published": "Fri, 01 Jan 2027 14:00:20 GMT",
@@ -2166,6 +2166,15 @@
             "provider": "GUARDIAN",
             "categories": "Ballet Disability Dance Stage Culture Fashion Health UK news Life and style Technology",
             "image": "https://i.guim.co.uk/img/media/6e41875d304fb42297fc2c820e4b31ad5f484954/527_74_5435_4348/master/5435.jpg?width=140&quality=85&auto=format&fit=max&s=58ed05515c2e970f41d106659b8a26b1"
+          },
+          {
+            "title": "‘We demand accountability’: how a wave of lawsuits took on AI chatbots’ harms in 2026",
+            "link": "https://www.theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit",
+            "published": "Fri, 01 Jan 2027 12:00:19 GMT",
+            "source": "The Guardian",
+            "provider": "GUARDIAN",
+            "categories": "AI (artificial intelligence) Technology Chatbots Computing Mental health Health Society US news World news ChatGPT OpenAI Internet safety Law (US)",
+            "image": "https://i.guim.co.uk/img/media/eb1178366a65ee1f55e69c30b22ad3f008ae323a/137_0_2507_2006/master/2507.jpg?width=140&quality=85&auto=format&fit=max&s=08d46ee6cede51deb962e60629cdf1b0"
           },
           {
             "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
@@ -2184,15 +2193,6 @@
             "provider": "GUARDIAN",
             "categories": "Technology Google AI (artificial intelligence) Alphabet Children's tech Chatbots US education",
             "image": "https://i.guim.co.uk/img/media/c841d9e34c3c5f4d74f4ada842fad223d62f692e/523_0_3333_2668/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=f913050c8112f693274ccabb65e23774"
-          },
-          {
-            "title": "Blocked GPS, arrests and cancelled dives: how the Russia-Ukraine war is interfering with scientific work at sea",
-            "link": "https://www.theguardian.com/environment/2026/dec/31/russia-scientists-baltic-sea-chemical-munitions-gps-interference",
-            "published": "Thu, 31 Dec 2026 10:00:48 GMT",
-            "source": "The Guardian",
-            "provider": "GUARDIAN",
-            "categories": "Russia Denmark GPS Environment Chemical weapons Oceans Europe Technology World news Research Global research",
-            "image": "https://i.guim.co.uk/img/media/f05b0ed0b6dc1b16a9608313bc17df7f9fe8ca5d/315_0_2815_2252/master/2815.jpg?width=140&quality=85&auto=format&fit=max&s=71cbf2ee9e0e4ea786aa749eb58340b4"
           },
           {
             "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
@@ -2455,6 +2455,15 @@
       "categories": {
         "UK": [
           {
+            "title": "Busy London Tube station with ‘failing escalators’ undergoes major change from today",
+            "link": "https://metro.co.uk/2027/01/02/busy-london-tube-station-failing-escalators-undergoes-major-change-today-29865646/",
+            "published": "Sat, 02 Jan 2027 06:00:00 +0000",
+            "source": "Metro",
+            "provider": "METRO",
+            "categories": "News UK London London Underground Transport for London",
+            "image": "https://metro.co.uk/wp-content/uploads/2026/11/SEI_322093421-ae75.jpg?quality=90&strip=all&w=646"
+          },
+          {
             "title": "‘Witches’ in battle with developers who want to turn their ‘magic’ HQ into houses",
             "link": "https://metro.co.uk/2027/01/01/witches-battle-developers-want-turn-magic-hq-houses-29869176/",
             "published": "Fri, 01 Jan 2027 21:19:27 +0000",
@@ -2624,15 +2633,6 @@
             "provider": "METRO",
             "categories": "News UK Royal Marines Wales",
             "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_325374628-d5a8.jpg?quality=90&strip=all&w=646"
-          },
-          {
-            "title": "Family who kept 84 dogs in ‘filth and squalor’ at their secluded home spared jail",
-            "link": "https://metro.co.uk/2026/12/30/family-kept-84-dogs-filth-squalor-spared-jail-29867581/",
-            "published": "Wed, 30 Dec 2026 19:52:01 +0000",
-            "source": "Metro",
-            "provider": "METRO",
-            "categories": "News UK Animals Crime News Dogs",
-            "image": "https://metro.co.uk/wp-content/uploads/2026/12/comp-1798659812.png?w=646"
           }
         ],
         "WORLD": [
@@ -3503,12 +3503,12 @@
           },
           {
             "title": "Why Is Cracker Barrel (CBRL) Down 13.8% Since Last Earnings Report?",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/why-cracker-barrel-cbrl-down-153003783.html",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/why-cracker-barrel-cbrl-down-153003783.html?.tsrc=rss",
             "published": "Fri, 01 Jan 2027 15:30:03 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
-            "image": "https://s.yimg.com/lo/mysterio/api/24aa23d27fc9cf5259a697640c0124707db14679bf0e70e68e1be35e645a6bc8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2F21b1f011539d3e31c28282071d344177.jpg_up.jpg"
+            "image": ""
           },
           {
             "title": "American Eagle (AEO) Down 6.8% Since Last Earnings Report: Can It Rebound?",
@@ -3521,12 +3521,12 @@
           },
           {
             "title": "Is Trending Stock Marvell Technology, Inc. (MRVL) a Buy Now?",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/trending-stock-marvell-technology-inc-130006071.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/trending-stock-marvell-technology-inc-130006071.html",
             "published": "Fri, 01 Jan 2027 13:00:06 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
-            "image": ""
+            "image": "https://s.yimg.com/lo/mysterio/api/684353d561a737be231291031e56cec982f6aae8b06f34ab2734ada7e6f15d61/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2F4f1a8d86cead9f96536efb147945dcc9.jpg_up.jpg"
           },
           {
             "title": "Reddit Inc. (RDDT) is Attracting Investor Attention: Here is What You Should Know",
@@ -3539,12 +3539,12 @@
           },
           {
             "title": "Here is What to Know Beyond Why McDonald's Corporation (MCD) is a Trending Stock",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-mcdonalds-corporation-130005275.html?.tsrc=rss",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-mcdonalds-corporation-130005275.html",
             "published": "Fri, 01 Jan 2027 13:00:05 +0000",
             "source": "Yahoo Finance",
             "provider": "YAHOO",
             "categories": "",
-            "image": ""
+            "image": "https://s.yimg.com/lo/mysterio/api/d6984df5e027b75304a5ee7449323a34c900f97711ea58d5b315dd924c655db0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2F7853de8d69faeccb7d1ad6ebba40b8a2.jpg_up.jpg"
           },
           {
             "title": "Canada Goose Holdings Inc. (GOOS) Is a Trending Stock: Facts to Know Before Betting on It",
@@ -3718,15 +3718,6 @@
             "image": ""
           },
           {
-            "title": "Oil prices seen easing in 2027 as supply set to grow",
-            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQanJmdWdaYkN0eWdpN3duRG1hSUZkSGl5QzRpNkZ2OTJkQmVFOWdFTzI0WUhlLXBZNGRPOFhGSW42bWV3al9jZzJMYXdwQWttSjhhVkM5ZVgwemlOVFIwN0xFR3l0cHlwTUpqTm8wM2tXQm9vQzFSaFYtRWwwdUxLZ0VLdzVzaTVLc2lxR2pNLVR3SE9kb2t2eS0tVQ?oc=5",
-            "published": "Thu, 31 Dec 2026 11:31:00 GMT",
-            "source": "Reuters",
-            "provider": "REUTERS",
-            "categories": "",
-            "image": ""
-          },
-          {
             "title": "World shares stay down after hawkish Fed minutes, oil drops",
             "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
             "published": "Wed, 30 Dec 2026 22:30:20 GMT",
@@ -3811,6 +3802,15 @@
             "title": "World stocks under pressure, dollar gains after US strike on Cuba",
             "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
             "published": "Mon, 28 Dec 2026 22:28:13 GMT",
+            "source": "Reuters",
+            "provider": "REUTERS",
+            "categories": "",
+            "image": ""
+          },
+          {
+            "title": "European stocks starts final week of year higher as energy, defensives gain",
+            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUU1oM2stLUhYYk1NRDd3MzNMdXNlNkN6RXZKeUlBcXhMbFlKcUJqOF8wbE1HY3BsOXFhZE5OWDVqanlqSXZEVlR3MVhvWFBtNHoxT3hrZHpRcGtkTWNXa3NWREtzbGIwano4X0lydHNiSHNnTjJkTDVDSzg4SGZqWEVzSWFYVDZncWFvZE9jaFFuZGh3VTNISzJlT0N5bXF6dzNIU1ZJWQ?oc=5",
+            "published": "Mon, 28 Dec 2026 17:44:42 GMT",
             "source": "Reuters",
             "provider": "REUTERS",
             "categories": "",
@@ -3942,5 +3942,5 @@
       }
     }
   },
-  "stocksUpdated": "2027-01-02T01:32:41.279Z"
+  "stocksUpdated": "2027-01-02T06:42:26.720Z"
 }
