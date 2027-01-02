@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T06:42:26.770Z",
+  "updated": "2027-01-02T08:24:03.626Z",
   "charts": {
     "AUDIOBOOKS": [
       {
@@ -42,7 +42,7 @@
         "title": "Dune",
         "author": "Frank Herbert",
         "narrator": "Scott Brick , Orlagh Cassidy , Euan Morton , Simon Vance , Ilyana Kadushin , Byron Jennings , David R. Gordon , Jason Culp , Kent Broadhurst , Oliver Wyman , Patricia Kilgarriff , Scott Sowers",
-        "image": "https://m.media-amazon.com/images/I/41rrXYM-wHL._SL500_.jpg"
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/6a/c7/3a/6ac73abf-9b1c-0869-b9f0-3cc93de3f805/9781427201447.jpg/600x600bb.jpg"
       },
       {
         "title": "The Dungeon Anarchist's Cookbook",
@@ -54,7 +54,7 @@
         "title": "The Gate of the Feral Gods",
         "author": "Matt Dinniman",
         "narrator": "Jeff Hays",
-        "image": "https://m.media-amazon.com/images/I/51rmyTTWPsL._SL500_.jpg"
+        "image": "https://covers.openlibrary.org/b/id/15778190-L.jpg"
       },
       {
         "title": "Project Hail Mary",
@@ -123,14 +123,14 @@
   "health": {
     "BOOKS": {
       "status": "healthy",
-      "checkedAt": "2027-01-02T06:42:26.771Z",
-      "lastSuccessfulRefresh": "2027-01-02T06:42:26.771Z",
+      "checkedAt": "2027-01-02T08:24:03.626Z",
+      "lastSuccessfulRefresh": "2027-01-02T08:24:03.626Z",
       "reason": ""
     },
     "AUDIOBOOKS": {
       "status": "healthy",
-      "checkedAt": "2027-01-02T06:42:38.834Z",
-      "lastSuccessfulRefresh": "2027-01-02T06:42:38.834Z",
+      "checkedAt": "2027-01-02T08:24:16.623Z",
+      "lastSuccessfulRefresh": "2027-01-02T08:24:16.623Z",
       "reason": ""
     }
   }
